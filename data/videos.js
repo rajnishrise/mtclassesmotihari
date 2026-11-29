@@ -14,6 +14,8 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 9 · Perimeter and Area · DETAILED lesson Part 2, hosted on this site
+  { src: "videos/class9-maths-perimeter-and-area-part2-detailed.mp4", poster: "videos/class9-maths-perimeter-and-area-part2-detailed.jpg", id: "class9-maths-perimeter-and-area-part2-detailed", cls: 9, subject: "Maths", chapter: "Perimeter and Area", part: 2, title: "Perimeter and Area, detailed Part 2: triangle areas, Heron, Brahmagupta, Exercise 6.2 (23 min)" },
   // Class 9 · Perimeter and Area · DETAILED lesson Part 1, hosted on this site
   { src: "videos/class9-maths-perimeter-and-area-part1-detailed.mp4", poster: "videos/class9-maths-perimeter-and-area-part1-detailed.jpg", id: "class9-maths-perimeter-and-area-part1-detailed", cls: 9, subject: "Maths", chapter: "Perimeter and Area", part: 1, title: "Perimeter and Area, detailed Part 1: perimeter, π, arc length, Exercise 6.1 (22 min)" },
   // Class 9 · Circles · DETAILED lesson Part 4, hosted on this site
