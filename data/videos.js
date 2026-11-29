@@ -14,6 +14,8 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 9 · Circles · DETAILED lesson Part 3, hosted on this site
+  { src: "videos/class9-maths-circles-part3-detailed.mp4", poster: "videos/class9-maths-circles-part3-detailed.jpg", id: "class9-maths-circles-part3-detailed", cls: 9, subject: "Maths", chapter: "Circles", part: 3, title: "Arcs, angle at the centre = 2 × angle at the circle, angles in the same segment, angle in a semicircle, cyclic quadrilaterals (Theorems 9 to 12) and Exercise 5.6 (16 min)" },
   // Class 9 · Circles · DETAILED lesson Part 2, hosted on this site
   { src: "videos/class9-maths-circles-part2-detailed.mp4", poster: "videos/class9-maths-circles-part2-detailed.jpg", id: "class9-maths-circles-part2-detailed", cls: 9, subject: "Maths", chapter: "Circles", part: 2, title: "Theorems 2 to 8 on chords with full proofs, the chord-length formula, and Exercises 5.2 to 5.5 solved step by step (21 min)" },
   // Class 9 · Circles · DETAILED lesson Part 1 (5.1–5.3, Theorem 1, Exercise 5.1), hosted on this site
