@@ -14,6 +14,10 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 9 · Sequences and Progressions · DETAILED lesson Part 4 (end-of-chapter exercises), hosted on this site
+  { src: "videos/class9-maths-sequences-part4-detailed.mp4", poster: "videos/class9-maths-sequences-part4-detailed.jpg", id: "class9-maths-sequences-part4-detailed", cls: 9, subject: "Maths", chapter: "Sequences and Progressions", part: 4, title: "All 15 end-of-chapter exercises solved step by step, plus the Chapter 8 formula sheet (14 min)" },
+  // Class 9 · Sequences and Progressions · DETAILED lesson Part 3 (8.6 GP + Exercise 8.3), hosted on this site
+  { src: "videos/class9-maths-sequences-part3-detailed.mp4", poster: "videos/class9-maths-sequences-part3-detailed.jpg", id: "class9-maths-sequences-part3-detailed", cls: 9, subject: "Maths", chapter: "Sequences and Progressions", part: 3, title: "Geometric progressions in detail: tₙ = arⁿ⁻¹, AP or GP, Sierpiński fractals, GP curves, AP vs GP race, the bouncing ball and every Exercise 8.3 question solved (16 min)" },
   // Class 9 · Sequences and Progressions · DETAILED lesson Part 2 (8.4–8.5 + Exercise 8.2), hosted on this site
   { src: "videos/class9-maths-sequences-part2-detailed.mp4", poster: "videos/class9-maths-sequences-part2-detailed.jpg", id: "class9-maths-sequences-part2-detailed", cls: 9, subject: "Maths", chapter: "Sequences and Progressions", part: 2, title: "Arithmetic progressions in detail: tₙ = a + (n − 1)d, straight-line graphs, taxi fares, Gauss's and Āryabhaṭa's sum 1 + 2 + … + n, and every Exercise 8.2 question solved (16 min)" },
   // Class 9 · Sequences and Progressions · DETAILED lesson Part 1 (8.1–8.3 + Exercise 8.1), hosted on this site
