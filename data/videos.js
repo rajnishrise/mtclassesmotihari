@@ -14,6 +14,8 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 9 · Probability · DETAILED lesson Part 1, hosted on this site
+  { src: "videos/class9-maths-probability-part1-detailed.mp4", poster: "videos/class9-maths-probability-part1-detailed.jpg", id: "class9-maths-probability-part1-detailed", cls: 9, subject: "Maths", chapter: "Probability", part: 1, title: "Probability, detailed Part 1: randomness, probability scale, experimental vs theoretical, Exercises 7.1 and 7.2 (15 min)" },
   // Class 9 · Perimeter and Area · DETAILED lesson Part 5, hosted on this site
   { src: "videos/class9-maths-perimeter-and-area-part5-detailed.mp4", poster: "videos/class9-maths-perimeter-and-area-part5-detailed.jpg", id: "class9-maths-perimeter-and-area-part5-detailed", cls: 9, subject: "Maths", chapter: "Perimeter and Area", part: 5, title: "Perimeter and Area, detailed Part 5: end-of-chapter Questions 15 to 27, formula sheet (14 min)" },
   // Class 9 · Perimeter and Area · DETAILED lesson Part 4, hosted on this site
