@@ -14,6 +14,8 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 9 · Circles · DETAILED lesson Part 1 (5.1–5.3, Theorem 1, Exercise 5.1), hosted on this site
+  { src: "videos/class9-maths-circles-part1-detailed.mp4", poster: "videos/class9-maths-circles-part1-detailed.jpg", id: "class9-maths-circles-part1-detailed", cls: 9, subject: "Maths", chapter: "Circles", part: 1, title: "Circle, chord, diameter, symmetry, Theorem 1 and the circumcircle, with every Think & Reflect and Exercise 5.1 question solved (19 min)" },
   // Class 9 · Sequences and Progressions · DETAILED lesson Part 4 (end-of-chapter exercises), hosted on this site
   { src: "videos/class9-maths-sequences-part4-detailed.mp4", poster: "videos/class9-maths-sequences-part4-detailed.jpg", id: "class9-maths-sequences-part4-detailed", cls: 9, subject: "Maths", chapter: "Sequences and Progressions", part: 4, title: "All 15 end-of-chapter exercises solved step by step, plus the Chapter 8 formula sheet (14 min)" },
   // Class 9 · Sequences and Progressions · DETAILED lesson Part 3 (8.6 GP + Exercise 8.3), hosted on this site
