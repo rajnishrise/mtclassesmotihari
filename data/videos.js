@@ -14,6 +14,14 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 9 · Journey Inside the Atom · DETAILED lesson Part 4, hosted on this site
+  { src: "videos/class9-science-journey-inside-the-atom-part4-detailed.mp4", poster: "videos/class9-science-journey-inside-the-atom-part4-detailed.jpg", id: "class9-science-journey-inside-the-atom-part4-detailed", cls: 9, subject: "Chemistry", chapter: "Journey Inside the Atom", part: 4, title: "Journey Inside the Atom, detailed Part 4: valency, isotopes, average atomic mass, isobars and all remaining questions (19 min)" },
+  // Class 9 · Journey Inside the Atom · DETAILED lesson Part 3, hosted on this site
+  { src: "videos/class9-science-journey-inside-the-atom-part3-detailed.mp4", poster: "videos/class9-science-journey-inside-the-atom-part3-detailed.jpg", id: "class9-science-journey-inside-the-atom-part3-detailed", cls: 9, subject: "Chemistry", chapter: "Journey Inside the Atom", part: 3, title: "Journey Inside the Atom, detailed Part 3: symbols, atomic number, mass number and electronic configuration (13 min)" },
+  // Class 9 · Journey Inside the Atom · DETAILED lesson Part 2, hosted on this site
+  { src: "videos/class9-science-journey-inside-the-atom-part2-detailed.mp4", poster: "videos/class9-science-journey-inside-the-atom-part2-detailed.jpg", id: "class9-science-journey-inside-the-atom-part2-detailed", cls: 9, subject: "Chemistry", chapter: "Journey Inside the Atom", part: 2, title: "Journey Inside the Atom, detailed Part 2: Rutherford's nucleus, Bohr's shells, proton and neutron (13 min)" },
+  // Class 9 · Journey Inside the Atom · DETAILED lesson Part 1, hosted on this site
+  { src: "videos/class9-science-journey-inside-the-atom-part1-detailed.mp4", poster: "videos/class9-science-journey-inside-the-atom-part1-detailed.jpg", id: "class9-science-journey-inside-the-atom-part1-detailed", cls: 9, subject: "Chemistry", chapter: "Journey Inside the Atom", part: 1, title: "Journey Inside the Atom, detailed Part 1: early ideas, the electron, Thomson's model and the gold foil experiment (9 min)" },
   // Class 9 · Atomic Foundations of Matter · DETAILED lesson Part 4, hosted on this site
   { src: "videos/class9-science-atomic-foundations-of-matter-part4-detailed.mp4", poster: "videos/class9-science-atomic-foundations-of-matter-part4-detailed.jpg", id: "class9-science-atomic-foundations-of-matter-part4-detailed", cls: 9, subject: "Chemistry", chapter: "Atomic Foundations of Matter", part: 4, title: "Atomic Foundations of Matter, detailed Part 4: criss-cross formulae, ionic vs covalent, molecular and formula unit mass (14 min)" },
   // Class 9 · Atomic Foundations of Matter · DETAILED lesson Part 3, hosted on this site
