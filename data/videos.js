@@ -14,6 +14,8 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 9 · Simple Machines · DETAILED lesson Part 2, hosted on this site
+  { src: "videos/class9-science-simple-machines-part2-detailed.mp4", poster: "videos/class9-science-simple-machines-part2-detailed.jpg", id: "class9-science-simple-machines-part2-detailed", cls: 9, subject: "Physics", chapter: "Simple Machines", part: 2, title: "Simple Machines, detailed Part 2: inclined plane, wedge, screw and the lever (15 min)" },
   // Class 9 · Simple Machines · DETAILED lesson Part 1, hosted on this site
   { src: "videos/class9-science-simple-machines-part1-detailed.mp4", poster: "videos/class9-science-simple-machines-part1-detailed.jpg", id: "class9-science-simple-machines-part1-detailed", cls: 9, subject: "Physics", chapter: "Simple Machines", part: 1, title: "Simple Machines, detailed Part 1: load, effort, mechanical advantage, the golden rule, pulleys (14 min)" },
   // Class 9 · Probability · DETAILED lesson Part 3, hosted on this site
