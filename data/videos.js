@@ -14,6 +14,14 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 9 · Atomic Foundations of Matter · DETAILED lesson Part 4, hosted on this site
+  { src: "videos/class9-science-atomic-foundations-of-matter-part4-detailed.mp4", poster: "videos/class9-science-atomic-foundations-of-matter-part4-detailed.jpg", id: "class9-science-atomic-foundations-of-matter-part4-detailed", cls: 9, subject: "Chemistry", chapter: "Atomic Foundations of Matter", part: 4, title: "Atomic Foundations of Matter, detailed Part 4: criss-cross formulae, ionic vs covalent, molecular and formula unit mass (14 min)" },
+  // Class 9 · Atomic Foundations of Matter · DETAILED lesson Part 3, hosted on this site
+  { src: "videos/class9-science-atomic-foundations-of-matter-part3-detailed.mp4", poster: "videos/class9-science-atomic-foundations-of-matter-part3-detailed.jpg", id: "class9-science-atomic-foundations-of-matter-part3-detailed", cls: 9, subject: "Chemistry", chapter: "Atomic Foundations of Matter", part: 3, title: "Atomic Foundations of Matter, detailed Part 3: ions, ionic bonds and naming ionic compounds (10 min)" },
+  // Class 9 · Atomic Foundations of Matter · DETAILED lesson Part 2, hosted on this site
+  { src: "videos/class9-science-atomic-foundations-of-matter-part2-detailed.mp4", poster: "videos/class9-science-atomic-foundations-of-matter-part2-detailed.jpg", id: "class9-science-atomic-foundations-of-matter-part2-detailed", cls: 9, subject: "Chemistry", chapter: "Atomic Foundations of Matter", part: 2, title: "Atomic Foundations of Matter, detailed Part 2: Dalton's atomic theory, molecules, covalent bonds and naming (14 min)" },
+  // Class 9 · Atomic Foundations of Matter · DETAILED lesson Part 1, hosted on this site
+  { src: "videos/class9-science-atomic-foundations-of-matter-part1-detailed.mp4", poster: "videos/class9-science-atomic-foundations-of-matter-part1-detailed.jpg", id: "class9-science-atomic-foundations-of-matter-part1-detailed", cls: 9, subject: "Chemistry", chapter: "Atomic Foundations of Matter", part: 1, title: "Atomic Foundations of Matter, detailed Part 1: law of conservation of mass, law of constant proportions, Activities 9.1 to 9.3 (14 min)" },
   // Class 9 · Tissues in Action · DETAILED lesson Part 4, hosted on this site
   { src: "videos/class9-science-tissues-in-action-part4-detailed.mp4", poster: "videos/class9-science-tissues-in-action-part4-detailed.jpg", id: "class9-science-tissues-in-action-part4-detailed", cls: 9, subject: "Biology", chapter: "Tissues in Action", part: 4, title: "Tissues in Action, detailed Part 4: bones, muscles, joints, totipotency and all remaining questions (16 min)" },
   // Class 9 · Tissues in Action · DETAILED lesson Part 3, hosted on this site
