@@ -14,6 +14,8 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 9 · Probability · DETAILED lesson Part 3, hosted on this site
+  { src: "videos/class9-maths-probability-part3-detailed.mp4", poster: "videos/class9-maths-probability-part3-detailed.jpg", id: "class9-maths-probability-part3-detailed", cls: 9, subject: "Maths", chapter: "Probability", part: 3, title: "Probability, detailed Part 3: end-of-chapter Questions 9 to 16, formula sheet (9 min)" },
   // Class 9 · Probability · DETAILED lesson Part 2, hosted on this site
   { src: "videos/class9-maths-probability-part2-detailed.mp4", poster: "videos/class9-maths-probability-part2-detailed.jpg", id: "class9-maths-probability-part2-detailed", cls: 9, subject: "Maths", chapter: "Probability", part: 2, title: "Probability, detailed Part 2: compound events, tree diagrams, Exercises 7.3 and 7.4 (12 min)" },
   // Class 9 · Probability · DETAILED lesson Part 1, hosted on this site
