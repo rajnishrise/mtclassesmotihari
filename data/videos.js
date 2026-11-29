@@ -14,6 +14,8 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 9 · Sequences and Progressions · DETAILED lesson Part 2 (8.4–8.5 + Exercise 8.2), hosted on this site
+  { src: "videos/class9-maths-sequences-part2-detailed.mp4", poster: "videos/class9-maths-sequences-part2-detailed.jpg", id: "class9-maths-sequences-part2-detailed", cls: 9, subject: "Maths", chapter: "Sequences and Progressions", part: 2, title: "Arithmetic progressions in detail: tₙ = a + (n − 1)d, straight-line graphs, taxi fares, Gauss's and Āryabhaṭa's sum 1 + 2 + … + n, and every Exercise 8.2 question solved (16 min)" },
   // Class 9 · Sequences and Progressions · DETAILED lesson Part 1 (8.1–8.3 + Exercise 8.1), hosted on this site
   { src: "videos/class9-maths-sequences-part1-detailed.mp4", poster: "videos/class9-maths-sequences-part1-detailed.jpg", id: "class9-maths-sequences-part1-detailed", cls: 9, subject: "Maths", chapter: "Sequences and Progressions", part: 1, title: "Sequences in detail: patterns, tₙ notation, explicit and recursive rules, Virahānka numbers and every Exercise 8.1 question solved (20 min)" },
   // Class 10 · Ch 10 The Human Eye and the Colourful World · animated lesson hosted on this site
