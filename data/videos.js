@@ -14,6 +14,8 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 9 · Sequences and Progressions · DETAILED lesson Part 1 (8.1–8.3 + Exercise 8.1), hosted on this site
+  { src: "videos/class9-maths-sequences-part1-detailed.mp4", poster: "videos/class9-maths-sequences-part1-detailed.jpg", id: "class9-maths-sequences-part1-detailed", cls: 9, subject: "Maths", chapter: "Sequences and Progressions", part: 1, title: "Sequences in detail: patterns, tₙ notation, explicit and recursive rules, Virahānka numbers and every Exercise 8.1 question solved (20 min)" },
   // Class 10 · Ch 10 The Human Eye and the Colourful World · animated lesson hosted on this site
   { src: "videos/class10-science-human-eye-colourful-world.mp4", poster: "videos/class10-science-human-eye-colourful-world.jpg", id: "class10-science-human-eye-colourful-world", cls: 10, subject: "Physics", chapter: "The Human Eye and the Colourful World", title: "Human Eye: accommodation, myopia, hypermetropia, prism, VIBGYOR, rainbow, twinkling stars, blue sky and red sunset (animated lesson)" },
   // Class 10 · Ch 9 Light: Reflection and Refraction · animated lesson hosted on this site
