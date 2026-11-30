@@ -14,6 +14,22 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 10 · Acids, Bases and Salts · DETAILED lesson Part 4, hosted on this site
+  { src: "videos/class10-science-acids-bases-and-salts-part4-detailed.mp4", poster: "videos/class10-science-acids-bases-and-salts-part4-detailed.jpg", id: "class10-science-acids-bases-and-salts-part4-detailed", cls: 10, subject: "Chemistry", chapter: "Acids, Bases and Salts", part: 4, title: "All NCERT exercise questions, CBSE board questions, summary and quiz (12 min)" },
+  // Class 10 · Acids, Bases and Salts · DETAILED lesson Part 3, hosted on this site
+  { src: "videos/class10-science-acids-bases-and-salts-part3-detailed.mp4", poster: "videos/class10-science-acids-bases-and-salts-part3-detailed.jpg", id: "class10-science-acids-bases-and-salts-part3-detailed", cls: 10, subject: "Chemistry", chapter: "Acids, Bases and Salts", part: 3, title: "pH in daily life and important salts: NaOH, bleaching powder, baking soda, washing soda, plaster of Paris (11 min)" },
+  // Class 10 · Acids, Bases and Salts · DETAILED lesson Part 2, hosted on this site
+  { src: "videos/class10-science-acids-bases-and-salts-part2-detailed.mp4", poster: "videos/class10-science-acids-bases-and-salts-part2-detailed.jpg", id: "class10-science-acids-bases-and-salts-part2-detailed", cls: 10, subject: "Chemistry", chapter: "Acids, Bases and Salts", part: 2, title: "Acids and bases in water, the pH scale, strong and weak acids (9 min)" },
+  // Class 10 · Acids, Bases and Salts · DETAILED lesson Part 1, hosted on this site
+  { src: "videos/class10-science-acids-bases-and-salts-part1-detailed.mp4", poster: "videos/class10-science-acids-bases-and-salts-part1-detailed.jpg", id: "class10-science-acids-bases-and-salts-part1-detailed", cls: 10, subject: "Chemistry", chapter: "Acids, Bases and Salts", part: 1, title: "Indicators and reactions of acids and bases, Activities 2.1 to 2.7 (11 min)" },
+  // Class 10 · Polynomials · DETAILED lesson Part 4, hosted on this site
+  { src: "videos/class10-maths-polynomials-part4-detailed.mp4", poster: "videos/class10-maths-polynomials-part4-detailed.jpg", id: "class10-maths-polynomials-part4-detailed", cls: 10, subject: "Maths", chapter: "Polynomials", part: 4, title: "Cubic polynomials, CBSE board practice, mistakes, summary and quiz (12 min)" },
+  // Class 10 · Polynomials · DETAILED lesson Part 3, hosted on this site
+  { src: "videos/class10-maths-polynomials-part3-detailed.mp4", poster: "videos/class10-maths-polynomials-part3-detailed.jpg", id: "class10-maths-polynomials-part3-detailed", cls: 10, subject: "Maths", chapter: "Polynomials", part: 3, title: "Polynomial from zeroes, Exercise 2.2 Q2, α β questions and CBSE board questions (12 min)" },
+  // Class 10 · Polynomials · DETAILED lesson Part 2, hosted on this site
+  { src: "videos/class10-maths-polynomials-part2-detailed.mp4", poster: "videos/class10-maths-polynomials-part2-detailed.jpg", id: "class10-maths-polynomials-part2-detailed", cls: 10, subject: "Maths", chapter: "Polynomials", part: 2, title: "Finding zeroes, relationship with coefficients, Exercise 2.2 Q1 (13 min)" },
+  // Class 10 · Polynomials · DETAILED lesson Part 1, hosted on this site
+  { src: "videos/class10-maths-polynomials-part1-detailed.mp4", poster: "videos/class10-maths-polynomials-part1-detailed.jpg", id: "class10-maths-polynomials-part1-detailed", cls: 10, subject: "Maths", chapter: "Polynomials", part: 1, title: "Polynomials, degree, zeroes and graphs, Exercise 2.1 (12 min)" },
   // Class 10 · Chemical Reactions and Equations · DETAILED lesson Part 4, hosted on this site
   { src: "videos/class10-science-chemical-reactions-and-equations-part4-detailed.mp4", poster: "videos/class10-science-chemical-reactions-and-equations-part4-detailed.jpg", id: "class10-science-chemical-reactions-and-equations-part4-detailed", cls: 10, subject: "Chemistry", chapter: "Chemical Reactions and Equations", part: 4, title: "All 20 end-of-chapter NCERT questions solved, real CBSE board questions 2023–2026 and a chapter summary (16 min)" },
   // Class 10 · Chemical Reactions and Equations · DETAILED lesson Part 3, hosted on this site
