@@ -14,6 +14,26 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 10 · Life Processes · DETAILED lesson Part 5, hosted on this site
+  { src: "videos/class10-science-life-processes-part5-detailed.mp4", poster: "videos/class10-science-life-processes-part5-detailed.jpg", id: "class10-science-life-processes-part5-detailed", cls: 10, subject: "Biology", chapter: "Life Processes", part: 5, title: "Excretion, all NCERT exercise questions, summary and quiz (10 min)" },
+  // Class 10 · Life Processes · DETAILED lesson Part 4, hosted on this site
+  { src: "videos/class10-science-life-processes-part4-detailed.mp4", poster: "videos/class10-science-life-processes-part4-detailed.jpg", id: "class10-science-life-processes-part4-detailed", cls: 10, subject: "Biology", chapter: "Life Processes", part: 4, title: "Transportation: heart, blood vessels, xylem and phloem (9 min)" },
+  // Class 10 · Life Processes · DETAILED lesson Part 3, hosted on this site
+  { src: "videos/class10-science-life-processes-part3-detailed.mp4", poster: "videos/class10-science-life-processes-part3-detailed.jpg", id: "class10-science-life-processes-part3-detailed", cls: 10, subject: "Biology", chapter: "Life Processes", part: 3, title: "Respiration, ATP and the human respiratory system (8 min)" },
+  // Class 10 · Life Processes · DETAILED lesson Part 2, hosted on this site
+  { src: "videos/class10-science-life-processes-part2-detailed.mp4", poster: "videos/class10-science-life-processes-part2-detailed.jpg", id: "class10-science-life-processes-part2-detailed", cls: 10, subject: "Biology", chapter: "Life Processes", part: 2, title: "Nutrition in animals and the human digestive system (8 min)" },
+  // Class 10 · Life Processes · DETAILED lesson Part 1, hosted on this site
+  { src: "videos/class10-science-life-processes-part1-detailed.mp4", poster: "videos/class10-science-life-processes-part1-detailed.jpg", id: "class10-science-life-processes-part1-detailed", cls: 10, subject: "Biology", chapter: "Life Processes", part: 1, title: "Life processes, nutrition and photosynthesis, Activities 5.1 and 5.2 (8 min)" },
+  // Class 10 · Arithmetic Progressions · DETAILED lesson Part 5, hosted on this site
+  { src: "videos/class10-maths-arithmetic-progressions-part5-detailed.mp4", poster: "videos/class10-maths-arithmetic-progressions-part5-detailed.jpg", id: "class10-maths-arithmetic-progressions-part5-detailed", cls: 10, subject: "Maths", chapter: "Arithmetic Progressions", part: 5, title: "Exercise 5.3 Q4 to Q20, CBSE board questions, summary and quiz (13 min)" },
+  // Class 10 · Arithmetic Progressions · DETAILED lesson Part 4, hosted on this site
+  { src: "videos/class10-maths-arithmetic-progressions-part4-detailed.mp4", poster: "videos/class10-maths-arithmetic-progressions-part4-detailed.jpg", id: "class10-maths-arithmetic-progressions-part4-detailed", cls: 10, subject: "Maths", chapter: "Arithmetic Progressions", part: 4, title: "Sum of n terms, Examples 11 to 16, Exercise 5.3 Q1 to Q3 (13 min)" },
+  // Class 10 · Arithmetic Progressions · DETAILED lesson Part 3, hosted on this site
+  { src: "videos/class10-maths-arithmetic-progressions-part3-detailed.mp4", poster: "videos/class10-maths-arithmetic-progressions-part3-detailed.jpg", id: "class10-maths-arithmetic-progressions-part3-detailed", cls: 10, subject: "Maths", chapter: "Arithmetic Progressions", part: 3, title: "Exercise 5.2 Q4 to Q20 solved (10 min)" },
+  // Class 10 · Arithmetic Progressions · DETAILED lesson Part 2, hosted on this site
+  { src: "videos/class10-maths-arithmetic-progressions-part2-detailed.mp4", poster: "videos/class10-maths-arithmetic-progressions-part2-detailed.jpg", id: "class10-maths-arithmetic-progressions-part2-detailed", cls: 10, subject: "Maths", chapter: "Arithmetic Progressions", part: 2, title: "nth term of an AP, Examples 3 to 10, Exercise 5.2 Q1 to Q3 (10 min)" },
+  // Class 10 · Arithmetic Progressions · DETAILED lesson Part 1, hosted on this site
+  { src: "videos/class10-maths-arithmetic-progressions-part1-detailed.mp4", poster: "videos/class10-maths-arithmetic-progressions-part1-detailed.jpg", id: "class10-maths-arithmetic-progressions-part1-detailed", cls: 10, subject: "Maths", chapter: "Arithmetic Progressions", part: 1, title: "What an AP is, general form, all of Exercise 5.1 (13 min)" },
   // Class 10 · Carbon and its Compounds · DETAILED lesson Part 4, hosted on this site
   { src: "videos/class10-science-carbon-and-its-compounds-part4-detailed.mp4", poster: "videos/class10-science-carbon-and-its-compounds-part4-detailed.jpg", id: "class10-science-carbon-and-its-compounds-part4-detailed", cls: 10, subject: "Chemistry", chapter: "Carbon and its Compounds", part: 4, title: "Ethanoic acid, soaps and detergents, NCERT exercise, summary and quiz (12 min)" },
   // Class 10 · Carbon and its Compounds · DETAILED lesson Part 3, hosted on this site
