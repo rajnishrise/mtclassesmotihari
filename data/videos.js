@@ -14,6 +14,22 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 10 · Metals and Non-metals · DETAILED lesson Part 4, hosted on this site
+  { src: "videos/class10-science-metals-and-non-metals-part4-detailed.mp4", poster: "videos/class10-science-metals-and-non-metals-part4-detailed.jpg", id: "class10-science-metals-and-non-metals-part4-detailed", cls: 10, subject: "Chemistry", chapter: "Metals and Non-metals", part: 4, title: "Corrosion, alloys, all NCERT exercise questions, summary and quiz (12 min)" },
+  // Class 10 · Metals and Non-metals · DETAILED lesson Part 3, hosted on this site
+  { src: "videos/class10-science-metals-and-non-metals-part3-detailed.mp4", poster: "videos/class10-science-metals-and-non-metals-part3-detailed.jpg", id: "class10-science-metals-and-non-metals-part3-detailed", cls: 10, subject: "Chemistry", chapter: "Metals and Non-metals", part: 3, title: "Ionic compounds and extraction of metals: roasting, reduction, thermit, electrolysis, refining (12 min)" },
+  // Class 10 · Metals and Non-metals · DETAILED lesson Part 2, hosted on this site
+  { src: "videos/class10-science-metals-and-non-metals-part2-detailed.mp4", poster: "videos/class10-science-metals-and-non-metals-part2-detailed.jpg", id: "class10-science-metals-and-non-metals-part2-detailed", cls: 10, subject: "Chemistry", chapter: "Metals and Non-metals", part: 2, title: "Metals with water and acids, displacement and the reactivity series (9 min)" },
+  // Class 10 · Metals and Non-metals · DETAILED lesson Part 1, hosted on this site
+  { src: "videos/class10-science-metals-and-non-metals-part1-detailed.mp4", poster: "videos/class10-science-metals-and-non-metals-part1-detailed.jpg", id: "class10-science-metals-and-non-metals-part1-detailed", cls: 10, subject: "Chemistry", chapter: "Metals and Non-metals", part: 1, title: "Physical properties of metals and non-metals, oxides, Activities 3.1 to 3.8 (10 min)" },
+  // Class 10 · Pair of Linear Equations in Two Variables · DETAILED lesson Part 4, hosted on this site
+  { src: "videos/class10-maths-pair-of-linear-equations-part4-detailed.mp4", poster: "videos/class10-maths-pair-of-linear-equations-part4-detailed.jpg", id: "class10-maths-pair-of-linear-equations-part4-detailed", cls: 10, subject: "Maths", chapter: "Pair of Linear Equations in Two Variables", part: 4, title: "Elimination method, all of Exercise 3.3, board questions, summary and quiz (12 min)" },
+  // Class 10 · Pair of Linear Equations in Two Variables · DETAILED lesson Part 3, hosted on this site
+  { src: "videos/class10-maths-pair-of-linear-equations-part3-detailed.mp4", poster: "videos/class10-maths-pair-of-linear-equations-part3-detailed.jpg", id: "class10-maths-pair-of-linear-equations-part3-detailed", cls: 10, subject: "Maths", chapter: "Pair of Linear Equations in Two Variables", part: 3, title: "Substitution method, Examples 7 to 9, all of Exercise 3.2 (14 min)" },
+  // Class 10 · Pair of Linear Equations in Two Variables · DETAILED lesson Part 2, hosted on this site
+  { src: "videos/class10-maths-pair-of-linear-equations-part2-detailed.mp4", poster: "videos/class10-maths-pair-of-linear-equations-part2-detailed.jpg", id: "class10-maths-pair-of-linear-equations-part2-detailed", cls: 10, subject: "Maths", chapter: "Pair of Linear Equations in Two Variables", part: 2, title: "Exercise 3.1 Q3 to Q7, finding k, CBSE graph questions (11 min)" },
+  // Class 10 · Pair of Linear Equations in Two Variables · DETAILED lesson Part 1, hosted on this site
+  { src: "videos/class10-maths-pair-of-linear-equations-part1-detailed.mp4", poster: "videos/class10-maths-pair-of-linear-equations-part1-detailed.jpg", id: "class10-maths-pair-of-linear-equations-part1-detailed", cls: 10, subject: "Maths", chapter: "Pair of Linear Equations in Two Variables", part: 1, title: "Pair of linear equations as lines, the ratio test, Exercise 3.1 Q1 and Q2 (8 min)" },
   // Class 10 · Acids, Bases and Salts · DETAILED lesson Part 4, hosted on this site
   { src: "videos/class10-science-acids-bases-and-salts-part4-detailed.mp4", poster: "videos/class10-science-acids-bases-and-salts-part4-detailed.jpg", id: "class10-science-acids-bases-and-salts-part4-detailed", cls: 10, subject: "Chemistry", chapter: "Acids, Bases and Salts", part: 4, title: "All NCERT exercise questions, CBSE board questions, summary and quiz (12 min)" },
   // Class 10 · Acids, Bases and Salts · DETAILED lesson Part 3, hosted on this site
