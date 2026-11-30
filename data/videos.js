@@ -14,6 +14,22 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 10 · Control and Coordination · DETAILED lesson Part 4, hosted on this site
+  { src: "videos/class10-science-control-and-coordination-part4-detailed.mp4", poster: "videos/class10-science-control-and-coordination-part4-detailed.jpg", id: "class10-science-control-and-coordination-part4-detailed", cls: 10, subject: "Biology", chapter: "Control and Coordination", part: 4, title: "Exercise questions 1 to 12, mind map and quiz (8 min)" },
+  // Class 10 · Control and Coordination · DETAILED lesson Part 3, hosted on this site
+  { src: "videos/class10-science-control-and-coordination-part3-detailed.mp4", poster: "videos/class10-science-control-and-coordination-part3-detailed.jpg", id: "class10-science-control-and-coordination-part3-detailed", cls: 10, subject: "Biology", chapter: "Control and Coordination", part: 3, title: "Hormones, endocrine glands and feedback control (7 min)" },
+  // Class 10 · Control and Coordination · DETAILED lesson Part 2, hosted on this site
+  { src: "videos/class10-science-control-and-coordination-part2-detailed.mp4", poster: "videos/class10-science-control-and-coordination-part2-detailed.jpg", id: "class10-science-control-and-coordination-part2-detailed", cls: 10, subject: "Biology", chapter: "Control and Coordination", part: 2, title: "Human brain, muscles, and coordination in plants (9 min)" },
+  // Class 10 · Control and Coordination · DETAILED lesson Part 1, hosted on this site
+  { src: "videos/class10-science-control-and-coordination-part1-detailed.mp4", poster: "videos/class10-science-control-and-coordination-part1-detailed.jpg", id: "class10-science-control-and-coordination-part1-detailed", cls: 10, subject: "Biology", chapter: "Control and Coordination", part: 1, title: "Neurons, synapse, reflex action and reflex arc (6 min)" },
+  // Class 10 · Triangles · DETAILED lesson Part 4, hosted on this site
+  { src: "videos/class10-maths-triangles-part4-detailed.mp4", poster: "videos/class10-maths-triangles-part4-detailed.jpg", id: "class10-maths-triangles-part4-detailed", cls: 10, subject: "Maths", chapter: "Triangles", part: 4, title: "Exercise 6.3 Questions 3 to 16, mind map and quiz (17 min)" },
+  // Class 10 · Triangles · DETAILED lesson Part 3, hosted on this site
+  { src: "videos/class10-maths-triangles-part3-detailed.mp4", poster: "videos/class10-maths-triangles-part3-detailed.jpg", id: "class10-maths-triangles-part3-detailed", cls: 10, subject: "Maths", chapter: "Triangles", part: 3, title: "Similarity criteria AAA, SSS, SAS, Examples 4 to 8 (15 min)" },
+  // Class 10 · Triangles · DETAILED lesson Part 2, hosted on this site
+  { src: "videos/class10-maths-triangles-part2-detailed.mp4", poster: "videos/class10-maths-triangles-part2-detailed.jpg", id: "class10-maths-triangles-part2-detailed", cls: 10, subject: "Maths", chapter: "Triangles", part: 2, title: "Exercise 6.2, all 10 questions, with board questions (12 min)" },
+  // Class 10 · Triangles · DETAILED lesson Part 1, hosted on this site
+  { src: "videos/class10-maths-triangles-part1-detailed.mp4", poster: "videos/class10-maths-triangles-part1-detailed.jpg", id: "class10-maths-triangles-part1-detailed", cls: 10, subject: "Maths", chapter: "Triangles", part: 1, title: "Similar figures, BPT and its converse, Examples 1 to 3 (12 min)" },
   // Class 10 · Life Processes · DETAILED lesson Part 5, hosted on this site
   { src: "videos/class10-science-life-processes-part5-detailed.mp4", poster: "videos/class10-science-life-processes-part5-detailed.jpg", id: "class10-science-life-processes-part5-detailed", cls: 10, subject: "Biology", chapter: "Life Processes", part: 5, title: "Excretion, all NCERT exercise questions, summary and quiz (10 min)" },
   // Class 10 · Life Processes · DETAILED lesson Part 4, hosted on this site
