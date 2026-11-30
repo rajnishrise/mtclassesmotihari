@@ -14,6 +14,22 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 10 · Carbon and its Compounds · DETAILED lesson Part 4, hosted on this site
+  { src: "videos/class10-science-carbon-and-its-compounds-part4-detailed.mp4", poster: "videos/class10-science-carbon-and-its-compounds-part4-detailed.jpg", id: "class10-science-carbon-and-its-compounds-part4-detailed", cls: 10, subject: "Chemistry", chapter: "Carbon and its Compounds", part: 4, title: "Ethanoic acid, soaps and detergents, NCERT exercise, summary and quiz (12 min)" },
+  // Class 10 · Carbon and its Compounds · DETAILED lesson Part 3, hosted on this site
+  { src: "videos/class10-science-carbon-and-its-compounds-part3-detailed.mp4", poster: "videos/class10-science-carbon-and-its-compounds-part3-detailed.jpg", id: "class10-science-carbon-and-its-compounds-part3-detailed", cls: 10, subject: "Chemistry", chapter: "Carbon and its Compounds", part: 3, title: "Chemical properties of carbon compounds and ethanol, Activities 4.3 to 4.6 (11 min)" },
+  // Class 10 · Carbon and its Compounds · DETAILED lesson Part 2, hosted on this site
+  { src: "videos/class10-science-carbon-and-its-compounds-part2-detailed.mp4", poster: "videos/class10-science-carbon-and-its-compounds-part2-detailed.jpg", id: "class10-science-carbon-and-its-compounds-part2-detailed", cls: 10, subject: "Chemistry", chapter: "Carbon and its Compounds", part: 2, title: "Hydrocarbons, isomers, functional groups, homologous series and naming (10 min)" },
+  // Class 10 · Carbon and its Compounds · DETAILED lesson Part 1, hosted on this site
+  { src: "videos/class10-science-carbon-and-its-compounds-part1-detailed.mp4", poster: "videos/class10-science-carbon-and-its-compounds-part1-detailed.jpg", id: "class10-science-carbon-and-its-compounds-part1-detailed", cls: 10, subject: "Chemistry", chapter: "Carbon and its Compounds", part: 1, title: "Covalent bonding and allotropes of carbon (8 min)" },
+  // Class 10 · Quadratic Equations · DETAILED lesson Part 4, hosted on this site
+  { src: "videos/class10-maths-quadratic-equations-part4-detailed.mp4", poster: "videos/class10-maths-quadratic-equations-part4-detailed.jpg", id: "class10-maths-quadratic-equations-part4-detailed", cls: 10, subject: "Maths", chapter: "Quadratic Equations", part: 4, title: "CBSE board questions 2023 to 2026, case studies, summary and quiz (10 min)" },
+  // Class 10 · Quadratic Equations · DETAILED lesson Part 3, hosted on this site
+  { src: "videos/class10-maths-quadratic-equations-part3-detailed.mp4", poster: "videos/class10-maths-quadratic-equations-part3-detailed.jpg", id: "class10-maths-quadratic-equations-part3-detailed", cls: 10, subject: "Maths", chapter: "Quadratic Equations", part: 3, title: "Quadratic formula, discriminant and nature of roots, all of Exercise 4.3 (10 min)" },
+  // Class 10 · Quadratic Equations · DETAILED lesson Part 2, hosted on this site
+  { src: "videos/class10-maths-quadratic-equations-part2-detailed.mp4", poster: "videos/class10-maths-quadratic-equations-part2-detailed.jpg", id: "class10-maths-quadratic-equations-part2-detailed", cls: 10, subject: "Maths", chapter: "Quadratic Equations", part: 2, title: "Solving by factorisation, Examples 4 to 6, all of Exercise 4.2 (11 min)" },
+  // Class 10 · Quadratic Equations · DETAILED lesson Part 1, hosted on this site
+  { src: "videos/class10-maths-quadratic-equations-part1-detailed.mp4", poster: "videos/class10-maths-quadratic-equations-part1-detailed.jpg", id: "class10-maths-quadratic-equations-part1-detailed", cls: 10, subject: "Maths", chapter: "Quadratic Equations", part: 1, title: "Quadratic equations, roots and forming equations, all of Exercise 4.1 (11 min)" },
   // Class 10 · Metals and Non-metals · DETAILED lesson Part 4, hosted on this site
   { src: "videos/class10-science-metals-and-non-metals-part4-detailed.mp4", poster: "videos/class10-science-metals-and-non-metals-part4-detailed.jpg", id: "class10-science-metals-and-non-metals-part4-detailed", cls: 10, subject: "Chemistry", chapter: "Metals and Non-metals", part: 4, title: "Corrosion, alloys, all NCERT exercise questions, summary and quiz (12 min)" },
   // Class 10 · Metals and Non-metals · DETAILED lesson Part 3, hosted on this site
