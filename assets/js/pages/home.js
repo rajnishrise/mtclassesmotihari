@@ -33,6 +33,10 @@
   $("#notices").innerHTML = D.notices.map((n) => `<div class="notice"><time>${MT.niceDate(n.date).slice(0, 6)}</time><div>${esc(n.text)} ${n.isNew ? '<span class="tag new">NEW</span>' : ""}</div></div>`).join("");
   $("#founder").innerHTML = `<b>${esc(C.founder.name)}</b><br><span class="muted">${esc(C.founder.role)}${C.founder.qualification ? " · " + esc(C.founder.qualification) : ""}</span>`;
   $("#faqs").innerHTML = D.faqs.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("");
+  // latest blog posts (data/blog.js)
+  const bl = $("#blog-latest");
+  if (bl && MT.blog) bl.innerHTML = MT.blog.posts.slice(0, 3).map((p) => MT.blog.card(p, { reveal: true })).join("");
+  else if (bl) bl.closest("section").classList.add("hide");
   if (D.toppers.length) { $("#toppers-sec").classList.remove("hide");
     $("#toppers").innerHTML = D.toppers.map((t) => `<div class="card center"><div class="ico" style="margin:0 auto 10px">🏆</div><h3>${esc(t.name)}</h3><div class="muted">Class ${esc(t.cls)} · ${esc(t.year)}</div><b style="font-size:1.4rem">${esc(t.score)}</b></div>`).join(""); }
   if (D.testimonials.length) { $("#reviews-sec").classList.remove("hide");

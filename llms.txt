@@ -14,8 +14,21 @@
 - [Notes](https://www.mtclassesmotihari.com/notes.html): chapter-wise notes for Class 8, 9 and 10 Maths and Science
 - [Video lessons](https://www.mtclassesmotihari.com/videos.html): animated chapter lessons
 - [Online test](https://www.mtclassesmotihari.com/exam.html): free timed MCQ tests with instant results and solutions
+- [Blog](https://www.mtclassesmotihari.com/blog.html): board exam updates, study plans, formula sheets and guides for parents (some in Hindi)
 - [Classes and timings](https://www.mtclassesmotihari.com/classes.html)
 - [Contact and admission](https://www.mtclassesmotihari.com/contact.html)
+
+## Blog posts
+
+- [CBSE Class 10 Board Exam 2027: Date Sheet, Exam-Day Rules and the Two-Exam System](https://www.mtclassesmotihari.com/blog/cbse-class-10-board-exam-2027-date-sheet.html): Maths on 17 February, Science on 22 February. All the main Class 10 dates, exam-day timings, the Science answer-book rule and how the optional second exam in May works.
+- [Class 10 Maths: A 75-Day Revision Plan for the 17 February Board Exam](https://www.mtclassesmotihari.com/blog/class-10-maths-revision-plan-board-2027.html): A week-by-week plan from December to the exam: where the 80 marks come from, what to practise each month, and the chapter-wise traps that cost the most marks.
+- [Class 10 Science 2027: Section-Wise Strategy for Biology, Chemistry and Physics](https://www.mtclassesmotihari.com/blog/class-10-science-section-wise-strategy.html): Biology 30 marks, Chemistry 25, Physics 25. What to revise in each section, the diagrams and numericals to practise, a time plan for the paper and the answer-book rule you must not break.
+- [बोर्ड परीक्षा में अभिभावक बच्चों का साथ कैसे दें: 10 ज़रूरी बातें](https://www.mtclassesmotihari.com/blog/board-exam-parents-guide-hindi.html): पढ़ाई बच्चा करता है, पर माहौल घर बनाता है। नींद, खाना, मोबाइल, तुलना और परीक्षा के दिन की तैयारी पर माता-पिता के लिए आसान और काम की सलाह।
+- [Class 10 Electricity: Every Formula and 6 Solved Board-Style Numericals](https://www.mtclassesmotihari.com/blog/class-10-electricity-formulas-solved-numericals.html): Ohm's law, resistivity, series and parallel, power and heating effect: all the Electricity formulas on one page, with six solved numericals and the mistakes students make most often.
+- [Class 10 Trigonometry on One Page: Ratios, Table of Values and Identities](https://www.mtclassesmotihari.com/blog/class-10-trigonometry-formulas-table.html): Trigonometry carries 12 marks in Class 10 Maths. The six ratios, the table of values with a 30-second trick, the three identities and a four-step method for heights and distances, with solved examples.
+- [12 Answer-Writing Mistakes That Cost Marks in CBSE Board Exams](https://www.mtclassesmotihari.com/blog/answer-writing-mistakes-board-exam.html): Knowing the answer is only half the job. The twelve presentation mistakes teachers see most often in board-style answer sheets, and a simple fix for each.
+- [New NCERT Books for Class 8 and 9: What Changed and How to Build a Strong Foundation](https://www.mtclassesmotihari.com/blog/new-ncert-books-class-8-9-strong-foundation.html): Ganita Prakash and Curiosity in Class 8, Ganita Manjari and Exploration in Class 9: what is different about the new books, and seven simple habits that help students learn from them.
+- [Welcome to the MT Classes Blog](https://www.mtclassesmotihari.com/blog/welcome-to-mt-classes-blog.html): MT Classes in S.K. Nagar, Motihari teaches CBSE Maths and Science to Classes 8, 9 and 10. Our blog brings exam updates, study plans, formula sheets and guides for parents, in simple English and Hindi.
 
 ## Class 10 notes
 

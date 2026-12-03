@@ -16,6 +16,7 @@ window.MT_CONTENT = {
   ],
 
   notices: [
+    { date: "2026-12-03", text: "New: the MT Classes Blog — board exam updates, study plans, formula sheets and guides for parents.", isNew: true },
     { date: "2026-11-06", text: "CBSE Class 10 date sheet released: Maths on 17 Feb 2027, Science on 22 Feb 2027.", isNew: true },
     { date: "2026-11-01", text: "New online practice tests added for Classes 8, 9 and 10.", isNew: true },
     { date: "2026-10-25", text: "Parents can now check attendance online with roll number and code." }

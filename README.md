@@ -9,6 +9,7 @@ Website for **MT Classes** (Maths & Science, Classes 8–10, CBSE). Plain HTML, 
 | `notes.html` | Chapter-wise notes (PDFs) and quick-revision notes that open on the site |
 | `viewer.html` | Reads a notes PDF inside the site (PDF.js in `assets/vendor/pdfjs`) |
 | `videos.html` | YouTube lessons (loads the player only when tapped) |
+| `blog.html` | Blog: board exam updates, study plans, formula sheets, guides for parents. Posts are in `blog/` |
 | `exam.html` | Timed MCQ tests, instant score, solutions, WhatsApp share |
 | `attendance.html` | Teacher marks attendance; parents check with roll number + code |
 | `contact.html` | Admission enquiry (sent on WhatsApp), map, optional UPI fee card |
@@ -42,6 +43,7 @@ Everything you need to edit is in the **`data/`** folder:
 | `data/notes.js` | Chapter lists, PDF links, quick-revision notes |
 | `data/videos.js` | YouTube video IDs |
 | `data/questions.js` | Online-test questions |
+| `data/blog.js` | The list of blog posts (title, short summary, category, class) |
 
 **Sample values to replace before going live:** phone and WhatsApp number, batch timings, notices.
 Toppers and reviews are empty on purpose — add real ones and those sections appear automatically.
@@ -70,6 +72,19 @@ If you change `Code.gs` later, use **Deploy → Manage deployments → Edit → 
 - **Demo teacher PIN** (`1234` in `config.js`) is only for demo mode and is visible to everyone. In online mode the real PIN lives in Apps Script and is never in this repository.
 - **Custom domain:** in *Settings → Pages* add your domain; GitHub creates the `CNAME` file for you.
 - Colours are set at the top of `assets/css/style.css` (navy and gold).
+
+## Blog
+
+`blog.html` lists the posts from `data/blog.js`; each post is its own page in `blog/` (plain HTML, so Google and WhatsApp see the full text and title). The newest three posts also appear on the home page.
+
+To add a post:
+
+1. Copy `tools/blog-post-template.html` to `blog/your-post-slug.html` and write the post. The comment at the top of the template lists what to change and the ready-made blocks (key-point boxes, tables, formula cards, solved questions, note links).
+2. Add the post at the top of `posts` in `data/blog.js` (slug, title, short excerpt, category, classes, date, reading time).
+3. Run `node tools/seo.mjs` — it adds the search-engine tags (BlogPosting data) and puts the post in `sitemap.xml` and `llms.txt`.
+4. Optional: run `python3 tools/blog-cover.py` (needs Python with Pillow) to make the 1200×630 share picture shown on WhatsApp and Google. Without it, the logo is used.
+
+Posts written in Hindi set `lang: "hi"` in `data/blog.js` and `<html lang="hi">` in the page. Blog posts are pages inside a folder, so they set `data-root="../"` on `<body>`; `assets/js/app.js` uses it to keep the menu links working.
 
 ## Video download PIN
 

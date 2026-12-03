@@ -1,5 +1,5 @@
 /* SEO + AEO builder for the MT Classes website.
-   Run after adding or changing pages, notes or videos:   node tools/seo.mjs
+   Run after adding or changing pages, notes, videos or blog posts:   node tools/seo.mjs
    It (re)writes, from the data/ files and the pages themselves:
      - the block between <!-- SEO:START --> and <!-- SEO:END --> in every page's <head>
        (canonical link, Open Graph / Twitter tags and JSON-LD structured data)
@@ -16,10 +16,11 @@ const ORG_ID = SITE + "/#organization";
 
 // ---- load data/*.js (they set window.MT_*) ----
 const win = {};
-for (const f of ["config", "content", "notes", "videos"]) {
+for (const f of ["config", "content", "notes", "videos", "blog"]) {
   vm.runInNewContext(fs.readFileSync(path.join(ROOT, "data", f + ".js"), "utf8"), { window: win });
 }
 const C = win.MT_CONFIG, CONTENT = win.MT_CONTENT, NOTES = win.MT_NOTES, VIDEOS = win.MT_VIDEOS;
+const BLOG = win.MT_BLOG || { categories: [], posts: [] };
 
 const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");
 const write = (p, s) => fs.writeFileSync(path.join(ROOT, p), s);
@@ -125,11 +126,42 @@ const videoObject = (v) => ({
   publisher: { "@id": ORG_ID }
 });
 
+// ---- blog (data/blog.js; each post is blog/<slug>.html, share picture assets/img/blog/<slug>.jpg) ----
+const BCATS = Object.fromEntries(BLOG.categories.map((c) => [c.id, c]));
+const postPage = (p) => `blog/${p.slug}.html`;
+const POSTS = BLOG.posts.filter((p) => {
+  if (fs.existsSync(path.join(ROOT, postPage(p)))) return true;
+  console.warn(`data/blog.js lists ${p.slug} but ${postPage(p)} does not exist: skipped`);
+  return false;
+});
+const postCover = (p) => fs.existsSync(path.join(ROOT, "assets", "img", "blog", p.slug + ".jpg")) ? `${SITE}/assets/img/blog/${p.slug}.jpg` : "";
+const orgRef = { "@type": "Organization", "@id": ORG_ID, name: "MT Classes Motihari", url: SITE + "/", logo: SITE + "/assets/img/logo-512.png" };
+const blogPosting = (p) => ({
+  "@type": "BlogPosting",
+  "@id": url(postPage(p)) + "#post",
+  headline: p.title,
+  description: p.excerpt,
+  url: url(postPage(p)),
+  mainEntityOfPage: url(postPage(p)),
+  image: postCover(p) || SITE + "/assets/img/logo-512.png",
+  datePublished: p.date,
+  dateModified: p.updated || p.date,
+  inLanguage: p.lang === "hi" ? "hi-IN" : "en-IN",
+  articleSection: (BCATS[p.cat] || {}).name,
+  keywords: (p.tags || []).join(", "),
+  educationalLevel: p.classes.map((c) => `Class ${c}`).join(", "),
+  isAccessibleForFree: true,
+  author: orgRef,
+  publisher: orgRef,
+  isPartOf: { "@id": url("blog.html") + "#blog" }
+});
+
 // ---- pages ----
 const PAGES = [
   { p: "index.html", crumbs: null },
   { p: "notes.html", crumbs: "Notes" },
   { p: "videos.html", crumbs: "Video lessons" },
+  { p: "blog.html", crumbs: "Blog" },
   { p: "exam.html", crumbs: "Online test" },
   { p: "classes.html", crumbs: "Classes and timings" },
   { p: "contact.html", crumbs: "Contact and admission" },
@@ -138,7 +170,7 @@ const PAGES = [
   { p: "404.html", noindex: true }
 ];
 
-const headBlock = ({ p, title, desc, type = "website", image, noindex, graph }) => {
+const headBlock = ({ p, title, desc, type = "website", image, noindex, graph, card = "summary", locale = "en_IN", extra = [] }) => {
   const lines = ["<!-- SEO:START (made by tools/seo.mjs, do not edit by hand) -->"];
   if (noindex) lines.push('<meta name="robots" content="noindex, follow">');
   else {
@@ -148,11 +180,12 @@ const headBlock = ({ p, title, desc, type = "website", image, noindex, graph }) 
   }
   lines.push(`<meta property="og:type" content="${type}">`);
   lines.push('<meta property="og:site_name" content="MT Classes Motihari">');
-  lines.push('<meta property="og:locale" content="en_IN">');
+  lines.push(`<meta property="og:locale" content="${locale}">`);
   lines.push(`<meta property="og:image" content="${image || SITE + "/assets/img/logo-512.png"}">`);
-  lines.push('<meta name="twitter:card" content="summary">');
+  lines.push(`<meta name="twitter:card" content="${card}">`);
   lines.push(`<meta name="twitter:title" content="${esc(title)}">`);
   lines.push(`<meta name="twitter:description" content="${esc(desc)}">`);
+  lines.push(...extra);
   if (graph && !noindex) lines.push(ld({ "@context": "https://schema.org", "@graph": graph }));
   lines.push("<!-- SEO:END -->");
   return lines.join("\n");
@@ -181,6 +214,8 @@ for (const pg of PAGES) {
   }
   if (pg.p === "notes.html") graph.push({ "@type": "ItemList", name: "Chapter-wise notes for Class 8, 9 and 10 Maths and Science", itemListElement: chapters.map((ch, i) => ({ "@type": "ListItem", position: i + 1, url: url(ch.page), name: `Class ${ch.cls} ${ch.subject}: ${ch.title}` })) });
   if (pg.p === "videos.html") graph.push({ "@type": "ItemList", name: "Animated video lessons", itemListElement: siteVideos.map((v, i) => ({ "@type": "ListItem", position: i + 1, item: videoObject(v) })) });
+  if (pg.p === "blog.html") graph.push({ "@type": "Blog", "@id": url(pg.p) + "#blog", name: "MT Classes Blog", url: url(pg.p), description: desc, inLanguage: "en-IN", publisher: orgRef,
+    blogPost: POSTS.map((p) => ({ "@type": "BlogPosting", "@id": url(postPage(p)) + "#post", headline: p.title, url: url(postPage(p)), datePublished: p.date, image: postCover(p) || undefined })) });
   if (pg.p === "contact.html" || pg.p === "classes.html") graph.push({ "@id": ORG_ID, "@type": org["@type"], name: org.name, url: org.url, telephone: org.telephone, address: org.address, geo: org.geo, hasMap: org.hasMap });
   write(pg.p, inject(html, headBlock({ ...pg, title, desc, graph })));
 }
@@ -211,6 +246,19 @@ for (const ch of solPages) {
   write(ch.solutions, inject(html, headBlock({ p: ch.solutions, title, desc, type: "article", graph })));
 }
 
+// Blog posts: BlogPosting data, the share picture (large card) and article dates
+for (const p of POSTS) {
+  const pp = postPage(p);
+  let html = read(pp);
+  const title = pageTitle(html), desc = pageDesc(html);
+  html = ensureOg(html, title, desc);
+  const cover = postCover(p);
+  const extra = [`<meta property="article:published_time" content="${p.date}">`, `<meta property="article:modified_time" content="${p.updated || p.date}">`];
+  if (cover) extra.push('<meta property="og:image:width" content="1200">', '<meta property="og:image:height" content="630">', `<meta property="og:image:alt" content="${esc(p.title)}">`);
+  const graph = [blogPosting(p), breadcrumb([["Home", "index.html"], ["Blog", "blog.html"], [p.title, pp]])];
+  write(pp, inject(html, headBlock({ p: pp, title, desc, type: "article", image: cover, card: cover ? "summary_large_image" : "summary", locale: p.lang === "hi" ? "hi_IN" : "en_IN", extra, graph })));
+}
+
 // ---- plain HTML copies of lists that the page scripts draw, so crawlers and AI bots
 //      that don't run JavaScript still see them. The scripts replace them on load. ----
 const prerender = (p, id, inner) => {
@@ -231,10 +279,13 @@ prerender("videos.html", "videos", VIDEOS.map((v) => {
   const href = v.src ? `videos.html#watch=${v.id}` : `https://www.youtube.com/watch?v=${String(v.id).replace(/^.*(?:v=|youtu\.be\/)/, "").slice(0, 11)}`;
   return `<a class="card" href="${esc(href)}"><h3>Class ${v.cls} ${esc(v.subject)}: ${esc(v.chapter)}${v.part ? ` (Part ${v.part})` : ""}</h3><p class="muted">${esc(v.title)}</p></a>`;
 }).join(""));
+const postCard = (p) => `<a class="card bcard" href="${esc(postPage(p))}"${p.lang === "hi" ? ' lang="hi"' : ""}><h3>${esc(p.title)}</h3><p class="muted">${esc(p.excerpt)}</p></a>`;
+prerender("blog.html", "blog-list", `<div class="bgrid">${POSTS.map(postCard).join("")}</div>`);
+prerender("index.html", "blog-latest", POSTS.slice(0, 3).map(postCard).join(""));
 
 // ---- sitemap.xml ----
-const indexable = PAGES.filter((p) => !p.noindex).map((p) => p.p).concat(chapters.map((c) => c.page), solPages.map((c) => c.solutions));
-const prio = (p) => (p === "index.html" ? "1.0" : p.startsWith("notes/") ? "0.8" : p === "notes.html" || p === "videos.html" ? "0.9" : "0.6");
+const indexable = PAGES.filter((p) => !p.noindex).map((p) => p.p).concat(chapters.map((c) => c.page), solPages.map((c) => c.solutions), POSTS.map(postPage));
+const prio = (p) => (p === "index.html" ? "1.0" : p.startsWith("notes/") ? "0.8" : p === "notes.html" || p === "videos.html" ? "0.9" : p === "blog.html" ? "0.8" : p.startsWith("blog/") ? "0.7" : "0.6");
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${indexable.map((p) => `  <url><loc>${url(p)}</loc><lastmod>${lastmod(p)}</lastmod><priority>${prio(p)}</priority></url>`).join("\n")}
@@ -247,6 +298,7 @@ User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /viewer.html
+Disallow: /tools/
 
 Sitemap: ${SITE}/sitemap.xml
 `);
@@ -270,9 +322,14 @@ write("llms.txt", `# MT Classes Motihari
 - [Notes](${url("notes.html")}): chapter-wise notes for Class 8, 9 and 10 Maths and Science
 - [Video lessons](${url("videos.html")}): animated chapter lessons
 - [Online test](${url("exam.html")}): free timed MCQ tests with instant results and solutions
+- [Blog](${url("blog.html")}): board exam updates, study plans, formula sheets and guides for parents (some in Hindi)
 - [Classes and timings](${url("classes.html")})
 - [Contact and admission](${url("contact.html")})
+${POSTS.length ? `
+## Blog posts
 
+${POSTS.map((p) => `- [${p.title}](${url(postPage(p))}): ${p.excerpt}`).join("\n")}
+` : ""}
 ${Object.keys(byClass).sort((a, b) => b - a).map((cls) => `## Class ${cls} notes
 
 ${byClass[cls].map((ch) => `- [${ch.subject}: ${ch.title}](${url(ch.page)}): ${noteMeta(ch).desc || ch.label || ""}` + (ch.solutions ? `\n- [${ch.subject}: ${ch.title}, NCERT solutions step by step](${url(ch.solutions)}): ${pageDesc(read(ch.solutions))}` : "")).join("\n")}
@@ -282,4 +339,4 @@ ${byClass[cls].map((ch) => `- [${ch.subject}: ${ch.title}](${url(ch.page)}): ${n
 ${CONTENT.faqs.map((f) => `- **${f.q}** ${f.a}`).join("\n")}
 `);
 
-console.log(`SEO updated: ${PAGES.length} site pages, ${chapters.length} notes pages, ${siteVideos.length} videos, ${solPages.length} solutions pages, ${indexable.length} URLs in sitemap.xml`);
+console.log(`SEO updated: ${PAGES.length} site pages, ${chapters.length} notes pages, ${siteVideos.length} videos, ${solPages.length} solutions pages, ${POSTS.length} blog posts, ${indexable.length} URLs in sitemap.xml`);
