@@ -3,5 +3,6 @@ User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /viewer.html
+Disallow: /tools/
 
 Sitemap: https://www.mtclassesmotihari.com/sitemap.xml
