@@ -1,18 +1,31 @@
 /* Shows a notes PDF inside the site (viewer.html?file=notes/xyz.pdf).
-   Only PDFs listed in data/notes.js can be opened. Pages are drawn with PDF.js
+   Only PDFs listed in data/notes.js or data/papers.js can be opened. Pages are drawn with PDF.js
    (assets/vendor/pdfjs) as the reader scrolls, so phones load only what is seen. */
 (function () {
   const { $, esc } = MT;
   const file = new URLSearchParams(location.search).get("file") || "";
   let entry = null, book = null;
   MT_NOTES.books.forEach((b) => b.chapters.forEach((ch) => { if (ch && ch.file === file) { entry = ch; book = b; } }));
+  // Previous year papers (data/papers.js): question paper and answers are separate files.
+  let paper = null;
+  if (!entry && window.MT_PAPERS) MT_PAPERS.papers.forEach((p) => { if (p.qp === file || p.ans === file) paper = p; });
+  if (paper) {
+    const part = paper.qp === file ? "Question Paper" : "Answers (CBSE Marking Scheme)";
+    entry = { title: `CBSE ${paper.year} ${paper.name}`, label: part };
+    book = { cls: MT_PAPERS.cls, subject: paper.subject };
+  }
   const msg = (t) => { $("#pdf-pages").innerHTML = `<p class="muted center">${t}</p>`; };
   if (!entry || /^https?:/i.test(file)) { $("#pdf-dl").remove(); return msg('These notes could not be found. <a href="notes.html">Go back to Notes</a>.'); }
 
   const name = entry.title + (entry.label ? " · " + entry.label : "");
-  document.title = `${name} | Class ${book.cls} ${book.subject} Notes | MT Classes`;
+  document.title = `${name} | Class ${book.cls} ${book.subject} ${paper ? "Previous Year Paper" : "Notes"} | MT Classes`;
   $("#pdf-title").textContent = name;
-  $("#pdf-back").href = `notes.html#class-${book.cls}`;
+  $("#pdf-back").href = paper ? "papers.html" : `notes.html#class-${book.cls}`;
+  if (paper) {
+    $("#pdf-back").textContent = "← Papers";
+    const other = paper.qp === file ? paper.ans : paper.qp;
+    if (other) $("#pdf-dl").insertAdjacentHTML("beforebegin", `<a class="btn sm" href="viewer.html?file=${encodeURIComponent(other)}">${paper.qp === file ? "✅ Answers" : "📝 Question Paper"}</a>`);
+  }
   $("#pdf-dl").href = file;
   $("#pdf-dl").setAttribute("download", file.split("/").pop());
   if (!window.pdfjsLib) return msg(`The reader could not load. <a href="${esc(file)}">Open the PDF</a> instead.`);

@@ -12,6 +12,7 @@
 
 - [Home](https://www.mtclassesmotihari.com/): about the institute, courses and FAQ
 - [Notes](https://www.mtclassesmotihari.com/notes.html): chapter-wise notes for Class 8, 9 and 10 Maths and Science
+- [Class 10 previous year papers](https://www.mtclassesmotihari.com/papers.html): official CBSE board question papers for Maths and Science, with answers (marking scheme) on a separate page
 - [Video lessons](https://www.mtclassesmotihari.com/videos.html): animated chapter lessons
 - [Online test](https://www.mtclassesmotihari.com/exam.html): free timed MCQ tests with instant results and solutions
 - [Blog](https://www.mtclassesmotihari.com/blog.html): board exam updates, study plans, formula sheets and guides for parents (some in Hindi)
