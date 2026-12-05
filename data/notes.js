@@ -44,13 +44,17 @@ window.MT_NOTES = {
     { cls: 9, subject: "Science", book: "NCERT Exploration", chapters: [
       { title: "Tissues in Action", label: "Chapter 3: notes, textbook diagrams, joint and tree-ring tools, all NCERT answers", file: "notes/class9-science-tissues-in-action.pdf", page: "notes/class9-science-tissues-in-action.html", solutions: "notes/class9-science-tissues-in-action-ncert-solutions.html" },
       "Motion",
+      { title: "Work, Energy and Simple Machines", label: "Chapter 7 complete (48-page PDF): notes for 7.1–7.6 on work, kinetic and potential energy, conservation of energy, power and simple machines, 58 diagrams, every NCERT question solved with a diagram, formula sheet and common mistakes", file: "notes/class9-science-work-energy-and-simple-machines.pdf" },
       { title: "Simple Machines", label: "Work, Energy and Simple Machines (Section 7.6)", file: "notes/class9-science-simple-machines.pdf", page: "notes/class9-science-simple-machines.html", solutions: "notes/class9-science-simple-machines-ncert-solutions.html" },
       { title: "Journey Inside the Atom", label: "Chapter 8: notes, diagrams and all NCERT answers", file: "notes/class9-science-journey-inside-the-atom.pdf", page: "notes/class9-science-journey-inside-the-atom.html", solutions: "notes/class9-science-journey-inside-the-atom-ncert-solutions.html" },
       { title: "Atomic Foundations of Matter", label: "Chapter 9: notes, textbook diagrams and all NCERT answers", file: "notes/class9-science-atomic-foundations-of-matter.pdf", page: "notes/class9-science-atomic-foundations-of-matter.html", solutions: "notes/class9-science-atomic-foundations-of-matter-ncert-solutions.html" },
       { title: "Reproduction: How Life Continues", label: "Chapter 11: notes, textbook diagrams, meiosis bead lab, cycle and pollen tools, all NCERT answers", file: "notes/class9-science-reproduction-how-life-continues.pdf", page: "notes/class9-science-reproduction-how-life-continues.html", solutions: "notes/class9-science-reproduction-how-life-continues-ncert-solutions.html" } ] },
     { cls: 8, subject: "Maths", book: "NCERT Ganita Prakash (Part 1 & 2)", chapters: [
-      "A Square and a Cube", "Power Play", "A Story of Numbers", "Quadrilaterals", "Number Play",
-      "We Distribute, Yet Things Multiply", "Proportional Reasoning – 1", "Fractions in Disguise",
+      "A Square and a Cube", "Power Play", "A Story of Numbers", "Quadrilaterals",
+      { title: "Number Play", label: "Chapter 5 (25-page PDF): every topic explained with 17 diagrams (consecutive sums, parity, divisibility tests for 2 to 11, digital roots, cryptarithms), every in-text and Figure it Out question solved step by step, Navakankari and 12 extra practice questions", file: "notes/class8-maths-number-play.pdf" },
+      { title: "We Distribute, Yet Things Multiply", label: "Chapter 6 (19-page PDF): area-model pictures for (a + b)², (a − b)² and (a + b)(a − b), quick multiplication by 11, 101 and 99, 18 diagrams, Mind the Mistake corrected, every Figure it Out question solved, Coin Conjoin and 12 extra practice questions", file: "notes/class8-maths-we-distribute-yet-things-multiply.pdf" },
+      { title: "Proportional Reasoning – 1", label: "Chapter 7 (20-page PDF): ratios, simplest form, proportion, the Rule of Three, sharing in a ratio and unit conversions with 20 diagrams, every example and Figure it Out question solved, Binairo puzzles solved and 12 extra practice questions", file: "notes/class8-maths-proportional-reasoning-1.pdf" },
+      "Fractions in Disguise",
       "The Baudhayana–Pythagoras Theorem", "Proportional Reasoning – 2", "Exploring Some Geometric Themes",
       "Tales by Dots and Lines", "Algebra Play", "Area" ] },
     { cls: 8, subject: "Science", book: "NCERT Curiosity", chapters: [
