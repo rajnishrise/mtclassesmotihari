@@ -9,7 +9,7 @@
     $("#f-sub").innerHTML = subs.length > 2 ? subs.map((s) => `<button class="pill ${s === sub ? "on" : ""}" data-s="${esc(s)}">${esc(s)}</button>`).join("") : "";
     const list = P.papers.filter((p) => sub === "All" || p.subject === sub);
     const years = [...new Set(list.map((p) => p.year))].sort((a, b) => b - a);
-    $("#papers-root").innerHTML = years.length ? years.map((y) => `<h3 style="margin-top:22px">CBSE Board ${y}</h3>` + list.filter((p) => p.year === y).map((p) => `
+    $("#papers-root").innerHTML = years.length ? years.map((y) => `<h3 style="margin-top:22px">CBSE Board ${y}</h3>` + list.filter((p) => p.year === y).map((p, i, a) => (i === 0 || a[i - 1].name !== p.name ? `<h4 style="margin:16px 0 8px">${esc(p.name)}</h4>` : "") + `
       <div class="note"><span class="n">${String(y).slice(2)}</span><span class="t"><span class="tag ${p.subject === "Maths" ? "m" : "s"}">${esc(p.subject)}</span> ${esc(p.name)}<small>Set code ${esc(p.code)}${p.note ? " · " + esc(p.note) : ""}</small></span><span class="act">
         <a class="btn sm gold" href="${view(p.qp)}">📝 Question Paper</a>
         ${p.ans ? `<a class="btn sm" href="${view(p.ans)}">✅ Answers</a>` : '<span class="tag">Answers coming soon</span>'}</span></div>`).join("")).join("")
