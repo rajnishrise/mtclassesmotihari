@@ -8,5 +8,6 @@
 window.MT_PAPERS = {
   cls: 10,
   papers: [
+    { year: 2026, subject: "Science", name: "Science", code: "31/1/1", note: "Hindi + English", qp: "papers/class10-science-2026-31-1-1-question-paper.pdf" },
   ]
 };
