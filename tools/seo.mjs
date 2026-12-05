@@ -16,10 +16,11 @@ const ORG_ID = SITE + "/#organization";
 
 // ---- load data/*.js (they set window.MT_*) ----
 const win = {};
-for (const f of ["config", "content", "notes", "videos", "blog"]) {
+for (const f of ["config", "content", "notes", "videos", "blog", "papers"]) {
   vm.runInNewContext(fs.readFileSync(path.join(ROOT, "data", f + ".js"), "utf8"), { window: win });
 }
 const C = win.MT_CONFIG, CONTENT = win.MT_CONTENT, NOTES = win.MT_NOTES, VIDEOS = win.MT_VIDEOS;
+const PAPERS = win.MT_PAPERS || { cls: 10, papers: [] };
 const BLOG = win.MT_BLOG || { categories: [], posts: [] };
 
 const read = (p) => fs.readFileSync(path.join(ROOT, p), "utf8");
@@ -160,6 +161,7 @@ const blogPosting = (p) => ({
 const PAGES = [
   { p: "index.html", crumbs: null },
   { p: "notes.html", crumbs: "Notes" },
+  { p: "papers.html", crumbs: "Class 10 previous year papers" },
   { p: "videos.html", crumbs: "Video lessons" },
   { p: "blog.html", crumbs: "Blog" },
   { p: "exam.html", crumbs: "Online test" },
@@ -275,6 +277,8 @@ prerender("notes.html", "notes-root", NOTES.books.map((b) => `<h2 style="margin-
     const pdf = (ch.file && !/^https?:/i.test(ch.file) ? ` <a class="btn sm ghost" href="${esc(ch.file)}">PDF</a>` : "") + (ch.solutions ? ` <a class="btn sm ghost" href="${esc(ch.solutions)}">NCERT Solutions</a>` : "");
     return `<div class="note"><span class="n">${i + 1}</span><span class="t">${link ? `<a href="${esc(link)}">${esc(t)}</a>` : esc(t)}${ch.label ? `<small>${esc(ch.label)}</small>` : ""}</span><span class="act">${pdf}</span></div>`;
   }).join("")).join(""));
+prerender("papers.html", "papers-root", [...new Set(PAPERS.papers.map((p) => p.year))].sort((a, b) => b - a).map((y) => `<h3 style="margin-top:22px">CBSE Board ${y}</h3>` +
+  PAPERS.papers.filter((p) => p.year === y).map((p) => `<div class="note"><span class="t">${esc(p.subject)}: ${esc(p.name)}<small>Set code ${esc(p.code)}</small></span><span class="act"><a class="btn sm ghost" href="${esc(p.qp)}">Question Paper PDF</a>${p.ans ? ` <a class="btn sm ghost" href="${esc(p.ans)}">Answers PDF</a>` : ""}</span></div>`).join("")).join(""));
 prerender("videos.html", "videos", VIDEOS.map((v) => {
   const href = v.src ? `videos.html#watch=${v.id}` : `https://www.youtube.com/watch?v=${String(v.id).replace(/^.*(?:v=|youtu\.be\/)/, "").slice(0, 11)}`;
   return `<a class="card" href="${esc(href)}"><h3>Class ${v.cls} ${esc(v.subject)}: ${esc(v.chapter)}${v.part ? ` (Part ${v.part})` : ""}</h3><p class="muted">${esc(v.title)}</p></a>`;
@@ -320,6 +324,7 @@ write("llms.txt", `# MT Classes Motihari
 
 - [Home](${url("index.html")}): about the institute, courses and FAQ
 - [Notes](${url("notes.html")}): chapter-wise notes for Class 8, 9 and 10 Maths and Science
+- [Class 10 previous year papers](${url("papers.html")}): official CBSE board question papers for Maths and Science, with answers (marking scheme) on a separate page
 - [Video lessons](${url("videos.html")}): animated chapter lessons
 - [Online test](${url("exam.html")}): free timed MCQ tests with instant results and solutions
 - [Blog](${url("blog.html")}): board exam updates, study plans, formula sheets and guides for parents (some in Hindi)
