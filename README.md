@@ -84,6 +84,8 @@ To add a post:
 3. Run `node tools/seo.mjs` — it adds the search-engine tags (BlogPosting data) and puts the post in `sitemap.xml` and `llms.txt`.
 4. Optional: run `python3 tools/blog-cover.py` (needs Python with Pillow) to make the 1200×630 share picture shown on WhatsApp and Google. Without it, the logo is used.
 
+A scheduled task also writes and publishes a new post every Monday, Wednesday and Friday (daily in February and March) by following [`tools/BLOG-AUTOPOST.md`](tools/BLOG-AUTOPOST.md), which also holds the topic backlog.
+
 Posts written in Hindi set `lang: "hi"` in `data/blog.js` and `<html lang="hi">` in the page. Blog posts are pages inside a folder, so they set `data-root="../"` on `<body>`; `assets/js/app.js` uses it to keep the menu links working.
 
 ## Video download PIN
