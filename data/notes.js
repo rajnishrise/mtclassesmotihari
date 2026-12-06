@@ -53,7 +53,7 @@ window.MT_NOTES = {
       "A Square and a Cube", "Power Play", "A Story of Numbers", "Quadrilaterals",
       { title: "Number Play", label: "Chapter 5: interactive notes with consecutive-sum finder, sign-flip lab, remainder hunter, divisibility detective (2 to 11), digital roots, cryptarithms, 3 games, quiz and every Figure it Out answer (25-page PDF to download)", file: "notes/class8-maths-number-play.pdf", page: "notes/class8-maths-number-play.html" },
       { title: "We Distribute, Yet Things Multiply", label: "Chapter 6 (19-page PDF): area-model pictures for (a + b)², (a − b)² and (a + b)(a − b), quick multiplication by 11, 101 and 99, 18 diagrams, Mind the Mistake corrected, every Figure it Out question solved, Coin Conjoin and 12 extra practice questions", file: "notes/class8-maths-we-distribute-yet-things-multiply.pdf" },
-      { title: "Proportional Reasoning – 1", label: "Chapter 7 (20-page PDF): ratios, simplest form, proportion, the Rule of Three, sharing in a ratio and unit conversions with 20 diagrams, every example and Figure it Out question solved, Binairo puzzles solved and 12 extra practice questions", file: "notes/class8-maths-proportional-reasoning-1.pdf" },
+      { title: "Proportional Reasoning – 1", label: "Chapter 7 interactive notes: picture resizer, coffee mixer, Rule of Three solver, ratio sharer, 3 games, quiz and every Figure it Out answer (PDF download too)", file: "notes/class8-maths-proportional-reasoning-1.pdf", page: "notes/class8-maths-proportional-reasoning-1.html" },
       "Fractions in Disguise",
       "The Baudhayana–Pythagoras Theorem", "Proportional Reasoning – 2", "Exploring Some Geometric Themes",
       "Tales by Dots and Lines", "Algebra Play", "Area" ] },
