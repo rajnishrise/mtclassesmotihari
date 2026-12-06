@@ -143,6 +143,7 @@ footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr
 /* in-site PDF notes viewer */
 .pdf-bar{position:sticky;top:66px;z-index:20;display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:16px;box-shadow:var(--sh)}
 .pdf-bar h1{font-size:1.05rem;margin:0;flex:1;min-width:140px}
+@media (max-width:600px){.pdf-bar{gap:8px;padding:8px 10px}.pdf-bar h1{order:5;flex:1 1 100%;min-width:0;font-size:.92rem;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#pdf-dl{margin-left:auto}}
 #pdf-pages{display:flex;flex-direction:column;align-items:center;gap:14px}
 .pdf-page{width:100%;background:#fff;border-radius:8px;box-shadow:var(--sh);overflow:hidden;position:relative}
 .pdf-page canvas{display:block;width:100%;height:auto}
