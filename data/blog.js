@@ -16,6 +16,19 @@ window.MT_BLOG = {
   ],
   posts: [
     {
+      slug: "class-10-arithmetic-progressions-nth-term-sum",
+      title: "Class 10 Arithmetic Progressions: nth Term and Sum Questions That Keep Repeating",
+      excerpt: "The AP formulas on one page, the five question types that repeat in the board exam, four fully solved examples and the mistakes that cost marks.",
+      cat: "maths",
+      classes: [10],
+      date: "2026-12-07",
+      mins: 5,
+      kicker: "nth term + sum",
+      icon: "🔢",
+      coverTitle: "Class 10 Arithmetic Progressions: nth Term and Sum",
+      tags: ["Arithmetic Progressions", "AP formulas", "nth term", "sum of n terms", "Class 10 Maths", "board questions"]
+    },
+    {
       slug: "cbse-class-10-board-exam-2027-date-sheet",
       title: "CBSE Class 10 Board Exam 2027: Date Sheet, Exam-Day Rules and the Two-Exam System",
       excerpt: "Maths on 17 February, Science on 22 February. All the main Class 10 dates, exam-day timings, the Science answer-book rule and how the optional second exam in May works.",
