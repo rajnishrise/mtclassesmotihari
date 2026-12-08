@@ -8,8 +8,10 @@
   function list() {
     S = null; clearInterval(timer);
     const hist = MT.store.get("mt_results", []);
-    root.innerHTML = `<div class="filters">${[0, 10, 9, 8].map((c) => `<button class="pill ${c === cls ? "on" : ""}" data-c="${c}">${c ? "Class " + c : "All"}</button>`).join("")}</div>
-      <div class="grid3">${T.filter((t) => !cls || t.cls === cls).map((t) => `<div class="card">${subTag(t)}<h3 style="margin:10px 0 4px">${esc(t.title)}</h3>
+    const sci = cls === "s", shown = sci ? T.filter((t) => t.series === "c10sci") : T.filter((t) => !t.series && (!cls || t.cls === cls));
+    root.innerHTML = `<div class="filters">${[0, 10, 9, 8].map((c) => `<button class="pill ${c === cls ? "on" : ""}" data-c="${c}">${c ? "Class " + c : "All"}</button>`).join("")}<button class="pill ${sci ? "on" : ""}" data-c="s">⭐ Class 10 Science test series</button></div>
+      ${sci ? `<div class="card" style="margin-bottom:18px"><h3 style="margin:0 0 6px">Class 10 Science · CBSE MCQ test series</h3><p class="muted" style="margin:0">One 20-mark test per chapter, in the CBSE board Section A pattern: 18 MCQs + 2 Assertion–Reason questions, 1 mark each, 25 minutes. Questions follow the style of CBSE previous-year board papers. Answers and explanations appear after you submit.</p></div>` : ""}
+      <div class="grid3">${shown.map((t) => `<div class="card">${subTag(t)}<h3 style="margin:10px 0 4px">${esc(t.title)}</h3>
         <p class="muted">📝 ${t.questions.length} questions · ⏱ ${t.minutes} min</p><button class="btn block" data-open="${t.id}">Start test</button></div>`).join("")}</div>
       ${hist.length ? `<h3 style="margin-top:34px">Your recent results (this device)</h3><div class="card scroll"><table><tr><th>Date</th><th>Test</th><th>Score</th></tr>
         ${hist.slice(0, 8).map((h) => `<tr><td>${MT.niceDate(h.date)}</td><td>Class ${h.cls} · ${esc(h.title)}</td><td><b>${h.score}/${h.total}</b></td></tr>`).join("")}</table></div>` : ""}`;
@@ -18,7 +20,7 @@
   function intro(t) {
     const me = MT.store.get("mt_student", {});
     root.innerHTML = `<div class="card" style="max-width:560px;margin:0 auto">${subTag(t)}<h2 style="margin-top:10px">${esc(t.title)}</h2>
-      <ul class="muted"><li>${t.questions.length} multiple-choice questions, 1 mark each, no negative marking.</li><li>Time allowed: ${t.minutes} minutes. The test submits itself when time is over.</li><li>You can move between questions and change answers before submitting.</li></ul>
+      ${t.note ? `<p class="muted"><b>${esc(t.note)}</b></p>` : ""}<ul class="muted"><li>${t.questions.length} multiple-choice questions, 1 mark each, no negative marking.</li><li>Time allowed: ${t.minutes} minutes. The test submits itself when time is over.</li><li>You can move between questions and change answers before submitting.</li></ul>
       <form id="start"><label for="nm">Your name</label><input id="nm" required maxlength="60" value="${esc(me.name || "")}" autocomplete="name">
       <label for="rl">Roll number (optional)</label><input id="rl" maxlength="20" value="${esc(me.roll || "")}" inputmode="numeric">
       <div class="cta"><button class="btn gold">Start test</button><button type="button" class="btn ghost" data-back>Back</button></div></form></div>`;
@@ -76,7 +78,7 @@
 
   root.addEventListener("click", async (e) => {
     const b = (s) => e.target.closest(s); let x;
-    if ((x = b("[data-c]"))) { cls = +x.dataset.c; list(); }
+    if ((x = b("[data-c]"))) { cls = x.dataset.c === "s" ? "s" : +x.dataset.c; list(); }
     else if ((x = b("[data-open]"))) intro(T.find((t) => t.id === x.dataset.open));
     else if (b("[data-back]")) list();
     else if (!S) return;
@@ -88,5 +90,6 @@
   });
   window.addEventListener("beforeunload", (e) => { if (S) { e.preventDefault(); e.returnValue = ""; } });
   const direct = T.find((t) => t.id === location.hash.slice(1));
+  if (location.hash === "#c10-science-series") cls = "s";
   direct ? intro(direct) : list();
 })();
