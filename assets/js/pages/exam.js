@@ -8,7 +8,7 @@
   function list() {
     S = null; clearInterval(timer);
     const hist = MT.store.get("mt_results", []);
-    const sci = cls === "s", shown = sci ? T.filter((t) => t.series === "c10sci") : T.filter((t) => !t.series && (!cls || t.cls === cls));
+    const sci = cls === "s", shown = sci ? T.filter((t) => t.series === "c10sci") : T.filter((t) => !cls || t.cls === cls).sort((a, b) => (b.series ? 1 : 0) - (a.series ? 1 : 0));
     root.innerHTML = `<div class="filters">${[0, 10, 9, 8].map((c) => `<button class="pill ${c === cls ? "on" : ""}" data-c="${c}">${c ? "Class " + c : "All"}</button>`).join("")}<button class="pill ${sci ? "on" : ""}" data-c="s">⭐ Class 10 Science test series</button></div>
       ${sci ? `<div class="card" style="margin-bottom:18px"><h3 style="margin:0 0 6px">Class 10 Science · CBSE MCQ test series</h3><p class="muted" style="margin:0">One 20-mark test per chapter, in the CBSE board Section A pattern: 18 MCQs + 2 Assertion–Reason questions, 1 mark each, 25 minutes. Questions follow the style of CBSE previous-year board papers. Answers and explanations appear after you submit.</p></div>` : ""}
       <div class="grid3">${shown.map((t) => `<div class="card">${subTag(t)}<h3 style="margin:10px 0 4px">${esc(t.title)}</h3>
