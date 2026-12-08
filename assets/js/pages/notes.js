@@ -1,6 +1,11 @@
 (function () {
   const { $, esc } = MT, N = MT_NOTES;
-  let cls = +(location.hash.match(/class-(\d+)/) || [0, 10])[1], sub = "All", term = "";
+  // Hash links: #class-10, #maths, #science or #class-10-maths
+  const fromHash = () => { const h = location.hash.toLowerCase(), m = h.match(/class-(\d+)/), s = h.match(/maths|science/);
+    return { c: m ? +m[1] : 0, s: s ? (s[0] === "maths" ? "Maths" : "Science") : "" }; };
+  const setHash = () => { try { history.replaceState(null, "", "#class-" + cls + (sub === "All" ? "" : "-" + sub.toLowerCase())); } catch (err) {} };
+  const h0 = fromHash();
+  let cls = h0.c || 10, sub = h0.s || "All", term = "";
   const root = $("#notes-root");
   // Reading progress saved by the study kit on each notes page (assets/js/notes-kit.js).
   const kit = (path) => { try { return JSON.parse(localStorage.getItem("mtkit:v1:/" + path)) || null; } catch (e) { return null; } };
@@ -35,13 +40,13 @@
   }
   document.addEventListener("click", (e) => {
     const c = e.target.closest("[data-c]"), s = e.target.closest("[data-s]"), r = e.target.closest("[data-read]");
-    if (c) { cls = +c.dataset.c; draw(); try { history.replaceState(null, "", "#class-" + cls); } catch (err) {} } if (s) { sub = s.dataset.s; draw(); }
+    if (c) { cls = +c.dataset.c; draw(); setHash(); } if (s) { sub = s.dataset.s; draw(); setHash(); }
     if (r) { const t = r.dataset.read;
       MT.modal(`<div class="reader"><span class="tag gold">Quick revision</span><h2 style="margin-top:8px">${esc(t)}</h2>${N.quick[t]}
         <div class="cta no-print"><button class="btn" id="print-btn">🖨 Print</button><button class="btn ghost" data-close>Close</button></div></div>`);
       $("#print-btn").onclick = () => { try { window.print(); } catch (err) { MT.toast("Printing is not available here"); } }; }
   });
   $("#search").addEventListener("input", (e) => { term = e.target.value.trim().toLowerCase(); draw(); });
-  window.addEventListener("hashchange", () => { const m = location.hash.match(/class-(\d+)/); if (m && +m[1] !== cls) { cls = +m[1]; draw(); } });
+  window.addEventListener("hashchange", () => { const h = fromHash(); if ((h.c && h.c !== cls) || (h.s && h.s !== sub)) { cls = h.c || cls; sub = h.s || sub; draw(); } });
   draw();
 })();
