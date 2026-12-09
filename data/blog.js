@@ -16,6 +16,19 @@ window.MT_BLOG = {
   ],
   posts: [
     {
+      slug: "cbse-class-10-sample-paper-marking-scheme-practice",
+      title: "How to Use the CBSE Sample Paper and Marking Scheme for Class 10 Practice",
+      excerpt: "The 2026-27 sample papers show exactly how the Maths and Science papers are built. A 4-round method to solve them, mark yourself with the official marking scheme and keep a mistake log.",
+      cat: "exam-tips",
+      classes: [10],
+      date: "2026-12-09",
+      mins: 5,
+      kicker: "SQP + marking scheme",
+      icon: "📝",
+      coverTitle: "How to Use the CBSE Sample Paper and Marking Scheme",
+      tags: ["CBSE sample paper 2026-27", "marking scheme", "Class 10", "mock test", "step marking", "board exam 2027"]
+    },
+    {
       slug: "class-10-arithmetic-progressions-nth-term-sum",
       title: "Class 10 Arithmetic Progressions: nth Term and Sum Questions That Keep Repeating",
       excerpt: "The AP formulas on one page, the five question types that repeat in the board exam, four fully solved examples and the mistakes that cost marks.",

@@ -123,7 +123,6 @@ Delete a line when you use it. Add good ideas you notice.
 * Class 10 Surface Areas and Volumes: combination of solids
 * Class 10 Statistics: mean, median and mode of grouped data without mistakes
 * Class 10 Probability: playing-card and dice questions
-* How to use the CBSE sample paper and marking scheme for practice
 * Competency-based (case study and assertion-reason) questions: how to answer them
 * How to draw neat diagrams in the Science paper
 * Step marking in Maths: how to write steps that get full marks
