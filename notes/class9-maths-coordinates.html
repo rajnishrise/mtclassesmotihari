@@ -1,0 +1,1709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orienting Yourself: The Use of Coordinates | Class 9 Maths Chapter 1 Notes (Ganita Manjari) | MT Classes Motihari</title>
+<meta name="description" content="Class 9 Maths (NCERT Ganita Manjari) Chapter 1, Orienting Yourself: The Use of Coordinates. Easy notes with textbook diagrams: the history of coordinates in Bharat, Reiaan's room, the x-axis, y-axis, origin and quadrants, the distance formula from the Baudhayana-Pythagoras theorem, reflection in an axis, mid-point and collinearity, a live point plotter, distance lab and shape detective, 3 games, a quiz and all exercise answers.">
+<meta property="og:title" content="Orienting Yourself: The Use of Coordinates | Class 9 Maths Chapter 1 Notes (Ganita Manjari) | MT Classes Motihari">
+<meta property="og:description" content="Class 9 Maths (NCERT Ganita Manjari) Chapter 1, Orienting Yourself: The Use of Coordinates. Easy notes with textbook diagrams: the history of coordinates in Bharat, Reiaan's room, the x-axis, y-axis, origin and quadrants, the distance formula from the Baudhayana-Pythagoras theorem, reflection in an axis, mid-point and collinearity, a live point plotter, distance lab and shape detective, 3 games, a quiz and all exercise answers.">
+<meta name="theme-color" content="#0E2148">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0E2148;--navy2:#2A4A86;--gold:#E3B23C;--goldd:#8A6510;--goldt:#FFF5DA;--bluet:#EAF0FA;
+--red:#D9534F;--redd:#9E2F2C;--redt:#FDEDEC;--ink:#1D2433;--muted:#5B6475;--line:#D5DDEB;--page:#F4F7FC;--green:#2E7D4F}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 18px/1.65 'Mukta','Noto Sans','Segoe UI',system-ui,sans-serif}
+h1,h2,h3,h4{font-family:'Baloo 2','Mukta',system-ui,sans-serif;color:var(--navy);line-height:1.2;margin:0}
+a{color:var(--navy2)}
+sup,sub{line-height:0}
+.progress{position:fixed;top:0;left:0;height:4px;width:0;background:var(--gold);z-index:50}
+
+/* hero */
+.hero{background:radial-gradient(120% 140% at 85% 20%,#1D3D7A 0,var(--navy) 55%,#081530 100%);color:#fff;overflow:hidden}
+.hero-in{max-width:1080px;margin:0 auto;padding:28px 22px 40px;display:grid;grid-template-columns:1.25fr 1fr;gap:12px;align-items:center}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;color:#E9EEF8;text-decoration:none}
+.brand .mono{width:42px;height:42px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font:800 17px 'Baloo 2',sans-serif;color:var(--gold)}
+.hero h1{color:#fff;font-size:clamp(40px,7vw,72px);font-weight:800;letter-spacing:-.5px;margin:22px 0 6px}
+.hero .sub{color:#CBD6EE;font-size:19px;margin:0 0 16px}
+.hero .pitch{color:#fff;max-width:34ch;font-size:19px;margin:0 0 22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;font:700 16px 'Mukta',sans-serif;text-decoration:none;cursor:pointer;border:2px solid var(--gold)}
+.btn.solid{background:var(--gold);color:var(--navy)}
+.btn.ghost{background:transparent;color:#fff}
+.btn:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #7FB2FF;outline-offset:2px}
+.hero-atom svg{width:100%;max-width:400px;display:block;margin:0 auto}
+
+/* layout */
+main{max-width:820px;margin:0 auto;padding:0 18px 40px}
+.toc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:-26px 0 34px;position:relative;box-shadow:0 10px 30px -18px rgba(14,33,72,.45)}
+.toc h2{font-size:22px;margin-bottom:8px}
+.toc ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:2px 18px}
+.toc a{display:flex;gap:10px;padding:5px 0;text-decoration:none;color:var(--ink);border-bottom:1px dashed var(--line)}
+.toc a span{color:var(--goldd);font-weight:700;min-width:2.4em}
+section{margin:0 0 46px;scroll-margin-top:14px}
+.sec-head{display:flex;align-items:center;gap:14px;margin:0 0 14px}
+.sec-num{flex:none;width:60px;height:60px;border-radius:50%;border:2.5px solid var(--gold);display:grid;place-items:center;font:800 19px 'Baloo 2',sans-serif;color:var(--navy);position:relative;background:#fff}
+.sec-num::after{content:"";position:absolute;width:11px;height:11px;border-radius:50%;background:var(--gold);border:2px solid var(--navy);top:2px;right:2px}
+.sec-head h2{font-size:clamp(26px,4.4vw,34px);font-weight:800}
+h3{font-size:23px;margin:28px 0 8px}
+h4{font-size:19px;margin:18px 0 6px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 14px;padding-left:1.25em}
+li{margin:3px 0}
+b,strong{color:var(--navy);font-weight:700}
+.term{color:var(--navy);font-weight:700;background:linear-gradient(transparent 62%,#FFE6A3 0)}
+.muted{color:var(--muted)}
+.lead{font-size:19.5px}
+
+/* callouts */
+.box{border-radius:14px;padding:14px 18px;margin:16px 0}
+.box>h4:first-child{margin-top:0;font-size:18px}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+.key{background:var(--goldt);border-left:6px solid var(--gold)}
+.think{background:var(--bluet);border:1.5px solid #B9CBEA}
+.alert{background:var(--redt);border-left:6px solid var(--red)}
+.alert h4{color:var(--redd)}
+.trick{background:#fff;border:2px dashed var(--gold)}
+.wow{background:var(--navy);color:#E9EEF8}
+.wow h4,.wow b{color:var(--gold)}
+.formula{display:grid;gap:8px;background:#fff;border:2px solid var(--navy);border-radius:14px;padding:16px 18px;margin:16px 0}
+.formula div{font:700 20px 'Baloo 2',sans-serif;color:var(--navy)}
+.formula small{display:block;font:400 15px 'Mukta',sans-serif;color:var(--muted)}
+
+/* figures */
+.fig{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:18px 0}
+.fig svg.dg{width:100%;height:auto;display:block}
+.dg text{font-family:'Mukta','Noto Sans',system-ui,sans-serif}
+.fig figcaption{font-size:15px;color:var(--muted);margin-top:10px;padding-top:8px;border-top:1px dashed var(--line)}
+.fig figcaption b{color:var(--navy)}
+.zoomable{cursor:zoom-in;position:relative}
+.zoom-hint{display:none}
+.overlay{position:fixed;inset:0;background:#F4F7FC;z-index:100;overflow:auto;-webkit-overflow-scrolling:touch}
+.overlay .ov-in{padding:58px 14px 24px;min-width:min-content}
+.overlay svg{display:block;margin:0 auto;height:auto}
+.overlay button{position:fixed;top:10px;right:12px;z-index:101;border:0;border-radius:999px;background:var(--navy);color:#fff;font:700 16px 'Mukta',sans-serif;padding:8px 16px;cursor:pointer}
+
+/* grids of small diagrams */
+.atom-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.atom-grid.four{grid-template-columns:repeat(4,1fr)}
+.atom-card{margin:0;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:6px 4px 8px;text-align:center}
+.atom-card svg{width:100%;max-width:120px;height:auto;display:block;margin:0 auto}
+.atom-card figcaption{font-size:14px;line-height:1.3;display:flex;flex-direction:column;border:0;margin:2px 0 0;padding:0}
+.atom-card .cfg{font-weight:700;color:var(--goldd)}
+.val-grid,.iso-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.val-card,.iso-card{margin:0;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.val-card h4{margin:0;color:var(--goldd)}
+.val-card svg,.iso-card svg{width:100%;height:auto;display:block}
+.val-card figcaption,.iso-card figcaption{font-size:14.5px;line-height:1.4;color:var(--ink);border:0;margin:4px 0 0;padding:0;display:flex;flex-direction:column}
+.dalton-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.dalton{margin:0;text-align:center}
+.dalton svg{width:62px;height:62px;display:block;margin:0 auto}
+.dalton figcaption{font-size:14px;border:0;margin:2px 0 0;padding:0}
+.tl-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;counter-reset:none}
+.tl-step{position:relative;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;align-items:center;text-align:center;font-size:15px;line-height:1.35;margin:0}
+.tl-step svg{width:96px;height:96px;margin:2px 0 4px}
+.tl-step .tl-yr{color:var(--goldd);font-weight:700;font-size:14px}
+.tl-num{position:absolute;top:8px;left:8px;width:26px;height:26px;border-radius:50%;background:var(--navy);color:var(--gold);font:800 14px/26px 'Baloo 2',sans-serif}
+.iso{display:inline-flex;align-items:center;font-weight:700}
+.iso-n{display:inline-flex;flex-direction:column;align-items:flex-end;font-size:.62em;line-height:1.05;margin-right:1px}
+.iso-n sup,.iso-n sub{line-height:1.05;vertical-align:baseline;position:static}
+
+/* tables */
+.tbl-wrap{overflow-x:auto;margin:14px 0;border-radius:12px;border:1px solid var(--line);background:#fff}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th{background:var(--navy);color:#fff;font-weight:600;text-align:left;padding:9px 10px}
+td{padding:8px 10px;border-top:1px solid var(--line)}
+tr:nth-child(even) td{background:#F7F9FD}
+.tbl-c td,.tbl-c th{text-align:center}
+.compact td,.compact th{padding:6px 7px;font-size:15px}
+
+/* element tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px;margin:14px 0}
+.tile{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:6px 6px 8px;text-align:center;line-height:1.2}
+.tile b{display:block;font:800 26px 'Baloo 2',sans-serif;color:var(--navy)}
+.tile span{font-size:13.5px;color:var(--ink)}
+.tile i{display:block;font-size:12.5px;color:var(--goldd)}
+.tile.latin{border-color:var(--gold);background:var(--goldt)}
+
+/* scientists */
+.sci-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.sci{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:start}
+.sci .ini{width:48px;height:48px;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;font:800 17px 'Baloo 2',sans-serif}
+.sci h4{margin:0;font-size:18px}
+.sci p{margin:2px 0 0;font-size:15.5px;line-height:1.45}
+.sci .yr{color:var(--goldd);font-weight:700}
+
+/* Q&A */
+details.qa{background:#fff;border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 14px}
+details.qa summary{cursor:pointer;padding:11px 0;font-weight:600;list-style:none;display:flex;gap:10px}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::before{content:"+";flex:none;width:24px;height:24px;border-radius:50%;background:var(--goldt);color:var(--goldd);font-weight:800;display:grid;place-items:center;margin-top:2px}
+details.qa[open] summary::before{content:"−"}
+details.qa .ans{padding:0 0 12px 34px}
+.qnum{color:var(--goldd);font-weight:800;flex:none}
+.group-title{font-size:21px;margin:26px 0 6px}
+
+/* quiz */
+.quiz{counter-reset:q}
+.q{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.q p{font-weight:600;margin-bottom:8px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opt{font:500 16px 'Mukta',sans-serif;text-align:left;padding:8px 12px;border-radius:10px;border:1.5px solid var(--line);background:#FBFCFF;color:var(--ink);cursor:pointer}
+.opt.right{background:#E7F6EC;border-color:var(--green);color:#185C34;font-weight:700}
+.opt.wrong{background:var(--redt);border-color:var(--red);color:var(--redd)}
+.why{display:none;margin:8px 0 0;font-size:15.5px;color:var(--muted)}
+.q.done .why{display:block}
+.score{font-weight:700;color:var(--navy)}
+
+footer{background:var(--navy);color:#CBD6EE;padding:28px 18px;text-align:center;font-size:15.5px}
+footer b{color:var(--gold)}
+footer a{color:#fff}
+
+@media (max-width:760px){
+  body{font-size:17px}
+  .hero-in{grid-template-columns:1fr;padding:20px 18px 46px}
+  .hero-atom{order:-1;margin:-4px 0 -18px}
+  .hero-atom svg{max-width:220px}
+  .hero h1{margin-top:8px}
+  .toc ol{grid-template-columns:1fr}
+  .atom-grid{grid-template-columns:repeat(3,1fr)}
+  .atom-grid.four{grid-template-columns:repeat(2,1fr)}
+  .val-grid{grid-template-columns:1fr}
+  .val-card svg{max-width:320px;margin:0 auto}
+  .dalton-grid{grid-template-columns:repeat(4,1fr)}
+  .tl-grid{grid-template-columns:repeat(2,1fr)}
+  .sci-grid{grid-template-columns:1fr}
+  .opts{grid-template-columns:1fr}
+  .fig{padding:10px;margin-left:-8px;margin-right:-8px}
+  .zoomable .zoom-hint{display:block;font-size:13px;color:var(--navy2);font-weight:600;margin-top:6px}
+  table{font-size:15px}
+}
+@media (max-width:420px){.iso-card figcaption{font-size:13px}.iso-grid{gap:6px}.iso-card{padding:6px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+  body{background:#fff;font-size:12pt}
+  .progress,.btns,.toc,.zoom-hint,.overlay,.no-print{display:none!important}
+  .hero{background:#fff;color:var(--navy);border-bottom:3px solid var(--gold)}
+  .hero h1,.hero .pitch,.hero .sub,.brand{color:var(--navy)!important}
+  .hero-atom svg{max-width:180px}
+  section{margin-bottom:18px}
+  .fig,.box,.q,details.qa,.sci,.tl-step,.atom-card,.card,.idea,.formula,tr{break-inside:avoid}
+  h2,h3,h4,.sec-head{break-after:avoid}
+  .hero-in{grid-template-columns:1fr 140px;padding:6px 0 10px}
+  .hero-atom{order:0;margin:0}
+  .hero h1{font-size:34pt;margin:8px 0 4px}
+  .hero .pitch{max-width:none}
+  main{padding:0}
+  .fig{padding:8px;margin:10px 0}
+  .fig svg.dg.narrow,.duo>svg{max-width:300px}
+  .fig svg.dg{max-height:330px}
+  .cards2 svg,.lith-grid svg{max-height:200px}
+  .atom-grid{grid-template-columns:repeat(6,1fr)}
+  .val-grid,.iso-grid{grid-template-columns:repeat(3,1fr)}
+  .tl-grid{grid-template-columns:repeat(6,1fr)}
+  .tl-step svg{width:70px;height:70px}
+  .sci-grid{grid-template-columns:1fr 1fr}
+  .duo{grid-template-columns:1fr 1fr}
+  .cards2.stack-m{grid-template-columns:1fr 1fr}
+  .opts{grid-template-columns:repeat(4,1fr)}
+  .opt[data-c]{background:#E7F6EC;border-color:var(--green);font-weight:700}
+  .why{display:block}
+  footer{background:#fff;color:var(--ink);border-top:2px solid var(--gold)}
+}
+
+/* phone-friendly figure layouts */
+.fig svg.dg.narrow{max-width:470px;margin:0 auto}
+.cards2{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:stretch}
+.card{margin:0;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;justify-content:space-between}
+.card svg{width:100%;height:auto;display:block}
+.card figcaption{font-size:15px;line-height:1.4;color:var(--ink);border:0;margin:8px 0 0;padding:0;display:flex;flex-direction:column;text-align:center}
+.card figcaption b{font-size:16px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:center}
+.duo>svg{width:100%;height:auto;max-width:440px;margin:0 auto;display:block}
+.legend{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.legend li{display:flex;gap:10px;align-items:flex-start;margin:0;font-size:16.5px;line-height:1.45}
+.nb{flex:none;width:28px;height:28px;border-radius:50%;background:var(--navy);color:var(--gold);font:800 15px/28px 'Baloo 2',sans-serif;text-align:center;margin-top:1px}
+.pkey{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;font-size:14.5px;margin-top:10px}
+.pkey span{display:inline-flex;align-items:center;gap:6px}
+.pkey i{width:14px;height:14px;border-radius:50%;display:inline-block}
+.pk-p{background:var(--red);border:1.5px solid var(--redd)}.pk-n{background:#8D9AB3;border:1.5px solid #56647F}.pk-e{background:var(--gold);border:1.5px solid var(--navy)}
+.sizes{display:grid;gap:10px}
+.sizes div{display:flex;align-items:baseline;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding-bottom:6px}
+.sizes div span{font-weight:600;color:var(--muted)}
+.sizes div b{font:800 28px 'Baloo 2',sans-serif;color:var(--navy)}
+.sizes div b.red{color:var(--redd)}
+.sizes p{margin:4px 0 0;font-size:16.5px}
+.lith-grid{display:grid;grid-template-columns:1fr 1fr 1.5fr;gap:10px;align-items:stretch}
+.nota{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;padding:6px 4px}
+.nota p{margin:0;display:flex;flex-direction:column;font-size:15.5px;line-height:1.3}
+.nota p b{font-size:17px}
+.nota-l{display:grid;gap:34px;text-align:right}
+.nota-l .z b{color:var(--redd)}
+.nota-sym{display:flex;align-items:center;font-family:'Baloo 2',sans-serif;color:var(--navy)}
+.nota-sym .nn{display:flex;flex-direction:column;align-items:flex-end;font-weight:800;font-size:34px;line-height:1.15;margin-right:4px}
+.nota-sym .zz{color:var(--redd)}
+.nota-sym .ss{font-weight:800;font-size:96px;line-height:1}
+.calc p{font-size:17px}
+.calc .big{font:700 21px 'Baloo 2',sans-serif;color:var(--navy);background:var(--goldt);border:1.5px solid var(--gold);border-radius:12px;padding:10px 14px}
+.gold{color:var(--goldd)!important}
+.ideas{display:grid;gap:10px;margin:14px 0}
+.idea{background:#fff;border:1px solid var(--line);border-left:6px solid var(--navy);border-radius:12px;padding:10px 14px}
+.idea h4{margin:0 0 2px;font-size:18px}
+.idea h4 span{font:600 14.5px 'Mukta',sans-serif;color:var(--goldd);margin-left:6px}
+.idea p{margin:0;font-size:16.5px}
+@media (max-width:760px){
+  .duo{grid-template-columns:1fr;gap:12px}
+  .cards2.stack-m{grid-template-columns:1fr}
+  .cards2.stack-m svg{max-width:360px;margin:0 auto}
+  .lith-grid{grid-template-columns:1fr 1fr}
+  .lith-grid .big{grid-column:1/-1}
+  .lith-grid .big svg{max-width:260px;margin:0 auto}
+  .card figcaption{font-size:14px}
+  .nota{gap:8px}
+  .nota p{font-size:13.5px}.nota p b{font-size:14.5px}
+  .nota-sym .ss{font-size:72px}.nota-sym .nn{font-size:26px}
+  .nota-l{gap:22px}
+  .legend li{font-size:16px}
+}
+.sec-num.word{font-size:14px;letter-spacing:-.2px}
+th small{font-weight:400;opacity:.85;font-size:12px}
+@media (max-width:760px){
+  .opts{grid-template-columns:1fr 1fr}
+  .formula div{font-size:17px}
+  .nota{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .nota-sym{order:-1}
+  .nota-l{display:flex;gap:18px;text-align:center}
+  .nota p{font-size:14.5px}.nota p b{font-size:15.5px}
+}
+
+
+/* photo/raster diagrams */
+.fig img{width:100%;height:auto;display:block;border-radius:8px}
+.fig.narrow img{max-width:min(520px,100%);margin:0 auto}
+.fig.small img{max-width:380px;margin:0 auto}
+.fig.tiny img{max-width:260px;margin:0 auto}
+.overlay img{display:block;margin:0 auto;height:auto;max-width:none;background:#fff;border-radius:8px}
+.figrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0;align-items:stretch}
+.figrow .fig{margin:0;display:flex;flex-direction:column;justify-content:space-between}
+.figrow .fig figcaption{font-size:14px;text-align:center}
+.inl{display:inline-block;vertical-align:middle;max-height:1.9em;width:auto}
+.steps{counter-reset:st;list-style:none;padding:0}
+.steps>li{counter-increment:st;position:relative;padding-left:40px;margin:10px 0}
+.steps>li::before{content:counter(st);position:absolute;left:0;top:1px;width:28px;height:28px;border-radius:50%;background:var(--navy);color:var(--gold);font:800 15px/28px 'Baloo 2',sans-serif;text-align:center}
+.proof{background:#fff;border:1px solid var(--line);border-left:6px solid var(--navy2);border-radius:12px;padding:12px 16px;margin:14px 0}
+.proof h4{margin-top:0}
+.proof .tbl-wrap{margin:8px 0}
+.chem{font-family:'Baloo 2',sans-serif;font-weight:700;color:var(--navy);background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:8px 12px;margin:8px 0;overflow-x:auto;white-space:nowrap}
+.chem small{font:400 14px 'Mukta',sans-serif;color:var(--muted);white-space:normal;display:block}
+.back{display:inline-block;margin:14px 0 0;color:#CBD6EE;font-size:15px}
+.hero .back{color:#CBD6EE;text-decoration:none}
+@media (max-width:760px){.figrow{grid-template-columns:repeat(2,minmax(0,1fr))}.chem{font-size:15px}}
+@media print{.overlay{display:none}.fig img{max-height:330px;width:auto;max-width:100%;margin:0 auto}}
+.flow{list-style:none;padding:0;margin:16px auto;display:grid;justify-items:center;max-width:540px}
+.flow li{background:#fff;border:1.5px solid var(--navy2);border-radius:12px;padding:8px 14px;text-align:center;width:100%;margin:0;font-weight:600;line-height:1.4}
+.flow li:first-child{background:var(--goldt);border-color:var(--gold)}
+.flow li:last-child{background:var(--navy);border-color:var(--navy);color:#fff}
+.flow li+li{margin-top:28px;position:relative}
+.flow li+li::before{content:"↓";position:absolute;top:-27px;left:50%;transform:translateX(-50%);color:var(--goldd);font:800 22px/26px 'Baloo 2',sans-serif}
+.snap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:14px 0}
+.box.calc{background:#fff;border:1.5px solid var(--line);border-left:6px solid var(--gold)}
+.box.calc .fig{margin:10px 0}
+.cards2>.fig{margin:0}
+
+
+/* chapter 9 extras */
+.snap .tbl-wrap table{font-size:15.5px}
+.snap .box.calc{margin:0}
+.box.calc .big{margin:6px 0 0}
+.ans .fig{margin:6px 0 10px}
+.chem{white-space:normal}
+
+/* chapter 3 extras: hero picture, tools, flowcharts */
+.hero-pic img{width:100%;height:auto;max-width:440px;display:block;margin:0 auto;border-radius:18px;border:3px solid var(--gold);box-shadow:0 18px 40px -20px rgba(0,0,0,.7)}
+.tool{background:#fff;border:2px solid var(--navy);border-radius:16px;padding:14px 16px;margin:18px 0}
+.tool>h4:first-child{margin:0 0 4px;font-size:19px}
+.tool .hint{font-size:15px;color:var(--muted);margin:0 0 10px}
+.tool input[type=range]{display:block;width:100%;accent-color:#0E2148;margin:6px 0 2px}
+.tool label{font-weight:600;font-size:16px}
+.tool svg{width:100%;height:auto;display:block}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.seg button,.tbtn{font:600 15.5px 'Mukta',sans-serif;padding:6px 14px;border-radius:999px;border:1.5px solid var(--line);background:#FBFCFF;color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.tbtn.solid{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.readout{background:var(--goldt);border:1.5px solid var(--gold);border-radius:12px;padding:8px 12px;font-weight:600;margin-top:10px}
+.readout b{font:800 19px 'Baloo 2',sans-serif}
+.tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center}
+.row-in{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:6px 0}
+.row-in input[type=number]{width:110px;font:600 17px 'Mukta',sans-serif;padding:5px 8px;border:1.5px solid var(--line);border-radius:10px}
+.bar{height:22px;border-radius:8px;background:#EEF2F9;overflow:hidden;margin:4px 0 8px}
+.bar i{display:block;height:100%;border-radius:8px}
+.tree{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.tree>div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}
+.tree h4{margin:0 0 8px;text-align:center;background:var(--navy);color:#fff;border-radius:10px;padding:6px}
+.tree .lvl{border-left:3px solid var(--gold);padding-left:10px;margin:8px 0}
+.tree .lvl b{display:block}
+.tree .lvl span{font-size:15px;color:var(--muted)}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.cards3 .fig{margin:0;display:flex;flex-direction:column}
+.cards3 .fig figcaption{font-size:14.5px}
+.cards3 .fig p{font-size:15px;margin:6px 0 0;line-height:1.45}
+.who{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px;margin:0}
+.who .clue{font:700 19px 'Baloo 2',sans-serif;color:var(--navy);min-height:3em;margin:4px 0 10px}
+.who .opts{margin-bottom:8px}
+.yes{color:var(--green);font-weight:700}.no{color:var(--redd);font-weight:700}
+@media (max-width:760px){
+  .tool-grid,.tree{grid-template-columns:1fr}
+  .cards3{grid-template-columns:1fr 1fr}
+  .hero-pic{order:-1;margin:0 0 -8px}
+  .hero-pic img{max-width:340px}
+}
+@media print{.hero-pic{order:0!important;margin:0!important}.hero-pic img{max-width:200px}.fig img{max-height:240px!important}.cards3 .fig img,.cards2 .fig img{max-height:200px!important}.duo{grid-template-columns:1fr 1fr!important}.ideas{gap:6px}.cards3{grid-template-columns:repeat(3,1fr)}.tree{grid-template-columns:1fr 1fr}.hero-in{grid-template-columns:1fr 200px}}
+
+/* chapter 11 extras */
+.hero h1{font-size:clamp(36px,6vw,60px)}
+hr.soft{border:0;border-top:1px dashed var(--line);margin:14px 0}
+.bead-found{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.bead-found span{display:inline-flex;gap:3px;padding:4px 7px;border:1.5px solid var(--line);border-radius:999px;background:#FBFCFF}
+.bead-found i{width:14px;height:14px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,.25)}
+.sci-photo{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:start}
+.sci-photo img{width:110px;height:auto;border-radius:12px;border:2px solid var(--gold);background:#fff}
+.sci-photo p{margin:0}
+.ans .fig{background:#fff}
+.cards2>.idea,.cards3>.idea{margin:0}
+.tool input[type=date]{font:600 16px 'Mukta',sans-serif;padding:5px 8px;border:1.5px solid var(--line);border-radius:10px}
+@media (max-width:760px){.sci-photo{grid-template-columns:84px 1fr}.sci-photo img{width:84px}.cards3{grid-template-columns:1fr}}
+@media print{.sci-photo img{width:80px}}
+.sec-num.long{font-size:15px;letter-spacing:-.3px}
+@media print{.cards3{grid-template-columns:repeat(3,1fr)!important}.cards3 .fig img,.cards2 .fig img{max-height:160px!important}}
+.vl{background:linear-gradient(135deg,#0E2148,#3730A3 60%,#7C3AED);border-radius:22px;padding:18px;color:#fff;box-shadow:0 14px 34px -18px rgba(14,33,72,.6)}
+.vl-head{display:flex;align-items:center;gap:12px;margin:2px 4px 12px}
+.vl-head .play{flex:none;width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:20px}
+.vl-head h2{color:#fff;font-size:clamp(22px,4vw,28px)}
+.vl-head p{margin:0;color:#CBD6EE;font-size:16px;line-height:1.3}
+.vl video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#000}
+.vl-ch{display:flex;flex-wrap:wrap;gap:8px;margin:12px 2px 2px}
+.vl-ch button{border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:5px 12px;font:600 15px 'Mukta',sans-serif;cursor:pointer}
+.vl-ch button b{color:var(--gold);font-weight:700;margin-right:4px}
+.vl-ch button.on,.vl-ch button:hover{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.vl-ch button.on b,.vl-ch button:hover b{color:var(--navy)}
+.vl-foot{margin:10px 4px 0;font-size:15px;color:#CBD6EE}
+@media(max-width:600px){.vl{padding:12px;border-radius:18px}.vl-ch{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}.vl-ch button{flex:none}}
+.vl-foot a{color:var(--gold)}
+.vl{background:linear-gradient(135deg,#0E2148,#3730A3 60%,#7C3AED);border-radius:22px;padding:18px;color:#fff;box-shadow:0 14px 34px -18px rgba(14,33,72,.6)}
+.vl-head{display:flex;align-items:center;gap:12px;margin:2px 4px 12px}
+.vl-head .play{flex:none;width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:20px}
+.vl-head h2{color:#fff;font-size:clamp(22px,4vw,28px)}
+.vl-head p{margin:0;color:#CBD6EE;font-size:16px;line-height:1.3}
+.vl video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#000}
+.vl-ch{display:flex;flex-wrap:wrap;gap:8px;margin:12px 2px 2px}
+.vl-ch button{border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:5px 12px;font:600 15px 'Mukta',sans-serif;cursor:pointer}
+.vl-ch button b{color:var(--gold);font-weight:700;margin-right:4px}
+.vl-ch button.on,.vl-ch button:hover{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.vl-ch button.on b,.vl-ch button:hover b{color:var(--navy)}
+.vl-foot{margin:10px 4px 0;font-size:15px;color:#CBD6EE}
+@media(max-width:600px){.vl{padding:12px;border-radius:18px}.vl-ch{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}.vl-ch button{flex:none}}
+.vl-foot a{color:var(--gold)}
+</style>
+<style>
+.pyq .qnum{flex:none}
+.yr{display:inline-block;background:var(--navy);color:var(--gold);font:700 13px/1.2 'Mukta',sans-serif;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.pyq details.qa summary{flex-wrap:wrap;row-gap:4px}
+.pyq{margin:6px 0}
+.score2{font-weight:700;color:var(--navy)}
+.stepper{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.stepper .st{border:1.5px solid var(--line);border-radius:12px;padding:6px;text-align:center;background:#FBFCFF;opacity:.55}
+.stepper .st.past{opacity:.85}
+.stepper .st.now{opacity:1;border-color:var(--gold);background:var(--goldt);box-shadow:0 0 0 2px var(--gold)}
+.stepper .em{display:block;font-size:24px;line-height:1.2}
+.stepper .nm{font-size:13.5px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:600 15.5px 'Mukta',sans-serif;padding:7px 14px;border-radius:12px;border:1.5px solid var(--navy2);background:#fff;color:var(--navy);cursor:pointer}
+.chip.ok{background:#E3F4EA;border-color:var(--green);color:#1F5A38}
+.chip.shake{animation:shk .35s}
+@keyframes shk{0%,100%{transform:none}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+#who .opts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fig.wide img{max-width:760px;margin:0 auto}
+@media (max-width:760px){.stepper{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.pyq{display:block!important}.yr{background:none;color:var(--navy);border:1px solid var(--navy)}}
+</style>
+<style>
+/* chapter 14 probability */
+#bag-svg{max-width:300px;margin:0 auto}
+#spin-svg{max-width:300px;margin:0 auto}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.12;font-size:.86em;margin:0 2px}
+.fr>span{display:block;padding:0 3px}
+.fr>span:first-child{border-bottom:1.6px solid currentColor}
+.formula .fr{font-size:.92em}
+.big .fr{font-size:.82em}
+.ebar{text-decoration:overline;text-decoration-thickness:2px}
+.quote{margin:0 0 16px;padding:12px 18px;border-left:5px solid var(--gold);background:#fff;border-radius:0 12px 12px 0;font-style:italic;color:var(--navy2)}
+.quote span{display:block;font-style:normal;color:var(--muted);font-size:15px;text-align:right}
+.sci-photo .fig img{width:110px}
+.snap{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.snap .big{font-size:18px}
+.tool select.sel{font:600 16px 'Mukta',sans-serif;padding:5px 8px;border:1.5px solid var(--line);border-radius:10px;background:#fff;max-width:100%}
+.deck{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:4px;margin:6px 0 4px}
+.pc{background:#fff;border:1.5px solid #9AA6BD;border-radius:6px;aspect-ratio:5/7;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;color:#1D2433;transition:opacity .2s,transform .2s}
+.pc b{font:800 15px 'Baloo 2',sans-serif;color:inherit}
+.pc i{font-style:normal;font-size:17px}
+.pc.red{color:#C0392B}
+.pc.off{opacity:.18}
+.pc:not(.off){border-color:var(--gold);background:#FFFBEF}
+.pc.pick{transform:scale(1.18);box-shadow:0 0 0 3px #2A4A86;opacity:1;z-index:1;position:relative}
+.bag-ctl{display:flex;flex-wrap:wrap;gap:8px 16px;margin:4px 0 8px}
+.bag-c{display:flex;align-items:center;gap:6px}
+.bag-c i{width:16px;height:16px;border-radius:50%;display:inline-block}
+.bag-c span{min-width:3.4em;font-weight:600}
+.bag-c b{min-width:1.4em;text-align:center;font:800 18px 'Baloo 2',sans-serif}
+.bag-c .tbtn{padding:2px 12px;font-size:18px;line-height:1.2}
+.bag-row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:600}
+.bag-row i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.dgrid{font-size:14.5px}
+.dgrid th,.dgrid td{text-align:center;padding:6px 4px}
+.dgrid th.g{background:#6B7280}
+.dgrid th.b{background:#2A4A86;width:44px}
+.dgrid th.corner{font-size:12px;font-weight:600;background:var(--navy);white-space:nowrap}
+.dgrid td{transition:background .2s;white-space:nowrap;border-left:1px solid var(--line)}
+.dgrid tr:nth-child(even) td{background:#fff}
+.dgrid td.on,.dgrid tr:nth-child(even) td.on{background:#FFE6A3;color:#6B4A00;font-weight:700}
+.numgrid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin:8px 0}
+.numgrid span{text-align:center;font-size:13.5px;padding:3px 0;border-radius:6px;background:#F4F7FC;color:#5B6475}
+.numgrid span.on{background:var(--gold);color:var(--navy);font-weight:700}
+.row-in input[type=number]{width:80px}
+.coin3d{width:96px;height:96px;border-radius:50%;margin:0 auto;display:grid;place-items:center;font:800 42px 'Baloo 2',sans-serif;color:var(--navy);background:radial-gradient(circle at 35% 35%,#FFE7A6,#E3B23C 60%,#8A6510);border:3px solid #8A6510;box-shadow:0 6px 14px -6px rgba(0,0,0,.5)}
+.coin3d.tail{background:radial-gradient(circle at 35% 35%,#E9EEF8,#9AA6BD 60%,#56647F);border-color:#56647F}
+.coin3d.flip{animation:flip .6s}
+@keyframes flip{0%{transform:rotateY(0) translateY(0)}50%{transform:rotateY(540deg) translateY(-26px)}100%{transform:rotateY(1080deg) translateY(0)}}
+.big-formula div{font-size:22px}
+@media (max-width:760px){
+  .deck{gap:2px}
+  .pc{border-radius:4px;border-width:1px}
+  .pc b{font-size:11px}.pc i{font-size:12px}
+  .dgrid{font-size:12px}
+  .dgrid th,.dgrid td{padding:5px 2px}
+  .dgrid th.corner{font-size:10px;white-space:normal}
+  .numgrid span{font-size:12px}
+  .big-formula div{font-size:17px}
+  .sci-photo .fig img{width:84px}
+}
+@media (prefers-reduced-motion:reduce){.coin3d.flip{animation:none}}
+@media print{.dgrid td{font-size:10pt}}
+</style>
+<style>
+/* chapter 13 statistics */
+.hero .pitch b,.hero .pitch i{color:var(--gold)}
+p.calc.big{font:700 20px 'Baloo 2',sans-serif;color:var(--navy);background:var(--goldt);border:1.5px solid var(--gold);border-radius:12px;padding:10px 14px}
+.starbar .gmenu{display:none}
+.gmenu.out{display:flex;margin:0 0 14px}
+.gmenu.out a{color:var(--navy);border-color:var(--line);background:#fff}
+.tcap{font:700 15px 'Mukta',sans-serif;color:var(--goldd);margin:14px 0 -8px}
+details.qa summary>span:last-child{min-width:0;flex:1}
+.pyq details.qa summary>span:last-child{flex:1 1 100%}
+details.qa summary .tbl-wrap{margin:8px 0 2px;font-weight:400}
+tr.tot td{background:var(--goldt)!important;font-weight:700;color:var(--navy);border-top:2px solid var(--gold)}
+table.horiz th:first-child,table.horiz td:first-child{text-align:left;white-space:nowrap}
+table.horiz td,table.horiz th{white-space:nowrap}
+.cards3 .idea p{font-size:16px}
+.proof .formula{margin:8px 0 0}
+.stp{display:inline-flex;align-items:center;gap:6px}
+.stp b{min-width:1.8em;text-align:center}
+.tbtn.mini{padding:0 9px;font-size:16px;line-height:1.5}
+.mini-lab{font-size:13.5px;color:var(--muted);margin-left:6px}
+#mo-btns{gap:4px 8px}
+.row-in label{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}
+.row-in input[type=number]{width:96px}
+/* arcade */
+.starbar{position:sticky;top:6px;z-index:5;background:var(--navy);color:#fff;border-radius:16px;padding:10px 14px;margin:0 0 16px;box-shadow:0 10px 24px -14px rgba(14,33,72,.7)}
+.starbar>div:first-child{font:700 18px 'Baloo 2',sans-serif}
+.starbar b{color:var(--gold);font-size:24px;display:inline-block}
+.starbar b.pop{animation:pop .5s}
+@keyframes pop{50%{transform:scale(1.6)}}
+.starbar .bar{background:#24407A;height:10px;margin:6px 0 8px}
+.badge{display:inline-block;margin-left:8px;background:var(--gold);color:var(--navy);border-radius:999px;padding:1px 10px;font:700 14px 'Mukta',sans-serif}
+.gmenu{display:flex;flex-wrap:wrap;gap:6px}
+.gmenu a{color:#fff;text-decoration:none;font-size:14px;border:1px solid #4D6BA8;border-radius:999px;padding:2px 10px}
+.game{background:#fff;border:2px solid var(--navy);border-radius:18px;padding:14px 16px;margin:18px 0;scroll-margin-top:110px;box-shadow:0 8px 0 -2px var(--gold)}
+.game>h3{margin:0 0 4px}
+.game .hint{font-size:15.5px;color:var(--muted);margin:0 0 8px}
+.game svg{width:100%;height:auto;display:block}
+.game .clue{font:700 18px 'Baloo 2',sans-serif;color:var(--navy);margin:4px 0 8px}
+.bignum{font:800 26px 'Baloo 2',sans-serif;min-width:1.6em;text-align:center;color:var(--redd)}
+#ss-svg.level{background:#E7F6EC;border-radius:12px}
+.game input[type=range]{width:100%;accent-color:#E3B23C}
+.opts.three{grid-template-columns:repeat(3,1fr)}
+.mem{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:6px 0 10px}
+.mcard{position:relative;min-height:86px;border-radius:12px;border:2px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer;padding:6px;font:600 14px/1.25 'Mukta',sans-serif;transition:transform .25s}
+.mcard .face{display:none}
+.mcard .back{font:800 30px 'Baloo 2',sans-serif;color:var(--gold)}
+.mcard.up,.mcard.done{background:#fff;color:var(--ink);transform:rotateY(180deg) scaleX(-1)}
+.mcard.up .face,.mcard.done .face{display:block}
+.mcard.up .back,.mcard.done .back{display:none}
+.mcard .face.sym{font:800 22px 'Baloo 2',sans-serif;color:var(--navy)}
+.mcard.done{border-color:var(--green);background:#E7F6EC}
+.case{background:#FBF7EC;border:1.5px dashed var(--goldd);border-radius:12px;padding:10px 12px}
+.case-tag{display:inline-block;background:var(--navy);color:var(--gold);font:700 13px 'Mukta',sans-serif;border-radius:6px;padding:2px 8px;margin-bottom:6px}
+.speed-top{display:flex;gap:16px;align-items:center}
+.timer{width:58px;height:58px;border-radius:50%;border:4px solid var(--gold);display:grid;place-items:center;font:800 22px 'Baloo 2',sans-serif;color:var(--navy)}
+.timer.low{border-color:var(--red);color:var(--redd);animation:pop 1s infinite}
+.game.flash-ok{box-shadow:0 0 0 4px var(--green)}
+.game.flash-bad{box-shadow:0 0 0 4px var(--red)}
+.slots{display:flex;flex-wrap:wrap;gap:6px;min-height:46px;background:#F4F7FC;border-radius:12px;padding:8px;margin:6px 0 10px}
+.slot{min-width:34px;height:32px;border-bottom:3px solid #B9CBEA;display:grid;place-items:center;font:700 17px 'Baloo 2',sans-serif;color:var(--navy);padding:0 4px}
+.slot.ok{border-color:var(--green)}
+.chip:disabled{opacity:.35;cursor:default}
+input.rung{width:84px;font:600 16px 'Mukta',sans-serif;padding:3px 6px;border:1.5px solid var(--line);border-radius:8px;text-align:center}
+input.rung.good{border-color:var(--green);background:#E7F6EC}
+input.rung.bad{border-color:var(--red);background:var(--redt)}
+@media (max-width:760px){.mem{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.mcard{min-height:78px;font-size:12px;padding:4px}.mcard .face.sym{font-size:18px}.opts.three{grid-template-columns:repeat(3,1fr)}.starbar>div:first-child{font-size:16px}.game{padding:12px}}
+@media (max-width:420px){.mcard{font-size:11px}}
+@media print{.tcap{margin-top:8px}tr.tot td{background:#fff!important}}
+</style>
+<style>
+/* chapter 12 surface areas and volumes */
+.kit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.kcard{background:#fff;border:1px solid var(--line);border-top:5px solid var(--gold);border-radius:14px;padding:10px 12px;text-align:center}
+.kcard svg{width:100%;max-width:130px;height:auto;display:block;margin:0 auto}
+.kcard svg text{font-family:'Mukta',sans-serif;fill:#0E2148;font-weight:700}
+.kcard h4{margin:4px 0 2px}
+.kcard p{margin:0;font:600 16px/1.55 'Mukta',sans-serif;color:var(--navy)}
+.kcard small{font-weight:400;color:var(--muted);font-size:13.5px}
+.fig.tiny img{max-width:200px}
+.proof .duo{align-items:start}
+.proof .duo .fig{margin:0}
+#sb-svg,#hu-svg{max-width:360px;margin:0 auto;background:linear-gradient(#F4F8FD,#fff);border-radius:12px}
+#sb-svg .vis,#hu-svg .vis{fill:#FFD978;stroke:#0E2148;stroke-width:2;stroke-linejoin:round}
+#sb-svg .vis2,#hu-svg .vis2{fill:#E8A93A;stroke:#0E2148;stroke-width:1.6;stroke-dasharray:5 3}
+#sb-svg .hid,#hu-svg .hid{fill:rgba(217,83,79,.14);stroke:#D9534F;stroke-width:2.4;stroke-dasharray:7 5}
+#sb-svg .wat{fill:#5DB7F0;stroke:#0E2148;stroke-width:2;stroke-linejoin:round}
+#sb-svg .air{fill:#fff;stroke:#0E2148;stroke-width:2}
+#sb-svg .ol{fill:#F2F6FB;stroke:#0E2148;stroke-width:2;stroke-linejoin:round}
+#sb-svg .ol2{fill:none;stroke:#0E2148;stroke-width:2;stroke-linejoin:round}
+#sb-svg .olh{fill:none;stroke:#7C8AA5;stroke-width:1.5;stroke-dasharray:4 4}
+.dg .lab,svg .lab{font:600 13px 'Mukta',sans-serif;fill:#0E2148}
+.sb-grid{align-items:start}
+.sb-title{font-size:16px;margin:0 0 8px}
+.sb-mode{margin:10px 0 0;justify-content:center}
+.sb-out ul{margin:2px 0 8px}
+.sb-out p{margin:4px 0}
+.sb-out .sb-hid{color:var(--redd);font-weight:500;font-size:15.5px}
+.sb-out .sb-total{font:700 19px 'Baloo 2',sans-serif;color:var(--navy)}
+.sb-out .sb-total b{color:var(--goldd)}
+#sh-svg{max-width:320px;margin:0 auto}
+.melt-row{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:start}
+.melt-row>div>b{display:block;margin-bottom:4px}
+.melt-arrow{font:800 30px 'Baloo 2',sans-serif;color:var(--goldd);align-self:center}
+.mt-in{display:flex!important;align-items:center;gap:6px;margin:6px 0;font-size:15.5px}
+.mt-in input{width:90px;font:600 16px 'Mukta',sans-serif;padding:4px 8px;border:1.5px solid var(--line);border-radius:10px}
+.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip.ok{background:#E3F4EA!important;border-color:var(--green)!important;color:#1F5A38!important}
+.de-lines{flex-direction:column;align-items:stretch}
+.de-lines .chip{text-align:left}
+.mcard .face{font-size:13.5px}
+.cards3 .idea h4{font-size:17px}
+@media (max-width:760px){
+  .kit{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kcard p{font-size:15px}
+  .melt-row{grid-template-columns:1fr}
+  .proof .duo .fig img{max-height:240px;width:auto;max-width:100%;margin:0 auto}
+  .melt-arrow{transform:rotate(90deg);justify-self:center}
+}
+@media print{.kit{grid-template-columns:repeat(3,1fr)}.kcard,.proof{break-inside:avoid}.fig.tiny img{max-height:180px!important}}
+.flow li:last-child b{color:var(--gold)}
+
+/* chapter 11 areas related to circles */
+#ex-svg,#ck-svg,#gz-svg,#sl-svg,#dz-svg,#nm-svg,#gs-svg{max-width:320px;margin:0 auto}
+.kcard p .fr{font-size:.8em}
+.tbl-c .fr{font-size:.85em}
+.cards2 .flow{width:100%}
+.tool .mini-lab input{vertical-align:middle;margin-right:4px}
+#ex-mode,#gz-mode{justify-content:center}
+.sb-out ul{padding-left:1.1em}
+.yr{white-space:normal}
+.pyq .qnum{flex:0 1 auto;min-width:0}
+@media (max-width:760px){#nm-opts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<style>
+/* chapter 10 circles */
+#tx-svg{max-width:360px;margin:0 auto}
+#qd-svg,#ic-svg,#an-svg,#pa-svg,#ls-svg,#tc-svg{max-width:330px;margin:0 auto}
+#tx-mode{justify-content:center}
+#pb-done{margin:6px 0 10px}
+#pb-done li{font-size:16px}
+.chip:disabled{opacity:.55;cursor:default}
+.figrow .fig img{max-height:220px;width:auto;max-width:100%;margin:0 auto}
+@media (max-width:760px){#ls-opts{grid-template-columns:1fr}}
+@media print{.figrow{grid-template-columns:repeat(3,1fr)}}
+</style>
+<style>
+/* class 8 chapter 8 matter */
+.hero-pic img{border-radius:18px}
+.mk{display:inline-block;background:#E7F6EC;color:#185C34;border:1px solid #2E7D4F;border-radius:6px;font:700 12.5px/1.4 'Mukta',sans-serif;padding:0 6px;margin-left:4px;vertical-align:middle}
+#pv-svg,#el-svg,#fs-svg{max-width:360px;margin:0 auto}
+#mx-svg{max-width:260px;margin:0 auto}
+#mo-svg{max-width:420px;margin:0 auto 8px}
+#pv-svg text,#mo-svg text,#el-svg text,#fs-svg text,#mx-svg text{font-family:'Mukta',sans-serif}
+.jig{animation:jig 2.4s ease-in-out infinite}
+@keyframes jig{0%,100%{transform:translate(0,0)}25%{transform:translate(1.5px,-1px)}50%{transform:translate(-1px,1.5px)}75%{transform:translate(1px,1px)}}
+.bub{animation:bub 1.8s linear infinite}
+@keyframes bub{0%{transform:translateY(0);opacity:1}100%{transform:translateY(-34px);opacity:0}}
+#pv-seg button,#mx-seg button{font-size:14.5px;padding:5px 11px}
+.fig.plain{margin:0}
+.duo>.fig{margin:0}
+.cards2>.fig{display:flex;flex-direction:column;justify-content:space-between}
+.mcard .face{font-size:13px}
+.qa .ans .fig{max-width:260px}
+.bank-intro{background:var(--bluet);border-radius:10px;padding:8px 12px;font-size:16px}
+.chip span{vertical-align:middle}
+@media (prefers-reduced-motion:reduce){.jig,.bub{animation:none}}
+@media (max-width:760px){.mem{grid-template-columns:repeat(4,minmax(0,1fr))}.mcard .face{font-size:11.5px}}
+@media print{.mk{border-color:#2E7D4F}#water .cards2 .fig img,#ironsulfur .cards2 .fig img{max-height:300px!important}}
+</style>
+<style>
+/* class 8 chapter 3 health: colourful section themes */
+.t-sun{--c:#F59E0B;--cg:#F97316;--cd:#9A4A05;--ct:#FFF4DC;--cl:#FBD38D}
+.t-violet{--c:#7C5CD6;--cg:#C054D6;--cd:#4B2E99;--ct:#F3EEFF;--cl:#D6C8F7}
+.t-leaf{--c:#2E9E5B;--cg:#8BC34A;--cd:#1D6B3C;--ct:#EAF8EE;--cl:#B7E2C4}
+.t-sky{--c:#1E88E5;--cg:#26C6DA;--cd:#0D4F8B;--ct:#E7F3FD;--cl:#B5D8F7}
+.t-coral{--c:#E8574A;--cg:#F59E42;--cd:#9C2A20;--ct:#FFEEEA;--cl:#F8C3BB}
+.t-rose{--c:#D6407A;--cg:#F27BA8;--cd:#8E1F4D;--ct:#FDEBF2;--cl:#F4BCD2}
+.t-teal{--c:#0F9D8F;--cg:#3CC3D0;--cd:#0A5F57;--ct:#E3F7F5;--cl:#A8E3DC}
+.t-indigo{--c:#3949AB;--cg:#8E24AA;--cd:#222D7A;--ct:#ECEEFB;--cl:#C3C9EF}
+.t-navy{--c:#0E2148;--cg:#2A4A86;--cd:#0E2148;--ct:#EEF3FB;--cl:#C9D6EC}
+
+/* hero */
+.hero{background:radial-gradient(90% 120% at 90% 10%,#20B39A 0,transparent 60%),radial-gradient(80% 110% at 0% 100%,#7C5CD6 0,transparent 55%),linear-gradient(135deg,#0B5E6B,#0E2148)}
+.hero h1{font-size:clamp(34px,5.6vw,58px)}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#FFD25E,#FF8A5B);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ecg-hero{display:block;width:100%;max-width:440px;height:44px;margin:0 0 8px}
+.ecg-hero path{stroke-dasharray:900;stroke-dashoffset:900;animation:ecg 3.2s ease-in-out infinite}
+@keyframes ecg{0%{stroke-dashoffset:900}45%{stroke-dashoffset:0}100%{stroke-dashoffset:0}}
+
+/* colourful contents */
+.toc ol{gap:6px 14px}
+.toc a{border:0;border-radius:12px;padding:6px 8px;background:var(--ct);align-items:center}
+.toc a span{background:linear-gradient(120deg,var(--c),var(--cg));color:#fff;border-radius:8px;padding:0 6px;font-size:14px;min-width:3.2em;text-align:center}
+.toc a:hover{outline:2px solid var(--cl)}
+
+/* themed section cards */
+main>section.th{position:relative;background:linear-gradient(180deg,var(--ct) 0,#fff 300px);border:2px solid var(--cl);border-radius:24px;padding:20px 16px 12px;box-shadow:0 14px 30px -24px var(--cd)}
+main>section.th::before{content:attr(data-emoji);position:absolute;right:10px;top:78px;font-size:96px;line-height:1;opacity:.09;pointer-events:none}
+.th>.sec-head{background:linear-gradient(115deg,var(--c),var(--cg));margin:-20px -16px 18px;padding:14px 16px;border-radius:22px 22px 0 0;position:relative;overflow:hidden}
+.th>.sec-head::after{content:"";position:absolute;right:-10px;top:-10px;bottom:-10px;width:45%;background-image:radial-gradient(rgba(255,255,255,.28) 2px,transparent 2.6px);background-size:14px 14px;pointer-events:none}
+.th.pat-wave>.sec-head::after{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.16) 0 8px,transparent 8px 18px)}
+.th.pat-ring>.sec-head::after{background-image:radial-gradient(circle at 80% 50%,rgba(255,255,255,.22) 0 22px,transparent 23px 34px,rgba(255,255,255,.14) 35px 44px,transparent 45px)}
+.th>.sec-head h2{color:#fff;text-shadow:0 1px 0 rgba(0,0,0,.12);position:relative;z-index:1}
+.th .sec-num{border-color:#fff;color:var(--cd);background:#fff;box-shadow:0 4px 0 rgba(0,0,0,.12);position:relative;z-index:1}
+.th .sec-num::after{background:var(--cg);border-color:#fff}
+.th h3{color:var(--cd);display:flex;gap:10px;align-items:stretch}
+.th h3::before{content:"";flex:none;width:6px;border-radius:3px;background:linear-gradient(var(--c),var(--cg))}
+.th h4{color:var(--cd)}
+.th b,.th strong{color:var(--cd)}
+.th .term{color:var(--cd);background:linear-gradient(transparent 60%,var(--cl) 0)}
+.th .box.key{background:#fff;border-left:6px solid var(--c);box-shadow:0 6px 18px -14px var(--cd)}
+.th .box.think{background:var(--ct);border:1.5px dashed var(--c)}
+.th .box.wow{background:linear-gradient(135deg,var(--cd),#0E2148);color:#F3F6FC}
+.th .box.wow b,.th .box.wow h4{color:#FFD25E}
+.th .tool{border:2px solid var(--c);border-top-width:7px;box-shadow:0 8px 0 -3px var(--cl)}
+.th .tool>h4{color:var(--cd)}
+.th .seg button.on{background:var(--cd);border-color:var(--cd)}
+.th .tbtn.solid{background:var(--c);border-color:var(--c);color:#fff}
+.th .readout{background:var(--ct);border-color:var(--c)}
+.th th{background:var(--cd)}
+.th .tbl-wrap{border-color:var(--cl)}
+.th tr:nth-child(even) td{background:var(--ct)}
+.th .fig{border-color:var(--cl)}
+.th .idea{border-left-color:var(--c)}
+.th input[type=range]{accent-color:var(--c)}
+
+/* themed bottom sections */
+#bank>.sec-head,#quiz>.sec-head,#answers>.sec-head,#exam>.sec-head,#map>.sec-head,#arcade>.sec-head{border-radius:18px;padding:10px 14px;background:var(--ct)}
+#bank .qa summary::before,#answers .qa summary::before{background:var(--cl);color:var(--cd)}
+
+/* ECG divider */
+.ecg{height:34px;margin:-18px 0 22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 34'%3E%3Cpath d='M0 17h60l6-10 6 22 8-30 7 26 5-8h108' fill='none' stroke='%23E8574A' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' opacity='.55'/%3E%3C/svg%3E") center/200px 34px repeat-x}
+
+/* aspects of health cards */
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.tri>div{border-radius:16px;padding:12px;color:#fff;box-shadow:0 10px 20px -16px #000}
+.tri>div h4{color:#fff;margin:0 0 4px;font-size:19px}
+.tri>div p{margin:0;font-size:15.5px}
+.tri .ph{background:linear-gradient(135deg,#F59E0B,#F97316)}
+.tri .me{background:linear-gradient(135deg,#7C5CD6,#C054D6)}
+.tri .so{background:linear-gradient(135deg,#0F9D8F,#3CC3D0)}
+
+/* habits picture grid */
+.habits{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:12px 0}
+.habits figure{margin:0;background:#fff;border-radius:14px;padding:6px;text-align:center;border:2px solid var(--cl)}
+.habits img{width:100%;height:96px;object-fit:contain}
+.habits figcaption{font:700 14px/1.2 'Mukta',sans-serif;color:var(--cd);margin-top:4px}
+.dolist{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.dolist>div{border-radius:14px;padding:10px 14px}
+.dolist .do{background:#E7F6EC;border:2px solid #7CCB98}
+.dolist .dont{background:#FFEDEA;border:2px solid #F3A79D}
+.dolist h4{margin:0 0 4px}
+.dolist .do h4{color:#1D6B3C}.dolist .dont h4{color:#9C2A20}
+.dolist ul{margin:0}
+
+/* disease cards */
+.dgroup{display:flex;align-items:center;gap:8px;margin:18px 0 8px;font:800 18px 'Baloo 2',sans-serif;color:#fff;padding:6px 14px;border-radius:999px;width:fit-content}
+.dgroup.air{background:linear-gradient(90deg,#1E88E5,#26C6DA)}
+.dgroup.water{background:linear-gradient(90deg,#0F9D8F,#3CC3D0)}
+.dgroup.insect{background:linear-gradient(90deg,#E8574A,#F59E42)}
+.dcards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.dcard{display:grid;grid-template-columns:84px 1fr;gap:10px;background:#fff;border:2px solid #E3E8F2;border-radius:16px;padding:10px;break-inside:avoid}
+.dcard.air{border-color:#B5D8F7}.dcard.water{border-color:#A8E3DC}.dcard.insect{border-color:#F8C3BB}
+.dcard img{width:84px;height:96px;object-fit:contain;background:#F7FAF4;border-radius:10px}
+.dcard h4{margin:0 0 2px;font-size:18px}
+.dcard .chips{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 4px}
+.chip{display:inline-block;border-radius:999px;padding:0 8px;font:700 13px/1.6 'Mukta',sans-serif}
+.chip.v{background:#EDE7FF;color:#4B2E99}.chip.b{background:#E3F2FD;color:#0D4F8B}.chip.p{background:#FFF1D6;color:#8A5300}.chip.w{background:#FDE7EF;color:#8E1F4D}.chip.o{background:#EEF2F7;color:#3B4A63}
+.dcard p{margin:0;font-size:14.5px;line-height:1.45}
+.dcard p+p{margin-top:3px}
+
+/* people grid for spread lab */
+.ppl{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;max-width:380px;margin:8px auto}
+.ppl span{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-size:15px;background:#E8F5E9;transition:background .25s}
+.ppl span.i{background:#FFCDD2}.ppl span.r{background:#E3F2FD}.ppl span.v{background:#EDE7FF}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:center;font-size:14px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+.sw{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}
+.sw label{display:flex;align-items:center;gap:6px;background:#fff;border:1.5px solid var(--cl);border-radius:999px;padding:3px 12px;font:600 15px 'Mukta',sans-serif;cursor:pointer}
+.sw input{accent-color:var(--c);width:18px;height:18px}
+.meter{height:16px;border-radius:999px;background:#EEF2F7;overflow:hidden}
+.meter i{display:block;height:100%;border-radius:999px;transition:width .35s,background .35s}
+.mrow{display:grid;grid-template-columns:90px 1fr 44px;gap:8px;align-items:center;margin:6px 0;font-weight:700;font-size:15px}
+.slid{display:grid;gap:4px;margin:6px 0}
+.slid label{display:flex;justify-content:space-between;font-weight:600;font-size:15.5px}
+#im-svg,#dg-svg{width:100%;max-width:440px;margin:0 auto;display:block}
+#aq-svg{width:100%;max-width:360px;margin:0 auto;display:block}
+.aqi-scale{display:grid;grid-template-columns:repeat(6,1fr);gap:2px;font-size:12px;text-align:center;margin-top:6px}
+.aqi-scale div{padding:3px 0;border-radius:6px;color:#fff;font-weight:700}
+.wash{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:8px 0}
+.wash div{border:2px solid var(--cl);border-radius:12px;padding:6px 4px;text-align:center;font-size:13.5px;line-height:1.25;background:#fff;color:#8A93A6;transition:all .25s}
+.wash div span{display:block;font-size:24px}
+.wash div.on{border-color:var(--c);background:var(--ct);color:var(--cd);font-weight:700;transform:scale(1.04)}
+.wash div.done{border-color:#7CCB98;color:#1D6B3C}
+.bigtime{font:800 44px 'Baloo 2',sans-serif;color:var(--cd);text-align:center;line-height:1}
+.sci-row{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:center;background:#fff;border:2px solid var(--cl);border-radius:16px;padding:12px;margin:14px 0}
+.sci-row img{width:110px;height:auto;border-radius:12px}
+.sci-row h4{margin:0 0 4px}
+.sci-row p{margin:0}
+.steps4{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:12px 0}
+.steps4>div{background:#fff;border-radius:14px;padding:10px 12px;border-top:5px solid var(--c)}
+.steps4>div:nth-child(2){border-top-color:var(--cg)}
+.steps4>div:nth-child(3){border-top-color:#F59E0B}
+.steps4>div:nth-child(4){border-top-color:#2E9E5B}
+.steps4 h4{margin:0 0 2px}
+.steps4 p{margin:0;font-size:15.5px}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.vs>div{border-radius:16px;padding:12px 14px;color:#fff}
+.vs>div h4{color:#fff;margin:0 0 4px}
+.vs>div b{color:#fff}
+.vs ul{margin:0}
+.vs .a{background:linear-gradient(135deg,#E8574A,#F59E42)}
+.vs .b2{background:linear-gradient(135deg,#7C5CD6,#3949AB)}
+.vs .s1{background:linear-gradient(135deg,#1E88E5,#26C6DA)}
+.vs .s2{background:linear-gradient(135deg,#D6407A,#F27BA8)}
+.pic-mid{display:flex;justify-content:center;margin-bottom:8px}
+.pic-mid img{width:120px;height:120px;object-fit:contain;background:#fff;border-radius:50%;border:5px solid var(--c);padding:6px}
+.tool svg text,.game svg text{font-family:'Mukta',sans-serif}
+.game{box-shadow:0 8px 0 -2px var(--gc,#E3B23C)}
+#arcade .game:nth-of-type(8n+1){--gc:#F59E0B;border-color:#9A4A05}
+#arcade .game:nth-of-type(8n+2){--gc:#7C5CD6;border-color:#4B2E99}
+#arcade .game:nth-of-type(8n+3){--gc:#2E9E5B;border-color:#1D6B3C}
+#arcade .game:nth-of-type(8n+4){--gc:#1E88E5;border-color:#0D4F8B}
+#arcade .game:nth-of-type(8n+5){--gc:#E8574A;border-color:#9C2A20}
+#arcade .game:nth-of-type(8n+6){--gc:#D6407A;border-color:#8E1F4D}
+#arcade .game:nth-of-type(8n+7){--gc:#0F9D8F;border-color:#0A5F57}
+#arcade .game:nth-of-type(8n+8){--gc:#3949AB;border-color:#222D7A}
+.labs-menu a{background:#fff!important}
+@media (max-width:760px){
+  main>section.th{padding:18px 12px 10px;border-radius:20px}
+  .th>.sec-head{margin:-18px -12px 16px;padding:12px;border-radius:18px 18px 0 0}
+  main>section.th::before{font-size:72px}
+  .tri,.dolist,.vs,.dcards{grid-template-columns:1fr}
+  .habits{grid-template-columns:repeat(3,1fr)}
+  .habits img{height:80px}
+  .wash{grid-template-columns:repeat(2,1fr)}
+  .steps4{grid-template-columns:1fr}
+  .sci-row{grid-template-columns:84px 1fr}
+  .sci-row img{width:84px}
+  .toc a span{font-size:13px}
+}
+@media print{
+  main>section.th{box-shadow:none;break-inside:auto}
+  main>section.th::before{display:none}
+  .ecg-hero path{animation:none;stroke-dashoffset:0}
+  .habits{grid-template-columns:repeat(5,1fr)!important}
+  .dcards,.tri,.dolist,.vs{grid-template-columns:repeat(2,1fr)!important}
+  .tri{grid-template-columns:repeat(3,1fr)!important}
+}
+@media (prefers-reduced-motion:reduce){.ecg-hero path{animation:none;stroke-dashoffset:0}}
+
+.ab-row{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:12px;align-items:center;margin:8px 0}
+#ab-svg{width:100%;display:block}
+.ab-info{background:#fff;border:1.5px solid var(--cl);border-radius:12px;padding:8px 12px;font-size:16px;line-height:1.6}
+@media (max-width:480px){.ab-row{grid-template-columns:1fr}#ab-svg{max-width:220px;margin:0 auto}}
+.wb-row{display:grid;grid-template-columns:minmax(0,210px) 1fr;gap:12px;align-items:center;margin:8px 0}
+#wb-svg{width:100%;display:block}
+@media (max-width:480px){.wb-row{grid-template-columns:1fr}#wb-svg{max-width:230px;margin:0 auto}}
+@media print{.hero{background:#fff!important}.ecg-hero path{stroke:#E8574A}.hero h1 em{background:none;color:#E8574A}}
+</style>
+<style>
+/* class 10 chapter 9 light */
+.hero{background:radial-gradient(70% 90% at 92% 20%,rgba(255,210,94,.38) 0,transparent 60%),radial-gradient(80% 110% at 0% 100%,#1E88E5 0,transparent 55%),linear-gradient(135deg,#0B3C6B,#0E2148 60%,#2A1460)}
+.hero h1{font-size:clamp(34px,5.6vw,58px)}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#FFD25E,#FF8A5B);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-art svg{width:100%;max-width:430px;display:block;margin:0 auto}
+.hray path{stroke-dasharray:14 8;animation:hflow 1.4s linear infinite}
+@keyframes hflow{to{stroke-dashoffset:-44}}
+@media (prefers-reduced-motion:reduce){.hray path{animation:none}}
+.cards3 .mini{background:#fff;border:2px solid var(--cl,#D5DDEB);border-radius:16px;padding:10px 12px}
+.mini .em{font-size:28px;line-height:1}
+.mini h4{margin:4px 0 2px;font-size:18px}
+.mini p{margin:0;font-size:15.5px;line-height:1.45}
+.act{position:relative;background:linear-gradient(135deg,#FFFDF5,#FFF6E0);border:2px dashed #F59E0B;border-radius:18px;padding:14px 16px 12px;margin:18px 0}
+.act h4{margin:0 0 6px;font-size:19px;color:#7A3E00!important;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.act h4 span{background:linear-gradient(90deg,#F59E0B,#F97316);color:#fff;font:700 13.5px/1.6 'Mukta',sans-serif;border-radius:999px;padding:0 10px}
+.act ol,.act ul{margin-bottom:6px}
+.act p:last-child{margin-bottom:0}
+.warn{background:#FFEDEA;border-radius:10px;padding:6px 10px;color:#9C2A20;font-weight:600;font-size:15.5px}
+.legend2{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.legend2 li{background:#fff;border:1.5px solid var(--cl,#D5DDEB);border-radius:12px;padding:8px 12px;margin:0;font-size:16px;line-height:1.45}
+.rules{display:grid;gap:12px;margin:14px 0}
+.rule{margin:0;position:relative;background:#fff;border:2px solid var(--cl,#D5DDEB);border-radius:16px;padding:10px 10px 10px 46px;display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:center}
+.rule svg{width:100%;height:auto;display:block;background:#FBFCFF;border-radius:10px}
+.rule figcaption{grid-column:1/-1;font-size:16px;line-height:1.45}
+.rn{position:absolute;left:10px;top:10px;width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--c,#0E2148),var(--cg,#2A4A86));color:#fff;font:800 15px/28px 'Baloo 2',sans-serif;text-align:center}
+.rdgrid{display:grid;grid-template-columns:1fr;gap:12px;margin:14px 0}
+.rdgrid .fig svg.rd,.cards2 .fig svg.rd{max-width:600px;margin:0 auto}
+.rdgrid .fig,.cards2 .fig{margin:0;position:relative}
+.fig .ctag{position:absolute;top:8px;left:8px;background:linear-gradient(90deg,var(--c,#0E2148),var(--cg,#2A4A86));color:#fff;font:700 13px/1.6 'Mukta',sans-serif;border-radius:999px;padding:0 9px;z-index:1}
+svg.rd{background:#FFFEFB;border-radius:10px}
+.uses{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:14px 0}
+.uses>div{background:#fff;border:2px solid var(--cl,#D5DDEB);border-radius:16px;padding:10px 12px;line-height:1.35}
+.uses span{font-size:30px;display:block;line-height:1.1}
+.uses>div>b{display:block;font-size:16.5px;margin:2px 0}
+.uses p{margin:0;font-size:15px;color:var(--ink)}
+.solve-row{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:6px 0}
+.solve-row label{display:flex;align-items:center;gap:6px;font-weight:700}
+.solve-row input{width:92px;font:600 16px 'Mukta',sans-serif;padding:5px 8px;border:1.5px solid var(--line);border-radius:10px}
+.small{font-size:14.5px}
+.readout p{margin:0 0 4px}
+.readout .ok{color:#1D6B3C}.readout .bad{color:#9C2A20}
+.speedbars{display:grid;gap:6px;background:#fff;border:2px solid var(--cl,#D5DDEB);border-radius:14px;padding:10px 12px}
+.speedbars h4{margin:0 0 2px;font-size:16px}
+.sp-row{display:grid;grid-template-columns:86px 1fr 70px;gap:8px;align-items:center;font-size:14.5px;font-weight:600}
+.sp-row .meter i{background:linear-gradient(90deg,#D6407A,#F27BA8)}
+.mindmap{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0;position:relative}
+.mm-core{grid-column:1/-1;justify-self:center;background:linear-gradient(135deg,#FFD25E,#FF8A5B);color:#0E2148;font:800 24px 'Baloo 2',sans-serif;border-radius:999px;padding:6px 28px;box-shadow:0 8px 20px -12px #9A4A05}
+.mm-b{border-radius:16px;padding:12px 14px;color:#fff}
+.mm-b h4{color:#fff!important;margin:0 0 4px}
+.mm-b ul{margin:0;padding-left:1.1em;font-size:15.5px}
+.mm-b.refl{background:linear-gradient(135deg,#1E88E5,#26C6DA)}
+.mm-b.refr{background:linear-gradient(135deg,#7C5CD6,#C054D6)}
+.mm-b.lens{background:linear-gradient(135deg,#E8574A,#F59E42)}
+.gq{font:700 18px 'Baloo 2',sans-serif;color:var(--navy);min-height:1.4em;margin:6px 0 8px}
+.opts.two{grid-template-columns:1fr 1fr}
+.game .opts{margin-bottom:6px}
+.stars-total{display:inline-block;background:var(--goldt);border:1.5px solid var(--gold);border-radius:999px;padding:0 10px;font-weight:700}
+#arcade .tool{border-color:#F59E0B}
+#pyq>.sec-head,#practice>.sec-head,#cbse>.sec-head,#quiz>.sec-head,#answers>.sec-head,#map>.sec-head{border-radius:18px;padding:10px 14px;background:var(--ct)}
+#arcade>.sec-head{border-radius:18px;padding:10px 14px;background:var(--ct)}
+#practice .qa summary::before,#answers .qa summary::before,#pyq .qa summary::before{background:var(--cl);color:var(--cd)}
+.pyq details.qa summary>span:last-child{flex:1 1 100%}
+.yr{white-space:normal}
+.pyq .qnum{flex:0 1 auto;min-width:0}
+.ans .fig{max-width:none}
+.ans .cards2 .fig{margin:0}
+#rf-svg svg,#sn-svg svg{max-width:480px;margin:0 auto;display:block}
+@media (max-width:760px){
+  .rdgrid{grid-template-columns:1fr}
+  .rule{padding:40px 8px 8px;grid-template-columns:1fr 1fr}
+  .mindmap{grid-template-columns:1fr}
+  .cards3{grid-template-columns:1fr}
+  .sp-row{grid-template-columns:70px 1fr 62px;font-size:13.5px}
+}
+@media print{
+  .rdgrid{grid-template-columns:1fr 1fr}
+  .rule{grid-template-columns:1fr 1fr}
+  .act{break-inside:avoid}
+  .rule,.uses>div,.mm-b{break-inside:avoid}
+  .fig svg.dg.rd{max-height:250px}
+  .hero{background:#fff!important}
+  .hero h1 em{-webkit-text-fill-color:#0E2148;color:#0E2148;background:none}
+  .hero-art svg{max-width:200px}
+  .hero-art svg rect,.hero-art{background:#0E2148;border-radius:14px}
+}
+.fig.narrow>svg.dg{max-width:500px;margin:0 auto}
+.cards2:has(svg.rd){grid-template-columns:1fr}
+.readout:empty{display:none}
+
+</style>
+<!-- Vercel Web Analytics: counts visitors (see Vercel dashboard > Analytics) -->
+<style>
+.blindspot{display:flex;justify-content:space-between;align-items:center;max-width:340px;margin:10px auto;padding:22px 26px;background:#fff;border:2px solid #E2E8F0;border-radius:12px;font:800 30px/1 'Mukta',sans-serif;color:#0E2148}
+.bs-dot{width:22px;height:22px;border-radius:50%;background:#E53935;display:inline-block}
+.see-row{display:grid;grid-template-columns:180px 1fr;gap:14px;align-items:start;margin-top:10px}
+.see-card{background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px;text-align:center}
+.see-card>span{display:block;font-size:13px;color:var(--muted);margin-top:6px}
+.see-txt{font:800 22px/1.25 'Baloo 2',sans-serif;color:#0E2148;transition:filter .25s;min-height:84px;display:grid;place-items:center}
+.see-txt small{font:600 13px 'Mukta',sans-serif}
+.see-txt.chart{font:800 20px/1.25 'Mukta',monospace;letter-spacing:4px}
+@media (max-width:600px){.see-row{grid-template-columns:1fr}}
+.spectrum-bar{display:grid;grid-template-columns:repeat(7,1fr);border-radius:12px;overflow:hidden;margin:10px 0 4px;box-shadow:0 6px 18px -10px rgba(0,0,0,.5)}
+.spectrum-bar span{color:#fff;text-align:center;font:800 18px/2.2 'Baloo 2',sans-serif}
+.center-txt{text-align:center;font-size:15px}
+#tw-c{width:100%;height:auto;display:block;border-radius:12px}
+.fig.narrow .dg{max-width:560px;margin:0 auto}
+.duo .fig{margin:8px 0}
+</style>
+
+<style>
+/* class 10 shared extras */
+.center-txt{text-align:center;font-size:15.5px}
+.fig.narrow .dg{max-width:560px;margin:0 auto}
+.duo .fig{margin:8px 0}
+.gnum{display:inline-block;background:#0E2148;color:#fff;border-radius:999px;padding:0 10px;font:700 13px/1.7 'Mukta',sans-serif;margin-right:6px;vertical-align:middle}
+.bignum{display:inline-block;font:800 34px/1.2 'Baloo 2',sans-serif;color:#0E2148;margin:4px 0}
+.gq{font-size:17px;text-align:center;min-height:30px}
+.gtime{font-weight:800;color:#9C2A20}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chips .chip{text-align:left;font:600 14.5px/1.4 'Mukta',sans-serif;cursor:pointer}
+.row-in{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0}
+.row-in label{display:flex;gap:6px;align-items:center;font-weight:700}
+.row-in input[type=number]{width:120px;font:700 16px 'Mukta',sans-serif;padding:6px 8px;border:2px solid #C9D6EC;border-radius:10px}
+.tool .seg{flex-wrap:wrap}
+.steps>li{margin-bottom:6px}
+.mk{white-space:nowrap}
+.formula + .formula{margin-top:8px}
+</style>
+<style>
+#ft-svg .dg,#vn-svg .dg{max-width:560px;margin:0 auto;display:block}
+#mt-svg .dg{max-width:340px;margin:0 auto;display:block}
+.opts .opt[data-p]{text-align:center}
+
+.eq-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-weight:700}
+.eq-row input[type=number]{width:80px}
+.gs-viz{overflow-x:auto;margin:10px 0;padding-bottom:4px}
+.gs-row{display:flex;gap:4px;margin:4px 0}
+.gs-cell{min-width:46px;flex:0 0 auto;text-align:center;padding:5px 6px;border-radius:8px;font:700 14px 'Mukta',sans-serif}
+.gs-cell.f{background:#DCEBFF;color:#1E4E8C}.gs-cell.b{background:#FFE6C7;color:#9A4F00}.gs-cell.s{background:#DFF5E6;color:#1F6B3A}
+.row-in input[type=text]{width:120px;font:700 16px 'Mukta',sans-serif;padding:6px 8px;border:2px solid #C9D6EC;border-radius:10px}
+.row-in select.sel{max-width:calc(100vw - 110px)}
+</style>
+
+<style>
+.tl-step{padding:10px 10px 10px 42px;text-align:left;align-items:flex-start;font-size:15.5px}
+</style>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<!-- SEO:START (made by tools/seo.mjs, do not edit by hand) -->
+<link rel="canonical" href="https://www.mtclassesmotihari.com/notes/class9-maths-coordinates.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta property="og:url" content="https://www.mtclassesmotihari.com/notes/class9-maths-coordinates.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MT Classes Motihari">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://www.mtclassesmotihari.com/assets/img/logo-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Orienting Yourself: The Use of Coordinates | Class 9 Maths Chapter 1 Notes (Ganita Manjari) | MT Classes Motihari">
+<meta name="twitter:description" content="Class 9 Maths (NCERT Ganita Manjari) Chapter 1, Orienting Yourself: The Use of Coordinates. Easy notes with textbook diagrams: the history of coordinates in Bharat, Reiaan's room, the x-axis, y-axis, origin and quadrants, the distance formula from the Baudhayana-Pythagoras theorem, reflection in an axis, mid-point and collinearity, a live point plotter, distance lab and shape detective, 3 games, a quiz and all exercise answers.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","@id":"https://www.mtclassesmotihari.com/notes/class9-maths-coordinates.html#notes","name":"Orienting Yourself: The Use of Coordinates: Class 9 Maths notes","headline":"Orienting Yourself: The Use of Coordinates | Class 9 Maths Chapter 1 Notes (Ganita Manjari) | MT Classes Motihari","description":"Class 9 Maths (NCERT Ganita Manjari) Chapter 1, Orienting Yourself: The Use of Coordinates. Easy notes with textbook diagrams: the history of coordinates in Bharat, Reiaan's room, the x-axis, y-axis, origin and quadrants, the distance formula from the Baudhayana-Pythagoras theorem, reflection in an axis, mid-point and collinearity, a live point plotter, distance lab and shape detective, 3 games, a quiz and all exercise answers.","url":"https://www.mtclassesmotihari.com/notes/class9-maths-coordinates.html","learningResourceType":["Notes","Interactive resource","Practice questions"],"educationalLevel":"Class 9","educationalAlignment":{"@type":"AlignmentObject","alignmentType":"educationalSubject","educationalFramework":"CBSE / NCERT","targetName":"Maths, NCERT Ganita Manjari"},"about":{"@type":"Thing","name":"Orienting Yourself: The Use of Coordinates"},"teaches":"Orienting Yourself: The Use of Coordinates","isBasedOn":{"@type":"Book","name":"NCERT Ganita Manjari","publisher":{"@type":"Organization","name":"NCERT"}},"inLanguage":"en","isAccessibleForFree":true,"audience":{"@type":"EducationalAudience","educationalRole":"student"},"provider":{"@id":"https://www.mtclassesmotihari.com/#organization"},"publisher":{"@id":"https://www.mtclassesmotihari.com/#organization"},"encoding":{"@type":"MediaObject","contentUrl":"https://www.mtclassesmotihari.com/notes/class9-maths-coordinates.pdf","encodingFormat":"application/pdf"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.mtclassesmotihari.com/"},{"@type":"ListItem","position":2,"name":"Notes","item":"https://www.mtclassesmotihari.com/notes.html"},{"@type":"ListItem","position":3,"name":"Class 9 Maths: Orienting Yourself: The Use of Coordinates","item":"https://www.mtclassesmotihari.com/notes/class9-maths-coordinates.html"}]}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<header class="hero"><div class="hero-in"><div>
+<a class="brand" href="/"><span class="mono">MT</span>MT Classes, Motihari</a>
+<h1>Orienting Yourself: <em>Coordinates</em></h1>
+<p class="sub">Class 9 Maths, Chapter 1 · NCERT Ganita Manjari (2026-27) · easy notes with textbook diagrams</p>
+<p class="pitch">Two numbers can fix any point on a flat surface. Learn the <b>x-axis, y-axis, origin and quadrants</b> through Reiaan's room, find the <b>distance between two points</b> with the Baudhāyana–Pythagoras theorem, and see how <b>mirror images, mid-points and squares</b> can be checked with numbers alone. With a <b>point plotter</b>, a <b>distance lab</b>, a <b>shape detective</b>, <b>3 games</b>, a quiz and answers to every exercise.</p>
+<div class="btns"><a class="btn solid" href="#start">Start reading</a><a class="btn ghost" href="class9-maths-coordinates-ncert-solutions.html">📗 NCERT solutions (step by step)</a><a class="btn ghost" href="#lab-plot">📍 Point plotter</a><a class="btn ghost" href="#lab-dist">📏 Distance lab</a><a class="btn ghost" href="#arcade">🎮 Games</a><button class="btn ghost" type="button" data-print>Print or save as PDF</button></div>
+<a class="back no-print" href="/notes.html">← All notes</a>
+</div><div class="hero-art">
+<svg class="anim" viewBox="0 0 420 300" role="img" aria-label="A grid with a point moving across the four quadrants" font-family="Mukta,sans-serif">
+<g stroke="#2A4A86" stroke-width="1"><path d="M30 20V280M70 20V280M110 20V280M150 20V280M190 20V280M230 20V280M270 20V280M310 20V280M350 20V280M390 20V280M20 30H400M20 70H400M20 110H400M20 150H400M20 190H400M20 230H400M20 270H400"/></g>
+<line x1="20" y1="150" x2="400" y2="150" stroke="#CBD6EE" stroke-width="3"/><line x1="210" y1="285" x2="210" y2="15" stroke="#CBD6EE" stroke-width="3"/>
+<text x="300" y="60" font-size="22" font-weight="800" fill="#9DD3FF">I (+, +)</text><text x="50" y="60" font-size="22" font-weight="800" fill="#B9F3C9">II (−, +)</text><text x="50" y="250" font-size="22" font-weight="800" fill="#FFB4AE">III (−, −)</text><text x="300" y="250" font-size="22" font-weight="800" fill="#E1D0FF">IV (+, −)</text>
+<circle r="10" fill="#FFD25E"><animate attributeName="cx" values="330;90;90;330;330" dur="8s" repeatCount="indefinite"/><animate attributeName="cy" values="90;90;210;210;90" dur="8s" repeatCount="indefinite"/></circle>
+<circle cx="210" cy="150" r="6" fill="#fff"/><text x="218" y="170" font-size="16" font-weight="700" fill="#fff">O(0, 0)</text>
+</svg></div></div></header>
+<main>
+<nav class="toc" aria-label="Chapter contents">
+<h2>In this chapter</h2>
+<ol>
+<li><a class="t-sky" href="#start"><span>1.1</span>Introduction: grids in Bhārat's history</a></li>
+<li><a class="t-leaf" href="#room"><span>1.2</span>Settling in: Reiaan's room</a></li>
+<li><a class="t-violet" href="#axes"><span>1.3</span>The 2-D Cartesian coordinate system</a></li>
+<li><a class="t-coral" href="#quad"><span>1.3</span>Quadrants and the meaning of (x, y)</a></li>
+<li><a class="t-sun no-print" href="#lab-plot"><span>📍</span>Point Plotter</a></li>
+<li><a class="t-teal" href="#house"><span>Ex 1.2</span>Planning Reiaan's house on a graph</a></li>
+<li><a class="t-indigo" href="#dist"><span>1.4</span>Distance between two points</a></li>
+<li><a class="t-sun no-print" href="#lab-dist"><span>📏</span>Distance Lab</a></li>
+<li><a class="t-rose" href="#more"><span>Plus</span>Mid-point, collinear points, circles and squares</a></li>
+<li><a class="t-sun no-print" href="#lab-shape"><span>🕵️</span>Shape Detective</a></li>
+<li><a class="t-navy" href="#map"><span>Map</span>Summary, mind map and mistakes</a></li>
+<li><a class="t-sun no-print" href="#arcade"><span>🎮</span>Grid Arcade: 3 games</a></li>
+<li><a class="t-rose" href="#quiz"><span>Quiz</span>Test yourself (15 questions)</a></li>
+<li><a class="t-violet" href="#answers"><span>NCERT</span>All exercise answers</a></li>
+</ol>
+</nav>
+
+<div class="box key"><h4>📌 Chapter snapshot</h4><ul>
+<li>Two perpendicular number lines: the <b>x-axis</b> (horizontal) and <b>y-axis</b> (vertical) meet at the <b>origin O(0, 0)</b>.</li>
+<li>A point P(x, y): <b>x</b> = its distance from the y-axis, <b>y</b> = its distance from the x-axis (with signs).</li>
+<li>Quadrants: I (+, +), II (−, +), III (−, −), IV (+, −). On the x-axis: (x, 0). On the y-axis: (0, y).</li>
+<li><b>(x, y) = (y, x) only when x = y.</b> Order matters!</li>
+<li><b>Distance formula</b> (Baudhāyana–Pythagoras): AB = √[(x₂ − x₁)² + (y₂ − y₁)²].</li>
+<li>From the exercises: <b>mid-point</b> M = ((x₁ + x₂)/2, (y₁ + y₂)/2); <b>collinear</b> if the two smaller distances add up to the largest.</li></ul></div>
+
+<section id="start" class="th t-sky pat-ring" data-emoji="🏛️">
+<div class="sec-head"><span class="sec-num">1.1</span><h2>Introduction: grids in Bhārat's history</h2></div>
+<p class="lead">A <span class="term">system of coordinates</span> is a framework, like the grid lines on a map or graph paper, that lets us use <b>numbers</b> to describe the exact position of a point or object.</p>
+<div class="tl-grid">
+<div class="tl-step"><span class="tl-num">1</span><p><b>Sindhu-Sarasvatī Civilisation:</b> city streets ran exactly North–South and East–West about 10 m apart. A merchant found a shop by counting blocks from the centre: a coordinate system in practice.</p></div>
+<div class="tl-step"><span class="tl-num">2</span><p><b>Baudhāyana (c. 800 BCE):</b> used East–West and North–South lines for geometric constructions and gave the <b>Baudhāyana–Pythagoras theorem</b>.</p></div>
+<div class="tl-step"><span class="tl-num">3</span><p><b>Ujjayinī</b> marked the central (zero) longitude in the early Siddhāntas. Ptolemy later listed it as ‘Ozine’; Arab maps called it ‘Arin’.</p></div>
+<div class="tl-step"><span class="tl-num">4</span><p><b>Āryabhaṭa (c. 499 CE)</b> used <b>sines</b> to calculate coordinates of stars and cities (celestial coordinates).</p></div>
+<div class="tl-step"><span class="tl-num">5</span><p><b>Brahmagupta (c. 628 CE)</b> made <b>zero</b> and <b>negative numbers</b> proper numbers. Without them there is no origin and no negative axes!</p></div>
+<div class="tl-step"><span class="tl-num">6</span><p><b>Al-Bīrūnī (c. 1000 CE)</b> used Indian methods for city coordinates; <b>Omar Khayyām (c. 1100 CE)</b> solved algebra problems with coordinates.</p></div>
+<div class="tl-step"><span class="tl-num">7</span><p><b>Fermat (1636) and Descartes (1637):</b> any point in a plane = two numbers, its distances from two perpendicular axes. Geometry and algebra joined.</p></div>
+</div>
+<div class="box think"><h4>🤔 Coordinates around you</h4><p>Cinema seat “F-12”, a chessboard square “e4”, Google Maps latitude–longitude, a pixel on your phone screen: each uses <b>two pieces of information</b> to fix one place.</p></div>
+</section>
+
+<section id="room" class="th t-leaf pat-wave" data-emoji="🛏️">
+<div class="sec-head"><span class="sec-num">1.2</span><h2>Settling in: Reiaan's room</h2></div>
+<p class="lead">Reiaan cannot see. His sister Shalini makes a map of his new room on a board with <b>pins</b> (points) and <b>wool</b> (edges) so he can feel where things are. Scale: <b>1 cm : 1 foot</b>.</p>
+<figure class="fig zoomable"><img src="img/coordinates-9/fig1-1.webp" alt="Sketch of Reiaan's room: bathroom 6 ft by 9 ft, bedroom 12 ft by 10 ft, bed, wardrobe 4 ft by 2 ft and two doors" loading="lazy" decoding="async"><figcaption>Fig. 1.1 (NCERT): Reiaan's room. The bedroom is 12 ft × 10 ft, the bathroom 6 ft × 9 ft, the wardrobe 4 ft × 2 ft.</figcaption></figure>
+<div class="box why"><h4>❓ Why can't the windows be shown on this map?</h4><p>The map shows only the <b>floor</b> (length and width: 2 dimensions). A window is up on the wall, at some <b>height</b>. Height is a third dimension, which a flat floor map cannot show.</p></div>
+</section>
+
+<section id="axes" class="th t-violet pat-ring" data-emoji="➕">
+<div class="sec-head"><span class="sec-num">1.3</span><h2>The 2-D Cartesian coordinate system</h2></div>
+<p class="lead">A number line is <b>1-dimensional</b>. For a flat surface (2-D) we use <b>two number lines at right angles</b>.</p>
+<ul><li>The horizontal line is the <span class="term">x-axis</span>; the vertical line is the <span class="term">y-axis</span>.</li>
+<li>They meet at the <span class="term">origin</span> O = (0, 0).</li>
+<li>Equal units are marked on both axes. <b>Right of O and up from O = positive</b>; <b>left of O and down from O = negative</b>.</li></ul>
+<figure class="fig zoomable"><svg class="dg" viewBox="0 0 460 380" role="img" aria-label="Coordinate axes with points B, E on the x-axis and H, G on the y-axis" font-family="Mukta,sans-serif"><rect width="460" height="380" rx="14" fill="#FBFDFF"/><line x1="26" y1="335.71" x2="26" y2="44.29" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="55.14" y1="335.71" x2="55.14" y2="44.29" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="84.29" y1="335.71" x2="84.29" y2="44.29" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="113.43" y1="335.71" x2="113.43" y2="44.29" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="142.57" y1="335.71" x2="142.57" y2="44.29" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="171.71" y1="335.71" x2="171.71" y2="44.29" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="200.86" y1="335.71" x2="200.86" y2="44.29" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="230" y1="335.71" x2="230" y2="44.29" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="259.14" y1="335.71" x2="259.14" y2="44.29" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="288.29" y1="335.71" x2="288.29" y2="44.29" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="317.43" y1="335.71" x2="317.43" y2="44.29" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="346.57" y1="335.71" x2="346.57" y2="44.29" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="375.71" y1="335.71" x2="375.71" y2="44.29" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="404.86" y1="335.71" x2="404.86" y2="44.29" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="434" y1="335.71" x2="434" y2="44.29" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="335.71" x2="434" y2="335.71" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="306.57" x2="434" y2="306.57" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="277.43" x2="434" y2="277.43" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="248.29" x2="434" y2="248.29" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="219.14" x2="434" y2="219.14" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="190" x2="434" y2="190" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="160.86" x2="434" y2="160.86" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="131.71" x2="434" y2="131.71" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="102.57" x2="434" y2="102.57" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="73.43" x2="434" y2="73.43" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="44.29" x2="434" y2="44.29" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><defs><marker id="ar0662737" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415C"/></marker></defs><line x1="26" y1="190" x2="438" y2="190" stroke="#33415C" stroke-width="2" stroke-linecap="round" marker-end="url(#ar0662737)"/><text x="430" y="182" font-size="13" fill="#33415C" text-anchor="end" font-weight="700">X</text><line x1="230" y1="335.71" x2="230" y2="40.29" stroke="#33415C" stroke-width="2" stroke-linecap="round" marker-end="url(#ar0662737)"/><text x="238" y="56.29" font-size="13" fill="#33415C" text-anchor="start" font-weight="700">Y</text><text x="26" y="206" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−7</text><text x="55.14" y="206" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−6</text><text x="84.29" y="206" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−5</text><text x="113.43" y="206" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−4</text><text x="142.57" y="206" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−3</text><text x="171.71" y="206" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−2</text><text x="200.86" y="206" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−1</text><text x="259.14" y="206" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">1</text><text x="288.29" y="206" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">2</text><text x="317.43" y="206" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">3</text><text x="346.57" y="206" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">4</text><text x="375.71" y="206" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">5</text><text x="404.86" y="206" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">6</text><text x="224" y="339.71" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">−5</text><text x="224" y="310.57" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">−4</text><text x="224" y="281.43" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">−3</text><text x="224" y="252.29" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">−2</text><text x="224" y="223.14" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">−1</text><text x="224" y="164.86" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">1</text><text x="224" y="135.71" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">2</text><text x="224" y="106.57" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">3</text><text x="224" y="77.43" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">4</text><text x="224" y="205" font-size="12" fill="#5B6475" text-anchor="end" font-weight="700">O</text><clipPath id="clpar0662737"><rect x="26" y="44.28571428571428" width="408" height="291.42857142857144"/></clipPath><g clip-path="url(#clpar0662737)"></g><circle cx="230" cy="190" r="5" fill="#0E2148" stroke="#fff" stroke-width="2"/><text x="221" y="210" font-size="13" fill="#0E2148" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">O(0, 0)</text><circle cx="361.14" cy="190" r="5" fill="#1E88E5" stroke="#fff" stroke-width="2"/><text x="361.14" y="180" font-size="13" fill="#1E88E5" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">B(4.5, 0)</text><circle cx="145.49" cy="190" r="5" fill="#2E9E5B" stroke="#fff" stroke-width="2"/><text x="145.49" y="180" font-size="13" fill="#2E9E5B" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">E(−2.9, 0)</text><circle cx="230" cy="73.43" r="5" fill="#E53935" stroke="#fff" stroke-width="2"/><text x="239" y="78.43" font-size="13" fill="#E53935" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">H(0, 4)</text><circle cx="230" cy="321.14" r="5" fill="#7C5CD6" stroke="#fff" stroke-width="2"/><text x="239" y="326.14" font-size="13" fill="#7C5CD6" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">G(0, −4.5)</text></svg><figcaption>Fig. 1.2 redrawn: B(4.5, 0) and E(−2.9, 0) lie on the x-axis; H(0, 4) and G(0, −4.5) lie on the y-axis.</figcaption></figure>
+<div class="duo"><div class="box calc"><h4>Point on the x-axis</h4><p>P = (x, 0). The y-coordinate is <b>0</b>. If x &gt; 0, P is right of O; if x &lt; 0, P is left of O.</p></div><div class="box calc"><h4>Point on the y-axis</h4><p>P = (0, y). The x-coordinate is <b>0</b>. If y &gt; 0, P is above O; if y &lt; 0, P is below O.</p></div></div>
+<p>We often drop the “=” sign and write P(x, y) instead of P = (x, y).</p>
+<h3 class="group-title">Exercise Set 1.1: Reiaan's room on the axes</h3>
+<figure class="fig zoomable"><img src="img/coordinates-9/fig1-3.webp" alt="Reiaan's room OABC with O(0,0), A(12,0), B(12,10), C(0,10), door D1R1 on the x-axis and bathroom door B1B2 on the y-axis" loading="lazy" decoding="async"><figcaption>Fig. 1.3 (NCERT): the room OABC with O at the origin. D₁ is at 8 on the x-axis, R₁(11.5, 0), B₁(0, 1.5), B₂(0, 4).</figcaption></figure>
+<div class="box calc"><h4>Answers in short</h4><ol>
+<li>D₁ is <b>8 ft</b> from the left wall (y-axis) and <b>0 ft</b> from the x-axis (the door is on the x-axis wall).</li>
+<li>D₁ = <b>(8, 0)</b>.</li>
+<li>Width D₁R₁ = 11.5 − 8 = <b>3.5 ft</b> (42 inches). That is comfortable, and wider than the usual 32–36 inch clear width a wheelchair needs, so a wheelchair user can enter easily.</li>
+<li>Bathroom door B₁B₂ = 4 − 1.5 = <b>2.5 ft</b>, so it is <b>narrower</b> than the room door by 1 ft.</li></ol>
+<p><a href="class9-maths-coordinates-ncert-solutions.html#ex11-i">See the full step-by-step solutions →</a></p></div>
+<div class="box think"><h4>💭 Think and Reflect</h4><p>A common room door is about <b>3 ft (36 in, about 90 cm)</b> wide; bathroom doors are often 2.5 ft. For a wheelchair, a clear opening of at least about <b>32–36 in (80–90 cm)</b> and no step at the door is needed. Check the doors of your school!</p></div>
+</section>
+
+<section id="quad" class="th t-coral pat-wave" data-emoji="🧭">
+<div class="sec-head"><span class="sec-num">1.3</span><h2>Quadrants and the meaning of (x, y)</h2></div>
+<p class="lead">The plane with the axes is called the <span class="term">Cartesian plane</span> (or coordinate plane, or xy-plane). The axes cut it into four <span class="term">quadrants</span>, numbered anticlockwise from the top right.</p>
+<figure class="fig zoomable"><svg class="dg" viewBox="0 0 460 380" role="img" aria-label="The four quadrants with points Q in II, S in IV, P in I and R in III" font-family="Mukta,sans-serif"><rect width="460" height="380" rx="14" fill="#FBFDFF"/><line x1="26" y1="312.4" x2="26" y2="67.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="53.2" y1="312.4" x2="53.2" y2="67.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="80.4" y1="312.4" x2="80.4" y2="67.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="107.6" y1="312.4" x2="107.6" y2="67.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="134.8" y1="312.4" x2="134.8" y2="67.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="162" y1="312.4" x2="162" y2="67.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="189.2" y1="312.4" x2="189.2" y2="67.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="216.4" y1="312.4" x2="216.4" y2="67.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="243.6" y1="312.4" x2="243.6" y2="67.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="270.8" y1="312.4" x2="270.8" y2="67.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="298" y1="312.4" x2="298" y2="67.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="325.2" y1="312.4" x2="325.2" y2="67.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="352.4" y1="312.4" x2="352.4" y2="67.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="379.6" y1="312.4" x2="379.6" y2="67.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="406.8" y1="312.4" x2="406.8" y2="67.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="434" y1="312.4" x2="434" y2="67.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="312.4" x2="434" y2="312.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="285.2" x2="434" y2="285.2" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="258" x2="434" y2="258" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="230.8" x2="434" y2="230.8" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="203.6" x2="434" y2="203.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="176.4" x2="434" y2="176.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="149.2" x2="434" y2="149.2" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="122" x2="434" y2="122" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="94.8" x2="434" y2="94.8" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="67.6" x2="434" y2="67.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><defs><marker id="ar1426985" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415C"/></marker></defs><line x1="26" y1="176.4" x2="438" y2="176.4" stroke="#33415C" stroke-width="2" stroke-linecap="round" marker-end="url(#ar1426985)"/><text x="430" y="168.4" font-size="13" fill="#33415C" text-anchor="end" font-weight="700">X</text><line x1="243.6" y1="312.4" x2="243.6" y2="63.6" stroke="#33415C" stroke-width="2" stroke-linecap="round" marker-end="url(#ar1426985)"/><text x="251.6" y="79.6" font-size="13" fill="#33415C" text-anchor="start" font-weight="700">Y</text><text x="26" y="192.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−8</text><text x="53.2" y="192.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−7</text><text x="80.4" y="192.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−6</text><text x="107.6" y="192.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−5</text><text x="134.8" y="192.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−4</text><text x="162" y="192.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−3</text><text x="189.2" y="192.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−2</text><text x="216.4" y="192.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−1</text><text x="270.8" y="192.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">1</text><text x="298" y="192.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">2</text><text x="325.2" y="192.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">3</text><text x="352.4" y="192.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">4</text><text x="379.6" y="192.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">5</text><text x="406.8" y="192.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">6</text><text x="237.6" y="316.4" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">−5</text><text x="237.6" y="289.2" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">−4</text><text x="237.6" y="262" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">−3</text><text x="237.6" y="234.8" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">−2</text><text x="237.6" y="207.6" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">−1</text><text x="237.6" y="153.2" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">1</text><text x="237.6" y="126" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">2</text><text x="237.6" y="98.8" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">3</text><text x="237.6" y="191.4" font-size="12" fill="#5B6475" text-anchor="end" font-weight="700">O</text><clipPath id="clpar1426985"><rect x="26" y="67.59999999999998" width="408" height="244.8"/></clipPath><g clip-path="url(#clpar1426985)"></g><circle cx="107.6" cy="94.8" r="5" fill="#2E9E5B" stroke="#fff" stroke-width="2"/><text x="116.6" y="84.8" font-size="13" fill="#2E9E5B" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">Q(−5, 3)</text><circle cx="325.2" cy="312.4" r="5" fill="#7C5CD6" stroke="#fff" stroke-width="2"/><text x="334.2" y="317.4" font-size="13" fill="#7C5CD6" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">S(3, −5)</text><circle cx="352.4" cy="122" r="5" fill="#1E88E5" stroke="#fff" stroke-width="2"/><text x="361.4" y="112" font-size="13" fill="#1E88E5" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">P(4, 2)</text><circle cx="162" cy="230.8" r="5" fill="#E53935" stroke="#fff" stroke-width="2"/><text x="153" y="250.8" font-size="13" fill="#E53935" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">R(−3, −2)</text><text x="379.6" y="73.92" font-size="13" fill="#1E88E5" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">Quadrant I (+, +)</text><text x="107.6" y="133.76" font-size="13" fill="#2E9E5B" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">Quadrant II (−, +)</text><text x="107.6" y="264.32" font-size="13" fill="#E53935" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">Quadrant III (−, −)</text><text x="379.6" y="237.12" font-size="13" fill="#7C5CD6" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">Quadrant IV (+, −)</text></svg><figcaption>Fig. 1.4 redrawn: Q(−5, 3) is in Quadrant II, S(3, −5) in Quadrant IV. P(4, 2) and R(−3, −2) are sample points for Quadrants I and III.</figcaption></figure>
+<div class="tbl-wrap"><table class="compact"><thead><tr><th>Quadrant</th><th>x</th><th>y</th><th>Sign pattern</th><th>Example</th></tr></thead><tbody>
+<tr><td>I</td><td>+</td><td>+</td><td>(+, +)</td><td>(4, 2)</td></tr>
+<tr><td>II</td><td>−</td><td>+</td><td>(−, +)</td><td>(−5, 3)</td></tr>
+<tr><td>III</td><td>−</td><td>−</td><td>(−, −)</td><td>(−3, −2)</td></tr>
+<tr><td>IV</td><td>+</td><td>−</td><td>(+, −)</td><td>(3, −5)</td></tr></tbody></table></div>
+<div class="box key"><h4>📌 What (x, y) really means</h4><p><b>x</b> = perpendicular distance of P from the <b>y-axis</b> (measured along the x-axis), <b>y</b> = perpendicular distance of P from the <b>x-axis</b> (measured along the y-axis). x is the <span class="term">x-coordinate</span> (abscissa), y is the <span class="term">y-coordinate</span> (ordinate).</p></div>
+<div class="box think"><h4>💭 Think and Reflect (answers)</h4><ol>
+<li>The x-coordinate of every point on the y-axis is <b>0</b>.</li>
+<li>Yes: the y-coordinate of every point on the x-axis is <b>0</b>.</li>
+<li>Q(y, x) coincides with P(x, y) <b>only when x = y</b>, for example (3, 3). (2, 5) and (5, 2) are different points.</li>
+<li><b>True.</b> Two ordered pairs are equal only if first = first and second = second. (x, y) = (y, x) needs x = y; if x ≠ y they are different.</li></ol></div>
+<div class="act"><h4><span>🧪 Try it</span>Sign detective</h4><ol><li>Without plotting, name the quadrant: (−7, 2), (6, −1), (−0.5, −9), (0, 4).</li><li>Answers: II, IV, III, and (0, 4) is on the <b>y-axis</b> (no quadrant).</li></ol></div>
+</section>
+
+<section id="lab-plot" class="no-print th t-sun pat-ring" data-emoji="📍">
+<div class="sec-head"><span class="sec-num word">Lab 1</span><h2>Point Plotter</h2></div>
+<div class="tool" id="lab-pp"><h4>📍 Type a point, or tap the grid: see where it lives</h4><p class="hint">The plotter marks the point, draws its distances from both axes and names the quadrant. Tap “Swap” to see that (x, y) and (y, x) are different points.</p>
+<div class="row-in"><label>x <input type="number" id="pp-x" value="-5" step="any"></label><label>y <input type="number" id="pp-y" value="3" step="any"></label><button type="button" class="tbtn" id="pp-swap">Swap x ↔ y</button></div>
+<div class="seg" id="pp-quick"><button type="button" data-v="-5,3">Q(−5, 3)</button><button type="button" data-v="3,-5">S(3, −5)</button><button type="button" data-v="4.5,0">B(4.5, 0)</button><button type="button" data-v="0,-4.5">G(0, −4.5)</button><button type="button" data-v="-3,-2">(−3, −2)</button><button type="button" data-v="0,0">Origin</button></div>
+<div class="tool-grid"><div id="pp-svg"></div><div class="readout" id="pp-out"></div></div></div>
+</section>
+
+<section id="house" class="th t-teal pat-ring" data-emoji="🏠">
+<div class="sec-head"><span class="sec-num word">Ex 1.2</span><h2>Planning Reiaan's house on a graph</h2></div>
+<p class="lead">Now the bathroom is added to the <b>left</b> of the y-axis, so some x-coordinates become <b>negative</b>. Scale: 1 unit = 1 ft.</p>
+<figure class="fig zoomable"><img src="img/coordinates-9/fig1-5.webp" alt="Reiaan's room and bathroom on coordinate axes: P(-6,0), O(0,0), A(12,0), B(12,10), C(0,10), F(0,9), R(-6,9), showering area SHWR, bed S1S2S3S4, wardrobe W1W2W3W4" loading="lazy" decoding="async"><figcaption>Fig. 1.5 (NCERT). Read from the grid: bathroom O(0, 0), F(0, 9), R(−6, 9), P(−6, 0); shower S(−6, 6), H(−3, 6), W(−2, 9); wardrobe W₁(3, 0), W₂(7, 0), W₃(7, 2), W₄(3, 2).</figcaption></figure>
+<div class="box calc"><h4>Answers in short</h4><ol>
+<li>Table feet (8, 9), (11, 9), (11, 7): the 4th foot is <b>(8, 7)</b>. It is a good spot: it is clear of the bed (x up to about 6.5) and away from both doors. Length = 11 − 8 = <b>3 ft</b>, width = 9 − 7 = <b>2 ft</b>. The <b>height cannot be found</b> from a floor plan (it is 2-D).</li>
+<li>Hinge at B₁(0, 1.5), door width B₁B₂ = 2.5 ft. When it swings into the bedroom it sweeps a quarter-circle of radius 2.5 ft, reaching at most x = 2.5. The wardrobe starts at x = 3, so it <b>will not hit</b>. The nearest wardrobe corner W₄(3, 2) is √(3² + 0.5²) ≈ 3.04 ft from B₁, so a door wider than about 3 ft would hit it: then use a sliding door, open it into the bathroom, or shift the wardrobe right.</li>
+<li>(i) O(0, 0), F(0, 9), R(−6, 9), P(−6, 0). (ii) SHWR = S(−6, 6), H(−3, 6), W(−2, 9), R(−6, 9): a <b>trapezium</b> (SH ∥ RW, both horizontal). (iii) One plan: washbasin (−6, 0), (−4, 0), (−4, 3), (−6, 3); toilet (−6, 3.5), (−3, 3.5), (−3, 5.5), (−6, 5.5). Answers may differ.</li>
+<li>(i) Dining room 18 ft × 15 ft from P(−6, 0) to A(12, 0), lying below the x-axis: corners <b>(−6, 0), (12, 0), (12, −15), (−6, −15)</b>. (ii) Centre = (3, −7.5). A 5 × 3 table centred there has feet <b>(0.5, −6), (5.5, −6), (5.5, −9), (0.5, −9)</b>.</li></ol>
+<p><a href="class9-maths-coordinates-ncert-solutions.html#ex12-1">Full solutions with diagrams →</a></p></div>
+</section>
+
+<section id="dist" class="th t-indigo pat-wave" data-emoji="📏">
+<div class="sec-head"><span class="sec-num">1.4</span><h2>Distance between two points</h2></div>
+<p class="lead">If two points are on a line <b>parallel to an axis</b>, just subtract: the distance between (x₁, y) and (x₂, y) is <b>|x₂ − x₁|</b>; between (x, y₁) and (x, y₂) it is <b>|y₂ − y₁|</b>. For a slanting segment, use the <b>Baudhāyana–Pythagoras theorem</b>.</p>
+<figure class="fig zoomable"><svg class="dg" viewBox="0 0 460 380" role="img" aria-label="Triangle ADM with the right triangle ACD used to find AD" font-family="Mukta,sans-serif"><rect width="460" height="380" rx="14" fill="#FBFDFF"/><line x1="26" y1="338.36" x2="26" y2="41.64" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="63.09" y1="338.36" x2="63.09" y2="41.64" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="100.18" y1="338.36" x2="100.18" y2="41.64" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="137.27" y1="338.36" x2="137.27" y2="41.64" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="174.36" y1="338.36" x2="174.36" y2="41.64" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="211.45" y1="338.36" x2="211.45" y2="41.64" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="248.55" y1="338.36" x2="248.55" y2="41.64" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="285.64" y1="338.36" x2="285.64" y2="41.64" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="322.73" y1="338.36" x2="322.73" y2="41.64" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="359.82" y1="338.36" x2="359.82" y2="41.64" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="396.91" y1="338.36" x2="396.91" y2="41.64" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="434" y1="338.36" x2="434" y2="41.64" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="338.36" x2="434" y2="338.36" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="301.27" x2="434" y2="301.27" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="264.18" x2="434" y2="264.18" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="227.09" x2="434" y2="227.09" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="190" x2="434" y2="190" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="152.91" x2="434" y2="152.91" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="115.82" x2="434" y2="115.82" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="78.73" x2="434" y2="78.73" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="41.64" x2="434" y2="41.64" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><defs><marker id="ar2196343" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415C"/></marker></defs><line x1="26" y1="301.27" x2="438" y2="301.27" stroke="#33415C" stroke-width="2" stroke-linecap="round" marker-end="url(#ar2196343)"/><text x="430" y="293.27" font-size="13" fill="#33415C" text-anchor="end" font-weight="700">X</text><line x1="63.09" y1="338.36" x2="63.09" y2="37.64" stroke="#33415C" stroke-width="2" stroke-linecap="round" marker-end="url(#ar2196343)"/><text x="71.09" y="53.64" font-size="13" fill="#33415C" text-anchor="start" font-weight="700">Y</text><text x="26" y="317.27" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−1</text><text x="100.18" y="317.27" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">1</text><text x="137.27" y="317.27" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">2</text><text x="174.36" y="317.27" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">3</text><text x="211.45" y="317.27" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">4</text><text x="248.55" y="317.27" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">5</text><text x="285.64" y="317.27" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">6</text><text x="322.73" y="317.27" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">7</text><text x="359.82" y="317.27" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">8</text><text x="396.91" y="317.27" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">9</text><text x="57.09" y="342.36" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">−1</text><text x="57.09" y="268.18" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">1</text><text x="57.09" y="231.09" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">2</text><text x="57.09" y="194" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">3</text><text x="57.09" y="156.91" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">4</text><text x="57.09" y="119.82" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">5</text><text x="57.09" y="82.73" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">6</text><text x="57.09" y="316.27" font-size="12" fill="#5B6475" text-anchor="end" font-weight="700">O</text><clipPath id="clpar2196343"><rect x="26" y="41.636363636363626" width="408" height="296.72727272727275"/></clipPath><g clip-path="url(#clpar2196343)"><polygon points="174.36,152.91 322.73,264.18 396.91,78.73" fill="rgba(124,92,214,.12)" stroke="#7C5CD6" stroke-width="2"/><line x1="174.36" y1="152.91" x2="174.36" y2="264.18" stroke="#2E9E5B" stroke-width="2.5" stroke-dasharray="6 5" stroke-linecap="round"/><line x1="174.36" y1="264.18" x2="322.73" y2="264.18" stroke="#1E88E5" stroke-width="2.5" stroke-dasharray="6 5" stroke-linecap="round"/></g><circle cx="174.36" cy="152.91" r="5" fill="#0E2148" stroke="#fff" stroke-width="2"/><text x="165.36" y="142.91" font-size="13" fill="#0E2148" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">A(3, 4)</text><circle cx="322.73" cy="264.18" r="5" fill="#0E2148" stroke="#fff" stroke-width="2"/><text x="331.73" y="284.18" font-size="13" fill="#0E2148" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">D(7, 1)</text><circle cx="396.91" cy="78.73" r="5" fill="#0E2148" stroke="#fff" stroke-width="2"/><text x="405.91" y="68.73" font-size="13" fill="#0E2148" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">M(9, 6)</text><circle cx="174.36" cy="264.18" r="4" fill="#5B6475" stroke="#fff" stroke-width="2"/><text x="165.36" y="284.18" font-size="13" fill="#5B6475" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">C(3, 1)</text><text x="248.55" y="284.18" font-size="13" fill="#1E88E5" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">CD = 4</text><text x="165.36" y="213.55" font-size="13" fill="#2E9E5B" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">AC = 3</text></svg><figcaption>Figs. 1.6 and 1.7 redrawn: to find AD, drop to C(3, 1). Then ACD is a right triangle.</figcaption></figure>
+<div class="box calc"><h4>Worked example: sides of triangle ADM</h4>
+<p><b>AD:</b> shift along x: CD = 7 − 3 = 4; shift along y: AC = 4 − 1 = 3. AD = √(4² + 3²) = √25 = <b>5 units</b>.</p>
+<p><b>DM:</b> D(7, 1) to M(9, 6): shifts 2 and 5. DM = √(2² + 5²) = <b>√29 units</b>.</p>
+<p><b>MA:</b> M(9, 6) to A(3, 4): shifts 6 and 2. MA = √(6² + 2²) = <b>√40 = 2√10 units</b>.</p></div>
+<figure class="fig zoomable"><svg class="dg" viewBox="0 0 460 380" role="img" aria-label="Distance AD is the hypotenuse of a right triangle with legs x2 minus x1 and y2 minus y1" font-family="Mukta,sans-serif"><rect width="460" height="380" rx="14" fill="#FBFDFF"/><line x1="45.5" y1="354" x2="45.5" y2="26" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="86.5" y1="354" x2="86.5" y2="26" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="127.5" y1="354" x2="127.5" y2="26" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="168.5" y1="354" x2="168.5" y2="26" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="209.5" y1="354" x2="209.5" y2="26" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="250.5" y1="354" x2="250.5" y2="26" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="291.5" y1="354" x2="291.5" y2="26" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="332.5" y1="354" x2="332.5" y2="26" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="373.5" y1="354" x2="373.5" y2="26" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="414.5" y1="354" x2="414.5" y2="26" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="45.5" y1="354" x2="414.5" y2="354" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="45.5" y1="313" x2="414.5" y2="313" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="45.5" y1="272" x2="414.5" y2="272" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="45.5" y1="231" x2="414.5" y2="231" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="45.5" y1="190" x2="414.5" y2="190" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="45.5" y1="149" x2="414.5" y2="149" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="45.5" y1="108" x2="414.5" y2="108" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="45.5" y1="67" x2="414.5" y2="67" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="45.5" y1="26" x2="414.5" y2="26" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><defs><marker id="ar3102064" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415C"/></marker></defs><line x1="45.5" y1="313" x2="418.5" y2="313" stroke="#33415C" stroke-width="2" stroke-linecap="round" marker-end="url(#ar3102064)"/><text x="410.5" y="305" font-size="13" fill="#33415C" text-anchor="end" font-weight="700">X</text><line x1="86.5" y1="354" x2="86.5" y2="22" stroke="#33415C" stroke-width="2" stroke-linecap="round" marker-end="url(#ar3102064)"/><text x="94.5" y="38" font-size="13" fill="#33415C" text-anchor="start" font-weight="700">Y</text><clipPath id="clpar3102064"><rect x="45.5" y="26" width="369" height="328"/></clipPath><g clip-path="url(#clpar3102064)"><line x1="127.5" y1="231" x2="373.5" y2="67" stroke="#E53935" stroke-width="3.5" stroke-linecap="round"/><line x1="127.5" y1="231" x2="373.5" y2="231" stroke="#1E88E5" stroke-width="2.5" stroke-dasharray="6 5" stroke-linecap="round"/><line x1="373.5" y1="231" x2="373.5" y2="67" stroke="#2E9E5B" stroke-width="2.5" stroke-dasharray="6 5" stroke-linecap="round"/></g><circle cx="127.5" cy="231" r="5" fill="#0E2148" stroke="#fff" stroke-width="2"/><text x="118.5" y="251" font-size="13" fill="#0E2148" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">A(x₁, y₁)</text><circle cx="373.5" cy="67" r="5" fill="#0E2148" stroke="#fff" stroke-width="2"/><text x="382.5" y="57" font-size="13" fill="#0E2148" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">D(x₂, y₂)</text><circle cx="373.5" cy="231" r="4" fill="#5B6475" stroke="#fff" stroke-width="2"/><text x="382.5" y="251" font-size="13" fill="#5B6475" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">F(x₂, y₁)</text><text x="250.5" y="251" font-size="13" fill="#1E88E5" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">x₂ − x₁</text><text x="382.5" y="154" font-size="13" fill="#2E9E5B" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">y₂ − y₁</text><text x="225.1" y="130.8" font-size="13" fill="#E53935" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">AD</text></svg><figcaption>Fig. 1.8 redrawn: the general case. The legs are (x₂ − x₁) and (y₂ − y₁).</figcaption></figure>
+<div class="big-formula">AD = √[(x₂ − x₁)² + (y₂ − y₁)²]</div>
+<p>It does not matter if x₂ − x₁ or y₂ − y₁ is negative: it is <b>squared</b>, so (−4)² = 16 = 4².</p>
+<h3 class="group-title">Reflection keeps lengths the same</h3>
+<figure class="fig zoomable"><svg class="dg" viewBox="0 0 520 300" role="img" aria-label="Triangle ADM and its mirror image in the y-axis" font-family="Mukta,sans-serif"><rect width="520" height="300" rx="14" fill="#FBFDFF"/><line x1="26" y1="243.6" x2="26" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="49.4" y1="243.6" x2="49.4" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="72.8" y1="243.6" x2="72.8" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="96.2" y1="243.6" x2="96.2" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="119.6" y1="243.6" x2="119.6" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="143" y1="243.6" x2="143" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="166.4" y1="243.6" x2="166.4" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="189.8" y1="243.6" x2="189.8" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="213.2" y1="243.6" x2="213.2" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="236.6" y1="243.6" x2="236.6" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="260" y1="243.6" x2="260" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="283.4" y1="243.6" x2="283.4" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="306.8" y1="243.6" x2="306.8" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="330.2" y1="243.6" x2="330.2" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="353.6" y1="243.6" x2="353.6" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="377" y1="243.6" x2="377" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="400.4" y1="243.6" x2="400.4" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="423.8" y1="243.6" x2="423.8" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="447.2" y1="243.6" x2="447.2" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="470.6" y1="243.6" x2="470.6" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="494" y1="243.6" x2="494" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="243.6" x2="494" y2="243.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="220.2" x2="494" y2="220.2" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="196.8" x2="494" y2="196.8" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="173.4" x2="494" y2="173.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="150" x2="494" y2="150" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="126.6" x2="494" y2="126.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="103.2" x2="494" y2="103.2" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="79.8" x2="494" y2="79.8" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="56.4" x2="494" y2="56.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><defs><marker id="ar4994280" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415C"/></marker></defs><line x1="26" y1="220.2" x2="498" y2="220.2" stroke="#33415C" stroke-width="2" stroke-linecap="round" marker-end="url(#ar4994280)"/><text x="490" y="212.2" font-size="13" fill="#33415C" text-anchor="end" font-weight="700">X</text><line x1="260" y1="243.6" x2="260" y2="52.4" stroke="#33415C" stroke-width="2" stroke-linecap="round" marker-end="url(#ar4994280)"/><text x="268" y="68.4" font-size="13" fill="#33415C" text-anchor="start" font-weight="700">Y</text><text x="26" y="236.2" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−10</text><text x="72.8" y="236.2" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−8</text><text x="119.6" y="236.2" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−6</text><text x="166.4" y="236.2" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−4</text><text x="213.2" y="236.2" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−2</text><text x="306.8" y="236.2" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">2</text><text x="353.6" y="236.2" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">4</text><text x="400.4" y="236.2" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">6</text><text x="447.2" y="236.2" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">8</text><text x="254" y="177.4" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">2</text><text x="254" y="130.6" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">4</text><text x="254" y="83.8" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">6</text><text x="254" y="235.2" font-size="12" fill="#5B6475" text-anchor="end" font-weight="700">O</text><clipPath id="clpar4994280"><rect x="26" y="56.400000000000006" width="468" height="187.2"/></clipPath><g clip-path="url(#clpar4994280)"><polygon points="330.2,126.6 423.8,196.8 470.6,79.8" fill="rgba(42,74,134,.12)" stroke="#1E88E5" stroke-width="2"/><polygon points="189.8,126.6 96.2,196.8 49.4,79.8" fill="rgba(46,125,79,.14)" stroke="#2E9E5B" stroke-width="2"/><line x1="330.2" y1="126.6" x2="189.8" y2="126.6" stroke="#5B6475" stroke-width="1" stroke-dasharray="3 4" stroke-linecap="round"/><line x1="423.8" y1="196.8" x2="96.2" y2="196.8" stroke="#5B6475" stroke-width="1" stroke-dasharray="3 4" stroke-linecap="round"/><line x1="470.6" y1="79.8" x2="49.4" y2="79.8" stroke="#5B6475" stroke-width="1" stroke-dasharray="3 4" stroke-linecap="round"/></g><circle cx="330.2" cy="126.6" r="5" fill="#1E88E5" stroke="#fff" stroke-width="2"/><text x="339.2" y="146.6" font-size="13" fill="#1E88E5" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">A(3, 4)</text><circle cx="423.8" cy="196.8" r="5" fill="#1E88E5" stroke="#fff" stroke-width="2"/><text x="432.8" y="216.8" font-size="13" fill="#1E88E5" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">D(7, 1)</text><circle cx="470.6" cy="79.8" r="5" fill="#1E88E5" stroke="#fff" stroke-width="2"/><text x="470.6" y="99.8" font-size="13" fill="#1E88E5" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">M(9, 6)</text><circle cx="189.8" cy="126.6" r="5" fill="#2E9E5B" stroke="#fff" stroke-width="2"/><text x="180.8" y="146.6" font-size="13" fill="#2E9E5B" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">A'(−3, 4)</text><circle cx="96.2" cy="196.8" r="5" fill="#2E9E5B" stroke="#fff" stroke-width="2"/><text x="87.2" y="216.8" font-size="13" fill="#2E9E5B" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">D'(−7, 1)</text><circle cx="49.4" cy="79.8" r="5" fill="#2E9E5B" stroke="#fff" stroke-width="2"/><text x="49.4" y="99.8" font-size="13" fill="#2E9E5B" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">M'(−9, 6)</text></svg><figcaption>Fig. 1.9 redrawn: reflecting in the y-axis changes the sign of x: (x, y) → (−x, y).</figcaption></figure>
+<div class="box calc"><h4>Check with the image A′D′M′</h4><p>C′D′ = −3 − (−7) = 4, A′C′ = 4 − 1 = 3 ⇒ A′D′ = √(16 + 9) = <b>5</b>. D′M′ = √[(−2)² + 5²] = √29, M′A′ = √[(−6)² + 2²] = √40. <b>Same lengths as ADM.</b></p></div>
+<div class="box think"><h4>💭 Think and Reflect (answers)</h4><ol><li><b>Same:</b> side lengths, angles, shape and size (the triangles are congruent). <b>Changed:</b> the sign of each x-coordinate, the side of the y-axis, and the direction (the image is “flipped”, clockwise ↔ anticlockwise).</li><li>Yes. Reflection in the <b>x-axis</b> sends (x, y) → (x, −y): the y-signs change, all lengths stay the same.</li></ol></div>
+<div class="box trick"><h4>⚡ Shortcuts</h4><ul><li>Look for Pythagorean triples: shifts 3 &amp; 4 → 5, 6 &amp; 8 → 10, 5 &amp; 12 → 13, 8 &amp; 15 → 17.</li><li>Distance from the origin: OP = √(x² + y²).</li><li>Compare <b>squares</b> of distances to avoid square roots until the end.</li></ul></div>
+</section>
+
+<section id="lab-dist" class="no-print th t-sun pat-ring" data-emoji="📏">
+<div class="sec-head"><span class="sec-num word">Lab 2</span><h2>Distance Lab</h2></div>
+<div class="tool" id="lab-ds"><h4>📏 Type two points: see the right triangle and the distance</h4><p class="hint">The lab draws the segment, the horizontal and vertical shifts, and works out the distance step by step.</p>
+<div class="row-in"><label>P: x₁ <input type="number" id="ds-x1" value="3" step="any"></label><label>y₁ <input type="number" id="ds-y1" value="4" step="any"></label><label>Q: x₂ <input type="number" id="ds-x2" value="7" step="any"></label><label>y₂ <input type="number" id="ds-y2" value="1" step="any"></label></div>
+<div class="seg" id="ds-quick"><button type="button" data-v="3,4,7,1">AD (3-4-5)</button><button type="button" data-v="7,1,9,6">DM</button><button type="button" data-v="9,6,3,4">MA</button><button type="button" data-v="-3,4,-7,1">A′D′ (reflected)</button><button type="button" data-v="100,150,250,230">Screen icons Q15</button><button type="button" data-v="0,0,1,-8">Circle K Q12</button></div>
+<div class="tool-grid"><div id="ds-svg"></div><div class="readout" id="ds-out"></div></div></div>
+</section>
+
+<section id="more" class="th t-rose pat-wave" data-emoji="🧩">
+<div class="sec-head"><span class="sec-num word">Plus</span><h2>Mid-point, collinear points, circles and squares</h2></div>
+<p class="lead">The starred end-of-chapter problems use the distance idea in clever ways. Here are the four big ideas.</p>
+<figure class="fig zoomable"><svg class="dg" viewBox="0 0 460 380" role="img" aria-label="M is the mid-point of ST: half the x-shift and half the y-shift" font-family="Mukta,sans-serif"><rect width="460" height="380" rx="14" fill="#FBFDFF"/><line x1="26" y1="353.2" x2="26" y2="26.8" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="66.8" y1="353.2" x2="66.8" y2="26.8" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="107.6" y1="353.2" x2="107.6" y2="26.8" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="148.4" y1="353.2" x2="148.4" y2="26.8" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="189.2" y1="353.2" x2="189.2" y2="26.8" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="230" y1="353.2" x2="230" y2="26.8" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="270.8" y1="353.2" x2="270.8" y2="26.8" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="311.6" y1="353.2" x2="311.6" y2="26.8" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="352.4" y1="353.2" x2="352.4" y2="26.8" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="393.2" y1="353.2" x2="393.2" y2="26.8" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="434" y1="353.2" x2="434" y2="26.8" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="353.2" x2="434" y2="353.2" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="312.4" x2="434" y2="312.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="271.6" x2="434" y2="271.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="230.8" x2="434" y2="230.8" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="190" x2="434" y2="190" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="149.2" x2="434" y2="149.2" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="108.4" x2="434" y2="108.4" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="67.6" x2="434" y2="67.6" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><line x1="26" y1="26.8" x2="434" y2="26.8" stroke="#E3E9F3" stroke-width="1" stroke-linecap="round"/><defs><marker id="ar5651023" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415C"/></marker></defs><line x1="26" y1="312.4" x2="438" y2="312.4" stroke="#33415C" stroke-width="2" stroke-linecap="round" marker-end="url(#ar5651023)"/><text x="430" y="304.4" font-size="13" fill="#33415C" text-anchor="end" font-weight="700">X</text><line x1="66.8" y1="353.2" x2="66.8" y2="22.8" stroke="#33415C" stroke-width="2" stroke-linecap="round" marker-end="url(#ar5651023)"/><text x="74.8" y="38.8" font-size="13" fill="#33415C" text-anchor="start" font-weight="700">Y</text><text x="26" y="328.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">−1</text><text x="107.6" y="328.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">1</text><text x="148.4" y="328.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">2</text><text x="189.2" y="328.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">3</text><text x="230" y="328.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">4</text><text x="270.8" y="328.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">5</text><text x="311.6" y="328.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">6</text><text x="352.4" y="328.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">7</text><text x="393.2" y="328.4" font-size="11" fill="#5B6475" text-anchor="middle" font-weight="600">8</text><text x="60.8" y="357.2" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">−1</text><text x="60.8" y="275.6" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">1</text><text x="60.8" y="234.8" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">2</text><text x="60.8" y="194" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">3</text><text x="60.8" y="153.2" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">4</text><text x="60.8" y="112.4" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">5</text><text x="60.8" y="71.6" font-size="11" fill="#5B6475" text-anchor="end" font-weight="600">6</text><text x="60.8" y="327.4" font-size="12" fill="#5B6475" text-anchor="end" font-weight="700">O</text><clipPath id="clpar5651023"><rect x="26" y="26.80000000000001" width="408" height="326.4"/></clipPath><g clip-path="url(#clpar5651023)"><line x1="107.6" y1="271.6" x2="352.4" y2="108.4" stroke="#0E2148" stroke-width="3" stroke-linecap="round"/><line x1="107.6" y1="271.6" x2="230" y2="271.6" stroke="#1E88E5" stroke-width="1.5" stroke-dasharray="5 5" stroke-linecap="round"/><line x1="230" y1="271.6" x2="230" y2="190" stroke="#1E88E5" stroke-width="1.5" stroke-dasharray="5 5" stroke-linecap="round"/><line x1="230" y1="190" x2="352.4" y2="190" stroke="#2E9E5B" stroke-width="1.5" stroke-dasharray="5 5" stroke-linecap="round"/><line x1="352.4" y1="190" x2="352.4" y2="108.4" stroke="#2E9E5B" stroke-width="1.5" stroke-dasharray="5 5" stroke-linecap="round"/></g><circle cx="107.6" cy="271.6" r="5" fill="#1E88E5" stroke="#fff" stroke-width="2"/><text x="98.6" y="291.6" font-size="13" fill="#1E88E5" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">S(1, 1)</text><circle cx="352.4" cy="108.4" r="5" fill="#2E9E5B" stroke="#fff" stroke-width="2"/><text x="361.4" y="98.4" font-size="13" fill="#2E9E5B" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">T(7, 5)</text><circle cx="230" cy="190" r="6" fill="#E53935" stroke="#fff" stroke-width="2"/><text x="221" y="180" font-size="13" fill="#E53935" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">M(4, 3)</text></svg><figcaption>The mid-point M is half-way along x and half-way along y.</figcaption></figure>
+<div class="duo">
+<div class="box calc"><h4>1. Mid-point</h4><p>M of S(x₁, y₁) and T(x₂, y₂) is the <b>average</b>: M = ((x₁ + x₂)/2, (y₁ + y₂)/2).</p><p>Example: S(2, 3), T(4, 5) ⇒ M = (3, 4) ✓. Backwards: if M(−7, 1) is the mid-point of A(3, −4) and B(x, y), then x = 2(−7) − 3 = −17, y = 2(1) + 4 = 6 ⇒ B(−17, 6).</p></div>
+<div class="box calc"><h4>2. Collinear test</h4><p>Find all three distances. A, B, C are on one line if <b>the two smaller ones add up to the largest</b>.</p><p>M(−3, −4), A(0, 0), G(6, 8): MA = 5, AG = 10, MG = 15 and 5 + 10 = 15 ⇒ <b>collinear</b>. Another way: each step has the same rise ÷ run (4/3 here).</p></div>
+<div class="box calc"><h4>3. Inside, on or outside a circle</h4><p>Compare the distance from the centre with the radius. Circle K: centre O, radius √65. D(−5, 6): OD = √61 &lt; √65 ⇒ <b>inside</b>. E(0, 9): OE = 9 = √81 &gt; √65 ⇒ <b>outside</b>.</p></div>
+<div class="box calc"><h4>4. Is it a square?</h4><p>Check <b>4 equal sides and 2 equal diagonals</b>. A(2, 1), B(−1, 2), C(−2, −1), D(1, −2): every side = √10, both diagonals = √20 ⇒ <b>square</b>, area = (√10)² = <b>10 sq units</b>.</p></div></div>
+<div class="act"><h4><span>🧪 Try it</span>Trisection by halving</h4><ol><li>A(4, 7), B(16, −2). Points P, Q cut AB into 3 equal parts.</li><li>Each third is (16 − 4)/3 = 4 along x and (−2 − 7)/3 = −3 along y.</li><li>P = (4 + 4, 7 − 3) = <b>(8, 4)</b>, Q = (8 + 4, 4 − 3) = <b>(12, 1)</b>. Check: mid-point of AQ = (8, 4) = P ✓.</li></ol></div>
+</section>
+
+<section id="lab-shape" class="no-print th t-sun pat-ring" data-emoji="🕵️">
+<div class="sec-head"><span class="sec-num word">Lab 3</span><h2>Shape Detective</h2></div>
+<div class="tool" id="lab-sp4"><h4>🕵️ Enter four vertices in order: which quadrilateral is it?</h4><p class="hint">The detective finds all four sides and both diagonals, checks for collinear points, and names the figure: square, rhombus, rectangle, parallelogram or just a quadrilateral.</p>
+<div class="row-in"><label>A <input type="text" id="sp-A" value="2,1"></label><label>B <input type="text" id="sp-B" value="-1,2"></label><label>C <input type="text" id="sp-C" value="-2,-1"></label><label>D <input type="text" id="sp-D" value="1,-2"></label></div>
+<div class="seg" id="sp4-quick"><button type="button" data-v="2,1|-1,2|-2,-1|1,-2">Q16 square</button><button type="button" data-v="3,0|0,-2|-5,-2|-5,2">Q3 RAMP</button><button type="button" data-v="0,0|12,0|12,10|0,10">Reiaan's room</button><button type="button" data-v="-6,6|-3,6|-2,9|-6,9">Shower SHWR</button><button type="button" data-v="0,0|3,4|8,4|5,0">Rhombus</button></div>
+<div class="tool-grid"><div id="sp4-svg"></div><div class="readout" id="sp4-out"></div></div></div>
+</section>
+
+<section id="map" class="t-navy">
+<div class="sec-head"><span class="sec-num word">Map</span><h2>Summary, mind map and common mistakes</h2></div>
+<div class="mindmap">
+<div class="mm-core">COORDINATES</div>
+<div class="mm-b refl"><h4>📍 Plane</h4><ul><li>x-axis ⟂ y-axis</li><li>Origin O(0, 0)</li><li>Right/up +, left/down −</li><li>x-axis: (x, 0); y-axis: (0, y)</li></ul></div>
+<div class="mm-b lens"><h4>🧭 Quadrants</h4><ul><li>I (+, +)  II (−, +)</li><li>III (−, −)  IV (+, −)</li><li>Points on axes: no quadrant</li><li>(x, y) = (y, x) ⇔ x = y</li></ul></div>
+<div class="mm-b refr"><h4>📏 Distance</h4><ul><li>Same y: |x₂ − x₁|</li><li>Same x: |y₂ − y₁|</li><li>√[(x₂−x₁)² + (y₂−y₁)²]</li><li>Reflection keeps lengths</li><li>Mid-point = average</li></ul></div></div>
+<div class="tbl-wrap"><table class="compact"><thead><tr><th>Question says…</th><th>Do this</th></tr></thead><tbody>
+<tr><td>“point on the x-axis”</td><td>take (x, 0)</td></tr>
+<tr><td>“point on the y-axis”</td><td>take (0, y)</td></tr>
+<tr><td>“mirror image in the y-axis”</td><td>(x, y) → (−x, y)</td></tr>
+<tr><td>“mirror image in the x-axis”</td><td>(x, y) → (x, −y)</td></tr>
+<tr><td>“are the points on one line?”</td><td>3 distances: smaller two add up to the largest?</td></tr>
+<tr><td>“is it a square?”</td><td>4 sides equal and both diagonals equal</td></tr>
+<tr><td>“inside the circle?”</td><td>distance from centre &lt; radius</td></tr></tbody></table></div>
+<div class="box alert"><h4>⚠️ Top 6 mistakes</h4><ol>
+<li>Writing (y, x) instead of (x, y). x always comes first.</li>
+<li>Saying (0, 5) is in Quadrant I. Points on an axis are in <b>no</b> quadrant.</li>
+<li>(−3)² written as −9. A square is never negative.</li>
+<li>Adding shifts instead of squaring: distance from (0, 0) to (3, 4) is 5, not 7.</li>
+<li>Calling a rhombus a square after checking only the sides; also check the diagonals.</li>
+<li>Rounding √ values too early in the collinear test (5 + √85 ≈ 14.22 but √202 ≈ 14.21: not equal!).</li></ol></div>
+</section>
+
+<section id="arcade" class="no-print t-sun">
+<div class="sec-head"><span class="sec-num word">🎮</span><h2>Grid Arcade: 3 games</h2></div>
+<p class="lead">Play to revise. Every game gives ⭐ stars, saved on this phone. Collect all 15 to become a <b>Grid Master</b>. <span class="stars-total" id="ga-total"></span></p>
+<div class="tool game" id="g-qq"><h4>🧭 Game 1: Quadrant Quest</h4><p class="hint">Where does the point lie? 12 rounds in 60 seconds. <span id="gq-t" class="gtime"></span></p>
+<p class="gq" id="gq-q"></p><div class="opts" id="gq-opts"></div><p class="readout" id="gq-out"></p><button type="button" class="tbtn solid" id="gq-start">Start</button></div>
+<div class="tool game" id="g-dd"><h4>📏 Game 2: Distance Dash</h4><p class="hint">Find the distance between the two points. 10 rounds in 90 seconds. <span id="gd-t" class="gtime"></span></p>
+<p class="gq" id="gd-q"></p><div class="opts" id="gd-opts"></div><p class="readout" id="gd-out"></p><button type="button" class="tbtn solid" id="gd-start">Start</button></div>
+<div class="tool game" id="g-mr"><h4>🪞 Game 3: Mirror and Mid-point</h4><p class="hint">Find the mirror image or the mid-point. 8 rounds.</p>
+<p class="gq" id="gm-q"></p><div class="opts" id="gm-opts"></div><p class="readout" id="gm-out"></p><button type="button" class="tbtn solid" id="gm-start">Start</button></div>
+</section>
+
+<section id="quiz" class="t-rose">
+<div class="sec-head"><span class="sec-num word">Quiz</span><h2>Test yourself</h2></div>
+<p>Tap an answer. <span class="score">Score: 0 / 15</span></p>
+<div class="quiz">
+<div class="q"><p>1. The coordinates of the origin are</p><div class="opts"><button type="button" class="opt" data-c>(0, 0)</button><button type="button" class="opt">(1, 1)</button><button type="button" class="opt">(0, 1)</button><button type="button" class="opt">(1, 0)</button></div></div>
+<div class="q"><p>2. The point (−4, 6) lies in</p><div class="opts"><button type="button" class="opt" data-c>Quadrant II</button><button type="button" class="opt">Quadrant IV</button><button type="button" class="opt">Quadrant III</button><button type="button" class="opt">Quadrant I</button></div></div>
+<div class="q"><p>3. The point (0, −7) lies</p><div class="opts"><button type="button" class="opt">on the x-axis</button><button type="button" class="opt">in Quadrant IV</button><button type="button" class="opt" data-c>on the y-axis</button><button type="button" class="opt">in Quadrant III</button></div></div>
+<div class="q"><p>4. Every point on the x-axis has</p><div class="opts"><button type="button" class="opt">x-coordinate 0</button><button type="button" class="opt">both coordinates equal</button><button type="button" class="opt" data-c>y-coordinate 0</button><button type="button" class="opt">a negative x-coordinate</button></div></div>
+<div class="q"><p>5. Points in Quadrant IV have the sign pattern</p><div class="opts"><button type="button" class="opt">(−, −)</button><button type="button" class="opt" data-c>(+, −)</button><button type="button" class="opt">(−, +)</button><button type="button" class="opt">(+, +)</button></div></div>
+<div class="q"><p>6. (x, y) = (y, x) is true only when</p><div class="opts"><button type="button" class="opt">x = 0</button><button type="button" class="opt" data-c>x = y</button><button type="button" class="opt">x = −y</button><button type="button" class="opt">always</button></div></div>
+<div class="q"><p>7. The distance between (3, 4) and (7, 1) is</p><div class="opts"><button type="button" class="opt">√7</button><button type="button" class="opt">7</button><button type="button" class="opt">25</button><button type="button" class="opt" data-c>5</button></div></div>
+<div class="q"><p>8. The distance between (−2, 5) and (6, 5) is</p><div class="opts"><button type="button" class="opt">0</button><button type="button" class="opt">10</button><button type="button" class="opt" data-c>8</button><button type="button" class="opt">4</button></div></div>
+<div class="q"><p>9. The mirror image of (3, −2) in the y-axis is</p><div class="opts"><button type="button" class="opt">(−3, 2)</button><button type="button" class="opt" data-c>(−3, −2)</button><button type="button" class="opt">(3, 2)</button><button type="button" class="opt">(−2, 3)</button></div></div>
+<div class="q"><p>10. The distance of (6, −8) from the origin is</p><div class="opts"><button type="button" class="opt">2</button><button type="button" class="opt">14</button><button type="button" class="opt" data-c>10</button><button type="button" class="opt">√28</button></div></div>
+<div class="q"><p>11. The mid-point of (2, 3) and (4, 5) is</p><div class="opts"><button type="button" class="opt">(1, 1)</button><button type="button" class="opt">(6, 8)</button><button type="button" class="opt">(2, 2)</button><button type="button" class="opt" data-c>(3, 4)</button></div></div>
+<div class="q"><p>12. Reflecting a triangle in an axis keeps its</p><div class="opts"><button type="button" class="opt">coordinates the same</button><button type="button" class="opt">side lengths doubled</button><button type="button" class="opt" data-c>side lengths the same</button><button type="button" class="opt">position the same</button></div></div>
+<div class="q"><p>13. A point W has x-coordinate −5. A line through W parallel to the y-axis passes through Quadrants</p><div class="opts"><button type="button" class="opt" data-c>II and III</button><button type="button" class="opt">III and IV</button><button type="button" class="opt">I and II</button><button type="button" class="opt">I and IV</button></div></div>
+<div class="q"><p>14. M(−3, −4), A(0, 0), G(6, 8): MA = 5, AG = 10, MG = 15. So the points are</p><div class="opts"><button type="button" class="opt">an equilateral triangle</button><button type="button" class="opt">not related</button><button type="button" class="opt" data-c>collinear</button><button type="button" class="opt">a right triangle</button></div></div>
+<div class="q"><p>15. Why can't windows be marked on a floor map of a room?</p><div class="opts"><button type="button" class="opt">The scale is wrong</button><button type="button" class="opt">They have no coordinates</button><button type="button" class="opt">They are too small</button><button type="button" class="opt" data-c>They are at a height (3rd dimension)</button></div></div>
+</div>
+</section>
+
+<section id="answers" class="t-violet">
+<div class="sec-head"><span class="sec-num word">NCERT</span><h2>All exercise answers</h2></div>
+<p class="lead">Short answers below. For <b>detailed step-by-step solutions with diagrams</b>, open the <a href="class9-maths-coordinates-ncert-solutions.html">NCERT Solutions page</a>. Exercise Sets 1.1 and 1.2 are answered in their sections above.</p>
+<h3 class="group-title">End-of-Chapter Exercises</h3>
+<details class="qa"><summary><span class="qnum">1</span><span>What are the x-coordinate and y-coordinate of the point of intersection of the two axes?</span></summary><div class="ans">The axes meet at the origin: x-coordinate <b>0</b>, y-coordinate <b>0</b>, i.e. (0, 0).</div></details>
+<details class="qa"><summary><span class="qnum">2</span><span>Point W has x-coordinate −5. Predict the coordinates of H on the line through W parallel to the y-axis. Which quadrants can H lie in?</span></summary><div class="ans">Every point on that line has x = −5, so <b>H = (−5, y)</b>. If y &gt; 0, H is in <b>Quadrant II</b>; if y &lt; 0, <b>Quadrant III</b>; if y = 0, H = (−5, 0) is on the x-axis.</div></details>
+<details class="qa"><summary><span class="qnum">3</span><span>R(3, 0), A(0, −2), M(−5, −2), P(−5, 2) joined in order: predict two perpendicular sides, a side parallel to an axis, and two mirror-image points.</span></summary><div class="ans">(i) <b>AM ⟂ MP</b> (AM is horizontal, y = −2; MP is vertical, x = −5). (ii) <b>AM ∥ x-axis</b> (also MP ∥ y-axis). (iii) <b>M(−5, −2) and P(−5, 2)</b> are mirror images in the <b>x-axis</b>.</div></details>
+<details class="qa"><summary><span class="qnum">4</span><span>Plot Z(5, −6). Construct a right-angled triangle IZN and find its sides.</span></summary><div class="ans">One answer: I(5, 0), N(0, −6), right angle at Z. IZ = 6, ZN = 5, IN = √(25 + 36) = <b>√61 ≈ 7.81</b>. (Answers may differ.)</div></details>
+<details class="qa"><summary><span class="qnum">5</span><span>What would coordinates be like without negative numbers? Could we locate all points of the plane?</span></summary><div class="ans">We would have only the origin, the positive axes and Quadrant I. Points to the left of or below the origin could not be named, so <b>no</b>, not all points could be located (unless we move the origin to a corner, like a computer screen, which still covers only part of the plane).</div></details>
+<details class="qa"><summary><span class="qnum">6</span><span>Are M(−3, −4), A(0, 0), G(6, 8) collinear? Suggest a method without plotting.</span></summary><div class="ans">MA = 5, AG = 10, MG = √(81 + 144) = 15. MA + AG = MG, so <b>yes, collinear</b>. Method: find the three distances; if the two smaller add up to the largest, the points lie on one line.</div></details>
+<details class="qa"><summary><span class="qnum">7</span><span>Check if R(−5, −1), B(−2, −5), C(4, −12) are collinear.</span></summary><div class="ans">RB = 5, BC = √85 ≈ 9.220, RC = √202 ≈ 14.213. RB + BC ≈ 14.220 ≠ 14.213, so <b>not collinear</b> (very nearly, so plot carefully!).</div></details>
+<details class="qa"><summary><span class="qnum">8</span><span>With the origin as one vertex, plot (i) a right isosceles triangle (ii) an isosceles triangle with one vertex in Quadrant III and one in Quadrant IV.</span></summary><div class="ans">(i) O(0, 0), A(4, 0), B(0, 4): OA = OB = 4, right angle at O. (ii) O(0, 0), P(−3, −4), Q(3, −4): OP = OQ = 5. (Answers may differ.)</div></details>
+<details class="qa"><summary><span class="qnum">9</span><span>Is M the mid-point of ST? (−3, 0), (0, 0), (3, 0); (2, 3), (3, 4), (4, 5); (0, 0), (0, 5), (0, −10); (−8, 7), (0, −2), (6, −3)</span></summary><div class="ans">Yes; Yes; <b>No</b> (true mid-point (0, −5)); <b>No</b> (true mid-point (−1, 2)). Connection: <b>M = ((x₁ + x₂)/2, (y₁ + y₂)/2)</b>.</div></details>
+<details class="qa"><summary><span class="qnum">10</span><span>M(−7, 1) is the mid-point of A(3, −4) and B(x, y). Find B.</span></summary><div class="ans">(3 + x)/2 = −7 ⇒ x = −17; (−4 + y)/2 = 1 ⇒ y = 6. <b>B(−17, 6)</b>.</div></details>
+<details class="qa"><summary><span class="qnum">11</span><span>P, Q trisect AB (P nearer A). Find them for A(4, 7), B(16, −2).</span></summary><div class="ans">Mid-point of AB = (10, 2.5) is also the mid-point of PQ, and P is the mid-point of AQ. Solving gives <b>P(8, 4)</b> and <b>Q(12, 1)</b>.</div></details>
+<details class="qa"><summary><span class="qnum">12</span><span>(i) Show A(1, −8), B(−4, 7), C(−7, −4) lie on a circle K with centre O. Radius? (ii) Are D(−5, 6), E(0, 9) inside, on or outside K?</span></summary><div class="ans">(i) OA = OB = OC = √65, so all lie on K; radius <b>√65 ≈ 8.06</b>. (ii) OD = √61 &lt; √65 ⇒ D <b>inside</b>; OE = 9 &gt; √65 ⇒ E <b>outside</b>.</div></details>
+<details class="qa"><summary><span class="qnum">13</span><span>D(5, 1), E(6, 5), F(0, 3) are mid-points of the sides of triangle ABC. Find A, B, C.</span></summary><div class="ans">Taking D on BC, E on CA, F on AB: <b>A(1, 7), B(−1, −1), C(11, 3)</b>. (A = E + F − D, and so on.)</div></details>
+<details class="qa"><summary><span class="qnum">14</span><span>City with 10 streets each way, 200 m apart. How many intersections can be called (4, 3)? (3, 4)?</span></summary><div class="ans">(a) Only <b>one</b>. (b) Only <b>one</b>. They are two <b>different</b> crossings: order matters, just like (x, y).</div></details>
+<details class="qa"><summary><span class="qnum">15</span><span>Screen 800 × 600 px. Circle A(100, 150), r = 80; circle B(250, 230), r = 100. Any part outside? Do they intersect?</span></summary><div class="ans">(i) A spans x 20–180, y 70–230; B spans x 150–350, y 130–330: <b>both fully on screen</b>. (ii) AB = √(150² + 80²) = 170 &lt; 80 + 100 = 180, so the circles <b>intersect</b>.</div></details>
+<details class="qa"><summary><span class="qnum">16</span><span>A(2, 1), B(−1, 2), C(−2, −1), D(1, −2): is ABCD a square? Area?</span></summary><div class="ans">All sides = √10 and both diagonals = √20, so <b>yes, a square</b>. Area = (√10)² = <b>10 square units</b>.</div></details>
+</section>
+</main>
+<footer><p><b>MT Classes, Motihari</b> · Class 9 Maths notes · Chapter 1: Orienting Yourself: The Use of Coordinates</p><p>Based on the NCERT Ganita Manjari textbook for Grade 9 (2026-27). Textbook figures © NCERT; redrawn diagrams, labs, games and answers by MT Classes. <a href="class9-maths-coordinates-ncert-solutions.html">NCERT solutions</a> · <a href="/notes.html">More notes</a></p></footer>
+
+<script>
+
+
+(function () {
+  // reading progress bar
+  var bar = document.querySelector('.progress');
+  function prog() {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    if (bar) bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+  }
+  window.addEventListener('scroll', prog, { passive: true }); prog();
+
+  // pause the hero animation for people who prefer less motion
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('svg.anim').forEach(function (s) { if (s.pauseAnimations) s.pauseAnimations(); });
+  }
+
+  // tap a diagram to see it full size
+  document.querySelectorAll('.zoomable').forEach(function (fig) {
+    fig.setAttribute('tabindex', '0');
+    fig.setAttribute('role', 'button');
+    fig.setAttribute('aria-label', 'Open this diagram full size');
+    function open() {
+      var src = fig.querySelector('svg, img'); if (!src) return;
+      var ov = document.createElement('div'); ov.className = 'overlay';
+      var close = document.createElement('button'); close.type = 'button'; close.textContent = 'Close';
+      var inner = document.createElement('div'); inner.className = 'ov-in';
+      var clone = src.cloneNode(true), w;
+      if (src.tagName.toLowerCase() === 'img') {
+        var nat = src.naturalWidth || +src.getAttribute('width') || 800;
+        w = Math.max(Math.min(nat, 1000), Math.min(window.innerWidth - 28, nat * 1.3));
+        clone.removeAttribute('loading');
+      } else {
+        var vb = (src.getAttribute('viewBox') || '0 0 760 400').split(/\s+/);
+        w = Math.max(+vb[2] * 1.05, Math.min(window.innerWidth - 28, +vb[2] * 1.6));
+      }
+      clone.style.width = w + 'px';
+      inner.appendChild(clone); ov.appendChild(close); ov.appendChild(inner);
+      document.body.appendChild(ov); document.body.style.overflow = 'hidden'; close.focus();
+      function shut() { ov.remove(); document.body.style.overflow = ''; fig.focus(); document.removeEventListener('keydown', esc); }
+      function esc(e) { if (e.key === 'Escape') shut(); }
+      close.addEventListener('click', shut);
+      ov.addEventListener('click', function (e) { if (e.target === ov || e.target === inner) shut(); });
+      document.addEventListener('keydown', esc);
+    }
+    fig.addEventListener('click', open);
+    fig.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+  });
+
+  // quick quiz
+  var total = document.querySelectorAll('.q').length, got = 0, done = 0;
+  var scoreEl = document.querySelector('.score');
+  document.querySelectorAll('.q').forEach(function (q) {
+    q.querySelectorAll('.opt').forEach(function (b) {
+      b.addEventListener('click', function () {
+        if (q.classList.contains('done')) return;
+        q.classList.add('done'); done++;
+        var right = q.querySelector('.opt[data-c]');
+        right.classList.add('right');
+        if (b === right) { got++; } else { b.classList.add('wrong'); }
+        if (scoreEl) scoreEl.textContent = 'Score: ' + got + ' / ' + total + (done === total ? (got === total ? '. Perfect!' : '. Read the notes again for the ones you missed.') : '');
+      });
+    });
+  });
+
+  // print or save as PDF: open all answers first
+  function openAll() { document.querySelectorAll('details').forEach(function (d) { d.open = true; }); }
+  window.addEventListener('beforeprint', openAll);
+  document.querySelectorAll('[data-print]').forEach(function (b) {
+    b.addEventListener('click', function () { openAll(); window.print(); });
+  });
+})();
+
+
+</script>
+<script>
+/* MT Classes shared runtime for notes pages: helpers, PYQ year filter, practice reveal, star store */
+(function () {
+  function $(id) { return document.getElementById(id); }
+  function fmt(x, d) { d = d === undefined ? 2 : d; if (!isFinite(x)) return '∞'; var s = (+x).toFixed(d); if (s.indexOf('.') >= 0) s = s.replace(/0+$/, '').replace(/\.$/, ''); s = s === '-0' ? '0' : s; return s.replace('-', '−'); }
+  function segPick(seg, cb) { if (!seg) return; seg.querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () { seg.querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); }); cb(b); }); }); }
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function rint(a, b) { return a + Math.floor(Math.random() * (b - a + 1)); }
+  function gcd(a, b) { a = Math.abs(a); b = Math.abs(b); while (b) { var t = a % b; a = b; b = t; } return a; }
+  function frac(n, d) { if (d < 0) { n = -n; d = -d; } var g = gcd(n, d) || 1; n /= g; d /= g; return d === 1 ? fmt(n, 0) : fmt(n, 0) + '/' + d; }
+  function stars(key, max, totalId, title) {
+    var st = {};
+    try { st = JSON.parse(localStorage.getItem(key) || '{}') || {}; } catch (e) { st = {}; }
+    function show() { var t = 0, mx = 0; for (var k in max) { mx += max[k]; t += st[k] || 0; } var el = $(totalId); if (el) el.textContent = '⭐ ' + t + ' / ' + mx + (t === mx ? ' · ' + title + '! 🏆' : ''); }
+    show();
+    return {
+      award: function (g, n) { n = Math.min(max[g], n); if ((st[g] || 0) >= n) return; st[g] = n; try { localStorage.setItem(key, JSON.stringify(st)); } catch (e) {} show(); },
+      forScore: function (got, total) { var f = got / total; return f === 1 ? 5 : f >= .85 ? 4 : f >= .7 ? 3 : f >= .5 ? 2 : got > 0 ? 1 : 0; }
+    };
+  }
+  // generic MCQ round runner used by games: qs = [{q, opts:[..], a:index, why}]
+  function mcqGame(o) {
+    var i = 0, got = 0, list = [], timer = null, left = 0;
+    function end(msg) { if (timer) clearInterval(timer); timer = null; $(o.q).innerHTML = msg; $(o.opts).innerHTML = ''; $(o.start).style.display = ''; $(o.start).textContent = 'Play again'; }
+    function next() {
+      if (i >= list.length) { var s = o.stars.forScore(got, list.length); o.stars.award(o.id, s); end('🏁 Score <b>' + got + ' / ' + list.length + '</b> · ' + '⭐'.repeat(s) + (s === 5 ? ' Perfect!' : '')); return; }
+      var it = list[i], ord = shuffle(it.opts.map(function (t, k) { return k; }));
+      $(o.q).innerHTML = '<span class="gnum">' + (i + 1) + '/' + list.length + '</span> ' + it.q;
+      $(o.opts).innerHTML = ord.map(function (k) { return '<button type="button" class="opt" data-k="' + k + '">' + it.opts[k] + '</button>'; }).join('');
+      $(o.opts).querySelectorAll('button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          if ($(o.opts).dataset.lock) return; $(o.opts).dataset.lock = 1;
+          var ok = +b.dataset.k === it.a; if (ok) got++;
+          b.classList.add(ok ? 'right' : 'wrong');
+          if (!ok) $(o.opts).querySelector('[data-k="' + it.a + '"]').classList.add('right');
+          $(o.out).innerHTML = (ok ? '✅ ' : '❌ ') + (it.why || '');
+          setTimeout(function () { delete $(o.opts).dataset.lock; i++; next(); }, ok ? 900 : 2200);
+        });
+      });
+    }
+    $(o.start).addEventListener('click', function () {
+      list = shuffle(o.bank()).slice(0, o.n || 10); i = 0; got = 0; $(o.out).innerHTML = ''; $(o.start).style.display = 'none';
+      if (o.time) { left = o.time; if (timer) clearInterval(timer); timer = setInterval(function () { left--; $(o.out).dataset.t = left; var t = $(o.timer); if (t) t.textContent = '⏱ ' + left + ' s'; if (left <= 0) { var s = o.stars.forScore(got, list.length); o.stars.award(o.id, s); end('⏰ Time up! Score <b>' + got + ' / ' + list.length + '</b> · ' + '⭐'.repeat(s)); } }, 1000); }
+      next();
+    });
+  }
+  window.MTC = { $: $, fmt: fmt, segPick: segPick, shuffle: shuffle, rint: rint, gcd: gcd, frac: frac, stars: stars, mcqGame: mcqGame };
+  // PYQ year filter
+  segPick($('pyq-seg'), function (b) { var y = b.dataset.y; document.querySelectorAll('.pyq').forEach(function (p) { p.style.display = (y === 'all' || p.dataset.y === y) ? '' : 'none'; }); });
+})();
+
+</script>
+<script>
+/* MSVG: SVG diagram generators for Class 10 Maths notes (works in Node at build time and in the browser for labs) */
+(function (root) {
+  var F = "font-family=\"Mukta,sans-serif\"";
+  var COL = { ink: '#0E2148', grid: '#E3E9F3', axis: '#33415C', blue: '#1E88E5', red: '#E53935', green: '#2E9E5B', violet: '#7C5CD6', orange: '#F97316', teal: '#0F9D8F', rose: '#D6407A', gold: '#F59E0B', muted: '#5B6475' };
+  function r2(x) { return Math.round(x * 100) / 100; }
+  function esc(s) { return String(s).replace(/&(?!#?\w+;)/g, '&amp;').replace(/</g, '&lt;'); }
+  function txt(x, y, t, o) {
+    o = o || {};
+    return '<text x="' + r2(x) + '" y="' + r2(y) + '" font-size="' + (o.s || 14) + '" fill="' + (o.c || COL.ink) + '" text-anchor="' + (o.a || 'start') + '"' + (o.w ? ' font-weight="' + o.w + '"' : ' font-weight="700"') + (o.i ? ' font-style="italic"' : '') + (o.halo ? ' paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round"' : '') + '>' + t + '</text>';
+  }
+  function open(W, H, aria, extra) { return '<svg class="dg' + (extra ? ' ' + extra : '') + '" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(aria || 'Diagram') + '" ' + F + '>'; }
+  function line(x1, y1, x2, y2, c, w, dash, extra) { return '<line x1="' + r2(x1) + '" y1="' + r2(y1) + '" x2="' + r2(x2) + '" y2="' + r2(y2) + '" stroke="' + (c || COL.ink) + '" stroke-width="' + (w || 2) + '"' + (dash ? ' stroke-dasharray="' + dash + '"' : '') + ' stroke-linecap="round"' + (extra || '') + '/>'; }
+  function dot(x, y, c, r) { return '<circle cx="' + r2(x) + '" cy="' + r2(y) + '" r="' + (r || 5) + '" fill="' + (c || COL.ink) + '" stroke="#fff" stroke-width="2"/>'; }
+  var arrowN = 0;
+  function arrowDef(c) { var id = 'ar' + (arrowN++) + Math.floor(Math.random() * 1e6); return { id: id, def: '<marker id="' + id + '" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="' + c + '"/></marker>' }; }
+
+  /* Coordinate plane.
+     o: {W,H,x:[min,max],y:[min,max],step, curves:[{f,c,w,label,lx,dash}], lines:[{p:[x1,y1],q:[x2,y2],c,label,ext}],
+         pts:[{x,y,l,c,pos:'ne'|'nw'|'se'|'sw'|'n'|'s'|'e'|'w'}], polys:[{pts:[[x,y]..],fill,c}], segs:[{p,q,c,dash,w}], aria, title, labels:true} */
+  function plane(o) {
+    var W = o.W || 520, H = o.H || 400, pad = o.pad || 26;
+    var x0 = o.x[0], x1 = o.x[1], y0 = o.y[0], y1 = o.y[1];
+    var sx = (W - 2 * pad) / (x1 - x0), sy = (H - 2 * pad) / (y1 - y0);
+    if (o.equal) { var s = Math.min(sx, sy); sx = sy = s; }
+    var ox = pad - x0 * sx, oy = H - pad + y0 * sy;
+    if (o.equal) { ox += ((W - 2 * pad) - (x1 - x0) * sx) / 2; oy -= ((H - 2 * pad) - (y1 - y0) * sy) / 2; }
+    function X(x) { return ox + x * sx; } function Y(y) { return oy - y * sy; }
+    var st = o.step || 1, out = open(W, H, o.aria, o.cls);
+    out += '<rect width="' + W + '" height="' + H + '" rx="14" fill="#FBFDFF"/>';
+    var g = '';
+    for (var gx = Math.ceil(x0 / st) * st; gx <= x1 + 1e-9; gx += st) g += line(X(gx), Y(y0), X(gx), Y(y1), COL.grid, 1);
+    var sty = o.ystep || st; for (var gy = Math.ceil(y0 / sty) * sty; gy <= y1 + 1e-9; gy += sty) g += line(X(x0), Y(gy), X(x1), Y(gy), COL.grid, 1);
+    out += g;
+    var A = arrowDef(COL.axis);
+    out += '<defs>' + A.def + '</defs>';
+    if (y0 <= 0 && y1 >= 0) out += line(X(x0), Y(0), X(x1) + 4, Y(0), COL.axis, 2, null, ' marker-end="url(#' + A.id + ')"') + txt(X(x1) - 4, Y(0) - 8, 'X', { a: 'end', c: COL.axis, s: 13 });
+    if (x0 <= 0 && x1 >= 0) out += line(X(0), Y(y0), X(0), Y(y1) - 4, COL.axis, 2, null, ' marker-end="url(#' + A.id + ')"') + txt(X(0) + 8, Y(y1) + 12, 'Y', { c: COL.axis, s: 13 });
+    if (o.labels !== false) {
+      var ls = o.lstep || st;
+      for (var lx = Math.ceil(x0 / ls) * ls; lx <= x1 - 1e-9; lx += ls) if (Math.abs(lx) > 1e-9) out += txt(X(lx), Y(0) + 16, fmtN(lx), { a: 'middle', s: 11, c: COL.muted, w: 600 });
+      var lsy = o.ylstep || ls; for (var ly = Math.ceil(y0 / lsy) * lsy; ly <= y1 - 1e-9; ly += lsy) if (Math.abs(ly) > 1e-9) out += txt(X(0) - 6, Y(ly) + 4, fmtN(ly), { a: 'end', s: 11, c: COL.muted, w: 600 });
+      if (x0 <= 0 && x1 >= 0 && y0 <= 0 && y1 >= 0) out += txt(X(0) - 6, Y(0) + 15, 'O', { a: 'end', s: 12, c: COL.muted });
+    }
+    out += '<clipPath id="clp' + A.id + '"><rect x="' + X(x0) + '" y="' + Y(y1) + '" width="' + (X(x1) - X(x0)) + '" height="' + (Y(y0) - Y(y1)) + '"/></clipPath><g clip-path="url(#clp' + A.id + ')">';
+    (o.polys || []).forEach(function (p) { out += '<polygon points="' + p.pts.map(function (q) { return r2(X(q[0])) + ',' + r2(Y(q[1])); }).join(' ') + '" fill="' + (p.fill || 'rgba(30,136,229,.15)') + '" stroke="' + (p.c || 'none') + '" stroke-width="2"/>'; });
+    (o.curves || []).forEach(function (cv) {
+      var d = '', n = 240, pen = false;
+      for (var i = 0; i <= n; i++) {
+        var x = x0 + (x1 - x0) * i / n, y = cv.f(x);
+        if (!isFinite(y) || y > y1 + (y1 - y0) || y < y0 - (y1 - y0)) { pen = false; continue; }
+        d += (pen ? 'L' : 'M') + r2(X(x)) + ' ' + r2(Y(y)); pen = true;
+      }
+      out += '<path d="' + d + '" fill="none" stroke="' + (cv.c || COL.blue) + '" stroke-width="' + (cv.w || 3) + '"' + (cv.dash ? ' stroke-dasharray="' + cv.dash + '"' : '') + ' stroke-linejoin="round"/>';
+    });
+    (o.lines || []).forEach(function (L) {
+      // infinite line through p and q, clipped by the box
+      var p = L.p, q = L.q, dx = q[0] - p[0], dy = q[1] - p[1], big = 1000;
+      out += line(X(p[0] - dx * big), Y(p[1] - dy * big), X(p[0] + dx * big), Y(p[1] + dy * big), L.c || COL.red, L.w || 3, L.dash);
+    });
+    (o.segs || []).forEach(function (S) { out += line(X(S.p[0]), Y(S.p[1]), X(S.q[0]), Y(S.q[1]), S.c || COL.ink, S.w || 2.5, S.dash); });
+    out += '</g>';
+    (o.curves || []).concat(o.lines || []).forEach(function (cv) {
+      if (!cv.label) return; var lx = cv.lx, ly = cv.ly;
+      if (lx === undefined) return;
+      if (ly === undefined) ly = cv.f(lx);
+      out += txt(X(lx), Y(ly), cv.label, { c: cv.c || COL.blue, s: cv.ls || 14, halo: true, a: cv.la || 'start' });
+    });
+    (o.pts || []).forEach(function (P) {
+      if (!P.nodot) out += dot(X(P.x), Y(P.y), P.c || COL.ink, P.r);
+      if (P.l) {
+        var pos = P.pos || 'ne', dx = pos.indexOf('e') >= 0 ? 9 : pos.indexOf('w') >= 0 ? -9 : 0, dy = pos.indexOf('n') >= 0 ? -10 : pos.indexOf('s') >= 0 ? 20 : 5;
+        out += txt(X(P.x) + dx, Y(P.y) + dy, P.l, { a: dx > 0 ? 'start' : dx < 0 ? 'end' : 'middle', c: P.lc || P.c || COL.ink, s: P.s || 13, halo: true });
+      }
+    });
+    if (o.title) out += txt(W / 2, 18, o.title, { a: 'middle', s: 14, c: COL.ink });
+    out += (o.extra ? o.extra({ X: X, Y: Y }) : '') + '</svg>';
+    return out;
+  }
+  function fmtN(v) { var s = (Math.round(v * 100) / 100).toString(); return s.replace('-', '−'); }
+
+  /* angle arc at vertex V between directions to A and B (screen coords) */
+  function arc(V, A, B, r, c, label, lr) {
+    var a1 = Math.atan2(A[1] - V[1], A[0] - V[0]), a2 = Math.atan2(B[1] - V[1], B[0] - V[0]);
+    var d = a2 - a1; while (d <= -Math.PI) d += 2 * Math.PI; while (d > Math.PI) d -= 2 * Math.PI;
+    var sweep = d > 0 ? 1 : 0;
+    var p1 = [V[0] + r * Math.cos(a1), V[1] + r * Math.sin(a1)], p2 = [V[0] + r * Math.cos(a1 + d), V[1] + r * Math.sin(a1 + d)];
+    var s = '<path d="M' + r2(p1[0]) + ' ' + r2(p1[1]) + ' A' + r + ' ' + r + ' 0 0 ' + sweep + ' ' + r2(p2[0]) + ' ' + r2(p2[1]) + '" fill="none" stroke="' + (c || COL.orange) + '" stroke-width="2.5"/>';
+    if (label) { var m = a1 + d / 2, R = lr || r + 14; s += txt(V[0] + R * Math.cos(m), V[1] + R * Math.sin(m) + 5, label, { a: 'middle', c: c || COL.orange, s: 13 }); }
+    return s;
+  }
+  function rightMark(V, A, B, s) {
+    s = s || 12;
+    var ua = unit(V, A), ub = unit(V, B);
+    var p1 = [V[0] + ua[0] * s, V[1] + ua[1] * s], p3 = [V[0] + ub[0] * s, V[1] + ub[1] * s], p2 = [p1[0] + ub[0] * s, p1[1] + ub[1] * s];
+    return '<path d="M' + r2(p1[0]) + ' ' + r2(p1[1]) + ' L' + r2(p2[0]) + ' ' + r2(p2[1]) + ' L' + r2(p3[0]) + ' ' + r2(p3[1]) + '" fill="none" stroke="' + COL.ink + '" stroke-width="1.8"/>';
+  }
+  function unit(P, Q) { var dx = Q[0] - P[0], dy = Q[1] - P[1], L = Math.hypot(dx, dy) || 1; return [dx / L, dy / L]; }
+  function lerp(P, Q, t) { return [P[0] + (Q[0] - P[0]) * t, P[1] + (Q[1] - P[1]) * t]; }
+  /* label placed outside a polygon vertex */
+  function vlab(P, C, t, o) { var u = unit(C, P); return txt(P[0] + u[0] * 16, P[1] + u[1] * 16 + 5, t, Object.assign({ a: 'middle', s: 15 }, o || {})); }
+  /* side label: midpoint pushed away from centroid */
+  function slab(P, Q, C, t, o) { var M = lerp(P, Q, 0.5), u = unit(C, M); return txt(M[0] + u[0] * 15, M[1] + u[1] * 15 + 5, t, Object.assign({ a: 'middle', s: 13.5, c: COL.muted, halo: true }, o || {})); }
+  function ticks(P, Q, n, c) { var M = lerp(P, Q, 0.5), u = unit(P, Q), nx = -u[1], ny = u[0], s = ''; for (var i = 0; i < n; i++) { var o = (i - (n - 1) / 2) * 5; var cx = M[0] + u[0] * o, cy = M[1] + u[1] * o; s += line(cx - nx * 6, cy - ny * 6, cx + nx * 6, cy + ny * 6, c || COL.ink, 2); } return s; }
+  function poly(pts, fill, c, w) { return '<polygon points="' + pts.map(function (p) { return r2(p[0]) + ',' + r2(p[1]); }).join(' ') + '" fill="' + (fill || 'none') + '" stroke="' + (c || COL.ink) + '" stroke-width="' + (w || 2.5) + '" stroke-linejoin="round"/>'; }
+  function centroid(pts) { var x = 0, y = 0; pts.forEach(function (p) { x += p[0]; y += p[1]; }); return [x / pts.length, y / pts.length]; }
+
+  /* Heights and distances scene.
+     o: {W,H, h (px height of object), d (px horizontal), kind:'tower'|'tree'|'building'|'kite'|'pole', angle label, obs:'person'|'none', depression:true, labels:{h:'h', d:'x', hyp:''}, ang:'60°'} */
+  function scene(o) {
+    var W = o.W || 560, H = o.H || 320, g = H - 46, ox = o.ox || 90, h = o.h || 200, d = o.d || 320, eye = o.eye || 0;
+    var Tx = ox + d, top = g - h, s = open(W, H, o.aria || 'Heights and distances diagram', o.cls);
+    s += '<defs><linearGradient id="sky' + (o.id || '') + '" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#CFE8FF"/><stop offset="1" stop-color="#F4FAFF"/></linearGradient></defs>';
+    s += '<rect width="' + W + '" height="' + H + '" rx="14" fill="url(#sky' + (o.id || '') + ')"/>';
+    s += '<rect x="0" y="' + g + '" width="' + W + '" height="' + (H - g) + '" fill="#CFE9C4"/>' + line(0, g, W, g, '#6B8F4E', 2);
+    // object
+    var k = o.kind || 'tower';
+    if (k === 'tower') s += '<path d="M' + (Tx - 16) + ' ' + g + ' L' + (Tx - 7) + ' ' + top + ' L' + (Tx + 7) + ' ' + top + ' L' + (Tx + 16) + ' ' + g + 'Z" fill="#B0BEC5" stroke="#546E7A" stroke-width="2"/>' + line(Tx - 12, g - h * 0.33, Tx + 12, g - h * 0.33, '#546E7A', 1.5) + line(Tx - 10, g - h * 0.66, Tx + 10, g - h * 0.66, '#546E7A', 1.5) + '<circle cx="' + Tx + '" cy="' + (top - 6) + '" r="6" fill="#E53935"/>';
+    else if (k === 'building') s += '<rect x="' + (Tx - 30) + '" y="' + top + '" width="60" height="' + h + '" fill="#FFE0B2" stroke="#A1662F" stroke-width="2"/>' + (function () { var w = ''; for (var yy = top + 12; yy < g - 20; yy += 26) { w += '<rect x="' + (Tx - 20) + '" y="' + yy + '" width="14" height="14" fill="#90CAF9"/><rect x="' + (Tx + 6) + '" y="' + yy + '" width="14" height="14" fill="#90CAF9"/>'; } return w; })();
+    else if (k === 'tree') s += '<rect x="' + (Tx - 6) + '" y="' + (top + h * 0.35) + '" width="12" height="' + (h * 0.65) + '" fill="#8D6E63"/><ellipse cx="' + Tx + '" cy="' + (top + h * 0.25) + '" rx="' + (h * 0.22) + '" ry="' + (h * 0.27) + '" fill="#43A047"/>';
+    else if (k === 'pole') s += line(Tx, g, Tx, top, '#455A64', 6);
+    else if (k === 'lighthouse') s += '<path d="M' + (Tx - 18) + ' ' + g + ' L' + (Tx - 9) + ' ' + (top + 14) + ' L' + (Tx + 9) + ' ' + (top + 14) + ' L' + (Tx + 18) + ' ' + g + 'Z" fill="#fff" stroke="#B71C1C" stroke-width="2"/><rect x="' + (Tx - 10) + '" y="' + top + '" width="20" height="14" fill="#FFD54F" stroke="#B71C1C" stroke-width="2"/>' + line(Tx - 14, g - h * 0.3, Tx + 14, g - h * 0.3, '#E53935', 7) + line(Tx - 12, g - h * 0.6, Tx + 12, g - h * 0.6, '#E53935', 7);
+    else if (k === 'kite') s += '<path d="M' + Tx + ' ' + (top - 16) + ' l12 16 l-12 22 l-12 -22z" fill="#E53935" stroke="#7F0000" stroke-width="1.5"/><path d="M' + Tx + ' ' + (top + 22) + ' q6 12 -4 20 q-8 8 2 18" fill="none" stroke="#7F0000" stroke-width="1.5"/>';
+    // observer
+    var Ox = ox, Oy = g - eye;
+    if (o.obs !== 'none') s += '<g transform="translate(' + (ox - 12) + ' ' + (g - 40) + ')"><circle cx="0" cy="6" r="6" fill="#FFCC80" stroke="#6D4C41"/><path d="M0 12 V28 M0 16 L-7 24 M0 16 L7 22 M0 28 L-5 40 M0 28 L5 40" stroke="#37474F" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>';
+    // lines
+    var P = [Ox, g], T = [Tx, top], B = [Tx, g];
+    s += line(P[0], P[1], B[0], B[1], COL.ink, 2.5);
+    s += line(B[0], B[1], T[0], T[1], COL.blue, 3);
+    s += line(P[0], P[1], T[0], T[1], o.string ? '#7F0000' : COL.red, 2.5, o.string ? null : '7 5');
+    s += rightMark(B, P, T, 13);
+    s += arc(P, B, T, 46, COL.orange, o.ang || 'θ', 64);
+    if (o.depression) { s += line(T[0], T[1], T[0] - d * 0.7, T[1], COL.muted, 1.8, '4 4') + arc(T, [T[0] - 50, T[1]], P, 40, COL.violet, o.dep || 'θ', 58); }
+    var L = o.labels || {};
+    if (L.h) s += txt(Tx + 22, (g + top) / 2 + 5, L.h, { c: COL.blue, s: 15, halo: true });
+    if (L.d) s += txt((Ox + Tx) / 2, g + 22, L.d, { a: 'middle', s: 15, halo: true });
+    if (L.hyp) { var M = lerp(P, T, 0.5); s += txt(M[0] - 12, M[1] - 10, L.hyp, { a: 'end', c: COL.red, s: 14, halo: true }); }
+    s += txt(Ox - 6, g + 22, L.A || 'A', { a: 'end', s: 15 }) + txt(Tx + 8, g + 22, L.B || 'B', { s: 15 }) + txt(Tx + 12, top - 2, L.C || 'C', { s: 15 });
+    if (o.title) s += txt(W / 2, 22, o.title, { a: 'middle', s: 15 });
+    return s + (o.extra || '') + '</svg>';
+  }
+
+  var MSVG = { COL: COL, txt: txt, open: open, line: line, dot: dot, plane: plane, arc: arc, rightMark: rightMark, unit: unit, lerp: lerp, vlab: vlab, slab: slab, ticks: ticks, poly: poly, centroid: centroid, scene: scene, r2: r2, esc: esc, arrowDef: arrowDef, fmtN: fmtN };
+  if (typeof module !== 'undefined' && module.exports) module.exports = MSVG; else root.MSVG = MSVG;
+})(this);
+
+</script>
+<script>
+(function () {
+  var $ = MTC.$, fmt = MTC.fmt, segPick = MTC.segPick, rint = MTC.rint, frac = MTC.frac, gcd = MTC.gcd, C = MSVG.COL;
+  function val(id) { var v = parseFloat($(id).value); return isFinite(v) ? v : 0; }
+  function isInt(x) { return Math.abs(x - Math.round(x)) < 1e-9; }
+  function n(x) { return fmt(x, 3); }
+  function br(x) { return x < 0 ? '(' + n(x) + ')' : n(x); }
+  // √N in simplest surd form (N a whole number), else decimal
+  function surd(N) {
+    if (!isInt(N)) return '√' + n(N) + ' ≈ ' + fmt(Math.sqrt(N), 3);
+    N = Math.round(N); if (N === 0) return '0';
+    var out = 1, rest = N;
+    for (var k = 2; k * k <= rest; k++) while (rest % (k * k) === 0) { rest /= k * k; out *= k; }
+    if (rest === 1) return String(out);
+    return (out > 1 ? out : '') + '√' + rest;
+  }
+  function surdLong(N) { var s = surd(N); return isInt(N) && s.indexOf('√') >= 0 ? s + ' ≈ ' + fmt(Math.sqrt(N), 2) : s; }
+  function q(x, d) { return isInt(x) && isInt(d) ? frac(Math.round(x), Math.round(d)) : n(x / d); }
+  function nice(r) { var raw = r / 8, p = Math.pow(10, Math.floor(Math.log10(raw))), m = raw / p; return (m <= 1 ? 1 : m <= 2 ? 2 : m <= 5 ? 5 : 10) * p; }
+  function frame(pts) {
+    var xs = pts.map(function (p) { return p[0]; }).concat([0]), ys = pts.map(function (p) { return p[1]; }).concat([0]);
+    var x0 = Math.min.apply(0, xs), x1 = Math.max.apply(0, xs), y0 = Math.min.apply(0, ys), y1 = Math.max.apply(0, ys);
+    var span = Math.max(x1 - x0, y1 - y0, 2), st = nice(span), pad = st;
+    return { x: [Math.floor((x0 - pad) / st) * st, Math.ceil((x1 + pad) / st) * st], y: [Math.floor((y0 - pad) / st) * st, Math.ceil((y1 + pad) / st) * st], step: st, lstep: st * (span / st > 10 ? 2 : 1) };
+  }
+  function pt(P) { return '(' + n(P[0]) + ', ' + n(P[1]) + ')'; }
+  function plane(F, o) { return MSVG.plane(Object.assign({ W: 420, H: 380, x: F.x, y: F.y, step: F.step, lstep: F.lstep, equal: true }, o)); }
+
+  // ---------- Lab 1: point plotter ----------
+  (function () {
+    if (!$('lab-pp')) return;
+    function where(x, y) {
+      if (x === 0 && y === 0) return 'the <b>origin</b>';
+      if (y === 0) return 'the <b>x-axis</b> (' + (x > 0 ? 'right' : 'left') + ' of O), in no quadrant';
+      if (x === 0) return 'the <b>y-axis</b> (' + (y > 0 ? 'above' : 'below') + ' O), in no quadrant';
+      return '<b>Quadrant ' + (x > 0 ? (y > 0 ? 'I' : 'IV') : (y > 0 ? 'II' : 'III')) + '</b> (' + (x > 0 ? '+' : '−') + ', ' + (y > 0 ? '+' : '−') + ')';
+    }
+    function run() {
+      var x = val('pp-x'), y = val('pp-y'), F = { x: [-8, 8], y: [-6, 6], step: 1, lstep: 2 };
+      var m = Math.max(Math.abs(x), Math.abs(y));
+      if (m > 6) F = frame([[x, y], [-x, -y]]);
+      var segs = [];
+      if (y !== 0) segs.push({ p: [x, 0], q: [x, y], c: C.green, w: 2.5, dash: '6 5' });
+      if (x !== 0) segs.push({ p: [0, y], q: [x, y], c: C.blue, w: 2.5, dash: '6 5' });
+      var pts = [{ x: x, y: y, l: 'P' + pt([x, y]), c: C.red, r: 7, pos: y >= 0 ? 'ne' : 'se' }];
+      if (x !== y) pts.push({ x: y, y: x, l: '(' + n(y) + ', ' + n(x) + ')', c: C.muted, r: 4, pos: 'nw' });
+      $('pp-svg').innerHTML = plane(F, { segs: segs, pts: pts, aria: 'The point plotted with its distances from both axes' });
+      var o = '<p>P' + pt([x, y]) + ' lies in ' + where(x, y) + '.</p>';
+      o += '<p>Distance from the <b>y-axis</b> = |x| = ' + n(Math.abs(x)) + ' (blue), from the <b>x-axis</b> = |y| = ' + n(Math.abs(y)) + ' (green).</p>';
+      o += '<p>Distance from O = √(' + br(x) + '² + ' + br(y) + '²) = <b>' + surdLong(x * x + y * y) + '</b></p>';
+      o += x === y ? '<p>Here x = y, so (x, y) and (y, x) are the <b>same</b> point.</p>' : '<p class="muted">The grey dot is (' + n(y) + ', ' + n(x) + '): a different point, because x ≠ y.</p>';
+      o += '<p class="muted">Mirror in y-axis: (' + n(-x) + ', ' + n(y) + ') · mirror in x-axis: (' + n(x) + ', ' + n(-y) + ')</p>';
+      $('pp-out').innerHTML = o;
+    }
+    ['pp-x', 'pp-y'].forEach(function (id) { $(id).addEventListener('input', run); });
+    $('pp-swap').addEventListener('click', function () { var t = $('pp-x').value; $('pp-x').value = $('pp-y').value; $('pp-y').value = t; run(); });
+    segPick($('pp-quick'), function (b) { var v = b.dataset.v.split(','); $('pp-x').value = v[0]; $('pp-y').value = v[1]; run(); });
+    run();
+  })();
+  // ---------- Lab 2: distance ----------
+  (function () {
+    if (!$('lab-ds')) return;
+    var ids = ['ds-x1', 'ds-y1', 'ds-x2', 'ds-y2'];
+    function run() {
+      var v = ids.map(val), P = [v[0], v[1]], Q = [v[2], v[3]], dx = Q[0] - P[0], dy = Q[1] - P[1], d2 = dx * dx + dy * dy, T = [Q[0], P[1]];
+      var F = frame([P, Q]);
+      $('ds-svg').innerHTML = plane(F, { segs: [{ p: P, q: T, c: C.blue, w: 2.5, dash: '6 5' }, { p: T, q: Q, c: C.green, w: 2.5, dash: '6 5' }, { p: P, q: Q, c: C.red, w: 3.5 }], pts: [{ x: P[0], y: P[1], l: 'P' + pt(P), c: C.ink, pos: 'sw' }, { x: Q[0], y: Q[1], l: 'Q' + pt(Q), c: C.ink, pos: 'ne' }], aria: 'Segment PQ with its horizontal and vertical legs' });
+      var o = '<p>x₂ − x₁ = ' + n(Q[0]) + ' − ' + br(P[0]) + ' = <b>' + n(dx) + '</b></p>';
+      o += '<p>y₂ − y₁ = ' + n(Q[1]) + ' − ' + br(P[1]) + ' = <b>' + n(dy) + '</b></p>';
+      o += '<p>PQ² = ' + br(dx) + '² + ' + br(dy) + '² = ' + n(dx * dx) + ' + ' + n(dy * dy) + ' = <b>' + n(d2) + '</b></p>';
+      o += '<p>PQ = √' + n(d2) + ' = <b>' + surdLong(d2) + '</b> units</p>';
+      if (dx === 0 || dy === 0) o += '<p class="muted">The points lie on a line parallel to an axis, so the distance is just |' + (dx === 0 ? 'y₂ − y₁' : 'x₂ − x₁') + '|.</p>';
+      $('ds-out').innerHTML = o;
+    }
+    ids.forEach(function (id) { $(id).addEventListener('input', run); });
+    segPick($('ds-quick'), function (b) { b.dataset.v.split(',').forEach(function (x, i) { $(ids[i]).value = x; }); run(); });
+    run();
+  })();
+  // ---------- Lab 3: shape detective ----------
+  (function () {
+    if (!$('lab-sp4')) return;
+    var ids = ['sp-A', 'sp-B', 'sp-C', 'sp-D'], L = ['A', 'B', 'C', 'D'];
+    function parse(s) { var p = s.replace(/[()\s]/g, '').replace(/−/g, '-').split(','); var x = parseFloat(p[0]), y = parseFloat(p[1]); return isFinite(x) && isFinite(y) ? [x, y] : null; }
+    function d2(P, Q) { return (P[0] - Q[0]) * (P[0] - Q[0]) + (P[1] - Q[1]) * (P[1] - Q[1]); }
+    function eq(a, b) { return Math.abs(a - b) < 1e-9 * Math.max(1, a, b); }
+    function cross(P, Q, R) { return (Q[0] - P[0]) * (R[1] - P[1]) - (Q[1] - P[1]) * (R[0] - P[0]); }
+    function run() {
+      var V = ids.map(function (id) { return parse($(id).value); });
+      if (V.some(function (p) { return !p; })) { $('sp4-out').innerHTML = 'Type each vertex as x,y (for example 3,4).'; $('sp4-svg').innerHTML = ''; return; }
+      var S = [d2(V[0], V[1]), d2(V[1], V[2]), d2(V[2], V[3]), d2(V[3], V[0])], D1 = d2(V[0], V[2]), D2 = d2(V[1], V[3]);
+      var names = ['AB', 'BC', 'CD', 'DA'];
+      var o = '<p>' + S.map(function (s, i) { return names[i] + ' = ' + surd(s); }).join(', ') + '</p><p>Diagonals: AC = ' + surd(D1) + ', BD = ' + surd(D2) + '</p>';
+      var col = null;
+      for (var i = 0; i < 4 && !col; i++) { var a = V[i], b = V[(i + 1) % 4], c = V[(i + 2) % 4]; if (Math.abs(cross(a, b, c)) < 1e-9) col = L[i] + ', ' + L[(i + 1) % 4] + ', ' + L[(i + 2) % 4]; }
+      var verdict, why;
+      if (col) { verdict = 'Not a quadrilateral'; why = 'Points ' + col + ' are collinear (the longest of the three distances equals the sum of the other two).'; }
+      else {
+        var mid = eq(V[0][0] + V[2][0], V[1][0] + V[3][0]) && eq(V[0][1] + V[2][1], V[1][1] + V[3][1]);
+        var allEq = eq(S[0], S[1]) && eq(S[1], S[2]) && eq(S[2], S[3]), oppEq = eq(S[0], S[2]) && eq(S[1], S[3]), dEq = eq(D1, D2);
+        if (mid && allEq && dEq) { verdict = 'Square'; why = 'All four sides equal and the diagonals are equal.'; }
+        else if (mid && allEq) { verdict = 'Rhombus'; why = 'All four sides equal, but the diagonals are not equal.'; }
+        else if (mid && dEq) { verdict = 'Rectangle'; why = 'Opposite sides equal and the diagonals are equal.'; }
+        else if (mid) { verdict = 'Parallelogram'; why = 'Opposite sides equal (the diagonals bisect each other), diagonals not equal, sides not all equal.'; }
+        else if (oppEq) { verdict = 'Crossed figure'; why = 'Opposite sides are equal but the diagonals do not bisect each other: check the order of the vertices.'; }
+        else { verdict = 'Just a quadrilateral'; why = 'Opposite sides are not equal.'; }
+        if (mid) o += '<p class="muted">Mid-point of AC = mid-point of BD = ' + pt([(V[0][0] + V[2][0]) / 2, (V[0][1] + V[2][1]) / 2]) + '.</p>';
+      }
+      o += '<p>Verdict: <b>' + verdict + '</b>. ' + why + '</p>';
+      $('sp4-out').innerHTML = o;
+      var F = frame(V), cl = col ? C.red : C.violet;
+      $('sp4-svg').innerHTML = plane(F, { polys: [{ pts: V, fill: col ? 'rgba(229,57,53,.08)' : 'rgba(124,92,214,.16)', c: cl }], segs: col ? [] : [{ p: V[0], q: V[2], c: C.muted, w: 1.5, dash: '5 5' }, { p: V[1], q: V[3], c: C.muted, w: 1.5, dash: '5 5' }], pts: V.map(function (p, i) { return { x: p[0], y: p[1], l: L[i], c: C.ink, pos: ['sw', 'nw', 'ne', 'se'][i] }; }), aria: 'The four entered vertices joined in order' });
+    }
+    ids.forEach(function (id) { $(id).addEventListener('input', run); });
+    segPick($('sp4-quick'), function (b) { b.dataset.v.split('|').forEach(function (x, i) { $(ids[i]).value = x; }); run(); });
+    run();
+  })();
+
+  // ================= games =================
+  var ST = MTC.stars('mt-coord9-stars', { qq: 5, dd: 5, mr: 5 }, 'ga-total', 'Grid Master');
+  function uniq(arr, ans, filler) { var u = arr.filter(function (v, k) { return arr.indexOf(v) === k; }); var t = 1; while (u.length < 4) { u.push(filler(t++)); u = u.filter(function (v, k) { return u.indexOf(v) === k; }); } return u.slice(0, 4); }
+  function P2(x, y) { return '(' + fmt(x) + ', ' + fmt(y) + ')'; }
+
+  MTC.mcqGame({ id: 'qq', q: 'gq-q', opts: 'gq-opts', out: 'gq-out', start: 'gq-start', timer: 'gq-t', time: 60, n: 12, stars: ST, bank: function () {
+    var out = [], all = ['Quadrant I', 'Quadrant II', 'Quadrant III', 'Quadrant IV', 'x-axis', 'y-axis'];
+    for (var i = 0; i < 16; i++) {
+      var x = rint(-9, 9), y = rint(-9, 9);
+      if (i % 5 === 0) x = 0; else if (i % 7 === 0) y = 0;
+      if (x === 0 && y === 0) y = 3;
+      var ans = x === 0 ? 'y-axis' : y === 0 ? 'x-axis' : x > 0 ? (y > 0 ? 'Quadrant I' : 'Quadrant IV') : (y > 0 ? 'Quadrant II' : 'Quadrant III');
+      var wrong = all.filter(function (a) { return a !== ans; }).sort(function () { return Math.random() - .5; }).slice(0, 3);
+      out.push({ q: 'Where does ' + P2(x, y) + ' lie?', opts: [ans].concat(wrong), a: 0, why: x === 0 || y === 0 ? 'One coordinate is 0, so it is on an axis (no quadrant).' : 'Signs (' + (x > 0 ? '+' : '−') + ', ' + (y > 0 ? '+' : '−') + ') ⇒ ' + ans });
+    }
+    return out;
+  } });
+
+  MTC.mcqGame({ id: 'dd', q: 'gd-q', opts: 'gd-opts', out: 'gd-out', start: 'gd-start', timer: 'gd-t', time: 90, n: 10, stars: ST, bank: function () {
+    var tri = [[3, 4], [6, 8], [5, 12], [8, 15], [0, 5], [7, 0], [1, 1], [1, 2], [2, 2], [1, 3], [2, 3]], out = [];
+    for (var i = 0; i < 14; i++) {
+      var t = tri[rint(0, tri.length - 1)], a = t[0] * (rint(0, 1) ? 1 : -1), b = t[1] * (rint(0, 1) ? 1 : -1);
+      if (rint(0, 1)) { var s = a; a = b; b = s; }
+      var x1 = rint(-6, 6), y1 = rint(-6, 6), x2 = x1 + a, y2 = y1 + b, N = a * a + b * b;
+      var ans = surd(N), w = [String(Math.abs(a) + Math.abs(b)), surd(N + 2 * Math.abs(a * b) || 2), surd(Math.abs(a * a - b * b) || 3), surd(N + 1)];
+      out.push({ q: 'Distance between ' + P2(x1, y1) + ' and ' + P2(x2, y2) + '?', opts: uniq([ans].concat(w), ans, function (k) { return surd(N + k + 1); }), a: 0, why: 'Shifts ' + fmt(a) + ' and ' + fmt(b) + ' ⇒ d = √(' + (a * a) + ' + ' + (b * b) + ') = ' + ans });
+    }
+    return out;
+  } });
+
+  MTC.mcqGame({ id: 'mr', q: 'gm-q', opts: 'gm-opts', out: 'gm-out', start: 'gm-start', n: 8, stars: ST, bank: function () {
+    var out = [];
+    for (var i = 0; i < 12; i++) {
+      var x = rint(-8, 8) || 2, y = rint(-8, 8) || -3, k = i % 3;
+      if (k === 0) out.push({ q: 'Mirror image of ' + P2(x, y) + ' in the y-axis?', opts: uniq([P2(-x, y), P2(x, -y), P2(-x, -y), P2(y, x)], 0, function (t) { return P2(-x + t, y); }), a: 0, why: 'Reflection in the y-axis: (x, y) → (−x, y).' });
+      else if (k === 1) out.push({ q: 'Mirror image of ' + P2(x, y) + ' in the x-axis?', opts: uniq([P2(x, -y), P2(-x, y), P2(-x, -y), P2(y, x)], 0, function (t) { return P2(x, -y + t); }), a: 0, why: 'Reflection in the x-axis: (x, y) → (x, −y).' });
+      else { var dx = 2 * rint(-4, 4), dy = 2 * rint(-4, 4) || 4, A = [x, y], B = [x + dx, y + dy], M = [x + dx / 2, y + dy / 2];
+        out.push({ q: 'Mid-point of ' + P2(A[0], A[1]) + ' and ' + P2(B[0], B[1]) + '?', opts: uniq([P2(M[0], M[1]), P2(A[0] + B[0], A[1] + B[1]), P2(dx / 2, dy / 2), P2(M[1], M[0])], 0, function (t) { return P2(M[0] + t, M[1]); }), a: 0, why: 'Average the x’s and the y’s: ' + P2(M[0], M[1]) }); }
+    }
+    return out;
+  } });
+})();
+
+</script>
+<script src="/assets/js/notes-kit.js" defer></script>
+</body>
+</html>

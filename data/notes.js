@@ -36,7 +36,8 @@ window.MT_NOTES = {
       { title: "Our Environment", label: "Chapter 13: colourful CBSE notes with food chain, food web, energy pyramid and ozone diagrams, energy and poison pyramid, food-web breaker and ozone shield labs, an activity for every topic, 3 games, CBSE board questions 2023–2026 with step marks, A–E practice and all NCERT answers", file: "notes/class10-science-our-environment.pdf", page: "notes/class10-science-our-environment.html" } ] },
     // Class 9 has NEW NCERT books from 2026-27 (Ganita Manjari, Exploration).
     // Only topic names are listed here — replace with your chapter list.
-    { cls: 9, subject: "Maths", book: "NCERT Ganita Manjari", chapters: [ "Number Systems",
+    { cls: 9, subject: "Maths", book: "NCERT Ganita Manjari", chapters: [
+      { title: "Orienting Yourself: The Use of Coordinates", label: "Chapter 1: notes, textbook diagrams, point plotter, distance lab, shape detective, 3 games and all exercise answers", file: "notes/class9-maths-coordinates.pdf", page: "notes/class9-maths-coordinates.html", solutions: "notes/class9-maths-coordinates-ncert-solutions.html" },
       { title: "Circles", label: "Complete guide: notes, all 12 theorem proofs and solutions", file: "notes/class9-maths-circles.pdf", page: "notes/class9-maths-circles.html", solutions: "notes/class9-maths-circles-ncert-solutions.html" },
       { title: "Measuring Space: Perimeter and Area", label: "Chapter 6: notes, textbook diagrams and all exercise solutions", file: "notes/class9-maths-perimeter-and-area.pdf", page: "notes/class9-maths-perimeter-and-area.html", solutions: "notes/class9-maths-perimeter-and-area-ncert-solutions.html" },
       { title: "The Mathematics of Maybe: Probability", label: "Chapter 7: notes, coin and dice lab, tree diagrams and all solutions", file: "notes/class9-maths-probability.pdf", page: "notes/class9-maths-probability.html", solutions: "notes/class9-maths-probability-ncert-solutions.html" },
