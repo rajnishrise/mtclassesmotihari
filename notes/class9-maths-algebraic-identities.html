@@ -1,0 +1,1760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exploring Algebraic Identities | Class 9 Maths Chapter 4 Notes (Ganita Manjari) with Algebra Tiles | MT Classes Motihari</title>
+<meta name="description" content="Class 9 Maths (NCERT Ganita Manjari) Chapter 4, Exploring Algebraic Identities. Easy notes with textbook pictures: equation vs identity, (a + b)² and (a − b)² as squares, factorising with identities, (a + b + c)², Shridharacharya's squaring trick, algebra tiles, splitting the middle term, (a + b)³, x³ ± y³, x³ + y³ + z³ − 3xyz and simplifying rational expressions. With an identity checker, algebra-tile factoriser, mental squaring lab, 3 games, a quiz and all exercise answers.">
+<meta property="og:title" content="Exploring Algebraic Identities | Class 9 Maths Chapter 4 Notes (Ganita Manjari) with Algebra Tiles | MT Classes Motihari">
+<meta property="og:description" content="Class 9 Maths (NCERT Ganita Manjari) Chapter 4, Exploring Algebraic Identities. Easy notes with textbook pictures: equation vs identity, (a + b)² and (a − b)² as squares, factorising with identities, (a + b + c)², Shridharacharya's squaring trick, algebra tiles, splitting the middle term, (a + b)³, x³ ± y³, x³ + y³ + z³ − 3xyz and simplifying rational expressions. With an identity checker, algebra-tile factoriser, mental squaring lab, 3 games, a quiz and all exercise answers.">
+<meta name="theme-color" content="#0E2148">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0E2148;--navy2:#2A4A86;--gold:#E3B23C;--goldd:#8A6510;--goldt:#FFF5DA;--bluet:#EAF0FA;
+--red:#D9534F;--redd:#9E2F2C;--redt:#FDEDEC;--ink:#1D2433;--muted:#5B6475;--line:#D5DDEB;--page:#F4F7FC;--green:#2E7D4F}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 18px/1.65 'Mukta','Noto Sans','Segoe UI',system-ui,sans-serif}
+h1,h2,h3,h4{font-family:'Baloo 2','Mukta',system-ui,sans-serif;color:var(--navy);line-height:1.2;margin:0}
+a{color:var(--navy2)}
+sup,sub{line-height:0}
+.progress{position:fixed;top:0;left:0;height:4px;width:0;background:var(--gold);z-index:50}
+
+/* hero */
+.hero{background:radial-gradient(120% 140% at 85% 20%,#1D3D7A 0,var(--navy) 55%,#081530 100%);color:#fff;overflow:hidden}
+.hero-in{max-width:1080px;margin:0 auto;padding:28px 22px 40px;display:grid;grid-template-columns:1.25fr 1fr;gap:12px;align-items:center}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;color:#E9EEF8;text-decoration:none}
+.brand .mono{width:42px;height:42px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font:800 17px 'Baloo 2',sans-serif;color:var(--gold)}
+.hero h1{color:#fff;font-size:clamp(40px,7vw,72px);font-weight:800;letter-spacing:-.5px;margin:22px 0 6px}
+.hero .sub{color:#CBD6EE;font-size:19px;margin:0 0 16px}
+.hero .pitch{color:#fff;max-width:34ch;font-size:19px;margin:0 0 22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;font:700 16px 'Mukta',sans-serif;text-decoration:none;cursor:pointer;border:2px solid var(--gold)}
+.btn.solid{background:var(--gold);color:var(--navy)}
+.btn.ghost{background:transparent;color:#fff}
+.btn:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #7FB2FF;outline-offset:2px}
+.hero-atom svg{width:100%;max-width:400px;display:block;margin:0 auto}
+
+/* layout */
+main{max-width:820px;margin:0 auto;padding:0 18px 40px}
+.toc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:-26px 0 34px;position:relative;box-shadow:0 10px 30px -18px rgba(14,33,72,.45)}
+.toc h2{font-size:22px;margin-bottom:8px}
+.toc ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:2px 18px}
+.toc a{display:flex;gap:10px;padding:5px 0;text-decoration:none;color:var(--ink);border-bottom:1px dashed var(--line)}
+.toc a span{color:var(--goldd);font-weight:700;min-width:2.4em}
+section{margin:0 0 46px;scroll-margin-top:14px}
+.sec-head{display:flex;align-items:center;gap:14px;margin:0 0 14px}
+.sec-num{flex:none;width:60px;height:60px;border-radius:50%;border:2.5px solid var(--gold);display:grid;place-items:center;font:800 19px 'Baloo 2',sans-serif;color:var(--navy);position:relative;background:#fff}
+.sec-num::after{content:"";position:absolute;width:11px;height:11px;border-radius:50%;background:var(--gold);border:2px solid var(--navy);top:2px;right:2px}
+.sec-head h2{font-size:clamp(26px,4.4vw,34px);font-weight:800}
+h3{font-size:23px;margin:28px 0 8px}
+h4{font-size:19px;margin:18px 0 6px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 14px;padding-left:1.25em}
+li{margin:3px 0}
+b,strong{color:var(--navy);font-weight:700}
+.term{color:var(--navy);font-weight:700;background:linear-gradient(transparent 62%,#FFE6A3 0)}
+.muted{color:var(--muted)}
+.lead{font-size:19.5px}
+
+/* callouts */
+.box{border-radius:14px;padding:14px 18px;margin:16px 0}
+.box>h4:first-child{margin-top:0;font-size:18px}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+.key{background:var(--goldt);border-left:6px solid var(--gold)}
+.think{background:var(--bluet);border:1.5px solid #B9CBEA}
+.alert{background:var(--redt);border-left:6px solid var(--red)}
+.alert h4{color:var(--redd)}
+.trick{background:#fff;border:2px dashed var(--gold)}
+.wow{background:var(--navy);color:#E9EEF8}
+.wow h4,.wow b{color:var(--gold)}
+.formula{display:grid;gap:8px;background:#fff;border:2px solid var(--navy);border-radius:14px;padding:16px 18px;margin:16px 0}
+.formula div{font:700 20px 'Baloo 2',sans-serif;color:var(--navy)}
+.formula small{display:block;font:400 15px 'Mukta',sans-serif;color:var(--muted)}
+
+/* figures */
+.fig{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:18px 0}
+.fig svg.dg{width:100%;height:auto;display:block}
+.dg text{font-family:'Mukta','Noto Sans',system-ui,sans-serif}
+.fig figcaption{font-size:15px;color:var(--muted);margin-top:10px;padding-top:8px;border-top:1px dashed var(--line)}
+.fig figcaption b{color:var(--navy)}
+.zoomable{cursor:zoom-in;position:relative}
+.zoom-hint{display:none}
+.overlay{position:fixed;inset:0;background:#F4F7FC;z-index:100;overflow:auto;-webkit-overflow-scrolling:touch}
+.overlay .ov-in{padding:58px 14px 24px;min-width:min-content}
+.overlay svg{display:block;margin:0 auto;height:auto}
+.overlay button{position:fixed;top:10px;right:12px;z-index:101;border:0;border-radius:999px;background:var(--navy);color:#fff;font:700 16px 'Mukta',sans-serif;padding:8px 16px;cursor:pointer}
+
+/* grids of small diagrams */
+.atom-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.atom-grid.four{grid-template-columns:repeat(4,1fr)}
+.atom-card{margin:0;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:6px 4px 8px;text-align:center}
+.atom-card svg{width:100%;max-width:120px;height:auto;display:block;margin:0 auto}
+.atom-card figcaption{font-size:14px;line-height:1.3;display:flex;flex-direction:column;border:0;margin:2px 0 0;padding:0}
+.atom-card .cfg{font-weight:700;color:var(--goldd)}
+.val-grid,.iso-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.val-card,.iso-card{margin:0;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.val-card h4{margin:0;color:var(--goldd)}
+.val-card svg,.iso-card svg{width:100%;height:auto;display:block}
+.val-card figcaption,.iso-card figcaption{font-size:14.5px;line-height:1.4;color:var(--ink);border:0;margin:4px 0 0;padding:0;display:flex;flex-direction:column}
+.dalton-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.dalton{margin:0;text-align:center}
+.dalton svg{width:62px;height:62px;display:block;margin:0 auto}
+.dalton figcaption{font-size:14px;border:0;margin:2px 0 0;padding:0}
+.tl-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;counter-reset:none}
+.tl-step{position:relative;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;align-items:center;text-align:center;font-size:15px;line-height:1.35;margin:0}
+.tl-step svg{width:96px;height:96px;margin:2px 0 4px}
+.tl-step .tl-yr{color:var(--goldd);font-weight:700;font-size:14px}
+.tl-num{position:absolute;top:8px;left:8px;width:26px;height:26px;border-radius:50%;background:var(--navy);color:var(--gold);font:800 14px/26px 'Baloo 2',sans-serif}
+.iso{display:inline-flex;align-items:center;font-weight:700}
+.iso-n{display:inline-flex;flex-direction:column;align-items:flex-end;font-size:.62em;line-height:1.05;margin-right:1px}
+.iso-n sup,.iso-n sub{line-height:1.05;vertical-align:baseline;position:static}
+
+/* tables */
+.tbl-wrap{overflow-x:auto;margin:14px 0;border-radius:12px;border:1px solid var(--line);background:#fff}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th{background:var(--navy);color:#fff;font-weight:600;text-align:left;padding:9px 10px}
+td{padding:8px 10px;border-top:1px solid var(--line)}
+tr:nth-child(even) td{background:#F7F9FD}
+.tbl-c td,.tbl-c th{text-align:center}
+.compact td,.compact th{padding:6px 7px;font-size:15px}
+
+/* element tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px;margin:14px 0}
+.tile{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:6px 6px 8px;text-align:center;line-height:1.2}
+.tile b{display:block;font:800 26px 'Baloo 2',sans-serif;color:var(--navy)}
+.tile span{font-size:13.5px;color:var(--ink)}
+.tile i{display:block;font-size:12.5px;color:var(--goldd)}
+.tile.latin{border-color:var(--gold);background:var(--goldt)}
+
+/* scientists */
+.sci-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.sci{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:start}
+.sci .ini{width:48px;height:48px;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;font:800 17px 'Baloo 2',sans-serif}
+.sci h4{margin:0;font-size:18px}
+.sci p{margin:2px 0 0;font-size:15.5px;line-height:1.45}
+.sci .yr{color:var(--goldd);font-weight:700}
+
+/* Q&A */
+details.qa{background:#fff;border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 14px}
+details.qa summary{cursor:pointer;padding:11px 0;font-weight:600;list-style:none;display:flex;gap:10px}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::before{content:"+";flex:none;width:24px;height:24px;border-radius:50%;background:var(--goldt);color:var(--goldd);font-weight:800;display:grid;place-items:center;margin-top:2px}
+details.qa[open] summary::before{content:"−"}
+details.qa .ans{padding:0 0 12px 34px}
+.qnum{color:var(--goldd);font-weight:800;flex:none}
+.group-title{font-size:21px;margin:26px 0 6px}
+
+/* quiz */
+.quiz{counter-reset:q}
+.q{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.q p{font-weight:600;margin-bottom:8px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opt{font:500 16px 'Mukta',sans-serif;text-align:left;padding:8px 12px;border-radius:10px;border:1.5px solid var(--line);background:#FBFCFF;color:var(--ink);cursor:pointer}
+.opt.right{background:#E7F6EC;border-color:var(--green);color:#185C34;font-weight:700}
+.opt.wrong{background:var(--redt);border-color:var(--red);color:var(--redd)}
+.why{display:none;margin:8px 0 0;font-size:15.5px;color:var(--muted)}
+.q.done .why{display:block}
+.score{font-weight:700;color:var(--navy)}
+
+footer{background:var(--navy);color:#CBD6EE;padding:28px 18px;text-align:center;font-size:15.5px}
+footer b{color:var(--gold)}
+footer a{color:#fff}
+
+@media (max-width:760px){
+  body{font-size:17px}
+  .hero-in{grid-template-columns:1fr;padding:20px 18px 46px}
+  .hero-atom{order:-1;margin:-4px 0 -18px}
+  .hero-atom svg{max-width:220px}
+  .hero h1{margin-top:8px}
+  .toc ol{grid-template-columns:1fr}
+  .atom-grid{grid-template-columns:repeat(3,1fr)}
+  .atom-grid.four{grid-template-columns:repeat(2,1fr)}
+  .val-grid{grid-template-columns:1fr}
+  .val-card svg{max-width:320px;margin:0 auto}
+  .dalton-grid{grid-template-columns:repeat(4,1fr)}
+  .tl-grid{grid-template-columns:repeat(2,1fr)}
+  .sci-grid{grid-template-columns:1fr}
+  .opts{grid-template-columns:1fr}
+  .fig{padding:10px;margin-left:-8px;margin-right:-8px}
+  .zoomable .zoom-hint{display:block;font-size:13px;color:var(--navy2);font-weight:600;margin-top:6px}
+  table{font-size:15px}
+}
+@media (max-width:420px){.iso-card figcaption{font-size:13px}.iso-grid{gap:6px}.iso-card{padding:6px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+  body{background:#fff;font-size:12pt}
+  .progress,.btns,.toc,.zoom-hint,.overlay,.no-print{display:none!important}
+  .hero{background:#fff;color:var(--navy);border-bottom:3px solid var(--gold)}
+  .hero h1,.hero .pitch,.hero .sub,.brand{color:var(--navy)!important}
+  .hero-atom svg{max-width:180px}
+  section{margin-bottom:18px}
+  .fig,.box,.q,details.qa,.sci,.tl-step,.atom-card,.card,.idea,.formula,tr{break-inside:avoid}
+  h2,h3,h4,.sec-head{break-after:avoid}
+  .hero-in{grid-template-columns:1fr 140px;padding:6px 0 10px}
+  .hero-atom{order:0;margin:0}
+  .hero h1{font-size:34pt;margin:8px 0 4px}
+  .hero .pitch{max-width:none}
+  main{padding:0}
+  .fig{padding:8px;margin:10px 0}
+  .fig svg.dg.narrow,.duo>svg{max-width:300px}
+  .fig svg.dg{max-height:330px}
+  .cards2 svg,.lith-grid svg{max-height:200px}
+  .atom-grid{grid-template-columns:repeat(6,1fr)}
+  .val-grid,.iso-grid{grid-template-columns:repeat(3,1fr)}
+  .tl-grid{grid-template-columns:repeat(6,1fr)}
+  .tl-step svg{width:70px;height:70px}
+  .sci-grid{grid-template-columns:1fr 1fr}
+  .duo{grid-template-columns:1fr 1fr}
+  .cards2.stack-m{grid-template-columns:1fr 1fr}
+  .opts{grid-template-columns:repeat(4,1fr)}
+  .opt[data-c]{background:#E7F6EC;border-color:var(--green);font-weight:700}
+  .why{display:block}
+  footer{background:#fff;color:var(--ink);border-top:2px solid var(--gold)}
+}
+
+/* phone-friendly figure layouts */
+.fig svg.dg.narrow{max-width:470px;margin:0 auto}
+.cards2{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:stretch}
+.card{margin:0;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;justify-content:space-between}
+.card svg{width:100%;height:auto;display:block}
+.card figcaption{font-size:15px;line-height:1.4;color:var(--ink);border:0;margin:8px 0 0;padding:0;display:flex;flex-direction:column;text-align:center}
+.card figcaption b{font-size:16px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:center}
+.duo>svg{width:100%;height:auto;max-width:440px;margin:0 auto;display:block}
+.legend{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.legend li{display:flex;gap:10px;align-items:flex-start;margin:0;font-size:16.5px;line-height:1.45}
+.nb{flex:none;width:28px;height:28px;border-radius:50%;background:var(--navy);color:var(--gold);font:800 15px/28px 'Baloo 2',sans-serif;text-align:center;margin-top:1px}
+.pkey{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;font-size:14.5px;margin-top:10px}
+.pkey span{display:inline-flex;align-items:center;gap:6px}
+.pkey i{width:14px;height:14px;border-radius:50%;display:inline-block}
+.pk-p{background:var(--red);border:1.5px solid var(--redd)}.pk-n{background:#8D9AB3;border:1.5px solid #56647F}.pk-e{background:var(--gold);border:1.5px solid var(--navy)}
+.sizes{display:grid;gap:10px}
+.sizes div{display:flex;align-items:baseline;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding-bottom:6px}
+.sizes div span{font-weight:600;color:var(--muted)}
+.sizes div b{font:800 28px 'Baloo 2',sans-serif;color:var(--navy)}
+.sizes div b.red{color:var(--redd)}
+.sizes p{margin:4px 0 0;font-size:16.5px}
+.lith-grid{display:grid;grid-template-columns:1fr 1fr 1.5fr;gap:10px;align-items:stretch}
+.nota{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;padding:6px 4px}
+.nota p{margin:0;display:flex;flex-direction:column;font-size:15.5px;line-height:1.3}
+.nota p b{font-size:17px}
+.nota-l{display:grid;gap:34px;text-align:right}
+.nota-l .z b{color:var(--redd)}
+.nota-sym{display:flex;align-items:center;font-family:'Baloo 2',sans-serif;color:var(--navy)}
+.nota-sym .nn{display:flex;flex-direction:column;align-items:flex-end;font-weight:800;font-size:34px;line-height:1.15;margin-right:4px}
+.nota-sym .zz{color:var(--redd)}
+.nota-sym .ss{font-weight:800;font-size:96px;line-height:1}
+.calc p{font-size:17px}
+.calc .big{font:700 21px 'Baloo 2',sans-serif;color:var(--navy);background:var(--goldt);border:1.5px solid var(--gold);border-radius:12px;padding:10px 14px}
+.gold{color:var(--goldd)!important}
+.ideas{display:grid;gap:10px;margin:14px 0}
+.idea{background:#fff;border:1px solid var(--line);border-left:6px solid var(--navy);border-radius:12px;padding:10px 14px}
+.idea h4{margin:0 0 2px;font-size:18px}
+.idea h4 span{font:600 14.5px 'Mukta',sans-serif;color:var(--goldd);margin-left:6px}
+.idea p{margin:0;font-size:16.5px}
+@media (max-width:760px){
+  .duo{grid-template-columns:1fr;gap:12px}
+  .cards2.stack-m{grid-template-columns:1fr}
+  .cards2.stack-m svg{max-width:360px;margin:0 auto}
+  .lith-grid{grid-template-columns:1fr 1fr}
+  .lith-grid .big{grid-column:1/-1}
+  .lith-grid .big svg{max-width:260px;margin:0 auto}
+  .card figcaption{font-size:14px}
+  .nota{gap:8px}
+  .nota p{font-size:13.5px}.nota p b{font-size:14.5px}
+  .nota-sym .ss{font-size:72px}.nota-sym .nn{font-size:26px}
+  .nota-l{gap:22px}
+  .legend li{font-size:16px}
+}
+.sec-num.word{font-size:14px;letter-spacing:-.2px}
+th small{font-weight:400;opacity:.85;font-size:12px}
+@media (max-width:760px){
+  .opts{grid-template-columns:1fr 1fr}
+  .formula div{font-size:17px}
+  .nota{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .nota-sym{order:-1}
+  .nota-l{display:flex;gap:18px;text-align:center}
+  .nota p{font-size:14.5px}.nota p b{font-size:15.5px}
+}
+
+
+/* photo/raster diagrams */
+.fig img{width:100%;height:auto;display:block;border-radius:8px}
+.fig.narrow img{max-width:min(520px,100%);margin:0 auto}
+.fig.small img{max-width:380px;margin:0 auto}
+.fig.tiny img{max-width:260px;margin:0 auto}
+.overlay img{display:block;margin:0 auto;height:auto;max-width:none;background:#fff;border-radius:8px}
+.figrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0;align-items:stretch}
+.figrow .fig{margin:0;display:flex;flex-direction:column;justify-content:space-between}
+.figrow .fig figcaption{font-size:14px;text-align:center}
+.inl{display:inline-block;vertical-align:middle;max-height:1.9em;width:auto}
+.steps{counter-reset:st;list-style:none;padding:0}
+.steps>li{counter-increment:st;position:relative;padding-left:40px;margin:10px 0}
+.steps>li::before{content:counter(st);position:absolute;left:0;top:1px;width:28px;height:28px;border-radius:50%;background:var(--navy);color:var(--gold);font:800 15px/28px 'Baloo 2',sans-serif;text-align:center}
+.proof{background:#fff;border:1px solid var(--line);border-left:6px solid var(--navy2);border-radius:12px;padding:12px 16px;margin:14px 0}
+.proof h4{margin-top:0}
+.proof .tbl-wrap{margin:8px 0}
+.chem{font-family:'Baloo 2',sans-serif;font-weight:700;color:var(--navy);background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:8px 12px;margin:8px 0;overflow-x:auto;white-space:nowrap}
+.chem small{font:400 14px 'Mukta',sans-serif;color:var(--muted);white-space:normal;display:block}
+.back{display:inline-block;margin:14px 0 0;color:#CBD6EE;font-size:15px}
+.hero .back{color:#CBD6EE;text-decoration:none}
+@media (max-width:760px){.figrow{grid-template-columns:repeat(2,minmax(0,1fr))}.chem{font-size:15px}}
+@media print{.overlay{display:none}.fig img{max-height:330px;width:auto;max-width:100%;margin:0 auto}}
+.flow{list-style:none;padding:0;margin:16px auto;display:grid;justify-items:center;max-width:540px}
+.flow li{background:#fff;border:1.5px solid var(--navy2);border-radius:12px;padding:8px 14px;text-align:center;width:100%;margin:0;font-weight:600;line-height:1.4}
+.flow li:first-child{background:var(--goldt);border-color:var(--gold)}
+.flow li:last-child{background:var(--navy);border-color:var(--navy);color:#fff}
+.flow li+li{margin-top:28px;position:relative}
+.flow li+li::before{content:"↓";position:absolute;top:-27px;left:50%;transform:translateX(-50%);color:var(--goldd);font:800 22px/26px 'Baloo 2',sans-serif}
+.snap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:14px 0}
+.box.calc{background:#fff;border:1.5px solid var(--line);border-left:6px solid var(--gold)}
+.box.calc .fig{margin:10px 0}
+.cards2>.fig{margin:0}
+
+
+/* chapter 9 extras */
+.snap .tbl-wrap table{font-size:15.5px}
+.snap .box.calc{margin:0}
+.box.calc .big{margin:6px 0 0}
+.ans .fig{margin:6px 0 10px}
+.chem{white-space:normal}
+
+/* chapter 3 extras: hero picture, tools, flowcharts */
+.hero-pic img{width:100%;height:auto;max-width:440px;display:block;margin:0 auto;border-radius:18px;border:3px solid var(--gold);box-shadow:0 18px 40px -20px rgba(0,0,0,.7)}
+.tool{background:#fff;border:2px solid var(--navy);border-radius:16px;padding:14px 16px;margin:18px 0}
+.tool>h4:first-child{margin:0 0 4px;font-size:19px}
+.tool .hint{font-size:15px;color:var(--muted);margin:0 0 10px}
+.tool input[type=range]{display:block;width:100%;accent-color:#0E2148;margin:6px 0 2px}
+.tool label{font-weight:600;font-size:16px}
+.tool svg{width:100%;height:auto;display:block}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.seg button,.tbtn{font:600 15.5px 'Mukta',sans-serif;padding:6px 14px;border-radius:999px;border:1.5px solid var(--line);background:#FBFCFF;color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.tbtn.solid{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.readout{background:var(--goldt);border:1.5px solid var(--gold);border-radius:12px;padding:8px 12px;font-weight:600;margin-top:10px}
+.readout b{font:800 19px 'Baloo 2',sans-serif}
+.tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center}
+.row-in{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:6px 0}
+.row-in input[type=number]{width:110px;font:600 17px 'Mukta',sans-serif;padding:5px 8px;border:1.5px solid var(--line);border-radius:10px}
+.bar{height:22px;border-radius:8px;background:#EEF2F9;overflow:hidden;margin:4px 0 8px}
+.bar i{display:block;height:100%;border-radius:8px}
+.tree{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.tree>div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}
+.tree h4{margin:0 0 8px;text-align:center;background:var(--navy);color:#fff;border-radius:10px;padding:6px}
+.tree .lvl{border-left:3px solid var(--gold);padding-left:10px;margin:8px 0}
+.tree .lvl b{display:block}
+.tree .lvl span{font-size:15px;color:var(--muted)}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.cards3 .fig{margin:0;display:flex;flex-direction:column}
+.cards3 .fig figcaption{font-size:14.5px}
+.cards3 .fig p{font-size:15px;margin:6px 0 0;line-height:1.45}
+.who{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px;margin:0}
+.who .clue{font:700 19px 'Baloo 2',sans-serif;color:var(--navy);min-height:3em;margin:4px 0 10px}
+.who .opts{margin-bottom:8px}
+.yes{color:var(--green);font-weight:700}.no{color:var(--redd);font-weight:700}
+@media (max-width:760px){
+  .tool-grid,.tree{grid-template-columns:1fr}
+  .cards3{grid-template-columns:1fr 1fr}
+  .hero-pic{order:-1;margin:0 0 -8px}
+  .hero-pic img{max-width:340px}
+}
+@media print{.hero-pic{order:0!important;margin:0!important}.hero-pic img{max-width:200px}.fig img{max-height:240px!important}.cards3 .fig img,.cards2 .fig img{max-height:200px!important}.duo{grid-template-columns:1fr 1fr!important}.ideas{gap:6px}.cards3{grid-template-columns:repeat(3,1fr)}.tree{grid-template-columns:1fr 1fr}.hero-in{grid-template-columns:1fr 200px}}
+
+/* chapter 11 extras */
+.hero h1{font-size:clamp(36px,6vw,60px)}
+hr.soft{border:0;border-top:1px dashed var(--line);margin:14px 0}
+.bead-found{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.bead-found span{display:inline-flex;gap:3px;padding:4px 7px;border:1.5px solid var(--line);border-radius:999px;background:#FBFCFF}
+.bead-found i{width:14px;height:14px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,.25)}
+.sci-photo{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:start}
+.sci-photo img{width:110px;height:auto;border-radius:12px;border:2px solid var(--gold);background:#fff}
+.sci-photo p{margin:0}
+.ans .fig{background:#fff}
+.cards2>.idea,.cards3>.idea{margin:0}
+.tool input[type=date]{font:600 16px 'Mukta',sans-serif;padding:5px 8px;border:1.5px solid var(--line);border-radius:10px}
+@media (max-width:760px){.sci-photo{grid-template-columns:84px 1fr}.sci-photo img{width:84px}.cards3{grid-template-columns:1fr}}
+@media print{.sci-photo img{width:80px}}
+.sec-num.long{font-size:15px;letter-spacing:-.3px}
+@media print{.cards3{grid-template-columns:repeat(3,1fr)!important}.cards3 .fig img,.cards2 .fig img{max-height:160px!important}}
+.vl{background:linear-gradient(135deg,#0E2148,#3730A3 60%,#7C3AED);border-radius:22px;padding:18px;color:#fff;box-shadow:0 14px 34px -18px rgba(14,33,72,.6)}
+.vl-head{display:flex;align-items:center;gap:12px;margin:2px 4px 12px}
+.vl-head .play{flex:none;width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:20px}
+.vl-head h2{color:#fff;font-size:clamp(22px,4vw,28px)}
+.vl-head p{margin:0;color:#CBD6EE;font-size:16px;line-height:1.3}
+.vl video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#000}
+.vl-ch{display:flex;flex-wrap:wrap;gap:8px;margin:12px 2px 2px}
+.vl-ch button{border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:5px 12px;font:600 15px 'Mukta',sans-serif;cursor:pointer}
+.vl-ch button b{color:var(--gold);font-weight:700;margin-right:4px}
+.vl-ch button.on,.vl-ch button:hover{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.vl-ch button.on b,.vl-ch button:hover b{color:var(--navy)}
+.vl-foot{margin:10px 4px 0;font-size:15px;color:#CBD6EE}
+@media(max-width:600px){.vl{padding:12px;border-radius:18px}.vl-ch{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}.vl-ch button{flex:none}}
+.vl-foot a{color:var(--gold)}
+.vl{background:linear-gradient(135deg,#0E2148,#3730A3 60%,#7C3AED);border-radius:22px;padding:18px;color:#fff;box-shadow:0 14px 34px -18px rgba(14,33,72,.6)}
+.vl-head{display:flex;align-items:center;gap:12px;margin:2px 4px 12px}
+.vl-head .play{flex:none;width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:20px}
+.vl-head h2{color:#fff;font-size:clamp(22px,4vw,28px)}
+.vl-head p{margin:0;color:#CBD6EE;font-size:16px;line-height:1.3}
+.vl video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#000}
+.vl-ch{display:flex;flex-wrap:wrap;gap:8px;margin:12px 2px 2px}
+.vl-ch button{border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:5px 12px;font:600 15px 'Mukta',sans-serif;cursor:pointer}
+.vl-ch button b{color:var(--gold);font-weight:700;margin-right:4px}
+.vl-ch button.on,.vl-ch button:hover{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.vl-ch button.on b,.vl-ch button:hover b{color:var(--navy)}
+.vl-foot{margin:10px 4px 0;font-size:15px;color:#CBD6EE}
+@media(max-width:600px){.vl{padding:12px;border-radius:18px}.vl-ch{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}.vl-ch button{flex:none}}
+.vl-foot a{color:var(--gold)}
+</style>
+<style>
+.pyq .qnum{flex:none}
+.yr{display:inline-block;background:var(--navy);color:var(--gold);font:700 13px/1.2 'Mukta',sans-serif;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.pyq details.qa summary{flex-wrap:wrap;row-gap:4px}
+.pyq{margin:6px 0}
+.score2{font-weight:700;color:var(--navy)}
+.stepper{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.stepper .st{border:1.5px solid var(--line);border-radius:12px;padding:6px;text-align:center;background:#FBFCFF;opacity:.55}
+.stepper .st.past{opacity:.85}
+.stepper .st.now{opacity:1;border-color:var(--gold);background:var(--goldt);box-shadow:0 0 0 2px var(--gold)}
+.stepper .em{display:block;font-size:24px;line-height:1.2}
+.stepper .nm{font-size:13.5px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:600 15.5px 'Mukta',sans-serif;padding:7px 14px;border-radius:12px;border:1.5px solid var(--navy2);background:#fff;color:var(--navy);cursor:pointer}
+.chip.ok{background:#E3F4EA;border-color:var(--green);color:#1F5A38}
+.chip.shake{animation:shk .35s}
+@keyframes shk{0%,100%{transform:none}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+#who .opts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fig.wide img{max-width:760px;margin:0 auto}
+@media (max-width:760px){.stepper{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.pyq{display:block!important}.yr{background:none;color:var(--navy);border:1px solid var(--navy)}}
+</style>
+<style>
+/* chapter 14 probability */
+#bag-svg{max-width:300px;margin:0 auto}
+#spin-svg{max-width:300px;margin:0 auto}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.12;font-size:.86em;margin:0 2px}
+.fr>span{display:block;padding:0 3px}
+.fr>span:first-child{border-bottom:1.6px solid currentColor}
+.formula .fr{font-size:.92em}
+.big .fr{font-size:.82em}
+.ebar{text-decoration:overline;text-decoration-thickness:2px}
+.quote{margin:0 0 16px;padding:12px 18px;border-left:5px solid var(--gold);background:#fff;border-radius:0 12px 12px 0;font-style:italic;color:var(--navy2)}
+.quote span{display:block;font-style:normal;color:var(--muted);font-size:15px;text-align:right}
+.sci-photo .fig img{width:110px}
+.snap{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.snap .big{font-size:18px}
+.tool select.sel{font:600 16px 'Mukta',sans-serif;padding:5px 8px;border:1.5px solid var(--line);border-radius:10px;background:#fff;max-width:100%}
+.deck{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:4px;margin:6px 0 4px}
+.pc{background:#fff;border:1.5px solid #9AA6BD;border-radius:6px;aspect-ratio:5/7;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;color:#1D2433;transition:opacity .2s,transform .2s}
+.pc b{font:800 15px 'Baloo 2',sans-serif;color:inherit}
+.pc i{font-style:normal;font-size:17px}
+.pc.red{color:#C0392B}
+.pc.off{opacity:.18}
+.pc:not(.off){border-color:var(--gold);background:#FFFBEF}
+.pc.pick{transform:scale(1.18);box-shadow:0 0 0 3px #2A4A86;opacity:1;z-index:1;position:relative}
+.bag-ctl{display:flex;flex-wrap:wrap;gap:8px 16px;margin:4px 0 8px}
+.bag-c{display:flex;align-items:center;gap:6px}
+.bag-c i{width:16px;height:16px;border-radius:50%;display:inline-block}
+.bag-c span{min-width:3.4em;font-weight:600}
+.bag-c b{min-width:1.4em;text-align:center;font:800 18px 'Baloo 2',sans-serif}
+.bag-c .tbtn{padding:2px 12px;font-size:18px;line-height:1.2}
+.bag-row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:600}
+.bag-row i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.dgrid{font-size:14.5px}
+.dgrid th,.dgrid td{text-align:center;padding:6px 4px}
+.dgrid th.g{background:#6B7280}
+.dgrid th.b{background:#2A4A86;width:44px}
+.dgrid th.corner{font-size:12px;font-weight:600;background:var(--navy);white-space:nowrap}
+.dgrid td{transition:background .2s;white-space:nowrap;border-left:1px solid var(--line)}
+.dgrid tr:nth-child(even) td{background:#fff}
+.dgrid td.on,.dgrid tr:nth-child(even) td.on{background:#FFE6A3;color:#6B4A00;font-weight:700}
+.numgrid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin:8px 0}
+.numgrid span{text-align:center;font-size:13.5px;padding:3px 0;border-radius:6px;background:#F4F7FC;color:#5B6475}
+.numgrid span.on{background:var(--gold);color:var(--navy);font-weight:700}
+.row-in input[type=number]{width:80px}
+.coin3d{width:96px;height:96px;border-radius:50%;margin:0 auto;display:grid;place-items:center;font:800 42px 'Baloo 2',sans-serif;color:var(--navy);background:radial-gradient(circle at 35% 35%,#FFE7A6,#E3B23C 60%,#8A6510);border:3px solid #8A6510;box-shadow:0 6px 14px -6px rgba(0,0,0,.5)}
+.coin3d.tail{background:radial-gradient(circle at 35% 35%,#E9EEF8,#9AA6BD 60%,#56647F);border-color:#56647F}
+.coin3d.flip{animation:flip .6s}
+@keyframes flip{0%{transform:rotateY(0) translateY(0)}50%{transform:rotateY(540deg) translateY(-26px)}100%{transform:rotateY(1080deg) translateY(0)}}
+.big-formula div{font-size:22px}
+@media (max-width:760px){
+  .deck{gap:2px}
+  .pc{border-radius:4px;border-width:1px}
+  .pc b{font-size:11px}.pc i{font-size:12px}
+  .dgrid{font-size:12px}
+  .dgrid th,.dgrid td{padding:5px 2px}
+  .dgrid th.corner{font-size:10px;white-space:normal}
+  .numgrid span{font-size:12px}
+  .big-formula div{font-size:17px}
+  .sci-photo .fig img{width:84px}
+}
+@media (prefers-reduced-motion:reduce){.coin3d.flip{animation:none}}
+@media print{.dgrid td{font-size:10pt}}
+</style>
+<style>
+/* chapter 13 statistics */
+.hero .pitch b,.hero .pitch i{color:var(--gold)}
+p.calc.big{font:700 20px 'Baloo 2',sans-serif;color:var(--navy);background:var(--goldt);border:1.5px solid var(--gold);border-radius:12px;padding:10px 14px}
+.starbar .gmenu{display:none}
+.gmenu.out{display:flex;margin:0 0 14px}
+.gmenu.out a{color:var(--navy);border-color:var(--line);background:#fff}
+.tcap{font:700 15px 'Mukta',sans-serif;color:var(--goldd);margin:14px 0 -8px}
+details.qa summary>span:last-child{min-width:0;flex:1}
+.pyq details.qa summary>span:last-child{flex:1 1 100%}
+details.qa summary .tbl-wrap{margin:8px 0 2px;font-weight:400}
+tr.tot td{background:var(--goldt)!important;font-weight:700;color:var(--navy);border-top:2px solid var(--gold)}
+table.horiz th:first-child,table.horiz td:first-child{text-align:left;white-space:nowrap}
+table.horiz td,table.horiz th{white-space:nowrap}
+.cards3 .idea p{font-size:16px}
+.proof .formula{margin:8px 0 0}
+.stp{display:inline-flex;align-items:center;gap:6px}
+.stp b{min-width:1.8em;text-align:center}
+.tbtn.mini{padding:0 9px;font-size:16px;line-height:1.5}
+.mini-lab{font-size:13.5px;color:var(--muted);margin-left:6px}
+#mo-btns{gap:4px 8px}
+.row-in label{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}
+.row-in input[type=number]{width:96px}
+/* arcade */
+.starbar{position:sticky;top:6px;z-index:5;background:var(--navy);color:#fff;border-radius:16px;padding:10px 14px;margin:0 0 16px;box-shadow:0 10px 24px -14px rgba(14,33,72,.7)}
+.starbar>div:first-child{font:700 18px 'Baloo 2',sans-serif}
+.starbar b{color:var(--gold);font-size:24px;display:inline-block}
+.starbar b.pop{animation:pop .5s}
+@keyframes pop{50%{transform:scale(1.6)}}
+.starbar .bar{background:#24407A;height:10px;margin:6px 0 8px}
+.badge{display:inline-block;margin-left:8px;background:var(--gold);color:var(--navy);border-radius:999px;padding:1px 10px;font:700 14px 'Mukta',sans-serif}
+.gmenu{display:flex;flex-wrap:wrap;gap:6px}
+.gmenu a{color:#fff;text-decoration:none;font-size:14px;border:1px solid #4D6BA8;border-radius:999px;padding:2px 10px}
+.game{background:#fff;border:2px solid var(--navy);border-radius:18px;padding:14px 16px;margin:18px 0;scroll-margin-top:110px;box-shadow:0 8px 0 -2px var(--gold)}
+.game>h3{margin:0 0 4px}
+.game .hint{font-size:15.5px;color:var(--muted);margin:0 0 8px}
+.game svg{width:100%;height:auto;display:block}
+.game .clue{font:700 18px 'Baloo 2',sans-serif;color:var(--navy);margin:4px 0 8px}
+.bignum{font:800 26px 'Baloo 2',sans-serif;min-width:1.6em;text-align:center;color:var(--redd)}
+#ss-svg.level{background:#E7F6EC;border-radius:12px}
+.game input[type=range]{width:100%;accent-color:#E3B23C}
+.opts.three{grid-template-columns:repeat(3,1fr)}
+.mem{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:6px 0 10px}
+.mcard{position:relative;min-height:86px;border-radius:12px;border:2px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer;padding:6px;font:600 14px/1.25 'Mukta',sans-serif;transition:transform .25s}
+.mcard .face{display:none}
+.mcard .back{font:800 30px 'Baloo 2',sans-serif;color:var(--gold)}
+.mcard.up,.mcard.done{background:#fff;color:var(--ink);transform:rotateY(180deg) scaleX(-1)}
+.mcard.up .face,.mcard.done .face{display:block}
+.mcard.up .back,.mcard.done .back{display:none}
+.mcard .face.sym{font:800 22px 'Baloo 2',sans-serif;color:var(--navy)}
+.mcard.done{border-color:var(--green);background:#E7F6EC}
+.case{background:#FBF7EC;border:1.5px dashed var(--goldd);border-radius:12px;padding:10px 12px}
+.case-tag{display:inline-block;background:var(--navy);color:var(--gold);font:700 13px 'Mukta',sans-serif;border-radius:6px;padding:2px 8px;margin-bottom:6px}
+.speed-top{display:flex;gap:16px;align-items:center}
+.timer{width:58px;height:58px;border-radius:50%;border:4px solid var(--gold);display:grid;place-items:center;font:800 22px 'Baloo 2',sans-serif;color:var(--navy)}
+.timer.low{border-color:var(--red);color:var(--redd);animation:pop 1s infinite}
+.game.flash-ok{box-shadow:0 0 0 4px var(--green)}
+.game.flash-bad{box-shadow:0 0 0 4px var(--red)}
+.slots{display:flex;flex-wrap:wrap;gap:6px;min-height:46px;background:#F4F7FC;border-radius:12px;padding:8px;margin:6px 0 10px}
+.slot{min-width:34px;height:32px;border-bottom:3px solid #B9CBEA;display:grid;place-items:center;font:700 17px 'Baloo 2',sans-serif;color:var(--navy);padding:0 4px}
+.slot.ok{border-color:var(--green)}
+.chip:disabled{opacity:.35;cursor:default}
+input.rung{width:84px;font:600 16px 'Mukta',sans-serif;padding:3px 6px;border:1.5px solid var(--line);border-radius:8px;text-align:center}
+input.rung.good{border-color:var(--green);background:#E7F6EC}
+input.rung.bad{border-color:var(--red);background:var(--redt)}
+@media (max-width:760px){.mem{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.mcard{min-height:78px;font-size:12px;padding:4px}.mcard .face.sym{font-size:18px}.opts.three{grid-template-columns:repeat(3,1fr)}.starbar>div:first-child{font-size:16px}.game{padding:12px}}
+@media (max-width:420px){.mcard{font-size:11px}}
+@media print{.tcap{margin-top:8px}tr.tot td{background:#fff!important}}
+</style>
+<style>
+/* chapter 12 surface areas and volumes */
+.kit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.kcard{background:#fff;border:1px solid var(--line);border-top:5px solid var(--gold);border-radius:14px;padding:10px 12px;text-align:center}
+.kcard svg{width:100%;max-width:130px;height:auto;display:block;margin:0 auto}
+.kcard svg text{font-family:'Mukta',sans-serif;fill:#0E2148;font-weight:700}
+.kcard h4{margin:4px 0 2px}
+.kcard p{margin:0;font:600 16px/1.55 'Mukta',sans-serif;color:var(--navy)}
+.kcard small{font-weight:400;color:var(--muted);font-size:13.5px}
+.fig.tiny img{max-width:200px}
+.proof .duo{align-items:start}
+.proof .duo .fig{margin:0}
+#sb-svg,#hu-svg{max-width:360px;margin:0 auto;background:linear-gradient(#F4F8FD,#fff);border-radius:12px}
+#sb-svg .vis,#hu-svg .vis{fill:#FFD978;stroke:#0E2148;stroke-width:2;stroke-linejoin:round}
+#sb-svg .vis2,#hu-svg .vis2{fill:#E8A93A;stroke:#0E2148;stroke-width:1.6;stroke-dasharray:5 3}
+#sb-svg .hid,#hu-svg .hid{fill:rgba(217,83,79,.14);stroke:#D9534F;stroke-width:2.4;stroke-dasharray:7 5}
+#sb-svg .wat{fill:#5DB7F0;stroke:#0E2148;stroke-width:2;stroke-linejoin:round}
+#sb-svg .air{fill:#fff;stroke:#0E2148;stroke-width:2}
+#sb-svg .ol{fill:#F2F6FB;stroke:#0E2148;stroke-width:2;stroke-linejoin:round}
+#sb-svg .ol2{fill:none;stroke:#0E2148;stroke-width:2;stroke-linejoin:round}
+#sb-svg .olh{fill:none;stroke:#7C8AA5;stroke-width:1.5;stroke-dasharray:4 4}
+.dg .lab,svg .lab{font:600 13px 'Mukta',sans-serif;fill:#0E2148}
+.sb-grid{align-items:start}
+.sb-title{font-size:16px;margin:0 0 8px}
+.sb-mode{margin:10px 0 0;justify-content:center}
+.sb-out ul{margin:2px 0 8px}
+.sb-out p{margin:4px 0}
+.sb-out .sb-hid{color:var(--redd);font-weight:500;font-size:15.5px}
+.sb-out .sb-total{font:700 19px 'Baloo 2',sans-serif;color:var(--navy)}
+.sb-out .sb-total b{color:var(--goldd)}
+#sh-svg{max-width:320px;margin:0 auto}
+.melt-row{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:start}
+.melt-row>div>b{display:block;margin-bottom:4px}
+.melt-arrow{font:800 30px 'Baloo 2',sans-serif;color:var(--goldd);align-self:center}
+.mt-in{display:flex!important;align-items:center;gap:6px;margin:6px 0;font-size:15.5px}
+.mt-in input{width:90px;font:600 16px 'Mukta',sans-serif;padding:4px 8px;border:1.5px solid var(--line);border-radius:10px}
+.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip.ok{background:#E3F4EA!important;border-color:var(--green)!important;color:#1F5A38!important}
+.de-lines{flex-direction:column;align-items:stretch}
+.de-lines .chip{text-align:left}
+.mcard .face{font-size:13.5px}
+.cards3 .idea h4{font-size:17px}
+@media (max-width:760px){
+  .kit{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kcard p{font-size:15px}
+  .melt-row{grid-template-columns:1fr}
+  .proof .duo .fig img{max-height:240px;width:auto;max-width:100%;margin:0 auto}
+  .melt-arrow{transform:rotate(90deg);justify-self:center}
+}
+@media print{.kit{grid-template-columns:repeat(3,1fr)}.kcard,.proof{break-inside:avoid}.fig.tiny img{max-height:180px!important}}
+.flow li:last-child b{color:var(--gold)}
+
+/* chapter 11 areas related to circles */
+#ex-svg,#ck-svg,#gz-svg,#sl-svg,#dz-svg,#nm-svg,#gs-svg{max-width:320px;margin:0 auto}
+.kcard p .fr{font-size:.8em}
+.tbl-c .fr{font-size:.85em}
+.cards2 .flow{width:100%}
+.tool .mini-lab input{vertical-align:middle;margin-right:4px}
+#ex-mode,#gz-mode{justify-content:center}
+.sb-out ul{padding-left:1.1em}
+.yr{white-space:normal}
+.pyq .qnum{flex:0 1 auto;min-width:0}
+@media (max-width:760px){#nm-opts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<style>
+/* chapter 10 circles */
+#tx-svg{max-width:360px;margin:0 auto}
+#qd-svg,#ic-svg,#an-svg,#pa-svg,#ls-svg,#tc-svg{max-width:330px;margin:0 auto}
+#tx-mode{justify-content:center}
+#pb-done{margin:6px 0 10px}
+#pb-done li{font-size:16px}
+.chip:disabled{opacity:.55;cursor:default}
+.figrow .fig img{max-height:220px;width:auto;max-width:100%;margin:0 auto}
+@media (max-width:760px){#ls-opts{grid-template-columns:1fr}}
+@media print{.figrow{grid-template-columns:repeat(3,1fr)}}
+</style>
+<style>
+/* class 8 chapter 8 matter */
+.hero-pic img{border-radius:18px}
+.mk{display:inline-block;background:#E7F6EC;color:#185C34;border:1px solid #2E7D4F;border-radius:6px;font:700 12.5px/1.4 'Mukta',sans-serif;padding:0 6px;margin-left:4px;vertical-align:middle}
+#pv-svg,#el-svg,#fs-svg{max-width:360px;margin:0 auto}
+#mx-svg{max-width:260px;margin:0 auto}
+#mo-svg{max-width:420px;margin:0 auto 8px}
+#pv-svg text,#mo-svg text,#el-svg text,#fs-svg text,#mx-svg text{font-family:'Mukta',sans-serif}
+.jig{animation:jig 2.4s ease-in-out infinite}
+@keyframes jig{0%,100%{transform:translate(0,0)}25%{transform:translate(1.5px,-1px)}50%{transform:translate(-1px,1.5px)}75%{transform:translate(1px,1px)}}
+.bub{animation:bub 1.8s linear infinite}
+@keyframes bub{0%{transform:translateY(0);opacity:1}100%{transform:translateY(-34px);opacity:0}}
+#pv-seg button,#mx-seg button{font-size:14.5px;padding:5px 11px}
+.fig.plain{margin:0}
+.duo>.fig{margin:0}
+.cards2>.fig{display:flex;flex-direction:column;justify-content:space-between}
+.mcard .face{font-size:13px}
+.qa .ans .fig{max-width:260px}
+.bank-intro{background:var(--bluet);border-radius:10px;padding:8px 12px;font-size:16px}
+.chip span{vertical-align:middle}
+@media (prefers-reduced-motion:reduce){.jig,.bub{animation:none}}
+@media (max-width:760px){.mem{grid-template-columns:repeat(4,minmax(0,1fr))}.mcard .face{font-size:11.5px}}
+@media print{.mk{border-color:#2E7D4F}#water .cards2 .fig img,#ironsulfur .cards2 .fig img{max-height:300px!important}}
+</style>
+<style>
+/* class 8 chapter 3 health: colourful section themes */
+.t-sun{--c:#F59E0B;--cg:#F97316;--cd:#9A4A05;--ct:#FFF4DC;--cl:#FBD38D}
+.t-violet{--c:#7C5CD6;--cg:#C054D6;--cd:#4B2E99;--ct:#F3EEFF;--cl:#D6C8F7}
+.t-leaf{--c:#2E9E5B;--cg:#8BC34A;--cd:#1D6B3C;--ct:#EAF8EE;--cl:#B7E2C4}
+.t-sky{--c:#1E88E5;--cg:#26C6DA;--cd:#0D4F8B;--ct:#E7F3FD;--cl:#B5D8F7}
+.t-coral{--c:#E8574A;--cg:#F59E42;--cd:#9C2A20;--ct:#FFEEEA;--cl:#F8C3BB}
+.t-rose{--c:#D6407A;--cg:#F27BA8;--cd:#8E1F4D;--ct:#FDEBF2;--cl:#F4BCD2}
+.t-teal{--c:#0F9D8F;--cg:#3CC3D0;--cd:#0A5F57;--ct:#E3F7F5;--cl:#A8E3DC}
+.t-indigo{--c:#3949AB;--cg:#8E24AA;--cd:#222D7A;--ct:#ECEEFB;--cl:#C3C9EF}
+.t-navy{--c:#0E2148;--cg:#2A4A86;--cd:#0E2148;--ct:#EEF3FB;--cl:#C9D6EC}
+
+/* hero */
+.hero{background:radial-gradient(90% 120% at 90% 10%,#20B39A 0,transparent 60%),radial-gradient(80% 110% at 0% 100%,#7C5CD6 0,transparent 55%),linear-gradient(135deg,#0B5E6B,#0E2148)}
+.hero h1{font-size:clamp(34px,5.6vw,58px)}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#FFD25E,#FF8A5B);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ecg-hero{display:block;width:100%;max-width:440px;height:44px;margin:0 0 8px}
+.ecg-hero path{stroke-dasharray:900;stroke-dashoffset:900;animation:ecg 3.2s ease-in-out infinite}
+@keyframes ecg{0%{stroke-dashoffset:900}45%{stroke-dashoffset:0}100%{stroke-dashoffset:0}}
+
+/* colourful contents */
+.toc ol{gap:6px 14px}
+.toc a{border:0;border-radius:12px;padding:6px 8px;background:var(--ct);align-items:center}
+.toc a span{background:linear-gradient(120deg,var(--c),var(--cg));color:#fff;border-radius:8px;padding:0 6px;font-size:14px;min-width:3.2em;text-align:center}
+.toc a:hover{outline:2px solid var(--cl)}
+
+/* themed section cards */
+main>section.th{position:relative;background:linear-gradient(180deg,var(--ct) 0,#fff 300px);border:2px solid var(--cl);border-radius:24px;padding:20px 16px 12px;box-shadow:0 14px 30px -24px var(--cd)}
+main>section.th::before{content:attr(data-emoji);position:absolute;right:10px;top:78px;font-size:96px;line-height:1;opacity:.09;pointer-events:none}
+.th>.sec-head{background:linear-gradient(115deg,var(--c),var(--cg));margin:-20px -16px 18px;padding:14px 16px;border-radius:22px 22px 0 0;position:relative;overflow:hidden}
+.th>.sec-head::after{content:"";position:absolute;right:-10px;top:-10px;bottom:-10px;width:45%;background-image:radial-gradient(rgba(255,255,255,.28) 2px,transparent 2.6px);background-size:14px 14px;pointer-events:none}
+.th.pat-wave>.sec-head::after{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.16) 0 8px,transparent 8px 18px)}
+.th.pat-ring>.sec-head::after{background-image:radial-gradient(circle at 80% 50%,rgba(255,255,255,.22) 0 22px,transparent 23px 34px,rgba(255,255,255,.14) 35px 44px,transparent 45px)}
+.th>.sec-head h2{color:#fff;text-shadow:0 1px 0 rgba(0,0,0,.12);position:relative;z-index:1}
+.th .sec-num{border-color:#fff;color:var(--cd);background:#fff;box-shadow:0 4px 0 rgba(0,0,0,.12);position:relative;z-index:1}
+.th .sec-num::after{background:var(--cg);border-color:#fff}
+.th h3{color:var(--cd);display:flex;gap:10px;align-items:stretch}
+.th h3::before{content:"";flex:none;width:6px;border-radius:3px;background:linear-gradient(var(--c),var(--cg))}
+.th h4{color:var(--cd)}
+.th b,.th strong{color:var(--cd)}
+.th .term{color:var(--cd);background:linear-gradient(transparent 60%,var(--cl) 0)}
+.th .box.key{background:#fff;border-left:6px solid var(--c);box-shadow:0 6px 18px -14px var(--cd)}
+.th .box.think{background:var(--ct);border:1.5px dashed var(--c)}
+.th .box.wow{background:linear-gradient(135deg,var(--cd),#0E2148);color:#F3F6FC}
+.th .box.wow b,.th .box.wow h4{color:#FFD25E}
+.th .tool{border:2px solid var(--c);border-top-width:7px;box-shadow:0 8px 0 -3px var(--cl)}
+.th .tool>h4{color:var(--cd)}
+.th .seg button.on{background:var(--cd);border-color:var(--cd)}
+.th .tbtn.solid{background:var(--c);border-color:var(--c);color:#fff}
+.th .readout{background:var(--ct);border-color:var(--c)}
+.th th{background:var(--cd)}
+.th .tbl-wrap{border-color:var(--cl)}
+.th tr:nth-child(even) td{background:var(--ct)}
+.th .fig{border-color:var(--cl)}
+.th .idea{border-left-color:var(--c)}
+.th input[type=range]{accent-color:var(--c)}
+
+/* themed bottom sections */
+#bank>.sec-head,#quiz>.sec-head,#answers>.sec-head,#exam>.sec-head,#map>.sec-head,#arcade>.sec-head{border-radius:18px;padding:10px 14px;background:var(--ct)}
+#bank .qa summary::before,#answers .qa summary::before{background:var(--cl);color:var(--cd)}
+
+/* ECG divider */
+.ecg{height:34px;margin:-18px 0 22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 34'%3E%3Cpath d='M0 17h60l6-10 6 22 8-30 7 26 5-8h108' fill='none' stroke='%23E8574A' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' opacity='.55'/%3E%3C/svg%3E") center/200px 34px repeat-x}
+
+/* aspects of health cards */
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.tri>div{border-radius:16px;padding:12px;color:#fff;box-shadow:0 10px 20px -16px #000}
+.tri>div h4{color:#fff;margin:0 0 4px;font-size:19px}
+.tri>div p{margin:0;font-size:15.5px}
+.tri .ph{background:linear-gradient(135deg,#F59E0B,#F97316)}
+.tri .me{background:linear-gradient(135deg,#7C5CD6,#C054D6)}
+.tri .so{background:linear-gradient(135deg,#0F9D8F,#3CC3D0)}
+
+/* habits picture grid */
+.habits{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:12px 0}
+.habits figure{margin:0;background:#fff;border-radius:14px;padding:6px;text-align:center;border:2px solid var(--cl)}
+.habits img{width:100%;height:96px;object-fit:contain}
+.habits figcaption{font:700 14px/1.2 'Mukta',sans-serif;color:var(--cd);margin-top:4px}
+.dolist{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.dolist>div{border-radius:14px;padding:10px 14px}
+.dolist .do{background:#E7F6EC;border:2px solid #7CCB98}
+.dolist .dont{background:#FFEDEA;border:2px solid #F3A79D}
+.dolist h4{margin:0 0 4px}
+.dolist .do h4{color:#1D6B3C}.dolist .dont h4{color:#9C2A20}
+.dolist ul{margin:0}
+
+/* disease cards */
+.dgroup{display:flex;align-items:center;gap:8px;margin:18px 0 8px;font:800 18px 'Baloo 2',sans-serif;color:#fff;padding:6px 14px;border-radius:999px;width:fit-content}
+.dgroup.air{background:linear-gradient(90deg,#1E88E5,#26C6DA)}
+.dgroup.water{background:linear-gradient(90deg,#0F9D8F,#3CC3D0)}
+.dgroup.insect{background:linear-gradient(90deg,#E8574A,#F59E42)}
+.dcards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.dcard{display:grid;grid-template-columns:84px 1fr;gap:10px;background:#fff;border:2px solid #E3E8F2;border-radius:16px;padding:10px;break-inside:avoid}
+.dcard.air{border-color:#B5D8F7}.dcard.water{border-color:#A8E3DC}.dcard.insect{border-color:#F8C3BB}
+.dcard img{width:84px;height:96px;object-fit:contain;background:#F7FAF4;border-radius:10px}
+.dcard h4{margin:0 0 2px;font-size:18px}
+.dcard .chips{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 4px}
+.chip{display:inline-block;border-radius:999px;padding:0 8px;font:700 13px/1.6 'Mukta',sans-serif}
+.chip.v{background:#EDE7FF;color:#4B2E99}.chip.b{background:#E3F2FD;color:#0D4F8B}.chip.p{background:#FFF1D6;color:#8A5300}.chip.w{background:#FDE7EF;color:#8E1F4D}.chip.o{background:#EEF2F7;color:#3B4A63}
+.dcard p{margin:0;font-size:14.5px;line-height:1.45}
+.dcard p+p{margin-top:3px}
+
+/* people grid for spread lab */
+.ppl{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;max-width:380px;margin:8px auto}
+.ppl span{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-size:15px;background:#E8F5E9;transition:background .25s}
+.ppl span.i{background:#FFCDD2}.ppl span.r{background:#E3F2FD}.ppl span.v{background:#EDE7FF}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:center;font-size:14px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+.sw{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}
+.sw label{display:flex;align-items:center;gap:6px;background:#fff;border:1.5px solid var(--cl);border-radius:999px;padding:3px 12px;font:600 15px 'Mukta',sans-serif;cursor:pointer}
+.sw input{accent-color:var(--c);width:18px;height:18px}
+.meter{height:16px;border-radius:999px;background:#EEF2F7;overflow:hidden}
+.meter i{display:block;height:100%;border-radius:999px;transition:width .35s,background .35s}
+.mrow{display:grid;grid-template-columns:90px 1fr 44px;gap:8px;align-items:center;margin:6px 0;font-weight:700;font-size:15px}
+.slid{display:grid;gap:4px;margin:6px 0}
+.slid label{display:flex;justify-content:space-between;font-weight:600;font-size:15.5px}
+#im-svg,#dg-svg{width:100%;max-width:440px;margin:0 auto;display:block}
+#aq-svg{width:100%;max-width:360px;margin:0 auto;display:block}
+.aqi-scale{display:grid;grid-template-columns:repeat(6,1fr);gap:2px;font-size:12px;text-align:center;margin-top:6px}
+.aqi-scale div{padding:3px 0;border-radius:6px;color:#fff;font-weight:700}
+.wash{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:8px 0}
+.wash div{border:2px solid var(--cl);border-radius:12px;padding:6px 4px;text-align:center;font-size:13.5px;line-height:1.25;background:#fff;color:#8A93A6;transition:all .25s}
+.wash div span{display:block;font-size:24px}
+.wash div.on{border-color:var(--c);background:var(--ct);color:var(--cd);font-weight:700;transform:scale(1.04)}
+.wash div.done{border-color:#7CCB98;color:#1D6B3C}
+.bigtime{font:800 44px 'Baloo 2',sans-serif;color:var(--cd);text-align:center;line-height:1}
+.sci-row{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:center;background:#fff;border:2px solid var(--cl);border-radius:16px;padding:12px;margin:14px 0}
+.sci-row img{width:110px;height:auto;border-radius:12px}
+.sci-row h4{margin:0 0 4px}
+.sci-row p{margin:0}
+.steps4{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:12px 0}
+.steps4>div{background:#fff;border-radius:14px;padding:10px 12px;border-top:5px solid var(--c)}
+.steps4>div:nth-child(2){border-top-color:var(--cg)}
+.steps4>div:nth-child(3){border-top-color:#F59E0B}
+.steps4>div:nth-child(4){border-top-color:#2E9E5B}
+.steps4 h4{margin:0 0 2px}
+.steps4 p{margin:0;font-size:15.5px}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.vs>div{border-radius:16px;padding:12px 14px;color:#fff}
+.vs>div h4{color:#fff;margin:0 0 4px}
+.vs>div b{color:#fff}
+.vs ul{margin:0}
+.vs .a{background:linear-gradient(135deg,#E8574A,#F59E42)}
+.vs .b2{background:linear-gradient(135deg,#7C5CD6,#3949AB)}
+.vs .s1{background:linear-gradient(135deg,#1E88E5,#26C6DA)}
+.vs .s2{background:linear-gradient(135deg,#D6407A,#F27BA8)}
+.pic-mid{display:flex;justify-content:center;margin-bottom:8px}
+.pic-mid img{width:120px;height:120px;object-fit:contain;background:#fff;border-radius:50%;border:5px solid var(--c);padding:6px}
+.tool svg text,.game svg text{font-family:'Mukta',sans-serif}
+.game{box-shadow:0 8px 0 -2px var(--gc,#E3B23C)}
+#arcade .game:nth-of-type(8n+1){--gc:#F59E0B;border-color:#9A4A05}
+#arcade .game:nth-of-type(8n+2){--gc:#7C5CD6;border-color:#4B2E99}
+#arcade .game:nth-of-type(8n+3){--gc:#2E9E5B;border-color:#1D6B3C}
+#arcade .game:nth-of-type(8n+4){--gc:#1E88E5;border-color:#0D4F8B}
+#arcade .game:nth-of-type(8n+5){--gc:#E8574A;border-color:#9C2A20}
+#arcade .game:nth-of-type(8n+6){--gc:#D6407A;border-color:#8E1F4D}
+#arcade .game:nth-of-type(8n+7){--gc:#0F9D8F;border-color:#0A5F57}
+#arcade .game:nth-of-type(8n+8){--gc:#3949AB;border-color:#222D7A}
+.labs-menu a{background:#fff!important}
+@media (max-width:760px){
+  main>section.th{padding:18px 12px 10px;border-radius:20px}
+  .th>.sec-head{margin:-18px -12px 16px;padding:12px;border-radius:18px 18px 0 0}
+  main>section.th::before{font-size:72px}
+  .tri,.dolist,.vs,.dcards{grid-template-columns:1fr}
+  .habits{grid-template-columns:repeat(3,1fr)}
+  .habits img{height:80px}
+  .wash{grid-template-columns:repeat(2,1fr)}
+  .steps4{grid-template-columns:1fr}
+  .sci-row{grid-template-columns:84px 1fr}
+  .sci-row img{width:84px}
+  .toc a span{font-size:13px}
+}
+@media print{
+  main>section.th{box-shadow:none;break-inside:auto}
+  main>section.th::before{display:none}
+  .ecg-hero path{animation:none;stroke-dashoffset:0}
+  .habits{grid-template-columns:repeat(5,1fr)!important}
+  .dcards,.tri,.dolist,.vs{grid-template-columns:repeat(2,1fr)!important}
+  .tri{grid-template-columns:repeat(3,1fr)!important}
+}
+@media (prefers-reduced-motion:reduce){.ecg-hero path{animation:none;stroke-dashoffset:0}}
+
+.ab-row{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:12px;align-items:center;margin:8px 0}
+#ab-svg{width:100%;display:block}
+.ab-info{background:#fff;border:1.5px solid var(--cl);border-radius:12px;padding:8px 12px;font-size:16px;line-height:1.6}
+@media (max-width:480px){.ab-row{grid-template-columns:1fr}#ab-svg{max-width:220px;margin:0 auto}}
+.wb-row{display:grid;grid-template-columns:minmax(0,210px) 1fr;gap:12px;align-items:center;margin:8px 0}
+#wb-svg{width:100%;display:block}
+@media (max-width:480px){.wb-row{grid-template-columns:1fr}#wb-svg{max-width:230px;margin:0 auto}}
+@media print{.hero{background:#fff!important}.ecg-hero path{stroke:#E8574A}.hero h1 em{background:none;color:#E8574A}}
+</style>
+<style>
+/* class 10 chapter 9 light */
+.hero{background:radial-gradient(70% 90% at 92% 20%,rgba(255,210,94,.38) 0,transparent 60%),radial-gradient(80% 110% at 0% 100%,#1E88E5 0,transparent 55%),linear-gradient(135deg,#0B3C6B,#0E2148 60%,#2A1460)}
+.hero h1{font-size:clamp(34px,5.6vw,58px)}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#FFD25E,#FF8A5B);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-art svg{width:100%;max-width:430px;display:block;margin:0 auto}
+.hray path{stroke-dasharray:14 8;animation:hflow 1.4s linear infinite}
+@keyframes hflow{to{stroke-dashoffset:-44}}
+@media (prefers-reduced-motion:reduce){.hray path{animation:none}}
+.cards3 .mini{background:#fff;border:2px solid var(--cl,#D5DDEB);border-radius:16px;padding:10px 12px}
+.mini .em{font-size:28px;line-height:1}
+.mini h4{margin:4px 0 2px;font-size:18px}
+.mini p{margin:0;font-size:15.5px;line-height:1.45}
+.act{position:relative;background:linear-gradient(135deg,#FFFDF5,#FFF6E0);border:2px dashed #F59E0B;border-radius:18px;padding:14px 16px 12px;margin:18px 0}
+.act h4{margin:0 0 6px;font-size:19px;color:#7A3E00!important;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.act h4 span{background:linear-gradient(90deg,#F59E0B,#F97316);color:#fff;font:700 13.5px/1.6 'Mukta',sans-serif;border-radius:999px;padding:0 10px}
+.act ol,.act ul{margin-bottom:6px}
+.act p:last-child{margin-bottom:0}
+.warn{background:#FFEDEA;border-radius:10px;padding:6px 10px;color:#9C2A20;font-weight:600;font-size:15.5px}
+.legend2{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.legend2 li{background:#fff;border:1.5px solid var(--cl,#D5DDEB);border-radius:12px;padding:8px 12px;margin:0;font-size:16px;line-height:1.45}
+.rules{display:grid;gap:12px;margin:14px 0}
+.rule{margin:0;position:relative;background:#fff;border:2px solid var(--cl,#D5DDEB);border-radius:16px;padding:10px 10px 10px 46px;display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:center}
+.rule svg{width:100%;height:auto;display:block;background:#FBFCFF;border-radius:10px}
+.rule figcaption{grid-column:1/-1;font-size:16px;line-height:1.45}
+.rn{position:absolute;left:10px;top:10px;width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--c,#0E2148),var(--cg,#2A4A86));color:#fff;font:800 15px/28px 'Baloo 2',sans-serif;text-align:center}
+.rdgrid{display:grid;grid-template-columns:1fr;gap:12px;margin:14px 0}
+.rdgrid .fig svg.rd,.cards2 .fig svg.rd{max-width:600px;margin:0 auto}
+.rdgrid .fig,.cards2 .fig{margin:0;position:relative}
+.fig .ctag{position:absolute;top:8px;left:8px;background:linear-gradient(90deg,var(--c,#0E2148),var(--cg,#2A4A86));color:#fff;font:700 13px/1.6 'Mukta',sans-serif;border-radius:999px;padding:0 9px;z-index:1}
+svg.rd{background:#FFFEFB;border-radius:10px}
+.uses{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:14px 0}
+.uses>div{background:#fff;border:2px solid var(--cl,#D5DDEB);border-radius:16px;padding:10px 12px;line-height:1.35}
+.uses span{font-size:30px;display:block;line-height:1.1}
+.uses>div>b{display:block;font-size:16.5px;margin:2px 0}
+.uses p{margin:0;font-size:15px;color:var(--ink)}
+.solve-row{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:6px 0}
+.solve-row label{display:flex;align-items:center;gap:6px;font-weight:700}
+.solve-row input{width:92px;font:600 16px 'Mukta',sans-serif;padding:5px 8px;border:1.5px solid var(--line);border-radius:10px}
+.small{font-size:14.5px}
+.readout p{margin:0 0 4px}
+.readout .ok{color:#1D6B3C}.readout .bad{color:#9C2A20}
+.speedbars{display:grid;gap:6px;background:#fff;border:2px solid var(--cl,#D5DDEB);border-radius:14px;padding:10px 12px}
+.speedbars h4{margin:0 0 2px;font-size:16px}
+.sp-row{display:grid;grid-template-columns:86px 1fr 70px;gap:8px;align-items:center;font-size:14.5px;font-weight:600}
+.sp-row .meter i{background:linear-gradient(90deg,#D6407A,#F27BA8)}
+.mindmap{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0;position:relative}
+.mm-core{grid-column:1/-1;justify-self:center;background:linear-gradient(135deg,#FFD25E,#FF8A5B);color:#0E2148;font:800 24px 'Baloo 2',sans-serif;border-radius:999px;padding:6px 28px;box-shadow:0 8px 20px -12px #9A4A05}
+.mm-b{border-radius:16px;padding:12px 14px;color:#fff}
+.mm-b h4{color:#fff!important;margin:0 0 4px}
+.mm-b ul{margin:0;padding-left:1.1em;font-size:15.5px}
+.mm-b.refl{background:linear-gradient(135deg,#1E88E5,#26C6DA)}
+.mm-b.refr{background:linear-gradient(135deg,#7C5CD6,#C054D6)}
+.mm-b.lens{background:linear-gradient(135deg,#E8574A,#F59E42)}
+.gq{font:700 18px 'Baloo 2',sans-serif;color:var(--navy);min-height:1.4em;margin:6px 0 8px}
+.opts.two{grid-template-columns:1fr 1fr}
+.game .opts{margin-bottom:6px}
+.stars-total{display:inline-block;background:var(--goldt);border:1.5px solid var(--gold);border-radius:999px;padding:0 10px;font-weight:700}
+#arcade .tool{border-color:#F59E0B}
+#pyq>.sec-head,#practice>.sec-head,#cbse>.sec-head,#quiz>.sec-head,#answers>.sec-head,#map>.sec-head{border-radius:18px;padding:10px 14px;background:var(--ct)}
+#arcade>.sec-head{border-radius:18px;padding:10px 14px;background:var(--ct)}
+#practice .qa summary::before,#answers .qa summary::before,#pyq .qa summary::before{background:var(--cl);color:var(--cd)}
+.pyq details.qa summary>span:last-child{flex:1 1 100%}
+.yr{white-space:normal}
+.pyq .qnum{flex:0 1 auto;min-width:0}
+.ans .fig{max-width:none}
+.ans .cards2 .fig{margin:0}
+#rf-svg svg,#sn-svg svg{max-width:480px;margin:0 auto;display:block}
+@media (max-width:760px){
+  .rdgrid{grid-template-columns:1fr}
+  .rule{padding:40px 8px 8px;grid-template-columns:1fr 1fr}
+  .mindmap{grid-template-columns:1fr}
+  .cards3{grid-template-columns:1fr}
+  .sp-row{grid-template-columns:70px 1fr 62px;font-size:13.5px}
+}
+@media print{
+  .rdgrid{grid-template-columns:1fr 1fr}
+  .rule{grid-template-columns:1fr 1fr}
+  .act{break-inside:avoid}
+  .rule,.uses>div,.mm-b{break-inside:avoid}
+  .fig svg.dg.rd{max-height:250px}
+  .hero{background:#fff!important}
+  .hero h1 em{-webkit-text-fill-color:#0E2148;color:#0E2148;background:none}
+  .hero-art svg{max-width:200px}
+  .hero-art svg rect,.hero-art{background:#0E2148;border-radius:14px}
+}
+.fig.narrow>svg.dg{max-width:500px;margin:0 auto}
+.cards2:has(svg.rd){grid-template-columns:1fr}
+.readout:empty{display:none}
+
+</style>
+<!-- Vercel Web Analytics: counts visitors (see Vercel dashboard > Analytics) -->
+<style>
+.blindspot{display:flex;justify-content:space-between;align-items:center;max-width:340px;margin:10px auto;padding:22px 26px;background:#fff;border:2px solid #E2E8F0;border-radius:12px;font:800 30px/1 'Mukta',sans-serif;color:#0E2148}
+.bs-dot{width:22px;height:22px;border-radius:50%;background:#E53935;display:inline-block}
+.see-row{display:grid;grid-template-columns:180px 1fr;gap:14px;align-items:start;margin-top:10px}
+.see-card{background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px;text-align:center}
+.see-card>span{display:block;font-size:13px;color:var(--muted);margin-top:6px}
+.see-txt{font:800 22px/1.25 'Baloo 2',sans-serif;color:#0E2148;transition:filter .25s;min-height:84px;display:grid;place-items:center}
+.see-txt small{font:600 13px 'Mukta',sans-serif}
+.see-txt.chart{font:800 20px/1.25 'Mukta',monospace;letter-spacing:4px}
+@media (max-width:600px){.see-row{grid-template-columns:1fr}}
+.spectrum-bar{display:grid;grid-template-columns:repeat(7,1fr);border-radius:12px;overflow:hidden;margin:10px 0 4px;box-shadow:0 6px 18px -10px rgba(0,0,0,.5)}
+.spectrum-bar span{color:#fff;text-align:center;font:800 18px/2.2 'Baloo 2',sans-serif}
+.center-txt{text-align:center;font-size:15px}
+#tw-c{width:100%;height:auto;display:block;border-radius:12px}
+.fig.narrow .dg{max-width:560px;margin:0 auto}
+.duo .fig{margin:8px 0}
+</style>
+
+<style>
+/* class 10 shared extras */
+.center-txt{text-align:center;font-size:15.5px}
+.fig.narrow .dg{max-width:560px;margin:0 auto}
+.duo .fig{margin:8px 0}
+.gnum{display:inline-block;background:#0E2148;color:#fff;border-radius:999px;padding:0 10px;font:700 13px/1.7 'Mukta',sans-serif;margin-right:6px;vertical-align:middle}
+.bignum{display:inline-block;font:800 34px/1.2 'Baloo 2',sans-serif;color:#0E2148;margin:4px 0}
+.gq{font-size:17px;text-align:center;min-height:30px}
+.gtime{font-weight:800;color:#9C2A20}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chips .chip{text-align:left;font:600 14.5px/1.4 'Mukta',sans-serif;cursor:pointer}
+.row-in{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0}
+.row-in label{display:flex;gap:6px;align-items:center;font-weight:700}
+.row-in input[type=number]{width:120px;font:700 16px 'Mukta',sans-serif;padding:6px 8px;border:2px solid #C9D6EC;border-radius:10px}
+.tool .seg{flex-wrap:wrap}
+.steps>li{margin-bottom:6px}
+.mk{white-space:nowrap}
+.formula + .formula{margin-top:8px}
+</style>
+<style>
+#ft-svg .dg,#vn-svg .dg{max-width:560px;margin:0 auto;display:block}
+#mt-svg .dg{max-width:340px;margin:0 auto;display:block}
+.opts .opt[data-p]{text-align:center}
+
+.eq-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-weight:700}
+.eq-row input[type=number]{width:80px}
+.gs-viz{overflow-x:auto;margin:10px 0;padding-bottom:4px}
+.gs-row{display:flex;gap:4px;margin:4px 0}
+.gs-cell{min-width:46px;flex:0 0 auto;text-align:center;padding:5px 6px;border-radius:8px;font:700 14px 'Mukta',sans-serif}
+.gs-cell.f{background:#DCEBFF;color:#1E4E8C}.gs-cell.b{background:#FFE6C7;color:#9A4F00}.gs-cell.s{background:#DFF5E6;color:#1F6B3A}
+.row-in input[type=text]{width:120px;font:700 16px 'Mukta',sans-serif;padding:6px 8px;border:2px solid #C9D6EC;border-radius:10px}
+.row-in select.sel{max-width:calc(100vw - 110px)}
+</style>
+
+<style>
+.tl-step{padding:10px 10px 10px 42px;text-align:left;align-items:flex-start}.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;align-items:start}
+</style>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<!-- SEO:START (made by tools/seo.mjs, do not edit by hand) -->
+<link rel="canonical" href="https://www.mtclassesmotihari.com/notes/class9-maths-algebraic-identities.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta property="og:url" content="https://www.mtclassesmotihari.com/notes/class9-maths-algebraic-identities.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MT Classes Motihari">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://www.mtclassesmotihari.com/assets/img/logo-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Exploring Algebraic Identities | Class 9 Maths Chapter 4 Notes (Ganita Manjari) with Algebra Tiles | MT Classes Motihari">
+<meta name="twitter:description" content="Class 9 Maths (NCERT Ganita Manjari) Chapter 4, Exploring Algebraic Identities. Easy notes with textbook pictures: equation vs identity, (a + b)² and (a − b)² as squares, factorising with identities, (a + b + c)², Shridharacharya's squaring trick, algebra tiles, splitting the middle term, (a + b)³, x³ ± y³, x³ + y³ + z³ − 3xyz and simplifying rational expressions. With an identity checker, algebra-tile factoriser, mental squaring lab, 3 games, a quiz and all exercise answers.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","@id":"https://www.mtclassesmotihari.com/notes/class9-maths-algebraic-identities.html#notes","name":"Exploring Algebraic Identities: Class 9 Maths notes","headline":"Exploring Algebraic Identities | Class 9 Maths Chapter 4 Notes (Ganita Manjari) with Algebra Tiles | MT Classes Motihari","description":"Class 9 Maths (NCERT Ganita Manjari) Chapter 4, Exploring Algebraic Identities. Easy notes with textbook pictures: equation vs identity, (a + b)² and (a − b)² as squares, factorising with identities, (a + b + c)², Shridharacharya's squaring trick, algebra tiles, splitting the middle term, (a + b)³, x³ ± y³, x³ + y³ + z³ − 3xyz and simplifying rational expressions. With an identity checker, algebra-tile factoriser, mental squaring lab, 3 games, a quiz and all exercise answers.","url":"https://www.mtclassesmotihari.com/notes/class9-maths-algebraic-identities.html","learningResourceType":["Notes","Interactive resource","Practice questions"],"educationalLevel":"Class 9","educationalAlignment":{"@type":"AlignmentObject","alignmentType":"educationalSubject","educationalFramework":"CBSE / NCERT","targetName":"Maths, NCERT Ganita Manjari"},"about":{"@type":"Thing","name":"Exploring Algebraic Identities"},"teaches":"Exploring Algebraic Identities","isBasedOn":{"@type":"Book","name":"NCERT Ganita Manjari","publisher":{"@type":"Organization","name":"NCERT"}},"inLanguage":"en","isAccessibleForFree":true,"audience":{"@type":"EducationalAudience","educationalRole":"student"},"provider":{"@id":"https://www.mtclassesmotihari.com/#organization"},"publisher":{"@id":"https://www.mtclassesmotihari.com/#organization"},"encoding":{"@type":"MediaObject","contentUrl":"https://www.mtclassesmotihari.com/notes/class9-maths-algebraic-identities.pdf","encodingFormat":"application/pdf"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.mtclassesmotihari.com/"},{"@type":"ListItem","position":2,"name":"Notes","item":"https://www.mtclassesmotihari.com/notes.html"},{"@type":"ListItem","position":3,"name":"Class 9 Maths: Exploring Algebraic Identities","item":"https://www.mtclassesmotihari.com/notes/class9-maths-algebraic-identities.html"}]}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<header class="hero"><div class="hero-in"><div>
+<a class="brand" href="/"><span class="mono">MT</span>MT Classes, Motihari</a>
+<h1>Exploring Algebraic <em>Identities</em></h1>
+<p class="sub">Class 9 Maths, Chapter 4 · NCERT Ganita Manjari (2026-27) · easy notes with textbook pictures</p>
+<p class="pitch">See <b>(a + b)²</b> as a square, <b>(a + b + c)²</b> as a 3 × 3 grid and <b>(a + b)³</b> as a cube. Learn the difference between an <b>equation</b> and an <b>identity</b>, square numbers in your head with <b>Śhrīdharāchārya's trick</b>, factorise with <b>algebra tiles</b> and by <b>splitting the middle term</b>, use <b>x³ ± y³</b> and <b>x³ + y³ + z³ − 3xyz</b>, and simplify <b>rational expressions</b>. With an <b>identity checker</b>, an <b>algebra-tile factoriser</b>, a <b>mental squaring lab</b>, <b>3 games</b>, a quiz and answers to every exercise.</p>
+<div class="btns"><a class="btn solid" href="#start">Start reading</a><a class="btn ghost" href="class9-maths-algebraic-identities-ncert-solutions.html">📗 NCERT solutions (step by step)</a><a class="btn ghost" href="#lab-id">🧮 Identity checker</a><a class="btn ghost" href="#lab-tiles">🟨 Algebra tiles</a><a class="btn ghost" href="#arcade">🎮 Games</a><button class="btn ghost" type="button" data-print>Print or save as PDF</button></div>
+<a class="back no-print" href="/notes.html">← All notes</a>
+</div><div class="hero-art">
+<svg class="anim" viewBox="0 0 420 300" role="img" aria-label="A square of side a + b split into a squared, two ab rectangles and b squared" font-family="Mukta,sans-serif">
+<rect x="90" y="40" width="150" height="150" fill="rgba(255,210,94,.25)" stroke="#FFD25E" stroke-width="3"/>
+<rect x="240" y="40" width="70" height="150" fill="rgba(185,243,201,.2)" stroke="#B9F3C9" stroke-width="3"/>
+<rect x="90" y="190" width="150" height="70" fill="rgba(185,243,201,.2)" stroke="#B9F3C9" stroke-width="3"/>
+<rect x="240" y="190" width="70" height="70" fill="rgba(225,208,255,.25)" stroke="#E1D0FF" stroke-width="3"/>
+<text x="165" y="124" font-size="30" font-weight="800" fill="#FFD25E" text-anchor="middle" font-style="italic">a²</text>
+<text x="275" y="122" font-size="22" font-weight="700" fill="#B9F3C9" text-anchor="middle" font-style="italic">ab</text>
+<text x="165" y="232" font-size="22" font-weight="700" fill="#B9F3C9" text-anchor="middle" font-style="italic">ab</text>
+<text x="275" y="232" font-size="22" font-weight="700" fill="#E1D0FF" text-anchor="middle" font-style="italic">b²</text>
+<text x="165" y="30" font-size="18" fill="#fff" text-anchor="middle" font-style="italic">a</text><text x="275" y="30" font-size="18" fill="#fff" text-anchor="middle" font-style="italic">b</text>
+<text x="210" y="290" font-size="20" font-weight="700" fill="#9DD3FF" text-anchor="middle">(a + b)² = a² + 2ab + b²<animate attributeName="opacity" values="0;1;1;0" dur="5s" repeatCount="indefinite"/></text>
+</svg></div></div></header>
+<main>
+<nav class="toc" aria-label="Chapter contents">
+<h2>In this chapter</h2>
+<ol>
+<li><a class="t-sky" href="#start"><span>4.1</span>A surprising pattern</a></li>
+<li><a class="t-sun" href="#visual"><span>4.2</span>Visualising (a + b)²; equation vs identity</a></li>
+<li><a class="t-coral" href="#factor"><span>4.3</span>Factorising with identities; (a − b)²</a></li>
+<li><a class="t-sun no-print" href="#lab-id"><span>🧮</span>Identity Checker</a></li>
+<li><a class="t-leaf" href="#more"><span>4.4</span>(a + b + c)² and Śhrīdharāchārya's trick</a></li>
+<li><a class="t-teal" href="#tiles"><span>4.5</span>Algebra tiles</a></li>
+<li><a class="t-sun no-print" href="#lab-tiles"><span>🟨</span>Algebra-Tile Factoriser</a></li>
+<li><a class="t-violet" href="#split"><span>4.6</span>Splitting the middle term</a></li>
+<li><a class="t-indigo" href="#cubes"><span>4.7</span>New identities: cubes</a></li>
+<li><a class="t-rose" href="#rational"><span>4.8</span>Simplifying rational expressions</a></li>
+<li><a class="t-sun no-print" href="#lab-sq"><span>⚡</span>Mental Squaring Lab</a></li>
+<li><a class="t-navy" href="#map"><span>Map</span>Summary, mind map, mistakes</a></li>
+<li><a class="t-sun no-print" href="#arcade"><span>🎮</span>Identity Arcade (3 games)</a></li>
+<li><a class="t-rose" href="#quiz"><span>Quiz</span>Test yourself</a></li>
+<li><a class="t-violet" href="#answers"><span>Ans</span>All exercise answers</a></li>
+</ol></nav>
+
+<section id="start" class="th t-sky pat-ring" data-emoji="🔢">
+<div class="sec-head"><span class="sec-num">4.1</span><h2>A surprising pattern</h2></div>
+<p class="lead">Take <b>any three consecutive square numbers</b>. Add the smallest and the largest, then subtract <b>twice the middle one</b>. The answer is <b>always 2</b>!</p>
+<div class="tbl-wrap"><table class="compact"><thead><tr><th>Squares</th><th>Smallest + largest</th><th>− 2 × middle</th><th>Result</th></tr></thead><tbody>
+<tr><td>1, 4, 9</td><td>1 + 9 = 10</td><td>10 − 8</td><td><b>2</b></td></tr>
+<tr><td>9, 16, 25</td><td>9 + 25 = 34</td><td>34 − 32</td><td><b>2</b></td></tr>
+<tr><td>25, 36, 49</td><td>25 + 49 = 74</td><td>74 − 72</td><td><b>2</b></td></tr></tbody></table></div>
+<div class="box proof"><h4>🔍 Why always 2? (the algebra)</h4><p>Call the three numbers n − 1, n, n + 1. Then</p><p class="big-formula">(n − 1)² + (n + 1)² − 2n² = (n² − 2n + 1) + (n² + 2n + 1) − 2n² = <b>2</b></p><p>The n-terms cancel, so the answer never depends on n. This is the power of an <b>identity</b>: one line of algebra proves the pattern for <i>every</i> number.</p></div>
+<div class="box think"><h4>💭 Think and Reflect: 4 consecutive squares</h4><p>Try 1, 4, 9, 16: <b>1 − 4 − 9 + 16 = 4</b>. Also 4 − 9 − 16 + 25 = 4. In general n² − (n + 1)² − (n + 2)² + (n + 3)² = <b>4</b> always.</p></div>
+</section>
+
+<section id="visual" class="th t-sun pat-wave" data-emoji="🟨">
+<div class="sec-head"><span class="sec-num">4.2</span><h2>Visualising (a + b)²; equation vs identity</h2></div>
+<p class="lead">Join segments of length a and b to get a + b. Build a square of side <b>a + b</b>. It splits into one square a², one square b² and <b>two rectangles ab</b>.</p>
+<figure class="fig zoomable narrow"><img src="img/identities-9/fig4-2.webp" alt="Square of side a + b divided into a squared, b squared and two rectangles ab" loading="lazy" decoding="async">
+<figcaption>Fig. 4.2 (NCERT): square of side (a + b) units.</figcaption></figure>
+<div class="big-formula">(a + b)² = a² + 2ab + b²</div>
+<p>The picture works only for lengths (positive a, b). To prove it for <b>all</b> numbers, use the distributive law:</p>
+<div class="box calc"><p>(a + b)² = (a + b)(a + b) = a(a + b) + b(a + b) = a² + ab + ba + b² = <b>a² + 2ab + b²</b></p>
+<p>Check with negatives: a = −2, b = −3 ⇒ (a + b)² = (−5)² = 25 and a² + 2ab + b² = 4 + 12 + 9 = 25 ✓.<br>Check with fractions: a = −2/3, b = 3/4 ⇒ a + b = 1/12, (a + b)² = 1/144 and 4/9 − 1 + 9/16 = (64 − 144 + 81)/144 = 1/144 ✓.</p></div>
+<div class="box key"><h4>🔑 Equation or identity?</h4><ul><li>An <b>equation</b> is true only for some values: x² − 1 = 24 is true only for x = 5 or −5.</li><li>An <b>identity</b> is true for <b>all</b> values of the variables: (x + y)² = x² + 2xy + y².</li></ul></div>
+<div class="box think"><h4>💭 Think and Reflect: (a + b)² or a² + b², which is bigger?</h4><p>(a + b)² − (a² + b²) = <b>2ab</b>, so the sign of ab decides.</p>
+<figure class="fig"><svg viewBox="0 0 440 120" width="440" style="max-width:100%;height:auto" role="img" aria-label="Compare (a + b)² with a² + b²: the extra term 2ab decides" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><rect x="10" y="8" width="420" height="30" rx="8" fill="#E6F4EA"/><text x="20" y="28" font-size="14" text-anchor="start" fill="#0E2148" font-weight="500">ab > 0 (same signs)</text><text x="420" y="28" font-size="14" text-anchor="end" fill="#2E7D4F" font-weight="700">(a + b)² > a² + b²</text><rect x="10" y="44" width="420" height="30" rx="8" fill="#FDE8E7"/><text x="20" y="64" font-size="14" text-anchor="start" fill="#0E2148" font-weight="500">ab < 0 (opposite signs)</text><text x="420" y="64" font-size="14" text-anchor="end" fill="#D9534F" font-weight="700">(a + b)² < a² + b²</text><rect x="10" y="80" width="420" height="30" rx="8" fill="#E8EEF9"/><text x="20" y="100" font-size="14" text-anchor="start" fill="#0E2148" font-weight="500">a = 0 or b = 0</text><text x="420" y="100" font-size="14" text-anchor="end" fill="#0E2148" font-weight="700">(a + b)² = a² + b²</text></svg></figure></div>
+<div class="box trick"><h4>⚡ Uses</h4><p><b>Expand:</b> (5x + 2y)² = (5x)² + 2(5x)(2y) + (2y)² = 25x² + 20xy + 4y².<br><b>Square numbers:</b> 43² = (40 + 3)² = 1600 + 240 + 9 = <b>1849</b>.</p></div>
+<h3 class="group-title">Exercise Set 4.1 in short</h3>
+<div class="tbl-wrap"><table class="compact"><thead><tr><th>Q</th><th>Answer</th></tr></thead><tbody>
+<tr><td>1 (i) (7x + 4y)²</td><td>49x² + 56xy + 16y²</td></tr>
+<tr><td>(ii) (7x/5 + 3y/2)²</td><td>49x²/25 + 21xy/5 + 9y²/4</td></tr>
+<tr><td>(iii) (2.5p + 1.5q)²</td><td>6.25p² + 7.5pq + 2.25q²</td></tr>
+<tr><td>(iv) (3s/4 + 8t)²</td><td>9s²/16 + 12st + 64t²</td></tr>
+<tr><td>(v) (x + 1/(2y))²</td><td>x² + x/y + 1/(4y²)</td></tr>
+<tr><td>(vi) (1/x + 1/y)²</td><td>1/x² + 2/(xy) + 1/y²</td></tr>
+<tr><td>2 64², 105², 205²</td><td>4096, 11025, 42025</td></tr></tbody></table></div>
+<p><a href="class9-maths-algebraic-identities-ncert-solutions.html#ex41-1">Step-by-step working →</a></p>
+</section>
+
+<section id="factor" class="th t-coral pat-ring" data-emoji="🧩">
+<div class="sec-head"><span class="sec-num">4.3</span><h2>Factorising with identities; (a − b)²</h2></div>
+<p class="lead">Read the identity <b>backwards</b>: if an expression looks like <b>a² + 2ab + b²</b>, it is <b>(a + b)²</b>.</p>
+<div class="tl-grid">
+<div class="tl-step"><span class="tl-num">1</span><p>Find the two <b>square terms</b>: they give a and b.</p></div>
+<div class="tl-step"><span class="tl-num">2</span><p>Check the middle term is exactly <b>2 × a × b</b>.</p></div>
+<div class="tl-step"><span class="tl-num">3</span><p>If the numbers are not perfect squares, first take out a <b>common factor</b>.</p></div></div>
+<div class="box calc"><p><b>Ex 5:</b> x² + 4x + 4 = x² + 2(x)(2) + 2² = <b>(x + 2)²</b></p><p><b>Ex 6:</b> 36x² + 12x + 1 = (6x)² + 2(6x)(1) + 1² = <b>(6x + 1)²</b></p><p><b>Ex 7:</b> 50p² + 60pq + 18q² = 2(25p² + 30pq + 9q²) = 2[(5p)² + 2(5p)(3q) + (3q)²] = <b>2(5p + 3q)²</b></p></div>
+<p>Put −b in place of b and you get the second identity:</p>
+<div class="big-formula">(a − b)² = a² − 2ab + b²</div>
+<figure class="fig zoomable narrow"><img src="img/identities-9/fig4-3.webp" alt="Square of side a with a smaller square (a − b) squared and rectangles ab and b(a − b)" loading="lazy" decoding="async">
+<figcaption>Fig. 4.3 (NCERT): (a − b)² = a² − ab − b(a − b) = a² − 2ab + b².</figcaption></figure>
+<figure class="fig zoomable"><svg viewBox="0 0 460 250" width="460" style="max-width:100%;height:auto" role="img" aria-label="Left: square of side a + b = a² + 2ab + b². Right: (a − b)² = a² − 2ab + b²" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><rect x="30" y="30" width="120" height="120" fill="#FFF0A6" stroke="#0E2148" stroke-width="1.6"/><rect x="150" y="30" width="50" height="120" fill="#C8EBC9" stroke="#0E2148" stroke-width="1.6"/><rect x="30" y="150" width="120" height="50" fill="#C8EBC9" stroke="#0E2148" stroke-width="1.6"/><rect x="150" y="150" width="50" height="50" fill="#D9C9F5" stroke="#0E2148" stroke-width="1.6"/><text x="90" y="96" font-size="20" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">a<tspan dy="-6" font-size="11">2</tspan><tspan dy="6"></tspan></text><text x="175" y="95" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">ab</text><text x="90" y="180" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">ab</text><text x="175" y="180" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">b<tspan dy="-6" font-size="11">2</tspan><tspan dy="6"></tspan></text><text x="90" y="20" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">a</text><text x="175" y="20" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">b</text><text x="115" y="236" font-size="14" text-anchor="middle" fill="#D9534F" font-weight="700">(a + b)² = a² + 2ab + b²</text><rect x="260" y="30" width="120" height="120" fill="#BFE3F0" stroke="#0E2148" stroke-width="1.6"/><rect x="380" y="30" width="50" height="170" fill="#F6B6A8" stroke="#0E2148" stroke-width="1.6"/><rect x="260" y="150" width="120" height="50" fill="#FFD9B8" stroke="#0E2148" stroke-width="1.6"/><text x="320" y="96" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">(a − b)²</text><text x="405" y="115" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">ab</text><text x="320" y="180" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">b(a − b)</text><text x="345" y="20" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">← a →</text><text x="405" y="216" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">b</text><text x="345" y="236" font-size="14" text-anchor="middle" fill="#D9534F" font-weight="700">(a − b)² = a² − 2ab + b²</text></svg><figcaption>Both square identities side by side (redrawn).</figcaption></figure>
+<div class="box trick"><h4>⚡ Numbers near a round number</h4><p>29² = (30 − 1)² = 900 − 60 + 1 = <b>841</b>. The "always 2" pattern of 4.1 is also proved by these two identities.</p></div>
+<h3 class="group-title">Exercise Set 4.2 in short</h3>
+<div class="tbl-wrap"><table class="compact"><thead><tr><th>Q</th><th>Answer</th></tr></thead><tbody>
+<tr><td>1 (i) 9x² + 24xy + 16y²</td><td>(3x + 4y)²</td></tr>
+<tr><td>(ii) 4s² + 20st + 25t²</td><td>(2s + 5t)²</td></tr>
+<tr><td>(iii) 49x² + 28xy + 4y²</td><td>(7x + 2y)²</td></tr>
+<tr><td>(iv) 64p² + 32pq/3 + 4q²/9</td><td>(8p + 2q/3)²</td></tr>
+<tr><td>(v) 3a² + 4ab + 4b²/3</td><td>3(a + 2b/3)² = (1/3)(3a + 2b)²</td></tr>
+<tr><td>(vi) 9s²/5 + 6sv + 5v²</td><td>(1/5)(3s + 5v)²</td></tr>
+<tr><td>2 79², 193², 299²</td><td>6241, 37249, 89401</td></tr></tbody></table></div>
+<p><a href="class9-maths-algebraic-identities-ncert-solutions.html#ex42-1">Step-by-step working →</a></p>
+</section>
+
+<section id="lab-id" class="no-print th t-sun pat-wave" data-emoji="🧮">
+<div class="sec-head"><span class="sec-num word">Lab 1</span><h2>Identity Checker (any numbers, even negative)</h2></div>
+<div class="tool" id="lab-ic"><h4>🧮 Pick an identity and type values</h4><p class="hint">Both sides are worked out separately. If they match for every value you try, it behaves like an identity. Try a = −2, b = −3 or fractions like 3/4. The square picture is drawn when a and b are positive.</p>
+<div class="seg" id="ic-op"><button type="button" class="on" data-v="p">(a + b)²</button><button type="button" data-v="m">(a − b)²</button><button type="button" data-v="d">a² − b²</button><button type="button" data-v="t">(a + b + c)²</button><button type="button" data-v="c">(a + b)³</button><button type="button" data-v="w">(a + b)² vs a² + b²</button></div>
+<div class="row-in"><label>a <input type="text" id="ic-a" value="7"></label><label>b <input type="text" id="ic-b" value="3"></label><label>c <input type="text" id="ic-c" value="2"></label></div>
+<div class="readout" id="ic-out"></div><div id="ic-pic" class="fig"></div></div>
+</section>
+
+<section id="more" class="th t-leaf pat-ring" data-emoji="🔳">
+<div class="sec-head"><span class="sec-num">4.4</span><h2>(a + b + c)² and Śhrīdharāchārya's trick</h2></div>
+<p class="lead">Put d = b + c. Then (a + d)² = a² + 2ad + d² = a² + 2a(b + c) + (b + c)², which opens to:</p>
+<div class="big-formula">(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca</div>
+<figure class="fig zoomable"><svg viewBox="0 0 380 340" width="380" style="max-width:100%;height:auto" role="img" aria-label="Square of side a + b + c split into a², b², c² and two each of ab, bc, ca" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><rect x="50" y="40" width="150" height="150" fill="#F6B6A8" stroke="#0E2148" stroke-width="1.6"/><text x="125" y="120" font-size="18" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">a<tspan dy="-6" font-size="11">2</tspan><tspan dy="6"></tspan></text><rect x="200" y="40" width="90" height="150" fill="#FFD9B8" stroke="#0E2148" stroke-width="1.6"/><text x="245" y="120" font-size="18" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">ab</text><rect x="290" y="40" width="50" height="150" fill="#D9C9F5" stroke="#0E2148" stroke-width="1.6"/><text x="315" y="120" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">ca</text><text x="34" y="120" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">a</text><rect x="50" y="190" width="150" height="90" fill="#FFD9B8" stroke="#0E2148" stroke-width="1.6"/><text x="125" y="240" font-size="18" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">ab</text><rect x="200" y="190" width="90" height="90" fill="#FFF0A6" stroke="#0E2148" stroke-width="1.6"/><text x="245" y="240" font-size="18" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">b<tspan dy="-6" font-size="11">2</tspan><tspan dy="6"></tspan></text><rect x="290" y="190" width="50" height="90" fill="#C8EBC9" stroke="#0E2148" stroke-width="1.6"/><text x="315" y="240" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">bc</text><text x="34" y="240" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">b</text><rect x="50" y="280" width="150" height="50" fill="#D9C9F5" stroke="#0E2148" stroke-width="1.6"/><text x="125" y="310" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">ca</text><rect x="200" y="280" width="90" height="50" fill="#C8EBC9" stroke="#0E2148" stroke-width="1.6"/><text x="245" y="310" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">bc</text><rect x="290" y="280" width="50" height="50" fill="#BFE3F0" stroke="#0E2148" stroke-width="1.6"/><text x="315" y="310" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">c<tspan dy="-6" font-size="11">2</tspan><tspan dy="6"></tspan></text><text x="34" y="310" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">c</text><text x="125" y="28" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">a</text><text x="245" y="28" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">b</text><text x="315" y="28" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">c</text><text x="190" y="332" font-size="15" text-anchor="middle" fill="#D9534F" font-weight="700">a² + b² + c² + 2ab + 2bc + 2ca</text></svg><figcaption>Fig. 4.4 labelled (Think and Reflect): 3 squares on the diagonal, and each rectangle ab, bc, ca appears twice.</figcaption></figure>
+<div class="box calc"><p><b>Ex 9:</b> 119² = (100 + 10 + 9)² = 10000 + 100 + 81 + 2000 + 1800 + 180 = <b>14161</b></p></div>
+<div class="box alert"><h4>⚠️ Watch the signs</h4><p>(3x − 2y + 4z)²: use b = −2y. Every product with −2y becomes negative: 2(3x)(−2y) = −12xy, 2(−2y)(4z) = −16yz, but 2(4z)(3x) = +24xz.</p></div>
+<h3 class="group-title">a² − b² = (a + b)(a − b), rewritten as a² = (a + b)(a − b) + b²</h3>
+<div class="grid2">
+<figure class="fig zoomable narrow"><img src="img/identities-9/fig4-5.webp" alt="Square of side a with a b-strip cut off and moved to form a rectangle (a + b) by (a − b) plus a small square b squared" loading="lazy" decoding="async">
+<figcaption>Fig. 4.5 (NCERT): cut a strip of width b and move it: a² = (a + b)(a − b) + b².</figcaption></figure>
+<div class="box key"><h4>🕉️ Śhrīdharāchārya (750 CE)</h4><p>Choose b so that a + b and a − b are <b>round numbers</b>.</p><p>55² = (55 + 5)(55 − 5) + 5² = 60 × 50 + 25 = <b>3025</b></p><p>35² = 40 × 30 + 25 = <b>1225</b><br>65² = 70 × 60 + 25 = <b>4225</b><br>85² = 90 × 80 + 25 = <b>7225</b><br>105² = 110 × 100 + 25 = <b>11025</b></p><p><b>Pattern:</b> for a number ending in 5, multiply the front part n by (n + 1) and write 25 after it.</p></div></div>
+<h3 class="group-title">Exercise Set 4.3 in short</h3>
+<div class="tbl-wrap"><table class="compact"><thead><tr><th>Q</th><th>Answer</th></tr></thead><tbody>
+<tr><td>1 117², 78², 198²</td><td>13689, 6084, 39204</td></tr>
+<tr><td>1 214², 1104², 1120²</td><td>45796, 1218816, 1254400</td></tr>
+<tr><td>2 (i) 16y² − 24y + 9</td><td>(4y − 3)²</td></tr>
+<tr><td>(ii) 9s²/4 + 6st + 4t²</td><td>(3s/2 + 2t)²</td></tr>
+<tr><td>(iii) m²/9 + mk/3 + k²/4 + 3nk + 2mn + 9n²</td><td>(m/3 + k/2 + 3n)²</td></tr>
+<tr><td>(iv) p²/16 − 2 + 16/p²</td><td>(p/4 − 4/p)²</td></tr>
+<tr><td>(v) 9a² + 4b² + c² − 12ab + 6ac − 4bc</td><td>(3a − 2b + c)²</td></tr>
+<tr><td>3 (i) (p + 3q + 7r)²</td><td>p² + 9q² + 49r² + 6pq + 42qr + 14pr</td></tr>
+<tr><td>(ii) (3x − 2y + 4z)²</td><td>9x² + 4y² + 16z² − 12xy − 16yz + 24xz</td></tr>
+<tr><td>4 Is it an identity?</td><td><b>No.</b> LHS = 3a² + 3b² + 3c² − 2ab − 2bc − 2ca. a = b = c = 1 gives 3 ≠ 6.</td></tr></tbody></table></div>
+<p><a href="class9-maths-algebraic-identities-ncert-solutions.html#ex43-1">Step-by-step working →</a></p>
+</section>
+
+<section id="tiles" class="th t-teal pat-wave" data-emoji="🟦">
+<div class="sec-head"><span class="sec-num">4.5</span><h2>Algebra tiles</h2></div>
+<p class="lead">Three kinds of tiles: a big <b>x² square</b>, a long <b>x-strip</b> (x by 1) and a small <b>unit square</b> (1 by 1). Arrange them into a rectangle: its sides are the <b>factors</b>.</p>
+<div class="grid2">
+<figure class="fig zoomable narrow"><img src="img/identities-9/fig4-7.webp" alt="Algebra tiles: one x squared tile, seven x tiles and twelve unit tiles forming a rectangle x + 3 by x + 4" loading="lazy" decoding="async">
+<figcaption>Fig. 4.7 (NCERT): x² + 7x + 12 = (x + 3)(x + 4). 7x is split as 3x + 4x; the 12 units form a 3 × 4 block.</figcaption></figure>
+<figure class="fig zoomable"><svg viewBox="0 0 264 256" width="264" style="max-width:100%;height:auto" role="img" aria-label="Algebra tiles: rectangle of sides x + 3 and x + 4, area x² + 7x + 12" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><rect x="46" y="34" width="110" height="110" fill="#FFD25E" stroke="#0E2148" stroke-width="1.6"/><text x="101" y="96" font-size="22" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">x<tspan dy="-6" font-size="11">2</tspan><tspan dy="6"></tspan></text><rect x="156" y="34" width="22" height="110" fill="#9DC3F0" stroke="#0E2148" stroke-width="1.6"/><text x="167" y="94" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500" font-style="italic">x</text><rect x="178" y="34" width="22" height="110" fill="#9DC3F0" stroke="#0E2148" stroke-width="1.6"/><text x="189" y="94" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500" font-style="italic">x</text><rect x="200" y="34" width="22" height="110" fill="#9DC3F0" stroke="#0E2148" stroke-width="1.6"/><text x="211" y="94" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500" font-style="italic">x</text><rect x="222" y="34" width="22" height="110" fill="#9DC3F0" stroke="#0E2148" stroke-width="1.6"/><text x="233" y="94" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500" font-style="italic">x</text><rect x="46" y="144" width="110" height="22" fill="#9DC3F0" stroke="#0E2148" stroke-width="1.6"/><text x="101" y="160" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500" font-style="italic">x</text><rect x="46" y="166" width="110" height="22" fill="#9DC3F0" stroke="#0E2148" stroke-width="1.6"/><text x="101" y="182" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500" font-style="italic">x</text><rect x="46" y="188" width="110" height="22" fill="#9DC3F0" stroke="#0E2148" stroke-width="1.6"/><text x="101" y="204" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500" font-style="italic">x</text><rect x="156" y="144" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="178" y="144" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="200" y="144" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="222" y="144" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="156" y="166" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="178" y="166" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="200" y="166" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="222" y="166" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="156" y="188" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="178" y="188" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="200" y="188" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="222" y="188" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><text x="101" y="24" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">x</text><text x="200" y="24" font-size="15" text-anchor="middle" fill="#D9534F" font-weight="700">4</text><text x="32" y="89" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">x</text><text x="32" y="182" font-size="15" text-anchor="middle" fill="#D9534F" font-weight="700">3</text><text x="132" y="244" font-size="14" text-anchor="middle" fill="#2E7D4F" font-weight="700">(x + 3)(x + 4) = x² + 7x + 12</text></svg><figcaption>The same rectangle redrawn: count 1 + 7 + 12 tiles.</figcaption></figure></div>
+<div class="box think"><h4>💭 Think and Reflect</h4><ul><li>Split 7x as 2x + 5x? The units would need a 2 × 5 block = 10 tiles, but we have 12. <b>No rectangle.</b> Only 3 + 4 works (3 × 4 = 12).</li><li>(x + 2)(x + 3) = <b>x² + 5x + 6</b>; x² + 11x + 30 = <b>(x + 5)(x + 6)</b>.</li><li>(x + 3)(x + 4) = x² + 7x + 12 and (x + 6)(x + 7) = x² + 13x + 42, so in general <b>(x + a)(x + b) = x² + (a + b)x + ab</b>.</li></ul></div>
+<figure class="fig zoomable"><svg viewBox="0 0 260 234" width="260" style="max-width:100%;height:auto" role="img" aria-label="Algebra tiles: rectangle of sides x + 2 and x + 3, area x² + 5x + 6" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><rect x="46" y="34" width="110" height="110" fill="#FFD25E" stroke="#0E2148" stroke-width="1.6"/><text x="101" y="96" font-size="22" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">x<tspan dy="-6" font-size="11">2</tspan><tspan dy="6"></tspan></text><rect x="156" y="34" width="22" height="110" fill="#9DC3F0" stroke="#0E2148" stroke-width="1.6"/><text x="167" y="94" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500" font-style="italic">x</text><rect x="178" y="34" width="22" height="110" fill="#9DC3F0" stroke="#0E2148" stroke-width="1.6"/><text x="189" y="94" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500" font-style="italic">x</text><rect x="200" y="34" width="22" height="110" fill="#9DC3F0" stroke="#0E2148" stroke-width="1.6"/><text x="211" y="94" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500" font-style="italic">x</text><rect x="46" y="144" width="110" height="22" fill="#9DC3F0" stroke="#0E2148" stroke-width="1.6"/><text x="101" y="160" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500" font-style="italic">x</text><rect x="46" y="166" width="110" height="22" fill="#9DC3F0" stroke="#0E2148" stroke-width="1.6"/><text x="101" y="182" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500" font-style="italic">x</text><rect x="156" y="144" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="178" y="144" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="200" y="144" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="156" y="166" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="178" y="166" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="200" y="166" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><text x="101" y="24" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">x</text><text x="189" y="24" font-size="15" text-anchor="middle" fill="#D9534F" font-weight="700">3</text><text x="32" y="89" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">x</text><text x="32" y="171" font-size="15" text-anchor="middle" fill="#D9534F" font-weight="700">2</text><text x="130" y="222" font-size="14" text-anchor="middle" fill="#2E7D4F" font-weight="700">(x + 2)(x + 3) = x² + 5x + 6</text></svg><figcaption>(x + 2)(x + 3) with tiles.</figcaption></figure>
+<figure class="fig zoomable narrow"><img src="img/identities-9/fig4-8.webp" alt="Algebra tiles for (2x + 3)(3x + 1): six x squared tiles, eleven x tiles, three unit tiles" loading="lazy" decoding="async">
+<figcaption>Fig. 4.8 (NCERT): (2x + 3)(3x + 1) = 6x² + 11x + 3 (6 big squares, 2 + 9 = 11 strips, 3 units).</figcaption></figure>
+<div class="big-formula">(px + a)(qx + b) = pq x² + (pb + qa) x + ab</div>
+</section>
+
+<section id="lab-tiles" class="no-print th t-sun pat-ring" data-emoji="🟨">
+<div class="sec-head"><span class="sec-num word">Lab 2</span><h2>Algebra-Tile Factoriser</h2></div>
+<div class="tool" id="lab-at"><h4>🟨 Factorise x² + Bx + C</h4><p class="hint">Type B and C. The lab lists the factor pairs of C, finds the pair that adds to B and builds the tile rectangle (when both numbers are positive). Negative B or C also work: then only the steps are shown.</p>
+<div class="row-in"><label>B <input type="number" id="at-b" value="7" step="1"></label><label>C <input type="number" id="at-c" value="12" step="1"></label></div>
+<div class="seg" id="at-quick"><button type="button" data-v="5,6">x² + 5x + 6</button><button type="button" data-v="11,30">x² + 11x + 30</button><button type="button" data-v="8,15">x² + 8x + 15</button><button type="button" data-v="-5,6">x² − 5x + 6</button><button type="button" data-v="-1,-42">r² − r − 42</button></div>
+<div class="readout" id="at-out"></div><div id="at-pic" class="fig"></div></div>
+</section>
+
+<section id="split" class="th t-violet pat-wave" data-emoji="✂️">
+<div class="sec-head"><span class="sec-num">4.6</span><h2>Splitting the middle term (no tiles)</h2></div>
+<p class="lead">Compare x² + Bx + C with x² + (a + b)x + ab. Find two numbers with <b>a + b = B</b> and <b>ab = C</b>.</p>
+<div class="tbl-wrap"><table class="compact"><thead><tr><th>Expression</th><th>Need</th><th>Pair</th><th>Factors</th></tr></thead><tbody>
+<tr><td>x² + 7x + 12</td><td>sum 7, product 12</td><td>3, 4</td><td>(x + 3)(x + 4)</td></tr>
+<tr><td>x² + 11x + 30</td><td>sum 11, product 30</td><td>5, 6 (not 2, 15 or 3, 10)</td><td>(x + 5)(x + 6)</td></tr>
+<tr><td>x² − 5x + 6</td><td>sum −5, product 6</td><td>−2, −3</td><td>(x − 2)(x − 3)</td></tr>
+<tr><td>x² − 4x − 96</td><td>sum −4, product −96</td><td>−12, 8</td><td>(x − 12)(x + 8)</td></tr></tbody></table></div>
+<div class="box trick"><h4>⚡ Sign rule</h4><ul><li>C positive ⇒ both numbers have the <b>same sign</b> as B.</li><li>C negative ⇒ <b>opposite signs</b>; the bigger one takes the sign of B.</li><li>For px² + Bx + C, find numbers with product <b>pC</b> and sum B, then group: 10x² − 11x − 6: product −60, sum −11 ⇒ −15, 4 ⇒ 10x² − 15x + 4x − 6 = 5x(2x − 3) + 2(2x − 3) = <b>(2x − 3)(5x + 2)</b>.</li></ul></div>
+<div class="box calc"><h4>📏 Example 17 and 18 (word problems)</h4><p><b>Saira:</b> 1 x²-tile, 8 x-strips, 15 units ⇒ x² + 8x + 15 = (x + 3)(x + 5): length <b>x + 5</b>, breadth <b>x + 3</b>.</p><p><b>Pool:</b> length x, breadth x − 4, area 96 ⇒ x² − 4x − 96 = 0 ⇒ (x − 12)(x + 8) = 0 ⇒ x = 12 (a length can't be −8). Length <b>12 m</b>, breadth <b>8 m</b>.</p></div>
+<figure class="fig zoomable"><svg viewBox="0 0 286 256" width="286" style="max-width:100%;height:auto" role="img" aria-label="Algebra tiles: rectangle of sides x + 3 and x + 5, area x² + 8x + 15" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><rect x="46" y="34" width="110" height="110" fill="#FFD25E" stroke="#0E2148" stroke-width="1.6"/><text x="101" y="96" font-size="22" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">x<tspan dy="-6" font-size="11">2</tspan><tspan dy="6"></tspan></text><rect x="156" y="34" width="22" height="110" fill="#9DC3F0" stroke="#0E2148" stroke-width="1.6"/><text x="167" y="94" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500" font-style="italic">x</text><rect x="178" y="34" width="22" height="110" fill="#9DC3F0" stroke="#0E2148" stroke-width="1.6"/><text x="189" y="94" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500" font-style="italic">x</text><rect x="200" y="34" width="22" height="110" fill="#9DC3F0" stroke="#0E2148" stroke-width="1.6"/><text x="211" y="94" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500" font-style="italic">x</text><rect x="222" y="34" width="22" height="110" fill="#9DC3F0" stroke="#0E2148" stroke-width="1.6"/><text x="233" y="94" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500" font-style="italic">x</text><rect x="244" y="34" width="22" height="110" fill="#9DC3F0" stroke="#0E2148" stroke-width="1.6"/><text x="255" y="94" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500" font-style="italic">x</text><rect x="46" y="144" width="110" height="22" fill="#9DC3F0" stroke="#0E2148" stroke-width="1.6"/><text x="101" y="160" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500" font-style="italic">x</text><rect x="46" y="166" width="110" height="22" fill="#9DC3F0" stroke="#0E2148" stroke-width="1.6"/><text x="101" y="182" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500" font-style="italic">x</text><rect x="46" y="188" width="110" height="22" fill="#9DC3F0" stroke="#0E2148" stroke-width="1.6"/><text x="101" y="204" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500" font-style="italic">x</text><rect x="156" y="144" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="178" y="144" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="200" y="144" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="222" y="144" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="244" y="144" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="156" y="166" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="178" y="166" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="200" y="166" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="222" y="166" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="244" y="166" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="156" y="188" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="178" y="188" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="200" y="188" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="222" y="188" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><rect x="244" y="188" width="22" height="22" fill="#F28B82" stroke="#0E2148" stroke-width="1.6"/><text x="101" y="24" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">x</text><text x="211" y="24" font-size="15" text-anchor="middle" fill="#D9534F" font-weight="700">5</text><text x="32" y="89" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700" font-style="italic">x</text><text x="32" y="182" font-size="15" text-anchor="middle" fill="#D9534F" font-weight="700">3</text><text x="143" y="244" font-size="14" text-anchor="middle" fill="#2E7D4F" font-weight="700">Saira: x² + 8x + 15 = (x + 3)(x + 5)</text></svg><figcaption>Saira's rectangle drawn with the pieces.</figcaption></figure>
+<h3 class="group-title">Exercise Set 4.4 in short</h3>
+<div class="tbl-wrap"><table class="compact"><thead><tr><th>Q</th><th>Answer</th></tr></thead><tbody>
+<tr><td>1 (i) s² − 11s + 24</td><td>(s − 3)(s − 8)</td></tr>
+<tr><td>(ii) (___)(x + 1) = 3x² − 4x − 7</td><td>(3x − 7)</td></tr>
+<tr><td>(iii) 10x² − 11x − 6</td><td>(2x − 3)(5x + 2)</td></tr>
+<tr><td>(iv) 6x² + 7x + 2</td><td>(2x + 1)(3x + 2)</td></tr>
+<tr><td>2 41², 27², 23 × 17, 135²</td><td>1681, 729, 391, 18225</td></tr>
+<tr><td>2 97², 18 × 29, 34 × 43, 205²</td><td>9409, 522, 1462, 42025</td></tr>
+<tr><td>3 (i) 9a² + b² + 4c² − 6ab + 12ac − 4bc</td><td>(3a − b + 2c)²</td></tr>
+<tr><td>(ii) 16s² + 25t² − 40st</td><td>(4s − 5t)²</td></tr>
+<tr><td>(iii) r² − r − 42</td><td>(r − 7)(r + 6)</td></tr>
+<tr><td>(iv) 49g² + 14gh + h²</td><td>(7g + h)²</td></tr>
+<tr><td>(v) 64u² + 121v² + 4w² − 176uv − 32uw + 44vw</td><td>(8u − 11v − 2w)²</td></tr></tbody></table></div>
+<div class="box think"><h4>💭 James or Reshma?</h4><p><b>Both are correct.</b> Each method gives (a − b)²(a + b) = <b>a³ − a²b − ab² + b³</b>. Reshma's route is shorter because (a − b)(a + b) = a² − b² first.</p></div>
+<p><a href="class9-maths-algebraic-identities-ncert-solutions.html#ex44-1">Step-by-step working →</a></p>
+</section>
+
+<section id="cubes" class="th t-indigo pat-ring" data-emoji="🧊">
+<div class="sec-head"><span class="sec-num">4.7</span><h2>New identities: cubes</h2></div>
+<p class="lead">(a + b)³ = (a + b)(a² + 2ab + b²). A cube of edge a + b splits into <b>2 cubes and 6 cuboids</b>.</p>
+<figure class="fig zoomable"><img src="img/identities-9/fig4-10.webp" alt="Cube of edge a + b split into cube a cubed, three cuboids a squared b, three cuboids a b squared and cube b cubed" loading="lazy" decoding="async">
+<figcaption>Fig. 4.10 (NCERT): a³ + 3 cuboids a·a·b + 3 cuboids a·b·b + b³.</figcaption></figure>
+<div class="tbl-wrap"><table class="compact"><thead><tr><th>Identity</th><th>Remember</th></tr></thead><tbody>
+<tr><td><b>(a + b)³ = a³ + 3a²b + 3ab² + b³</b></td><td>coefficients 1, 3, 3, 1</td></tr>
+<tr><td><b>(a − b)³ = a³ − 3a²b + 3ab² − b³</b></td><td>signs alternate + − + −</td></tr>
+<tr><td><b>x³ − y³ = (x − y)(x² + xy + y²)</b></td><td>same sign, then opposite</td></tr>
+<tr><td><b>x³ + y³ = (x + y)(x² − xy + y²)</b></td><td>"SOAP": Same, Opposite, Always Positive</td></tr>
+<tr><td><b>x³ + y³ + z³ − 3xyz = (x + y + z)(x² + y² + z² − xy − yz − zx)</b></td><td>if x + y + z = 0 then x³ + y³ + z³ = 3xyz</td></tr></tbody></table></div>
+<div class="box calc"><p><b>Ex 13:</b> p³ + 6p²q + 12pq² + 8q³ = p³ + 3p²(2q) + 3p(2q)² + (2q)³ = (p + 2q)³ ⇒ side <b>p + 2q</b>.</p><p><b>Ex 14:</b> 8n³ − 60n²m + 150nm² − 125m³ = (2n)³ − 3(2n)²(5m) + 3(2n)(5m)² − (5m)³ = <b>(2n − 5m)³</b>.</p><p><b>Ex 15:</b> x + y + z = 10, xyz = 25, x² + y² + z² = 38. From (x + y + z)²: 100 = 38 + 2(xy + yz + zx) ⇒ xy + yz + zx = 31. Then x³ + y³ + z³ = 3(25) + 10(38 − 31) = 75 + 70 = <b>145</b>.</p></div>
+<div class="box think"><h4>💭 Is x − y a factor of x⁴ − y⁴ and x⁵ − y⁵?</h4><p>x⁴ − y⁴ = (x² − y²)(x² + y²) = (x − y)(x + y)(x² + y²). <b>Yes.</b><br>x⁵ − y⁵ = (x − y)(x⁴ + x³y + x²y² + xy³ + y⁴). <b>Yes</b>: x − y divides xⁿ − yⁿ for every n.</p></div>
+</section>
+
+<section id="rational" class="th t-rose pat-wave" data-emoji="➗">
+<div class="sec-head"><span class="sec-num">4.8</span><h2>Simplifying rational expressions</h2></div>
+<p class="lead">Factorise the top and the bottom, then cancel a <b>common factor</b> (allowed only because it is not zero).</p>
+<div class="box calc"><p><b>Ex 16:</b> (x² − 7x + 12)/(5x² + 5x − 100) = (x − 3)(x − 4) / [5(x − 4)(x + 5)] = <b>(x − 3)/(5(x + 5))</b></p>
+<p><b>Think and Reflect:</b> (36s² − 12st + t²)/(t² + 2ts − 48s²) = (6s − t)² / [(t + 8s)(t − 6s)] = (t − 6s)²/[(t + 8s)(t − 6s)] = <b>(t − 6s)/(t + 8s)</b></p></div>
+<div class="box alert"><h4>⚠️ Cancel factors, never terms</h4><p>(x + 3)/(x + 5) cannot become 3/5. Only a whole factor that multiplies the top and the bottom can cancel.</p></div>
+<h3 class="group-title">Exercise Set 4.5 in short</h3>
+<div class="tbl-wrap"><table class="compact"><thead><tr><th>Q</th><th>Answer</th></tr></thead><tbody>
+<tr><td>(i) (3p² − 3pq − 18q²)/(p² + 3pq − 10q²)</td><td>3(p − 3q)(p + 2q) / [(p + 5q)(p − 2q)] (nothing cancels)</td></tr>
+<tr><td>(ii) (n³ − 3n²m + 3nm² − m³)/(5m² − 10mn + 5n²)</td><td>(n − m)/5</td></tr>
+<tr><td>(iii) (w³ − v³ + x³ + 3wvx)/(w² + v² + x² − 2wv − 2vx + 2wx)</td><td>(w² + v² + x² + wv + vx − wx)/(w − v + x)</td></tr>
+<tr><td>(iv) (4y² − 20yz + 25z²)/(25z² − 4y²)</td><td>(5z − 2y)/(5z + 2y)</td></tr>
+<tr><td>(v) (x² + x − 6)(x² − 7x + 12)/[(x² − 6x + 8)(x² − 9)]</td><td>1</td></tr>
+<tr><td>(vi) (p⁴ − 16)/(p² − 4p + 4)</td><td>(p + 2)(p² + 4)/(p − 2)</td></tr></tbody></table></div>
+<p><a href="class9-maths-algebraic-identities-ncert-solutions.html#ex45-1">Step-by-step working →</a></p>
+</section>
+
+<section id="lab-sq" class="no-print th t-sun pat-ring" data-emoji="⚡">
+<div class="sec-head"><span class="sec-num word">Lab 3</span><h2>Mental Squaring and Cubing Lab</h2></div>
+<div class="tool" id="lab-ms"><h4>⚡ Type a number; see the easiest identity</h4><p class="hint">The lab picks the nearest round number and shows (a + b)², (a − b)², Śhrīdharāchārya's trick or (a ± b)³ step by step.</p>
+<div class="row-in"><label>Number <input type="number" id="ms-n" value="97" step="1"></label></div>
+<div class="seg" id="ms-op"><button type="button" class="on" data-v="2">Square</button><button type="button" data-v="s">Śhrīdhara a² = (a + b)(a − b) + b²</button><button type="button" data-v="3">Cube</button></div>
+<div class="readout" id="ms-out"></div></div>
+</section>
+
+<section id="map" class="t-navy">
+<div class="sec-head"><span class="sec-num word">Map</span><h2>Summary, mind map and common mistakes</h2></div>
+<div class="mindmap">
+<div class="mm-core">ALGEBRAIC IDENTITIES</div>
+<div class="mm-b refl"><h4>🟨 Squares</h4><ul><li>(a ± b)² = a² ± 2ab + b²</li><li>(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca</li><li>a² − b² = (a + b)(a − b)</li><li>Śhrīdhara: a² = (a + b)(a − b) + b²</li></ul></div>
+<div class="mm-b lens"><h4>🟦 Products and factors</h4><ul><li>(x + a)(x + b) = x² + (a + b)x + ab</li><li>(px + a)(qx + b) = pqx² + (pb + qa)x + ab</li><li>Split middle: sum B, product C</li><li>Algebra tiles make a rectangle</li></ul></div>
+<div class="mm-b refr"><h4>🧊 Cubes</h4><ul><li>(a ± b)³ = a³ ± 3a²b + 3ab² ± b³</li><li>x³ ± y³ = (x ± y)(x² ∓ xy + y²)</li><li>x³ + y³ + z³ − 3xyz = (x + y + z)(x² + y² + z² − xy − yz − zx)</li><li>x + y + z = 0 ⇒ x³ + y³ + z³ = 3xyz</li></ul></div></div>
+<div class="box alert"><h4>⚠️ Top 6 mistakes</h4><ol>
+<li>Writing (a + b)² = a² + b²: the middle term <b>2ab</b> is missing.</li>
+<li>Writing (a − b)² = a² − b², or forgetting that the last term b² stays <b>positive</b>.</li>
+<li>Squaring only the letter: (3x)² = 9x², not 3x².</li>
+<li>In (a + b + c)² with a minus sign, getting the signs of 2ab, 2bc, 2ca wrong: carry the sign inside each letter.</li>
+<li>Splitting the middle term with a pair whose product is right but sum is wrong (2 and 15 for x² + 11x + 30).</li>
+<li>Cancelling terms instead of factors: (x + 3)/(x + 5) ≠ 3/5.</li></ol></div>
+</section>
+
+<section id="arcade" class="no-print t-sun">
+<div class="sec-head"><span class="sec-num word">🎮</span><h2>Identity Arcade: 3 games</h2></div>
+<p class="lead">Play to revise. Every game gives ⭐ stars, saved on this phone. Collect all 15 to become an <b>Identity Master</b>. <span class="stars-total" id="ga-total"></span></p>
+<div class="tool game" id="g-ex"><h4>🟨 Game 1: Expand It</h4><p class="hint">Pick the correct expansion. 10 rounds in 75 seconds. <span id="ge-t" class="gtime"></span></p>
+<p class="gq" id="ge-q"></p><div class="opts" id="ge-opts"></div><p class="readout" id="ge-out"></p><button type="button" class="tbtn solid" id="ge-start">Start</button></div>
+<div class="tool game" id="g-sp"><h4>✂️ Game 2: Split the Middle</h4><p class="hint">Find the factors of x² + Bx + C. 10 rounds.</p>
+<p class="gq" id="gp-q"></p><div class="opts" id="gp-opts"></div><p class="readout" id="gp-out"></p><button type="button" class="tbtn solid" id="gp-start">Start</button></div>
+<div class="tool game" id="g-ms"><h4>⚡ Game 3: Mental Squares</h4><p class="hint">Square the number with an identity. 10 rounds in 60 seconds. <span id="gm-t" class="gtime"></span></p>
+<p class="gq" id="gm-q"></p><div class="opts" id="gm-opts"></div><p class="readout" id="gm-out"></p><button type="button" class="tbtn solid" id="gm-start">Start</button></div>
+</section>
+
+<section id="quiz" class="t-rose">
+<div class="sec-head"><span class="sec-num word">Quiz</span><h2>Test yourself</h2></div>
+<p>Tap an answer. <span class="score">Score: 0 / 15</span></p>
+<div class="quiz">
+<div class="q"><p>1. (a + b)² equals</p><div class="opts"><button type="button" class="opt">a² + b²</button><button type="button" class="opt">a² + ab + b²</button><button type="button" class="opt" data-c>a² + 2ab + b²</button><button type="button" class="opt">2a + 2b</button></div></div>
+<div class="q"><p>2. Which is an identity (true for all x)?</p><div class="opts"><button type="button" class="opt">x² − 1 = 24</button><button type="button" class="opt" data-c>(x + 1)² = x² + 2x + 1</button><button type="button" class="opt">2x + 3 = 7</button><button type="button" class="opt">x² = 4</button></div></div>
+<div class="q"><p>3. (a − b)² equals</p><div class="opts"><button type="button" class="opt">a² − b²</button><button type="button" class="opt">a² + 2ab − b²</button><button type="button" class="opt">a² − 2ab − b²</button><button type="button" class="opt" data-c>a² − 2ab + b²</button></div></div>
+<div class="q"><p>4. 49x² + 28xy + 4y² factorises as</p><div class="opts"><button type="button" class="opt">(7x + 4y)²</button><button type="button" class="opt">(49x + 4y)²</button><button type="button" class="opt" data-c>(7x + 2y)²</button><button type="button" class="opt">(7x − 2y)²</button></div></div>
+<div class="q"><p>5. 99² using (a − b)² is</p><div class="opts"><button type="button" class="opt">9881</button><button type="button" class="opt" data-c>9801</button><button type="button" class="opt">9899</button><button type="button" class="opt">9701</button></div></div>
+<div class="q"><p>6. The number of terms in (a + b + c)² after expanding is</p><div class="opts"><button type="button" class="opt">4</button><button type="button" class="opt">3</button><button type="button" class="opt" data-c>6</button><button type="button" class="opt">9</button></div></div>
+<div class="q"><p>7. By Śhrīdharāchārya's method, 45² = 50 × 40 + ?</p><div class="opts"><button type="button" class="opt">5</button><button type="button" class="opt">10</button><button type="button" class="opt" data-c>25</button><button type="button" class="opt">50</button></div></div>
+<div class="q"><p>8. x² + 11x + 30 =</p><div class="opts"><button type="button" class="opt" data-c>(x + 5)(x + 6)</button><button type="button" class="opt">(x + 3)(x + 10)</button><button type="button" class="opt">(x + 2)(x + 15)</button><button type="button" class="opt">(x + 1)(x + 30)</button></div></div>
+<div class="q"><p>9. To factorise x² − 5x + 6 we need two numbers with sum −5 and product</p><div class="opts"><button type="button" class="opt">5</button><button type="button" class="opt">−6</button><button type="button" class="opt" data-c>6</button><button type="button" class="opt">−5</button></div></div>
+<div class="q"><p>10. (a + b)³ equals</p><div class="opts"><button type="button" class="opt">a³ + 3ab + b³</button><button type="button" class="opt" data-c>a³ + 3a²b + 3ab² + b³</button><button type="button" class="opt">a³ + b³</button><button type="button" class="opt">a³ + a²b + ab² + b³</button></div></div>
+<div class="q"><p>11. x³ − y³ =</p><div class="opts"><button type="button" class="opt">(x + y)(x² − xy + y²)</button><button type="button" class="opt" data-c>(x − y)(x² + xy + y²)</button><button type="button" class="opt">(x − y)³</button><button type="button" class="opt">(x − y)(x² − xy + y²)</button></div></div>
+<div class="q"><p>12. If x + y + z = 0, then x³ + y³ + z³ equals</p><div class="opts"><button type="button" class="opt">−3xyz</button><button type="button" class="opt" data-c>3xyz</button><button type="button" class="opt">0</button><button type="button" class="opt">xyz</button></div></div>
+<div class="q"><p>13. (2x + 3)(3x + 1) =</p><div class="opts"><button type="button" class="opt">6x² + 4x + 3</button><button type="button" class="opt" data-c>6x² + 11x + 3</button><button type="button" class="opt">5x² + 11x + 3</button><button type="button" class="opt">6x² + 9x + 3</button></div></div>
+<div class="q"><p>14. (x² − 9)/(x − 3), x ≠ 3, simplifies to</p><div class="opts"><button type="button" class="opt" data-c>x + 3</button><button type="button" class="opt">x² − 3</button><button type="button" class="opt">x − 3</button><button type="button" class="opt">3</button></div></div>
+<div class="q"><p>15. A cube of edge a + b splits into how many pieces?</p><div class="opts"><button type="button" class="opt">6</button><button type="button" class="opt" data-c>8 (2 cubes, 6 cuboids)</button><button type="button" class="opt">9</button><button type="button" class="opt">4</button></div></div>
+</div>
+</section>
+
+<section id="answers" class="t-violet">
+<div class="sec-head"><span class="sec-num word">Ans</span><h2>All exercise answers (End-of-Chapter)</h2></div>
+<p>Exercise Sets 4.1 to 4.5 are answered inside each section above. Tap a question to see the answer. For every step, open the <a href="class9-maths-algebraic-identities-ncert-solutions.html#end-1">step-by-step NCERT solutions →</a></p>
+<details class="qa"><summary><span class="qnum">1</span><span>Products using identities (i) to (ix)</span></summary><div class="ans">(i) (−3x + 4)² = <b>9x² − 24x + 16</b><br>(ii) (2s + 7)(2s − 7) = <b>4s² − 49</b><br>(iii) (p² + ½)(p² − ½) = <b>p⁴ − ¼</b><br>(iv) (2n + 7)(2n − 7) = <b>4n² − 49</b><br>(v) (s − 2t)(s² + 2st + 4t²) = <b>s³ − 8t³</b><br>(vi) (1/(2r) − 4r)² = <b>1/(4r²) − 4 + 16r²</b><br>(vii) (−3m + 4k − l)² = <b>9m² + 16k² + l² − 24mk − 8kl + 6ml</b><br>(viii) (x − y/3)³ = <b>x³ − x²y + xy²/3 − y³/27</b><br>(ix) (7k/2 − 2m/3)³ = <b>343k³/8 − 49k²m/2 + 14km²/3 − 8m³/27</b></div></details>
+<details class="qa"><summary><span class="qnum">2</span><span>Values (i) to (viii)</span></summary><div class="ans">(i) 17 × 21 = (19 − 2)(19 + 2) = 361 − 4 = <b>357</b> (ii) 104 × 96 = 10000 − 16 = <b>9984</b> (iii) 24 × 16 = 400 − 16 = <b>384</b> (iv) 147³ = (150 − 3)³ = <b>3176523</b> (v) 199³ = (200 − 1)³ = <b>7880599</b> (vi) 127³ = (130 − 3)³ = <b>2048383</b> (vii) (−107)³ = −(100 + 7)³ = <b>−1225043</b> (viii) (−299)³ = −(300 − 1)³ = <b>−26730899</b></div></details>
+<details class="qa"><summary><span class="qnum">3</span><span>Factorise (i) to (xi)</span></summary><div class="ans">(i) <b>(2y + 1/(4y))²</b> (ii) <b>(3m − 1/(5n))(3m + 1/(5n))</b> (iii) <b>(3b − 1/(4b))(9b² + 3/4 + 1/(16b²))</b> (iv) <b>(x + 1/2)(x + 1/3)</b> (v) <b>(3u − 1/5)³</b> (vi) <b>(4y + z/5)(16y² − 4yz/5 + z²/25)</b> (vii) <b>(p + 3q + r)(p² + 9q² + r² − 3pq − 3qr − pr)</b> (viii) <b>(3m − 2)²</b> (ix) <b>⅓(3x − 2y + z)(9x² + 4y² + z² + 6xy + 2yz − 3xz)</b> (x) as printed (12xz, 24xy) it is not a perfect square; with 12<b>xy</b> + 24<b>xz</b> (the intended terms) it is <b>(2x + 3y + 6z)²</b> (xi) <b>(3u − 1/6)³</b></div></details>
+<details class="qa"><summary><span class="qnum">4</span><span>Simplify (i) to (iii)</span></summary><div class="ans">(i) (2x + 1)²/[(2x + 1)(2x − 1)] = <b>(2x + 1)/(2x − 1)</b><br>(ii) 27(a − 2b)(a² + 2ab + 4b²)/[9(a − 2b)(a + 2b)] = <b>3(a² + 2ab + 4b²)/(a + 2b)</b><br>(iii) (s + 5t)(s² − 5st + 25t²)/[(s + 5t)(s − 7t)] = <b>(s² − 5st + 25t²)/(s − 7t)</b></div></details>
+<details class="qa"><summary><span class="qnum">5</span><span>Length and breadth: 25a² − 30ab + 9b², 36s² − 49t²</span></summary><div class="ans">(i) (5a − 3b)²: a square, length = breadth = <b>5a − 3b</b> (ii) <b>(6s + 7t)</b> and <b>(6s − 7t)</b></div></details>
+<details class="qa"><summary><span class="qnum">6</span><span>Cuboid dimensions: 6a² − 24b², 3ps² − 15ps + 12p</span></summary><div class="ans">(i) 6(a − 2b)(a + 2b): <b>6, a − 2b, a + 2b</b> (ii) 3p(s − 1)(s − 4): <b>3p, s − 1, s − 4</b></div></details>
+<details class="qa"><summary><span class="qnum">7</span><span>Path of width s around a 40 m square playground</span></summary><div class="ans">Outer side = 40 + 2s. Path area = (40 + 2s)² − 40² = <b>4s² + 160s</b> m².<figure class="fig zoomable"><svg viewBox="0 0 380 305" width="380" style="max-width:100%;height:auto" role="img" aria-label="Square playground of side 40 m with a path of width s all around" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><rect x="40" y="30" width="240" height="240" fill="#E9D6B5" stroke="#0E2148" stroke-width="2"/><rect x="80" y="70" width="160" height="160" fill="#B9E4B5" stroke="#0E2148" stroke-width="2"/><text x="160" y="155" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="700">Playground</text><text x="160" y="175" font-size="15" text-anchor="middle" fill="#0E2148" font-weight="500">40 m × 40 m</text><text x="60" y="160" font-size="15" text-anchor="middle" fill="#D9534F" font-weight="700" font-style="italic">s</text><text x="160" y="54" font-size="15" text-anchor="middle" fill="#7A5A20" font-weight="500">path</text><line x1="40" y1="285" x2="280" y2="285" stroke="#D9534F" stroke-width="1.5"/><text x="160" y="298" font-size="14" text-anchor="middle" fill="#D9534F" font-weight="700">40 + 2s</text><text x="320" y="160" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">Area of path</text><text x="320" y="178" font-size="12" text-anchor="middle" fill="#D9534F" font-weight="500">= (40 + 2s)² − 40²</text></svg></figure></div></details>
+<details class="qa"><summary><span class="qnum">8</span><span>A number plus its reciprocal is 10/3</span></summary><div class="ans">x + 1/x = 10/3 ⇒ 3x² − 10x + 3 = 0 ⇒ (3x − 1)(x − 3) = 0 ⇒ <b>x = 3 or 1/3</b></div></details>
+<details class="qa"><summary><span class="qnum">9</span><span>Pool area 2x² + 7x + 3, width 2x + 1: length?</span></summary><div class="ans">2x² + 7x + 3 = (2x + 1)(x + 3), so length = <b>x + 3 hastas</b></div></details>
+<details class="qa"><summary><span class="qnum">10</span><span>x − 2 and x − ½ are factors of px² + 5x + r: show p = r</span></summary><div class="ans">Put x = 2: 4p + 10 + r = 0. Put x = ½: p/4 + 5/2 + r = 0 ⇒ p + 10 + 4r = 0. Subtract: 3p − 3r = 0 ⇒ <b>p = r</b> (both = −2).</div></details>
+<details class="qa"><summary><span class="qnum">11</span><span>a + b + c = 5, ab + bc + ca = 10: prove a³ + b³ + c³ − 3abc = −25</span></summary><div class="ans">a² + b² + c² = 25 − 2(10) = 5. So a³ + b³ + c³ − 3abc = 5 × (5 − 10) = <b>−25</b></div></details>
+<details class="qa"><summary><span class="qnum">12</span><span>n³ − n is divisible by 6</span></summary><div class="ans">n³ − n = (n − 1)n(n + 1): three consecutive numbers. One is even and one is a multiple of 3, so the product is a multiple of <b>2 × 3 = 6</b>.</div></details>
+<details class="qa"><summary><span class="qnum">13</span><span>(i) x³ + y³ − 12xy + 64 when x + y = −4 (ii) x³ − 8y³ − 36xy − 216 when x = 2y + 6</span></summary><div class="ans">(i) = x³ + y³ + 4³ − 3(x)(y)(4) and x + y + 4 = 0, so it is <b>0</b>. (ii) = x³ + (−2y)³ + (−6)³ − 3(x)(−2y)(−6) and x − 2y − 6 = 0, so it is <b>0</b>.</div></details>
+</section>
+</main>
+<footer><p><b>MT Classes, Motihari</b> · Class 9 Maths notes · Chapter 4: Exploring Algebraic Identities</p><p>Based on the NCERT Ganita Manjari textbook for Grade 9 (2026-27). Textbook pictures © NCERT; redrawn figures, labs, games and answers by MT Classes. <a href="class9-maths-algebraic-identities-ncert-solutions.html">NCERT solutions</a> · <a href="/notes.html">More notes</a></p></footer>
+
+<script>
+
+
+(function () {
+  // reading progress bar
+  var bar = document.querySelector('.progress');
+  function prog() {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    if (bar) bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+  }
+  window.addEventListener('scroll', prog, { passive: true }); prog();
+
+  // pause the hero animation for people who prefer less motion
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('svg.anim').forEach(function (s) { if (s.pauseAnimations) s.pauseAnimations(); });
+  }
+
+  // tap a diagram to see it full size
+  document.querySelectorAll('.zoomable').forEach(function (fig) {
+    fig.setAttribute('tabindex', '0');
+    fig.setAttribute('role', 'button');
+    fig.setAttribute('aria-label', 'Open this diagram full size');
+    function open() {
+      var src = fig.querySelector('svg, img'); if (!src) return;
+      var ov = document.createElement('div'); ov.className = 'overlay';
+      var close = document.createElement('button'); close.type = 'button'; close.textContent = 'Close';
+      var inner = document.createElement('div'); inner.className = 'ov-in';
+      var clone = src.cloneNode(true), w;
+      if (src.tagName.toLowerCase() === 'img') {
+        var nat = src.naturalWidth || +src.getAttribute('width') || 800;
+        w = Math.max(Math.min(nat, 1000), Math.min(window.innerWidth - 28, nat * 1.3));
+        clone.removeAttribute('loading');
+      } else {
+        var vb = (src.getAttribute('viewBox') || '0 0 760 400').split(/\s+/);
+        w = Math.max(+vb[2] * 1.05, Math.min(window.innerWidth - 28, +vb[2] * 1.6));
+      }
+      clone.style.width = w + 'px';
+      inner.appendChild(clone); ov.appendChild(close); ov.appendChild(inner);
+      document.body.appendChild(ov); document.body.style.overflow = 'hidden'; close.focus();
+      function shut() { ov.remove(); document.body.style.overflow = ''; fig.focus(); document.removeEventListener('keydown', esc); }
+      function esc(e) { if (e.key === 'Escape') shut(); }
+      close.addEventListener('click', shut);
+      ov.addEventListener('click', function (e) { if (e.target === ov || e.target === inner) shut(); });
+      document.addEventListener('keydown', esc);
+    }
+    fig.addEventListener('click', open);
+    fig.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+  });
+
+  // quick quiz
+  var total = document.querySelectorAll('.q').length, got = 0, done = 0;
+  var scoreEl = document.querySelector('.score');
+  document.querySelectorAll('.q').forEach(function (q) {
+    q.querySelectorAll('.opt').forEach(function (b) {
+      b.addEventListener('click', function () {
+        if (q.classList.contains('done')) return;
+        q.classList.add('done'); done++;
+        var right = q.querySelector('.opt[data-c]');
+        right.classList.add('right');
+        if (b === right) { got++; } else { b.classList.add('wrong'); }
+        if (scoreEl) scoreEl.textContent = 'Score: ' + got + ' / ' + total + (done === total ? (got === total ? '. Perfect!' : '. Read the notes again for the ones you missed.') : '');
+      });
+    });
+  });
+
+  // print or save as PDF: open all answers first
+  function openAll() { document.querySelectorAll('details').forEach(function (d) { d.open = true; }); }
+  window.addEventListener('beforeprint', openAll);
+  document.querySelectorAll('[data-print]').forEach(function (b) {
+    b.addEventListener('click', function () { openAll(); window.print(); });
+  });
+})();
+
+
+</script>
+<script>
+/* MT Classes shared runtime for notes pages: helpers, PYQ year filter, practice reveal, star store */
+(function () {
+  function $(id) { return document.getElementById(id); }
+  function fmt(x, d) { d = d === undefined ? 2 : d; if (!isFinite(x)) return '∞'; var s = (+x).toFixed(d); if (s.indexOf('.') >= 0) s = s.replace(/0+$/, '').replace(/\.$/, ''); s = s === '-0' ? '0' : s; return s.replace('-', '−'); }
+  function segPick(seg, cb) { if (!seg) return; seg.querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () { seg.querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); }); cb(b); }); }); }
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function rint(a, b) { return a + Math.floor(Math.random() * (b - a + 1)); }
+  function gcd(a, b) { a = Math.abs(a); b = Math.abs(b); while (b) { var t = a % b; a = b; b = t; } return a; }
+  function frac(n, d) { if (d < 0) { n = -n; d = -d; } var g = gcd(n, d) || 1; n /= g; d /= g; return d === 1 ? fmt(n, 0) : fmt(n, 0) + '/' + d; }
+  function stars(key, max, totalId, title) {
+    var st = {};
+    try { st = JSON.parse(localStorage.getItem(key) || '{}') || {}; } catch (e) { st = {}; }
+    function show() { var t = 0, mx = 0; for (var k in max) { mx += max[k]; t += st[k] || 0; } var el = $(totalId); if (el) el.textContent = '⭐ ' + t + ' / ' + mx + (t === mx ? ' · ' + title + '! 🏆' : ''); }
+    show();
+    return {
+      award: function (g, n) { n = Math.min(max[g], n); if ((st[g] || 0) >= n) return; st[g] = n; try { localStorage.setItem(key, JSON.stringify(st)); } catch (e) {} show(); },
+      forScore: function (got, total) { var f = got / total; return f === 1 ? 5 : f >= .85 ? 4 : f >= .7 ? 3 : f >= .5 ? 2 : got > 0 ? 1 : 0; }
+    };
+  }
+  // generic MCQ round runner used by games: qs = [{q, opts:[..], a:index, why}]
+  function mcqGame(o) {
+    var i = 0, got = 0, list = [], timer = null, left = 0;
+    function end(msg) { if (timer) clearInterval(timer); timer = null; $(o.q).innerHTML = msg; $(o.opts).innerHTML = ''; $(o.start).style.display = ''; $(o.start).textContent = 'Play again'; }
+    function next() {
+      if (i >= list.length) { var s = o.stars.forScore(got, list.length); o.stars.award(o.id, s); end('🏁 Score <b>' + got + ' / ' + list.length + '</b> · ' + '⭐'.repeat(s) + (s === 5 ? ' Perfect!' : '')); return; }
+      var it = list[i], ord = shuffle(it.opts.map(function (t, k) { return k; }));
+      $(o.q).innerHTML = '<span class="gnum">' + (i + 1) + '/' + list.length + '</span> ' + it.q;
+      $(o.opts).innerHTML = ord.map(function (k) { return '<button type="button" class="opt" data-k="' + k + '">' + it.opts[k] + '</button>'; }).join('');
+      $(o.opts).querySelectorAll('button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          if ($(o.opts).dataset.lock) return; $(o.opts).dataset.lock = 1;
+          var ok = +b.dataset.k === it.a; if (ok) got++;
+          b.classList.add(ok ? 'right' : 'wrong');
+          if (!ok) $(o.opts).querySelector('[data-k="' + it.a + '"]').classList.add('right');
+          $(o.out).innerHTML = (ok ? '✅ ' : '❌ ') + (it.why || '');
+          setTimeout(function () { delete $(o.opts).dataset.lock; i++; next(); }, ok ? 900 : 2200);
+        });
+      });
+    }
+    $(o.start).addEventListener('click', function () {
+      list = shuffle(o.bank()).slice(0, o.n || 10); i = 0; got = 0; $(o.out).innerHTML = ''; $(o.start).style.display = 'none';
+      if (o.time) { left = o.time; if (timer) clearInterval(timer); timer = setInterval(function () { left--; $(o.out).dataset.t = left; var t = $(o.timer); if (t) t.textContent = '⏱ ' + left + ' s'; if (left <= 0) { var s = o.stars.forScore(got, list.length); o.stars.award(o.id, s); end('⏰ Time up! Score <b>' + got + ' / ' + list.length + '</b> · ' + '⭐'.repeat(s)); } }, 1000); }
+      next();
+    });
+  }
+  window.MTC = { $: $, fmt: fmt, segPick: segPick, shuffle: shuffle, rint: rint, gcd: gcd, frac: frac, stars: stars, mcqGame: mcqGame };
+  // PYQ year filter
+  segPick($('pyq-seg'), function (b) { var y = b.dataset.y; document.querySelectorAll('.pyq').forEach(function (p) { p.style.display = (y === 'all' || p.dataset.y === y) ? '' : 'none'; }); });
+})();
+
+</script>
+<script>
+/* MSVG: SVG diagram generators for Class 10 Maths notes (works in Node at build time and in the browser for labs) */
+(function (root) {
+  var F = "font-family=\"Mukta,sans-serif\"";
+  var COL = { ink: '#0E2148', grid: '#E3E9F3', axis: '#33415C', blue: '#1E88E5', red: '#E53935', green: '#2E9E5B', violet: '#7C5CD6', orange: '#F97316', teal: '#0F9D8F', rose: '#D6407A', gold: '#F59E0B', muted: '#5B6475' };
+  function r2(x) { return Math.round(x * 100) / 100; }
+  function esc(s) { return String(s).replace(/&(?!#?\w+;)/g, '&amp;').replace(/</g, '&lt;'); }
+  function txt(x, y, t, o) {
+    o = o || {};
+    return '<text x="' + r2(x) + '" y="' + r2(y) + '" font-size="' + (o.s || 14) + '" fill="' + (o.c || COL.ink) + '" text-anchor="' + (o.a || 'start') + '"' + (o.w ? ' font-weight="' + o.w + '"' : ' font-weight="700"') + (o.i ? ' font-style="italic"' : '') + (o.halo ? ' paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round"' : '') + '>' + t + '</text>';
+  }
+  function open(W, H, aria, extra) { return '<svg class="dg' + (extra ? ' ' + extra : '') + '" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(aria || 'Diagram') + '" ' + F + '>'; }
+  function line(x1, y1, x2, y2, c, w, dash, extra) { return '<line x1="' + r2(x1) + '" y1="' + r2(y1) + '" x2="' + r2(x2) + '" y2="' + r2(y2) + '" stroke="' + (c || COL.ink) + '" stroke-width="' + (w || 2) + '"' + (dash ? ' stroke-dasharray="' + dash + '"' : '') + ' stroke-linecap="round"' + (extra || '') + '/>'; }
+  function dot(x, y, c, r) { return '<circle cx="' + r2(x) + '" cy="' + r2(y) + '" r="' + (r || 5) + '" fill="' + (c || COL.ink) + '" stroke="#fff" stroke-width="2"/>'; }
+  var arrowN = 0;
+  function arrowDef(c) { var id = 'ar' + (arrowN++) + Math.floor(Math.random() * 1e6); return { id: id, def: '<marker id="' + id + '" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="' + c + '"/></marker>' }; }
+
+  /* Coordinate plane.
+     o: {W,H,x:[min,max],y:[min,max],step, curves:[{f,c,w,label,lx,dash}], lines:[{p:[x1,y1],q:[x2,y2],c,label,ext}],
+         pts:[{x,y,l,c,pos:'ne'|'nw'|'se'|'sw'|'n'|'s'|'e'|'w'}], polys:[{pts:[[x,y]..],fill,c}], segs:[{p,q,c,dash,w}], aria, title, labels:true} */
+  function plane(o) {
+    var W = o.W || 520, H = o.H || 400, pad = o.pad || 26;
+    var x0 = o.x[0], x1 = o.x[1], y0 = o.y[0], y1 = o.y[1];
+    var sx = (W - 2 * pad) / (x1 - x0), sy = (H - 2 * pad) / (y1 - y0);
+    if (o.equal) { var s = Math.min(sx, sy); sx = sy = s; }
+    var ox = pad - x0 * sx, oy = H - pad + y0 * sy;
+    if (o.equal) { ox += ((W - 2 * pad) - (x1 - x0) * sx) / 2; oy -= ((H - 2 * pad) - (y1 - y0) * sy) / 2; }
+    function X(x) { return ox + x * sx; } function Y(y) { return oy - y * sy; }
+    var st = o.step || 1, out = open(W, H, o.aria, o.cls);
+    out += '<rect width="' + W + '" height="' + H + '" rx="14" fill="#FBFDFF"/>';
+    var g = '';
+    for (var gx = Math.ceil(x0 / st) * st; gx <= x1 + 1e-9; gx += st) g += line(X(gx), Y(y0), X(gx), Y(y1), COL.grid, 1);
+    var sty = o.ystep || st; for (var gy = Math.ceil(y0 / sty) * sty; gy <= y1 + 1e-9; gy += sty) g += line(X(x0), Y(gy), X(x1), Y(gy), COL.grid, 1);
+    out += g;
+    var A = arrowDef(COL.axis);
+    out += '<defs>' + A.def + '</defs>';
+    if (y0 <= 0 && y1 >= 0) out += line(X(x0), Y(0), X(x1) + 4, Y(0), COL.axis, 2, null, ' marker-end="url(#' + A.id + ')"') + txt(X(x1) - 4, Y(0) - 8, 'X', { a: 'end', c: COL.axis, s: 13 });
+    if (x0 <= 0 && x1 >= 0) out += line(X(0), Y(y0), X(0), Y(y1) - 4, COL.axis, 2, null, ' marker-end="url(#' + A.id + ')"') + txt(X(0) + 8, Y(y1) + 12, 'Y', { c: COL.axis, s: 13 });
+    if (o.labels !== false) {
+      var ls = o.lstep || st;
+      for (var lx = Math.ceil(x0 / ls) * ls; lx <= x1 - 1e-9; lx += ls) if (Math.abs(lx) > 1e-9) out += txt(X(lx), Y(0) + 16, fmtN(lx), { a: 'middle', s: 11, c: COL.muted, w: 600 });
+      var lsy = o.ylstep || ls; for (var ly = Math.ceil(y0 / lsy) * lsy; ly <= y1 - 1e-9; ly += lsy) if (Math.abs(ly) > 1e-9) out += txt(X(0) - 6, Y(ly) + 4, fmtN(ly), { a: 'end', s: 11, c: COL.muted, w: 600 });
+      if (x0 <= 0 && x1 >= 0 && y0 <= 0 && y1 >= 0) out += txt(X(0) - 6, Y(0) + 15, 'O', { a: 'end', s: 12, c: COL.muted });
+    }
+    out += '<clipPath id="clp' + A.id + '"><rect x="' + X(x0) + '" y="' + Y(y1) + '" width="' + (X(x1) - X(x0)) + '" height="' + (Y(y0) - Y(y1)) + '"/></clipPath><g clip-path="url(#clp' + A.id + ')">';
+    (o.polys || []).forEach(function (p) { out += '<polygon points="' + p.pts.map(function (q) { return r2(X(q[0])) + ',' + r2(Y(q[1])); }).join(' ') + '" fill="' + (p.fill || 'rgba(30,136,229,.15)') + '" stroke="' + (p.c || 'none') + '" stroke-width="2"/>'; });
+    (o.curves || []).forEach(function (cv) {
+      var d = '', n = 240, pen = false;
+      for (var i = 0; i <= n; i++) {
+        var x = x0 + (x1 - x0) * i / n, y = cv.f(x);
+        if (!isFinite(y) || y > y1 + (y1 - y0) || y < y0 - (y1 - y0)) { pen = false; continue; }
+        d += (pen ? 'L' : 'M') + r2(X(x)) + ' ' + r2(Y(y)); pen = true;
+      }
+      out += '<path d="' + d + '" fill="none" stroke="' + (cv.c || COL.blue) + '" stroke-width="' + (cv.w || 3) + '"' + (cv.dash ? ' stroke-dasharray="' + cv.dash + '"' : '') + ' stroke-linejoin="round"/>';
+    });
+    (o.lines || []).forEach(function (L) {
+      // infinite line through p and q, clipped by the box
+      var p = L.p, q = L.q, dx = q[0] - p[0], dy = q[1] - p[1], big = 1000;
+      out += line(X(p[0] - dx * big), Y(p[1] - dy * big), X(p[0] + dx * big), Y(p[1] + dy * big), L.c || COL.red, L.w || 3, L.dash);
+    });
+    (o.segs || []).forEach(function (S) { out += line(X(S.p[0]), Y(S.p[1]), X(S.q[0]), Y(S.q[1]), S.c || COL.ink, S.w || 2.5, S.dash); });
+    out += '</g>';
+    (o.curves || []).concat(o.lines || []).forEach(function (cv) {
+      if (!cv.label) return; var lx = cv.lx, ly = cv.ly;
+      if (lx === undefined) return;
+      if (ly === undefined) ly = cv.f(lx);
+      out += txt(X(lx), Y(ly), cv.label, { c: cv.c || COL.blue, s: cv.ls || 14, halo: true, a: cv.la || 'start' });
+    });
+    (o.pts || []).forEach(function (P) {
+      if (!P.nodot) out += dot(X(P.x), Y(P.y), P.c || COL.ink, P.r);
+      if (P.l) {
+        var pos = P.pos || 'ne', dx = pos.indexOf('e') >= 0 ? 9 : pos.indexOf('w') >= 0 ? -9 : 0, dy = pos.indexOf('n') >= 0 ? -10 : pos.indexOf('s') >= 0 ? 20 : 5;
+        out += txt(X(P.x) + dx, Y(P.y) + dy, P.l, { a: dx > 0 ? 'start' : dx < 0 ? 'end' : 'middle', c: P.lc || P.c || COL.ink, s: P.s || 13, halo: true });
+      }
+    });
+    if (o.title) out += txt(W / 2, 18, o.title, { a: 'middle', s: 14, c: COL.ink });
+    out += (o.extra ? o.extra({ X: X, Y: Y }) : '') + '</svg>';
+    return out;
+  }
+  function fmtN(v) { var s = (Math.round(v * 100) / 100).toString(); return s.replace('-', '−'); }
+
+  /* angle arc at vertex V between directions to A and B (screen coords) */
+  function arc(V, A, B, r, c, label, lr) {
+    var a1 = Math.atan2(A[1] - V[1], A[0] - V[0]), a2 = Math.atan2(B[1] - V[1], B[0] - V[0]);
+    var d = a2 - a1; while (d <= -Math.PI) d += 2 * Math.PI; while (d > Math.PI) d -= 2 * Math.PI;
+    var sweep = d > 0 ? 1 : 0;
+    var p1 = [V[0] + r * Math.cos(a1), V[1] + r * Math.sin(a1)], p2 = [V[0] + r * Math.cos(a1 + d), V[1] + r * Math.sin(a1 + d)];
+    var s = '<path d="M' + r2(p1[0]) + ' ' + r2(p1[1]) + ' A' + r + ' ' + r + ' 0 0 ' + sweep + ' ' + r2(p2[0]) + ' ' + r2(p2[1]) + '" fill="none" stroke="' + (c || COL.orange) + '" stroke-width="2.5"/>';
+    if (label) { var m = a1 + d / 2, R = lr || r + 14; s += txt(V[0] + R * Math.cos(m), V[1] + R * Math.sin(m) + 5, label, { a: 'middle', c: c || COL.orange, s: 13 }); }
+    return s;
+  }
+  function rightMark(V, A, B, s) {
+    s = s || 12;
+    var ua = unit(V, A), ub = unit(V, B);
+    var p1 = [V[0] + ua[0] * s, V[1] + ua[1] * s], p3 = [V[0] + ub[0] * s, V[1] + ub[1] * s], p2 = [p1[0] + ub[0] * s, p1[1] + ub[1] * s];
+    return '<path d="M' + r2(p1[0]) + ' ' + r2(p1[1]) + ' L' + r2(p2[0]) + ' ' + r2(p2[1]) + ' L' + r2(p3[0]) + ' ' + r2(p3[1]) + '" fill="none" stroke="' + COL.ink + '" stroke-width="1.8"/>';
+  }
+  function unit(P, Q) { var dx = Q[0] - P[0], dy = Q[1] - P[1], L = Math.hypot(dx, dy) || 1; return [dx / L, dy / L]; }
+  function lerp(P, Q, t) { return [P[0] + (Q[0] - P[0]) * t, P[1] + (Q[1] - P[1]) * t]; }
+  /* label placed outside a polygon vertex */
+  function vlab(P, C, t, o) { var u = unit(C, P); return txt(P[0] + u[0] * 16, P[1] + u[1] * 16 + 5, t, Object.assign({ a: 'middle', s: 15 }, o || {})); }
+  /* side label: midpoint pushed away from centroid */
+  function slab(P, Q, C, t, o) { var M = lerp(P, Q, 0.5), u = unit(C, M); return txt(M[0] + u[0] * 15, M[1] + u[1] * 15 + 5, t, Object.assign({ a: 'middle', s: 13.5, c: COL.muted, halo: true }, o || {})); }
+  function ticks(P, Q, n, c) { var M = lerp(P, Q, 0.5), u = unit(P, Q), nx = -u[1], ny = u[0], s = ''; for (var i = 0; i < n; i++) { var o = (i - (n - 1) / 2) * 5; var cx = M[0] + u[0] * o, cy = M[1] + u[1] * o; s += line(cx - nx * 6, cy - ny * 6, cx + nx * 6, cy + ny * 6, c || COL.ink, 2); } return s; }
+  function poly(pts, fill, c, w) { return '<polygon points="' + pts.map(function (p) { return r2(p[0]) + ',' + r2(p[1]); }).join(' ') + '" fill="' + (fill || 'none') + '" stroke="' + (c || COL.ink) + '" stroke-width="' + (w || 2.5) + '" stroke-linejoin="round"/>'; }
+  function centroid(pts) { var x = 0, y = 0; pts.forEach(function (p) { x += p[0]; y += p[1]; }); return [x / pts.length, y / pts.length]; }
+
+  /* Heights and distances scene.
+     o: {W,H, h (px height of object), d (px horizontal), kind:'tower'|'tree'|'building'|'kite'|'pole', angle label, obs:'person'|'none', depression:true, labels:{h:'h', d:'x', hyp:''}, ang:'60°'} */
+  function scene(o) {
+    var W = o.W || 560, H = o.H || 320, g = H - 46, ox = o.ox || 90, h = o.h || 200, d = o.d || 320, eye = o.eye || 0;
+    var Tx = ox + d, top = g - h, s = open(W, H, o.aria || 'Heights and distances diagram', o.cls);
+    s += '<defs><linearGradient id="sky' + (o.id || '') + '" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#CFE8FF"/><stop offset="1" stop-color="#F4FAFF"/></linearGradient></defs>';
+    s += '<rect width="' + W + '" height="' + H + '" rx="14" fill="url(#sky' + (o.id || '') + ')"/>';
+    s += '<rect x="0" y="' + g + '" width="' + W + '" height="' + (H - g) + '" fill="#CFE9C4"/>' + line(0, g, W, g, '#6B8F4E', 2);
+    // object
+    var k = o.kind || 'tower';
+    if (k === 'tower') s += '<path d="M' + (Tx - 16) + ' ' + g + ' L' + (Tx - 7) + ' ' + top + ' L' + (Tx + 7) + ' ' + top + ' L' + (Tx + 16) + ' ' + g + 'Z" fill="#B0BEC5" stroke="#546E7A" stroke-width="2"/>' + line(Tx - 12, g - h * 0.33, Tx + 12, g - h * 0.33, '#546E7A', 1.5) + line(Tx - 10, g - h * 0.66, Tx + 10, g - h * 0.66, '#546E7A', 1.5) + '<circle cx="' + Tx + '" cy="' + (top - 6) + '" r="6" fill="#E53935"/>';
+    else if (k === 'building') s += '<rect x="' + (Tx - 30) + '" y="' + top + '" width="60" height="' + h + '" fill="#FFE0B2" stroke="#A1662F" stroke-width="2"/>' + (function () { var w = ''; for (var yy = top + 12; yy < g - 20; yy += 26) { w += '<rect x="' + (Tx - 20) + '" y="' + yy + '" width="14" height="14" fill="#90CAF9"/><rect x="' + (Tx + 6) + '" y="' + yy + '" width="14" height="14" fill="#90CAF9"/>'; } return w; })();
+    else if (k === 'tree') s += '<rect x="' + (Tx - 6) + '" y="' + (top + h * 0.35) + '" width="12" height="' + (h * 0.65) + '" fill="#8D6E63"/><ellipse cx="' + Tx + '" cy="' + (top + h * 0.25) + '" rx="' + (h * 0.22) + '" ry="' + (h * 0.27) + '" fill="#43A047"/>';
+    else if (k === 'pole') s += line(Tx, g, Tx, top, '#455A64', 6);
+    else if (k === 'lighthouse') s += '<path d="M' + (Tx - 18) + ' ' + g + ' L' + (Tx - 9) + ' ' + (top + 14) + ' L' + (Tx + 9) + ' ' + (top + 14) + ' L' + (Tx + 18) + ' ' + g + 'Z" fill="#fff" stroke="#B71C1C" stroke-width="2"/><rect x="' + (Tx - 10) + '" y="' + top + '" width="20" height="14" fill="#FFD54F" stroke="#B71C1C" stroke-width="2"/>' + line(Tx - 14, g - h * 0.3, Tx + 14, g - h * 0.3, '#E53935', 7) + line(Tx - 12, g - h * 0.6, Tx + 12, g - h * 0.6, '#E53935', 7);
+    else if (k === 'kite') s += '<path d="M' + Tx + ' ' + (top - 16) + ' l12 16 l-12 22 l-12 -22z" fill="#E53935" stroke="#7F0000" stroke-width="1.5"/><path d="M' + Tx + ' ' + (top + 22) + ' q6 12 -4 20 q-8 8 2 18" fill="none" stroke="#7F0000" stroke-width="1.5"/>';
+    // observer
+    var Ox = ox, Oy = g - eye;
+    if (o.obs !== 'none') s += '<g transform="translate(' + (ox - 12) + ' ' + (g - 40) + ')"><circle cx="0" cy="6" r="6" fill="#FFCC80" stroke="#6D4C41"/><path d="M0 12 V28 M0 16 L-7 24 M0 16 L7 22 M0 28 L-5 40 M0 28 L5 40" stroke="#37474F" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>';
+    // lines
+    var P = [Ox, g], T = [Tx, top], B = [Tx, g];
+    s += line(P[0], P[1], B[0], B[1], COL.ink, 2.5);
+    s += line(B[0], B[1], T[0], T[1], COL.blue, 3);
+    s += line(P[0], P[1], T[0], T[1], o.string ? '#7F0000' : COL.red, 2.5, o.string ? null : '7 5');
+    s += rightMark(B, P, T, 13);
+    s += arc(P, B, T, 46, COL.orange, o.ang || 'θ', 64);
+    if (o.depression) { s += line(T[0], T[1], T[0] - d * 0.7, T[1], COL.muted, 1.8, '4 4') + arc(T, [T[0] - 50, T[1]], P, 40, COL.violet, o.dep || 'θ', 58); }
+    var L = o.labels || {};
+    if (L.h) s += txt(Tx + 22, (g + top) / 2 + 5, L.h, { c: COL.blue, s: 15, halo: true });
+    if (L.d) s += txt((Ox + Tx) / 2, g + 22, L.d, { a: 'middle', s: 15, halo: true });
+    if (L.hyp) { var M = lerp(P, T, 0.5); s += txt(M[0] - 12, M[1] - 10, L.hyp, { a: 'end', c: COL.red, s: 14, halo: true }); }
+    s += txt(Ox - 6, g + 22, L.A || 'A', { a: 'end', s: 15 }) + txt(Tx + 8, g + 22, L.B || 'B', { s: 15 }) + txt(Tx + 12, top - 2, L.C || 'C', { s: 15 });
+    if (o.title) s += txt(W / 2, 22, o.title, { a: 'middle', s: 15 });
+    return s + (o.extra || '') + '</svg>';
+  }
+
+  var MSVG = { COL: COL, txt: txt, open: open, line: line, dot: dot, plane: plane, arc: arc, rightMark: rightMark, unit: unit, lerp: lerp, vlab: vlab, slab: slab, ticks: ticks, poly: poly, centroid: centroid, scene: scene, r2: r2, esc: esc, arrowDef: arrowDef, fmtN: fmtN };
+  if (typeof module !== 'undefined' && module.exports) module.exports = MSVG; else root.MSVG = MSVG;
+})(this);
+
+</script>
+<script>
+(function () {
+  var $ = MTC.$, segPick = MTC.segPick, rint = MTC.rint, gcd = MTC.gcd;
+  function F(n, d) { if (d < 0) { n = -n; d = -d; } var g = gcd(Math.abs(n), d) || 1; return [n / g, d / g]; }
+  function S(f) { return (f[1] === 1 ? String(f[0]) : f[0] + '/' + f[1]).replace(/-/g, '−'); }
+  function P(f) { return f[0] < 0 || f[1] !== 1 ? '(' + S(f) + ')' : S(f); }
+  function add(a, b) { return F(a[0] * b[1] + b[0] * a[1], a[1] * b[1]); }
+  function sub(a, b) { return add(a, [-b[0], b[1]]); }
+  function mul(a, b) { return F(a[0] * b[0], a[1] * b[1]); }
+  function pw(a, k) { var r = [1, 1]; for (var i = 0; i < k; i++) r = mul(r, a); return r; }
+  function K(k, a) { return mul([k, 1], a); }
+  function parse(s) {
+    s = String(s).replace(/−/g, '-').replace(/\s/g, '');
+    var m = s.match(/^(-?\d+)(?:\/(-?\d+))?$/); if (m) { var d = m[2] ? +m[2] : 1; return d === 0 ? null : F(+m[1], d); }
+    m = s.match(/^(-?)(\d*)\.(\d+)$/); if (m) { var k = Math.pow(10, m[3].length); return F((m[1] ? -1 : 1) * (+(m[2] || 0) * k + +m[3]), k); }
+    return null;
+  }
+  function Z(x) { return String(x).replace(/-/g, '−'); }
+  var NAVY = '#0E2148';
+  function svgOpen(w, h) { return '<svg viewBox="0 0 ' + w + ' ' + h + '" width="' + w + '" style="max-width:100%;height:auto" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif" role="img" aria-label="area model">'; }
+  function rect(x, y, w, h, c) { return '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" fill="' + c + '" stroke="' + NAVY + '" stroke-width="1.5"/>'; }
+  function txt(x, y, s, sz, c) { return '<text x="' + x + '" y="' + y + '" font-size="' + (sz || 14) + '" text-anchor="middle" fill="' + (c || NAVY) + '" font-weight="700">' + s + '</text>'; }
+
+  // ---------- Lab 1: identity checker ----------
+  (function () {
+    if (!$('lab-ic')) return;
+    var op = 'p';
+    function run() {
+      var a = parse($('ic-a').value), b = parse($('ic-b').value), c = parse($('ic-c').value), o = '', L, R;
+      if (!a || !b || (op === 't' && !c)) { $('ic-out').innerHTML = 'Type numbers like 7, −2, 3/4 or 0.5.'; $('ic-pic').innerHTML = ''; return; }
+      var A = P(a), B = P(b), C = c ? P(c) : '';
+      if (op === 'p' || op === 'm') {
+        var sg = op === 'p' ? 1 : -1, s = op === 'p' ? add(a, b) : sub(a, b);
+        L = pw(s, 2); var t1 = pw(a, 2), t2 = K(2 * sg, mul(a, b)), t3 = pw(b, 2); R = add(add(t1, t2), t3);
+        o += '<p><b>LHS</b> (' + A + (sg > 0 ? ' + ' : ' − ') + B + ')² = ' + P(s) + '² = <b>' + S(L) + '</b></p>';
+        o += '<p><b>RHS</b> ' + A + '² ' + (sg > 0 ? '+' : '−') + ' 2·' + A + '·' + B + ' + ' + B + '² = ' + S(t1) + ' + ' + P(t2) + ' + ' + S(t3) + ' = <b>' + S(R) + '</b></p>';
+      } else if (op === 'd') {
+        L = sub(pw(a, 2), pw(b, 2)); var s1 = add(a, b), s2 = sub(a, b); R = mul(s1, s2);
+        o += '<p><b>LHS</b> ' + A + '² − ' + B + '² = ' + S(pw(a, 2)) + ' − ' + P(pw(b, 2)) + ' = <b>' + S(L) + '</b></p><p><b>RHS</b> (a + b)(a − b) = ' + P(s1) + ' × ' + P(s2) + ' = <b>' + S(R) + '</b></p>';
+      } else if (op === 't') {
+        L = pw(add(add(a, b), c), 2);
+        var sq = add(add(pw(a, 2), pw(b, 2)), pw(c, 2)), cr = K(2, add(add(mul(a, b), mul(b, c)), mul(c, a))); R = add(sq, cr);
+        o += '<p><b>LHS</b> (' + A + ' + ' + B + ' + ' + C + ')² = ' + P(add(add(a, b), c)) + '² = <b>' + S(L) + '</b></p><p><b>RHS</b> a² + b² + c² = ' + S(sq) + '; 2(ab + bc + ca) = ' + S(cr) + '; total <b>' + S(R) + '</b></p>';
+      } else if (op === 'c') {
+        L = pw(add(a, b), 3); var u = [pw(a, 3), K(3, mul(pw(a, 2), b)), K(3, mul(a, pw(b, 2))), pw(b, 3)]; R = u.reduce(add);
+        o += '<p><b>LHS</b> (' + A + ' + ' + B + ')³ = ' + P(add(a, b)) + '³ = <b>' + S(L) + '</b></p><p><b>RHS</b> a³ + 3a²b + 3ab² + b³ = ' + u.map(P).join(' + ') + ' = <b>' + S(R) + '</b></p>';
+      } else {
+        L = pw(add(a, b), 2); R = add(pw(a, 2), pw(b, 2)); var ab = mul(a, b);
+        o += '<p>(a + b)² = <b>' + S(L) + '</b>, a² + b² = <b>' + S(R) + '</b>. Difference = 2ab = ' + S(K(2, ab)) + '.</p><p>' + (ab[0] > 0 ? 'ab &gt; 0 (same signs), so <b>(a + b)² is bigger</b>.' : ab[0] < 0 ? 'ab &lt; 0 (opposite signs), so <b>a² + b² is bigger</b>.' : 'a or b is 0, so they are <b>equal</b>.') + '</p>';
+      }
+      var same = L[0] === R[0] && L[1] === R[1];
+      if (op !== 'w') o += '<p>' + (same ? '✅ Both sides are equal. Try other values: they always match, because it is an <b>identity</b>.' : '❌ Not equal') + '</p>';
+      $('ic-out').innerHTML = o;
+      // picture for positive a, b
+      var av = a[0] / a[1], bv = b[0] / b[1], pic = '';
+      if (av > 0 && bv > 0 && (op === 'p' || op === 'w')) {
+        var k = 220 / (av + bv), x = 40, y = 30, wa = av * k, wb = bv * k;
+        pic = svgOpen(300, 280) + rect(x, y, wa, wa, '#FFF0A6') + rect(x + wa, y, wb, wa, '#C8EBC9') + rect(x, y + wa, wa, wb, '#C8EBC9') + rect(x + wa, y + wa, wb, wb, '#D9C9F5');
+        pic += txt(x + wa / 2, y + wa / 2 + 5, S(pw(a, 2)), 14) + (wb > 26 ? txt(x + wa + wb / 2, y + wa / 2 + 5, S(mul(a, b)), 12) + txt(x + wa / 2, y + wa + wb / 2 + 5, S(mul(a, b)), 12) + txt(x + wa + wb / 2, y + wa + wb / 2 + 5, S(pw(b, 2)), 12) : '');
+        pic += txt(x + wa / 2, y - 8, 'a = ' + S(a), 13, '#D9534F') + txt(x + wa + wb / 2, y - 8, 'b', 13, '#D9534F') + '</svg>';
+      }
+      $('ic-pic').innerHTML = pic;
+    }
+    segPick($('ic-op'), function (b) { op = b.dataset.v; run(); });
+    ['ic-a', 'ic-b', 'ic-c'].forEach(function (id) { $(id).addEventListener('input', run); });
+    run();
+  })();
+
+  // ---------- Lab 2: algebra-tile factoriser ----------
+  function tiles(m, n) {
+    var X = 100, u = Math.min(22, 160 / Math.max(m, n, 1)), x0 = 40, y0 = 30, W = Math.max(x0 + X + n * u + 20, 240), H = y0 + X + m * u + 20, o = svgOpen(W, H);
+    o += rect(x0, y0, X, X, '#FFD25E') + txt(x0 + X / 2, y0 + X / 2 + 6, 'x²', 20);
+    for (var j = 0; j < n; j++) o += rect(x0 + X + j * u, y0, u, X, '#9DC3F0');
+    for (var i = 0; i < m; i++) o += rect(x0, y0 + X + i * u, X, u, '#9DC3F0');
+    for (i = 0; i < m; i++) for (j = 0; j < n; j++) o += rect(x0 + X + j * u, y0 + X + i * u, u, u, '#F28B82');
+    o += txt(x0 + X / 2, y0 - 8, 'x') + (n ? txt(x0 + X + n * u / 2, y0 - 8, n, 14, '#D9534F') : '') + txt(x0 - 12, y0 + X / 2, 'x') + (m ? txt(x0 - 12, y0 + X + m * u / 2 + 5, m, 14, '#D9534F') : '');
+    return o + '</svg>';
+  }
+  (function () {
+    if (!$('lab-at')) return;
+    function T(v) { return v === 0 ? '' : (v > 0 ? ' + ' + v : ' − ' + (-v)); }
+    function run() {
+      var B = Math.round(+$('at-b').value), C = Math.round(+$('at-c').value), o = '', pairs = [], hit = null;
+      if (!isFinite(B) || !isFinite(C) || Math.abs(C) > 2000) { $('at-out').innerHTML = 'Type whole numbers (|C| ≤ 2000).'; return; }
+      o += '<p><b>x²' + Z(T(B) ? T(B) + 'x' : '') + Z(T(C)) + '</b>: need two numbers with <b>sum ' + Z(B) + '</b> and <b>product ' + Z(C) + '</b>.</p>';
+      if (C === 0) hit = [0, B];
+      else for (var i = 1; i <= Math.abs(C); i++) if (C % i === 0) { var j = C / i; [[i, j], [-i, -j]].forEach(function (p) { if (p[0] <= p[1] || C < 0) { if (pairs.length < 14 && !pairs.some(function (q) { return q[0] === p[1] && q[1] === p[0]; })) pairs.push(p); if (p[0] + p[1] === B && !hit) hit = p; } }); }
+      if (pairs.length) o += '<p>Factor pairs of ' + Z(C) + ': ' + pairs.map(function (p) { var ok = p[0] + p[1] === B; return (ok ? '<b style="color:#2E7D4F">' : '') + '(' + Z(p[0]) + ', ' + Z(p[1]) + ') sum ' + Z(p[0] + p[1]) + (ok ? ' ✓</b>' : ''); }).join(' · ') + '</p>';
+      if (hit) {
+        o += '<p>Split: ' + Z(B) + 'x = ' + Z(hit[0]) + 'x + ' + (hit[1] < 0 ? '(' + Z(hit[1]) + ')' : hit[1]) + 'x</p><p>Answer: <b>(x' + Z(T(hit[0])) + ')(x' + Z(T(hit[1])) + ')</b></p>';
+        $('at-pic').innerHTML = hit[0] >= 0 && hit[1] >= 0 && hit[1] <= 12 ? tiles(hit[0], hit[1]) : '';
+      } else { o += '<p>No pair of whole numbers works, so x² + Bx + C has <b>no factors with whole numbers</b>. With tiles, no rectangle can be made.</p>'; $('at-pic').innerHTML = ''; }
+      $('at-out').innerHTML = o;
+    }
+    segPick($('at-quick'), function (b) { var v = b.dataset.v.split(','); $('at-b').value = v[0]; $('at-c').value = v[1]; run(); });
+    ['at-b', 'at-c'].forEach(function (id) { $(id).addEventListener('input', run); });
+    run();
+  })();
+
+  // ---------- Lab 3: mental squaring ----------
+  (function () {
+    if (!$('lab-ms')) return;
+    var op = '2';
+    function base(n) { var r10 = Math.round(n / 10) * 10, r100 = Math.round(n / 100) * 100; return Math.abs(n - r100) <= 12 && r100 ? r100 : r10; }
+    function f(x) { return x.toLocaleString('en-IN'); }
+    function run() {
+      var n = Math.round(+$('ms-n').value), o = '';
+      if (!isFinite(n) || Math.abs(n) > 100000) { $('ms-out').innerHTML = 'Type a whole number up to 100000.'; return; }
+      var neg = n < 0, m = Math.abs(n), r = base(m), d = m - r, ad = Math.abs(d);
+      if (op === '2') {
+        if (!d) o = '<p>' + m + '² = ' + f(m * m) + ' (already round).</p>';
+        else o = '<p>' + m + ' = ' + r + (d > 0 ? ' + ' : ' − ') + ad + ', so use <b>(a ' + (d > 0 ? '+' : '−') + ' b)² = a² ' + (d > 0 ? '+' : '−') + ' 2ab + b²</b></p><p>= ' + f(r * r) + (d > 0 ? ' + ' : ' − ') + f(2 * r * ad) + ' + ' + f(ad * ad) + ' = <b>' + f(m * m) + '</b></p>';
+        if (neg) o += '<p>(' + Z(n) + ')² = ' + m + '² = <b>' + f(m * m) + '</b> (square of a negative is positive).</p>';
+      } else if (op === 's') {
+        var b = m % 10 === 0 ? 0 : (m % 10 <= 5 ? m % 10 : 10 - m % 10);
+        o = '<p>Take b = ' + b + ' so that a + b and a − b are round: (' + m + ' + ' + b + ')(' + m + ' − ' + b + ') + ' + b + '²</p><p>= ' + (m + b) + ' × ' + (m - b) + ' + ' + b * b + ' = ' + f((m + b) * (m - b)) + ' + ' + b * b + ' = <b>' + f(m * m) + '</b></p>';
+      } else {
+        var c = m * m * m;
+        if (!d) o = '<p>' + m + '³ = <b>' + f(c) + '</b></p>';
+        else o = '<p>' + m + ' = ' + r + (d > 0 ? ' + ' : ' − ') + ad + ', use <b>(a ' + (d > 0 ? '+' : '−') + ' b)³ = a³ ' + (d > 0 ? '+' : '−') + ' 3a²b + 3ab² ' + (d > 0 ? '+' : '−') + ' b³</b></p><p>= ' + f(r * r * r) + (d > 0 ? ' + ' : ' − ') + f(3 * r * r * ad) + ' + ' + f(3 * r * ad * ad) + (d > 0 ? ' + ' : ' − ') + f(ad * ad * ad) + ' = <b>' + f(c) + '</b></p>';
+        if (neg) o += '<p>(' + Z(n) + ')³ = −' + m + '³ = <b>' + Z(-c) + '</b> (cube of a negative stays negative).</p>';
+      }
+      $('ms-out').innerHTML = o;
+    }
+    segPick($('ms-op'), function (b) { op = b.dataset.v; run(); });
+    $('ms-n').addEventListener('input', run);
+    run();
+  })();
+
+  // ---------- Games ----------
+  var ST = MTC.stars('mt-ident9-stars', { ex: 5, sp: 5, ms: 5 }, 'ga-total', 'Identity Master');
+  function uniq(a, filler) { var u = a.filter(function (v, k) { return a.indexOf(v) === k; }); var t = 1; while (u.length < 4) { u.push(filler(t++)); u = u.filter(function (v, k) { return u.indexOf(v) === k; }); } return u.slice(0, 4); }
+  function co(k, v) { return (k === 1 ? '' : k) + v; }
+
+  MTC.mcqGame({ id: 'ex', q: 'ge-q', opts: 'ge-opts', out: 'ge-out', start: 'ge-start', timer: 'ge-t', time: 75, n: 10, stars: ST, bank: function () {
+    var out = [];
+    for (var i = 0; i < 14; i++) {
+      var p = rint(1, 7), q = rint(1, 9), s = rint(0, 1) ? '+' : '−', sq = s === '+' ? ' + ' : ' − ';
+      var ok = co(p * p, 'x²') + sq + 2 * p * q + 'x + ' + q * q;
+      out.push({ q: '(' + co(p, 'x') + ' ' + s + ' ' + q + ')² = ?', opts: uniq([ok, co(p * p, 'x²') + ' + ' + q * q, co(p * p, 'x²') + sq + p * q + 'x + ' + q * q, co(p * p, 'x²') + (s === '+' ? ' − ' : ' + ') + 2 * p * q + 'x + ' + q * q], function (t) { return co(p * p, 'x²') + sq + (2 * p * q + t) + 'x + ' + q * q; }), a: 0, why: 'Middle term = 2 × ' + co(p, 'x') + ' × ' + q + ' = ' + 2 * p * q + 'x; the last term is always +' + q * q + '.' });
+    }
+    return out;
+  } });
+
+  MTC.mcqGame({ id: 'sp', q: 'gp-q', opts: 'gp-opts', out: 'gp-out', start: 'gp-start', n: 10, stars: ST, bank: function () {
+    var out = [];
+    function fac(a, b) { return '(x' + (a < 0 ? ' − ' + (-a) : ' + ' + a) + ')(x' + (b < 0 ? ' − ' + (-b) : ' + ' + b) + ')'; }
+    for (var i = 0; i < 14; i++) {
+      var a = rint(-9, 9) || 2, b = rint(1, 9) * (rint(0, 1) ? 1 : -1), B = a + b, C = a * b; if (!B) { b++; B = a + b; C = a * b; } if (!C) { a = 3; B = a + b; C = a * b; }
+      var e = 'x²' + (B ? (B > 0 ? ' + ' : ' − ') + (Math.abs(B) === 1 ? '' : Math.abs(B)) + 'x' : '') + (C > 0 ? ' + ' : ' − ') + Math.abs(C);
+      out.push({ q: Z(e) + ' = ?', opts: uniq([fac(a, b), fac(-a, -b), fac(a, -b), fac(-a, b)], function (t) { return fac(a + t, b); }).map(Z), a: 0, why: 'Sum ' + Z(B) + ', product ' + Z(C) + ': the numbers are ' + Z(a) + ' and ' + Z(b) + '.' });
+    }
+    return out;
+  } });
+
+  MTC.mcqGame({ id: 'ms', q: 'gm-q', opts: 'gm-opts', out: 'gm-out', start: 'gm-start', timer: 'gm-t', time: 60, n: 10, stars: ST, bank: function () {
+    var out = [];
+    for (var i = 0; i < 14; i++) {
+      var r = [20, 30, 40, 50, 60, 70, 80, 90, 100, 200][rint(0, 9)], d = rint(-4, 4) || 5, n = r + d, sq = n * n;
+      out.push({ q: n + '² = ?', opts: uniq([sq, sq + 10, r * r + d * d, sq - 2 * r].map(String), function (t) { return String(sq + 100 * t); }), a: 0, why: '(' + r + (d > 0 ? ' + ' : ' − ') + Math.abs(d) + ')² = ' + r * r + (d > 0 ? ' + ' : ' − ') + 2 * r * Math.abs(d) + ' + ' + d * d + ' = ' + sq });
+    }
+    return out;
+  } });
+})();
+
+</script>
+<script src="/assets/js/notes-kit.js" defer></script>
+</body>
+</html>
