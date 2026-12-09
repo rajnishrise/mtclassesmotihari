@@ -1,0 +1,1693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The World of Numbers | Class 9 Maths Chapter 3 Notes (Ganita Manjari): Rational, Irrational and Real Numbers | MT Classes Motihari</title>
+<meta name="description" content="Class 9 Maths (NCERT Ganita Manjari) Chapter 3, The World of Numbers. Easy notes with textbook pictures: natural numbers and the Ishango bone, shunya and Brahmagupta's rules for zero and integers, rational numbers and their arithmetic, number line and density, irrational numbers and the proof that root 2 is irrational, constructing root 2, Madhava's series for pi, terminating and repeating decimals, converting recurring decimals to p/q, cyclic numbers, a fraction calculator, decimal detective and recurring-decimal converter, 3 games, a quiz and all exercise answers.">
+<meta property="og:title" content="The World of Numbers | Class 9 Maths Chapter 3 Notes (Ganita Manjari): Rational, Irrational and Real Numbers | MT Classes Motihari">
+<meta property="og:description" content="Class 9 Maths (NCERT Ganita Manjari) Chapter 3, The World of Numbers. Easy notes with textbook pictures: natural numbers and the Ishango bone, shunya and Brahmagupta's rules for zero and integers, rational numbers and their arithmetic, number line and density, irrational numbers and the proof that root 2 is irrational, constructing root 2, Madhava's series for pi, terminating and repeating decimals, converting recurring decimals to p/q, cyclic numbers, a fraction calculator, decimal detective and recurring-decimal converter, 3 games, a quiz and all exercise answers.">
+<meta name="theme-color" content="#0E2148">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0E2148;--navy2:#2A4A86;--gold:#E3B23C;--goldd:#8A6510;--goldt:#FFF5DA;--bluet:#EAF0FA;
+--red:#D9534F;--redd:#9E2F2C;--redt:#FDEDEC;--ink:#1D2433;--muted:#5B6475;--line:#D5DDEB;--page:#F4F7FC;--green:#2E7D4F}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 18px/1.65 'Mukta','Noto Sans','Segoe UI',system-ui,sans-serif}
+h1,h2,h3,h4{font-family:'Baloo 2','Mukta',system-ui,sans-serif;color:var(--navy);line-height:1.2;margin:0}
+a{color:var(--navy2)}
+sup,sub{line-height:0}
+.progress{position:fixed;top:0;left:0;height:4px;width:0;background:var(--gold);z-index:50}
+
+/* hero */
+.hero{background:radial-gradient(120% 140% at 85% 20%,#1D3D7A 0,var(--navy) 55%,#081530 100%);color:#fff;overflow:hidden}
+.hero-in{max-width:1080px;margin:0 auto;padding:28px 22px 40px;display:grid;grid-template-columns:1.25fr 1fr;gap:12px;align-items:center}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;color:#E9EEF8;text-decoration:none}
+.brand .mono{width:42px;height:42px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font:800 17px 'Baloo 2',sans-serif;color:var(--gold)}
+.hero h1{color:#fff;font-size:clamp(40px,7vw,72px);font-weight:800;letter-spacing:-.5px;margin:22px 0 6px}
+.hero .sub{color:#CBD6EE;font-size:19px;margin:0 0 16px}
+.hero .pitch{color:#fff;max-width:34ch;font-size:19px;margin:0 0 22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;font:700 16px 'Mukta',sans-serif;text-decoration:none;cursor:pointer;border:2px solid var(--gold)}
+.btn.solid{background:var(--gold);color:var(--navy)}
+.btn.ghost{background:transparent;color:#fff}
+.btn:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #7FB2FF;outline-offset:2px}
+.hero-atom svg{width:100%;max-width:400px;display:block;margin:0 auto}
+
+/* layout */
+main{max-width:820px;margin:0 auto;padding:0 18px 40px}
+.toc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:-26px 0 34px;position:relative;box-shadow:0 10px 30px -18px rgba(14,33,72,.45)}
+.toc h2{font-size:22px;margin-bottom:8px}
+.toc ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:2px 18px}
+.toc a{display:flex;gap:10px;padding:5px 0;text-decoration:none;color:var(--ink);border-bottom:1px dashed var(--line)}
+.toc a span{color:var(--goldd);font-weight:700;min-width:2.4em}
+section{margin:0 0 46px;scroll-margin-top:14px}
+.sec-head{display:flex;align-items:center;gap:14px;margin:0 0 14px}
+.sec-num{flex:none;width:60px;height:60px;border-radius:50%;border:2.5px solid var(--gold);display:grid;place-items:center;font:800 19px 'Baloo 2',sans-serif;color:var(--navy);position:relative;background:#fff}
+.sec-num::after{content:"";position:absolute;width:11px;height:11px;border-radius:50%;background:var(--gold);border:2px solid var(--navy);top:2px;right:2px}
+.sec-head h2{font-size:clamp(26px,4.4vw,34px);font-weight:800}
+h3{font-size:23px;margin:28px 0 8px}
+h4{font-size:19px;margin:18px 0 6px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 14px;padding-left:1.25em}
+li{margin:3px 0}
+b,strong{color:var(--navy);font-weight:700}
+.term{color:var(--navy);font-weight:700;background:linear-gradient(transparent 62%,#FFE6A3 0)}
+.muted{color:var(--muted)}
+.lead{font-size:19.5px}
+
+/* callouts */
+.box{border-radius:14px;padding:14px 18px;margin:16px 0}
+.box>h4:first-child{margin-top:0;font-size:18px}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+.key{background:var(--goldt);border-left:6px solid var(--gold)}
+.think{background:var(--bluet);border:1.5px solid #B9CBEA}
+.alert{background:var(--redt);border-left:6px solid var(--red)}
+.alert h4{color:var(--redd)}
+.trick{background:#fff;border:2px dashed var(--gold)}
+.wow{background:var(--navy);color:#E9EEF8}
+.wow h4,.wow b{color:var(--gold)}
+.formula{display:grid;gap:8px;background:#fff;border:2px solid var(--navy);border-radius:14px;padding:16px 18px;margin:16px 0}
+.formula div{font:700 20px 'Baloo 2',sans-serif;color:var(--navy)}
+.formula small{display:block;font:400 15px 'Mukta',sans-serif;color:var(--muted)}
+
+/* figures */
+.fig{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:18px 0}
+.fig svg.dg{width:100%;height:auto;display:block}
+.dg text{font-family:'Mukta','Noto Sans',system-ui,sans-serif}
+.fig figcaption{font-size:15px;color:var(--muted);margin-top:10px;padding-top:8px;border-top:1px dashed var(--line)}
+.fig figcaption b{color:var(--navy)}
+.zoomable{cursor:zoom-in;position:relative}
+.zoom-hint{display:none}
+.overlay{position:fixed;inset:0;background:#F4F7FC;z-index:100;overflow:auto;-webkit-overflow-scrolling:touch}
+.overlay .ov-in{padding:58px 14px 24px;min-width:min-content}
+.overlay svg{display:block;margin:0 auto;height:auto}
+.overlay button{position:fixed;top:10px;right:12px;z-index:101;border:0;border-radius:999px;background:var(--navy);color:#fff;font:700 16px 'Mukta',sans-serif;padding:8px 16px;cursor:pointer}
+
+/* grids of small diagrams */
+.atom-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.atom-grid.four{grid-template-columns:repeat(4,1fr)}
+.atom-card{margin:0;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:6px 4px 8px;text-align:center}
+.atom-card svg{width:100%;max-width:120px;height:auto;display:block;margin:0 auto}
+.atom-card figcaption{font-size:14px;line-height:1.3;display:flex;flex-direction:column;border:0;margin:2px 0 0;padding:0}
+.atom-card .cfg{font-weight:700;color:var(--goldd)}
+.val-grid,.iso-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.val-card,.iso-card{margin:0;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.val-card h4{margin:0;color:var(--goldd)}
+.val-card svg,.iso-card svg{width:100%;height:auto;display:block}
+.val-card figcaption,.iso-card figcaption{font-size:14.5px;line-height:1.4;color:var(--ink);border:0;margin:4px 0 0;padding:0;display:flex;flex-direction:column}
+.dalton-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.dalton{margin:0;text-align:center}
+.dalton svg{width:62px;height:62px;display:block;margin:0 auto}
+.dalton figcaption{font-size:14px;border:0;margin:2px 0 0;padding:0}
+.tl-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;counter-reset:none}
+.tl-step{position:relative;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;align-items:center;text-align:center;font-size:15px;line-height:1.35;margin:0}
+.tl-step svg{width:96px;height:96px;margin:2px 0 4px}
+.tl-step .tl-yr{color:var(--goldd);font-weight:700;font-size:14px}
+.tl-num{position:absolute;top:8px;left:8px;width:26px;height:26px;border-radius:50%;background:var(--navy);color:var(--gold);font:800 14px/26px 'Baloo 2',sans-serif}
+.iso{display:inline-flex;align-items:center;font-weight:700}
+.iso-n{display:inline-flex;flex-direction:column;align-items:flex-end;font-size:.62em;line-height:1.05;margin-right:1px}
+.iso-n sup,.iso-n sub{line-height:1.05;vertical-align:baseline;position:static}
+
+/* tables */
+.tbl-wrap{overflow-x:auto;margin:14px 0;border-radius:12px;border:1px solid var(--line);background:#fff}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th{background:var(--navy);color:#fff;font-weight:600;text-align:left;padding:9px 10px}
+td{padding:8px 10px;border-top:1px solid var(--line)}
+tr:nth-child(even) td{background:#F7F9FD}
+.tbl-c td,.tbl-c th{text-align:center}
+.compact td,.compact th{padding:6px 7px;font-size:15px}
+
+/* element tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px;margin:14px 0}
+.tile{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:6px 6px 8px;text-align:center;line-height:1.2}
+.tile b{display:block;font:800 26px 'Baloo 2',sans-serif;color:var(--navy)}
+.tile span{font-size:13.5px;color:var(--ink)}
+.tile i{display:block;font-size:12.5px;color:var(--goldd)}
+.tile.latin{border-color:var(--gold);background:var(--goldt)}
+
+/* scientists */
+.sci-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.sci{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:start}
+.sci .ini{width:48px;height:48px;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;font:800 17px 'Baloo 2',sans-serif}
+.sci h4{margin:0;font-size:18px}
+.sci p{margin:2px 0 0;font-size:15.5px;line-height:1.45}
+.sci .yr{color:var(--goldd);font-weight:700}
+
+/* Q&A */
+details.qa{background:#fff;border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 14px}
+details.qa summary{cursor:pointer;padding:11px 0;font-weight:600;list-style:none;display:flex;gap:10px}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::before{content:"+";flex:none;width:24px;height:24px;border-radius:50%;background:var(--goldt);color:var(--goldd);font-weight:800;display:grid;place-items:center;margin-top:2px}
+details.qa[open] summary::before{content:"−"}
+details.qa .ans{padding:0 0 12px 34px}
+.qnum{color:var(--goldd);font-weight:800;flex:none}
+.group-title{font-size:21px;margin:26px 0 6px}
+
+/* quiz */
+.quiz{counter-reset:q}
+.q{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.q p{font-weight:600;margin-bottom:8px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opt{font:500 16px 'Mukta',sans-serif;text-align:left;padding:8px 12px;border-radius:10px;border:1.5px solid var(--line);background:#FBFCFF;color:var(--ink);cursor:pointer}
+.opt.right{background:#E7F6EC;border-color:var(--green);color:#185C34;font-weight:700}
+.opt.wrong{background:var(--redt);border-color:var(--red);color:var(--redd)}
+.why{display:none;margin:8px 0 0;font-size:15.5px;color:var(--muted)}
+.q.done .why{display:block}
+.score{font-weight:700;color:var(--navy)}
+
+footer{background:var(--navy);color:#CBD6EE;padding:28px 18px;text-align:center;font-size:15.5px}
+footer b{color:var(--gold)}
+footer a{color:#fff}
+
+@media (max-width:760px){
+  body{font-size:17px}
+  .hero-in{grid-template-columns:1fr;padding:20px 18px 46px}
+  .hero-atom{order:-1;margin:-4px 0 -18px}
+  .hero-atom svg{max-width:220px}
+  .hero h1{margin-top:8px}
+  .toc ol{grid-template-columns:1fr}
+  .atom-grid{grid-template-columns:repeat(3,1fr)}
+  .atom-grid.four{grid-template-columns:repeat(2,1fr)}
+  .val-grid{grid-template-columns:1fr}
+  .val-card svg{max-width:320px;margin:0 auto}
+  .dalton-grid{grid-template-columns:repeat(4,1fr)}
+  .tl-grid{grid-template-columns:repeat(2,1fr)}
+  .sci-grid{grid-template-columns:1fr}
+  .opts{grid-template-columns:1fr}
+  .fig{padding:10px;margin-left:-8px;margin-right:-8px}
+  .zoomable .zoom-hint{display:block;font-size:13px;color:var(--navy2);font-weight:600;margin-top:6px}
+  table{font-size:15px}
+}
+@media (max-width:420px){.iso-card figcaption{font-size:13px}.iso-grid{gap:6px}.iso-card{padding:6px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+  body{background:#fff;font-size:12pt}
+  .progress,.btns,.toc,.zoom-hint,.overlay,.no-print{display:none!important}
+  .hero{background:#fff;color:var(--navy);border-bottom:3px solid var(--gold)}
+  .hero h1,.hero .pitch,.hero .sub,.brand{color:var(--navy)!important}
+  .hero-atom svg{max-width:180px}
+  section{margin-bottom:18px}
+  .fig,.box,.q,details.qa,.sci,.tl-step,.atom-card,.card,.idea,.formula,tr{break-inside:avoid}
+  h2,h3,h4,.sec-head{break-after:avoid}
+  .hero-in{grid-template-columns:1fr 140px;padding:6px 0 10px}
+  .hero-atom{order:0;margin:0}
+  .hero h1{font-size:34pt;margin:8px 0 4px}
+  .hero .pitch{max-width:none}
+  main{padding:0}
+  .fig{padding:8px;margin:10px 0}
+  .fig svg.dg.narrow,.duo>svg{max-width:300px}
+  .fig svg.dg{max-height:330px}
+  .cards2 svg,.lith-grid svg{max-height:200px}
+  .atom-grid{grid-template-columns:repeat(6,1fr)}
+  .val-grid,.iso-grid{grid-template-columns:repeat(3,1fr)}
+  .tl-grid{grid-template-columns:repeat(6,1fr)}
+  .tl-step svg{width:70px;height:70px}
+  .sci-grid{grid-template-columns:1fr 1fr}
+  .duo{grid-template-columns:1fr 1fr}
+  .cards2.stack-m{grid-template-columns:1fr 1fr}
+  .opts{grid-template-columns:repeat(4,1fr)}
+  .opt[data-c]{background:#E7F6EC;border-color:var(--green);font-weight:700}
+  .why{display:block}
+  footer{background:#fff;color:var(--ink);border-top:2px solid var(--gold)}
+}
+
+/* phone-friendly figure layouts */
+.fig svg.dg.narrow{max-width:470px;margin:0 auto}
+.cards2{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:stretch}
+.card{margin:0;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;justify-content:space-between}
+.card svg{width:100%;height:auto;display:block}
+.card figcaption{font-size:15px;line-height:1.4;color:var(--ink);border:0;margin:8px 0 0;padding:0;display:flex;flex-direction:column;text-align:center}
+.card figcaption b{font-size:16px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:center}
+.duo>svg{width:100%;height:auto;max-width:440px;margin:0 auto;display:block}
+.legend{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.legend li{display:flex;gap:10px;align-items:flex-start;margin:0;font-size:16.5px;line-height:1.45}
+.nb{flex:none;width:28px;height:28px;border-radius:50%;background:var(--navy);color:var(--gold);font:800 15px/28px 'Baloo 2',sans-serif;text-align:center;margin-top:1px}
+.pkey{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;font-size:14.5px;margin-top:10px}
+.pkey span{display:inline-flex;align-items:center;gap:6px}
+.pkey i{width:14px;height:14px;border-radius:50%;display:inline-block}
+.pk-p{background:var(--red);border:1.5px solid var(--redd)}.pk-n{background:#8D9AB3;border:1.5px solid #56647F}.pk-e{background:var(--gold);border:1.5px solid var(--navy)}
+.sizes{display:grid;gap:10px}
+.sizes div{display:flex;align-items:baseline;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding-bottom:6px}
+.sizes div span{font-weight:600;color:var(--muted)}
+.sizes div b{font:800 28px 'Baloo 2',sans-serif;color:var(--navy)}
+.sizes div b.red{color:var(--redd)}
+.sizes p{margin:4px 0 0;font-size:16.5px}
+.lith-grid{display:grid;grid-template-columns:1fr 1fr 1.5fr;gap:10px;align-items:stretch}
+.nota{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;padding:6px 4px}
+.nota p{margin:0;display:flex;flex-direction:column;font-size:15.5px;line-height:1.3}
+.nota p b{font-size:17px}
+.nota-l{display:grid;gap:34px;text-align:right}
+.nota-l .z b{color:var(--redd)}
+.nota-sym{display:flex;align-items:center;font-family:'Baloo 2',sans-serif;color:var(--navy)}
+.nota-sym .nn{display:flex;flex-direction:column;align-items:flex-end;font-weight:800;font-size:34px;line-height:1.15;margin-right:4px}
+.nota-sym .zz{color:var(--redd)}
+.nota-sym .ss{font-weight:800;font-size:96px;line-height:1}
+.calc p{font-size:17px}
+.calc .big{font:700 21px 'Baloo 2',sans-serif;color:var(--navy);background:var(--goldt);border:1.5px solid var(--gold);border-radius:12px;padding:10px 14px}
+.gold{color:var(--goldd)!important}
+.ideas{display:grid;gap:10px;margin:14px 0}
+.idea{background:#fff;border:1px solid var(--line);border-left:6px solid var(--navy);border-radius:12px;padding:10px 14px}
+.idea h4{margin:0 0 2px;font-size:18px}
+.idea h4 span{font:600 14.5px 'Mukta',sans-serif;color:var(--goldd);margin-left:6px}
+.idea p{margin:0;font-size:16.5px}
+@media (max-width:760px){
+  .duo{grid-template-columns:1fr;gap:12px}
+  .cards2.stack-m{grid-template-columns:1fr}
+  .cards2.stack-m svg{max-width:360px;margin:0 auto}
+  .lith-grid{grid-template-columns:1fr 1fr}
+  .lith-grid .big{grid-column:1/-1}
+  .lith-grid .big svg{max-width:260px;margin:0 auto}
+  .card figcaption{font-size:14px}
+  .nota{gap:8px}
+  .nota p{font-size:13.5px}.nota p b{font-size:14.5px}
+  .nota-sym .ss{font-size:72px}.nota-sym .nn{font-size:26px}
+  .nota-l{gap:22px}
+  .legend li{font-size:16px}
+}
+.sec-num.word{font-size:14px;letter-spacing:-.2px}
+th small{font-weight:400;opacity:.85;font-size:12px}
+@media (max-width:760px){
+  .opts{grid-template-columns:1fr 1fr}
+  .formula div{font-size:17px}
+  .nota{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .nota-sym{order:-1}
+  .nota-l{display:flex;gap:18px;text-align:center}
+  .nota p{font-size:14.5px}.nota p b{font-size:15.5px}
+}
+
+
+/* photo/raster diagrams */
+.fig img{width:100%;height:auto;display:block;border-radius:8px}
+.fig.narrow img{max-width:min(520px,100%);margin:0 auto}
+.fig.small img{max-width:380px;margin:0 auto}
+.fig.tiny img{max-width:260px;margin:0 auto}
+.overlay img{display:block;margin:0 auto;height:auto;max-width:none;background:#fff;border-radius:8px}
+.figrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0;align-items:stretch}
+.figrow .fig{margin:0;display:flex;flex-direction:column;justify-content:space-between}
+.figrow .fig figcaption{font-size:14px;text-align:center}
+.inl{display:inline-block;vertical-align:middle;max-height:1.9em;width:auto}
+.steps{counter-reset:st;list-style:none;padding:0}
+.steps>li{counter-increment:st;position:relative;padding-left:40px;margin:10px 0}
+.steps>li::before{content:counter(st);position:absolute;left:0;top:1px;width:28px;height:28px;border-radius:50%;background:var(--navy);color:var(--gold);font:800 15px/28px 'Baloo 2',sans-serif;text-align:center}
+.proof{background:#fff;border:1px solid var(--line);border-left:6px solid var(--navy2);border-radius:12px;padding:12px 16px;margin:14px 0}
+.proof h4{margin-top:0}
+.proof .tbl-wrap{margin:8px 0}
+.chem{font-family:'Baloo 2',sans-serif;font-weight:700;color:var(--navy);background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:8px 12px;margin:8px 0;overflow-x:auto;white-space:nowrap}
+.chem small{font:400 14px 'Mukta',sans-serif;color:var(--muted);white-space:normal;display:block}
+.back{display:inline-block;margin:14px 0 0;color:#CBD6EE;font-size:15px}
+.hero .back{color:#CBD6EE;text-decoration:none}
+@media (max-width:760px){.figrow{grid-template-columns:repeat(2,minmax(0,1fr))}.chem{font-size:15px}}
+@media print{.overlay{display:none}.fig img{max-height:330px;width:auto;max-width:100%;margin:0 auto}}
+.flow{list-style:none;padding:0;margin:16px auto;display:grid;justify-items:center;max-width:540px}
+.flow li{background:#fff;border:1.5px solid var(--navy2);border-radius:12px;padding:8px 14px;text-align:center;width:100%;margin:0;font-weight:600;line-height:1.4}
+.flow li:first-child{background:var(--goldt);border-color:var(--gold)}
+.flow li:last-child{background:var(--navy);border-color:var(--navy);color:#fff}
+.flow li+li{margin-top:28px;position:relative}
+.flow li+li::before{content:"↓";position:absolute;top:-27px;left:50%;transform:translateX(-50%);color:var(--goldd);font:800 22px/26px 'Baloo 2',sans-serif}
+.snap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:14px 0}
+.box.calc{background:#fff;border:1.5px solid var(--line);border-left:6px solid var(--gold)}
+.box.calc .fig{margin:10px 0}
+.cards2>.fig{margin:0}
+
+
+/* chapter 9 extras */
+.snap .tbl-wrap table{font-size:15.5px}
+.snap .box.calc{margin:0}
+.box.calc .big{margin:6px 0 0}
+.ans .fig{margin:6px 0 10px}
+.chem{white-space:normal}
+
+/* chapter 3 extras: hero picture, tools, flowcharts */
+.hero-pic img{width:100%;height:auto;max-width:440px;display:block;margin:0 auto;border-radius:18px;border:3px solid var(--gold);box-shadow:0 18px 40px -20px rgba(0,0,0,.7)}
+.tool{background:#fff;border:2px solid var(--navy);border-radius:16px;padding:14px 16px;margin:18px 0}
+.tool>h4:first-child{margin:0 0 4px;font-size:19px}
+.tool .hint{font-size:15px;color:var(--muted);margin:0 0 10px}
+.tool input[type=range]{display:block;width:100%;accent-color:#0E2148;margin:6px 0 2px}
+.tool label{font-weight:600;font-size:16px}
+.tool svg{width:100%;height:auto;display:block}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.seg button,.tbtn{font:600 15.5px 'Mukta',sans-serif;padding:6px 14px;border-radius:999px;border:1.5px solid var(--line);background:#FBFCFF;color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.tbtn.solid{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.readout{background:var(--goldt);border:1.5px solid var(--gold);border-radius:12px;padding:8px 12px;font-weight:600;margin-top:10px}
+.readout b{font:800 19px 'Baloo 2',sans-serif}
+.tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center}
+.row-in{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:6px 0}
+.row-in input[type=number]{width:110px;font:600 17px 'Mukta',sans-serif;padding:5px 8px;border:1.5px solid var(--line);border-radius:10px}
+.bar{height:22px;border-radius:8px;background:#EEF2F9;overflow:hidden;margin:4px 0 8px}
+.bar i{display:block;height:100%;border-radius:8px}
+.tree{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.tree>div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}
+.tree h4{margin:0 0 8px;text-align:center;background:var(--navy);color:#fff;border-radius:10px;padding:6px}
+.tree .lvl{border-left:3px solid var(--gold);padding-left:10px;margin:8px 0}
+.tree .lvl b{display:block}
+.tree .lvl span{font-size:15px;color:var(--muted)}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.cards3 .fig{margin:0;display:flex;flex-direction:column}
+.cards3 .fig figcaption{font-size:14.5px}
+.cards3 .fig p{font-size:15px;margin:6px 0 0;line-height:1.45}
+.who{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px;margin:0}
+.who .clue{font:700 19px 'Baloo 2',sans-serif;color:var(--navy);min-height:3em;margin:4px 0 10px}
+.who .opts{margin-bottom:8px}
+.yes{color:var(--green);font-weight:700}.no{color:var(--redd);font-weight:700}
+@media (max-width:760px){
+  .tool-grid,.tree{grid-template-columns:1fr}
+  .cards3{grid-template-columns:1fr 1fr}
+  .hero-pic{order:-1;margin:0 0 -8px}
+  .hero-pic img{max-width:340px}
+}
+@media print{.hero-pic{order:0!important;margin:0!important}.hero-pic img{max-width:200px}.fig img{max-height:240px!important}.cards3 .fig img,.cards2 .fig img{max-height:200px!important}.duo{grid-template-columns:1fr 1fr!important}.ideas{gap:6px}.cards3{grid-template-columns:repeat(3,1fr)}.tree{grid-template-columns:1fr 1fr}.hero-in{grid-template-columns:1fr 200px}}
+
+/* chapter 11 extras */
+.hero h1{font-size:clamp(36px,6vw,60px)}
+hr.soft{border:0;border-top:1px dashed var(--line);margin:14px 0}
+.bead-found{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.bead-found span{display:inline-flex;gap:3px;padding:4px 7px;border:1.5px solid var(--line);border-radius:999px;background:#FBFCFF}
+.bead-found i{width:14px;height:14px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,.25)}
+.sci-photo{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:start}
+.sci-photo img{width:110px;height:auto;border-radius:12px;border:2px solid var(--gold);background:#fff}
+.sci-photo p{margin:0}
+.ans .fig{background:#fff}
+.cards2>.idea,.cards3>.idea{margin:0}
+.tool input[type=date]{font:600 16px 'Mukta',sans-serif;padding:5px 8px;border:1.5px solid var(--line);border-radius:10px}
+@media (max-width:760px){.sci-photo{grid-template-columns:84px 1fr}.sci-photo img{width:84px}.cards3{grid-template-columns:1fr}}
+@media print{.sci-photo img{width:80px}}
+.sec-num.long{font-size:15px;letter-spacing:-.3px}
+@media print{.cards3{grid-template-columns:repeat(3,1fr)!important}.cards3 .fig img,.cards2 .fig img{max-height:160px!important}}
+.vl{background:linear-gradient(135deg,#0E2148,#3730A3 60%,#7C3AED);border-radius:22px;padding:18px;color:#fff;box-shadow:0 14px 34px -18px rgba(14,33,72,.6)}
+.vl-head{display:flex;align-items:center;gap:12px;margin:2px 4px 12px}
+.vl-head .play{flex:none;width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:20px}
+.vl-head h2{color:#fff;font-size:clamp(22px,4vw,28px)}
+.vl-head p{margin:0;color:#CBD6EE;font-size:16px;line-height:1.3}
+.vl video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#000}
+.vl-ch{display:flex;flex-wrap:wrap;gap:8px;margin:12px 2px 2px}
+.vl-ch button{border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:5px 12px;font:600 15px 'Mukta',sans-serif;cursor:pointer}
+.vl-ch button b{color:var(--gold);font-weight:700;margin-right:4px}
+.vl-ch button.on,.vl-ch button:hover{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.vl-ch button.on b,.vl-ch button:hover b{color:var(--navy)}
+.vl-foot{margin:10px 4px 0;font-size:15px;color:#CBD6EE}
+@media(max-width:600px){.vl{padding:12px;border-radius:18px}.vl-ch{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}.vl-ch button{flex:none}}
+.vl-foot a{color:var(--gold)}
+.vl{background:linear-gradient(135deg,#0E2148,#3730A3 60%,#7C3AED);border-radius:22px;padding:18px;color:#fff;box-shadow:0 14px 34px -18px rgba(14,33,72,.6)}
+.vl-head{display:flex;align-items:center;gap:12px;margin:2px 4px 12px}
+.vl-head .play{flex:none;width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:20px}
+.vl-head h2{color:#fff;font-size:clamp(22px,4vw,28px)}
+.vl-head p{margin:0;color:#CBD6EE;font-size:16px;line-height:1.3}
+.vl video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#000}
+.vl-ch{display:flex;flex-wrap:wrap;gap:8px;margin:12px 2px 2px}
+.vl-ch button{border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:5px 12px;font:600 15px 'Mukta',sans-serif;cursor:pointer}
+.vl-ch button b{color:var(--gold);font-weight:700;margin-right:4px}
+.vl-ch button.on,.vl-ch button:hover{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.vl-ch button.on b,.vl-ch button:hover b{color:var(--navy)}
+.vl-foot{margin:10px 4px 0;font-size:15px;color:#CBD6EE}
+@media(max-width:600px){.vl{padding:12px;border-radius:18px}.vl-ch{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}.vl-ch button{flex:none}}
+.vl-foot a{color:var(--gold)}
+</style>
+<style>
+.pyq .qnum{flex:none}
+.yr{display:inline-block;background:var(--navy);color:var(--gold);font:700 13px/1.2 'Mukta',sans-serif;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.pyq details.qa summary{flex-wrap:wrap;row-gap:4px}
+.pyq{margin:6px 0}
+.score2{font-weight:700;color:var(--navy)}
+.stepper{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.stepper .st{border:1.5px solid var(--line);border-radius:12px;padding:6px;text-align:center;background:#FBFCFF;opacity:.55}
+.stepper .st.past{opacity:.85}
+.stepper .st.now{opacity:1;border-color:var(--gold);background:var(--goldt);box-shadow:0 0 0 2px var(--gold)}
+.stepper .em{display:block;font-size:24px;line-height:1.2}
+.stepper .nm{font-size:13.5px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:600 15.5px 'Mukta',sans-serif;padding:7px 14px;border-radius:12px;border:1.5px solid var(--navy2);background:#fff;color:var(--navy);cursor:pointer}
+.chip.ok{background:#E3F4EA;border-color:var(--green);color:#1F5A38}
+.chip.shake{animation:shk .35s}
+@keyframes shk{0%,100%{transform:none}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+#who .opts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fig.wide img{max-width:760px;margin:0 auto}
+@media (max-width:760px){.stepper{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.pyq{display:block!important}.yr{background:none;color:var(--navy);border:1px solid var(--navy)}}
+</style>
+<style>
+/* chapter 14 probability */
+#bag-svg{max-width:300px;margin:0 auto}
+#spin-svg{max-width:300px;margin:0 auto}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.12;font-size:.86em;margin:0 2px}
+.fr>span{display:block;padding:0 3px}
+.fr>span:first-child{border-bottom:1.6px solid currentColor}
+.formula .fr{font-size:.92em}
+.big .fr{font-size:.82em}
+.ebar{text-decoration:overline;text-decoration-thickness:2px}
+.quote{margin:0 0 16px;padding:12px 18px;border-left:5px solid var(--gold);background:#fff;border-radius:0 12px 12px 0;font-style:italic;color:var(--navy2)}
+.quote span{display:block;font-style:normal;color:var(--muted);font-size:15px;text-align:right}
+.sci-photo .fig img{width:110px}
+.snap{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.snap .big{font-size:18px}
+.tool select.sel{font:600 16px 'Mukta',sans-serif;padding:5px 8px;border:1.5px solid var(--line);border-radius:10px;background:#fff;max-width:100%}
+.deck{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:4px;margin:6px 0 4px}
+.pc{background:#fff;border:1.5px solid #9AA6BD;border-radius:6px;aspect-ratio:5/7;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;color:#1D2433;transition:opacity .2s,transform .2s}
+.pc b{font:800 15px 'Baloo 2',sans-serif;color:inherit}
+.pc i{font-style:normal;font-size:17px}
+.pc.red{color:#C0392B}
+.pc.off{opacity:.18}
+.pc:not(.off){border-color:var(--gold);background:#FFFBEF}
+.pc.pick{transform:scale(1.18);box-shadow:0 0 0 3px #2A4A86;opacity:1;z-index:1;position:relative}
+.bag-ctl{display:flex;flex-wrap:wrap;gap:8px 16px;margin:4px 0 8px}
+.bag-c{display:flex;align-items:center;gap:6px}
+.bag-c i{width:16px;height:16px;border-radius:50%;display:inline-block}
+.bag-c span{min-width:3.4em;font-weight:600}
+.bag-c b{min-width:1.4em;text-align:center;font:800 18px 'Baloo 2',sans-serif}
+.bag-c .tbtn{padding:2px 12px;font-size:18px;line-height:1.2}
+.bag-row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:600}
+.bag-row i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.dgrid{font-size:14.5px}
+.dgrid th,.dgrid td{text-align:center;padding:6px 4px}
+.dgrid th.g{background:#6B7280}
+.dgrid th.b{background:#2A4A86;width:44px}
+.dgrid th.corner{font-size:12px;font-weight:600;background:var(--navy);white-space:nowrap}
+.dgrid td{transition:background .2s;white-space:nowrap;border-left:1px solid var(--line)}
+.dgrid tr:nth-child(even) td{background:#fff}
+.dgrid td.on,.dgrid tr:nth-child(even) td.on{background:#FFE6A3;color:#6B4A00;font-weight:700}
+.numgrid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin:8px 0}
+.numgrid span{text-align:center;font-size:13.5px;padding:3px 0;border-radius:6px;background:#F4F7FC;color:#5B6475}
+.numgrid span.on{background:var(--gold);color:var(--navy);font-weight:700}
+.row-in input[type=number]{width:80px}
+.coin3d{width:96px;height:96px;border-radius:50%;margin:0 auto;display:grid;place-items:center;font:800 42px 'Baloo 2',sans-serif;color:var(--navy);background:radial-gradient(circle at 35% 35%,#FFE7A6,#E3B23C 60%,#8A6510);border:3px solid #8A6510;box-shadow:0 6px 14px -6px rgba(0,0,0,.5)}
+.coin3d.tail{background:radial-gradient(circle at 35% 35%,#E9EEF8,#9AA6BD 60%,#56647F);border-color:#56647F}
+.coin3d.flip{animation:flip .6s}
+@keyframes flip{0%{transform:rotateY(0) translateY(0)}50%{transform:rotateY(540deg) translateY(-26px)}100%{transform:rotateY(1080deg) translateY(0)}}
+.big-formula div{font-size:22px}
+@media (max-width:760px){
+  .deck{gap:2px}
+  .pc{border-radius:4px;border-width:1px}
+  .pc b{font-size:11px}.pc i{font-size:12px}
+  .dgrid{font-size:12px}
+  .dgrid th,.dgrid td{padding:5px 2px}
+  .dgrid th.corner{font-size:10px;white-space:normal}
+  .numgrid span{font-size:12px}
+  .big-formula div{font-size:17px}
+  .sci-photo .fig img{width:84px}
+}
+@media (prefers-reduced-motion:reduce){.coin3d.flip{animation:none}}
+@media print{.dgrid td{font-size:10pt}}
+</style>
+<style>
+/* chapter 13 statistics */
+.hero .pitch b,.hero .pitch i{color:var(--gold)}
+p.calc.big{font:700 20px 'Baloo 2',sans-serif;color:var(--navy);background:var(--goldt);border:1.5px solid var(--gold);border-radius:12px;padding:10px 14px}
+.starbar .gmenu{display:none}
+.gmenu.out{display:flex;margin:0 0 14px}
+.gmenu.out a{color:var(--navy);border-color:var(--line);background:#fff}
+.tcap{font:700 15px 'Mukta',sans-serif;color:var(--goldd);margin:14px 0 -8px}
+details.qa summary>span:last-child{min-width:0;flex:1}
+.pyq details.qa summary>span:last-child{flex:1 1 100%}
+details.qa summary .tbl-wrap{margin:8px 0 2px;font-weight:400}
+tr.tot td{background:var(--goldt)!important;font-weight:700;color:var(--navy);border-top:2px solid var(--gold)}
+table.horiz th:first-child,table.horiz td:first-child{text-align:left;white-space:nowrap}
+table.horiz td,table.horiz th{white-space:nowrap}
+.cards3 .idea p{font-size:16px}
+.proof .formula{margin:8px 0 0}
+.stp{display:inline-flex;align-items:center;gap:6px}
+.stp b{min-width:1.8em;text-align:center}
+.tbtn.mini{padding:0 9px;font-size:16px;line-height:1.5}
+.mini-lab{font-size:13.5px;color:var(--muted);margin-left:6px}
+#mo-btns{gap:4px 8px}
+.row-in label{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}
+.row-in input[type=number]{width:96px}
+/* arcade */
+.starbar{position:sticky;top:6px;z-index:5;background:var(--navy);color:#fff;border-radius:16px;padding:10px 14px;margin:0 0 16px;box-shadow:0 10px 24px -14px rgba(14,33,72,.7)}
+.starbar>div:first-child{font:700 18px 'Baloo 2',sans-serif}
+.starbar b{color:var(--gold);font-size:24px;display:inline-block}
+.starbar b.pop{animation:pop .5s}
+@keyframes pop{50%{transform:scale(1.6)}}
+.starbar .bar{background:#24407A;height:10px;margin:6px 0 8px}
+.badge{display:inline-block;margin-left:8px;background:var(--gold);color:var(--navy);border-radius:999px;padding:1px 10px;font:700 14px 'Mukta',sans-serif}
+.gmenu{display:flex;flex-wrap:wrap;gap:6px}
+.gmenu a{color:#fff;text-decoration:none;font-size:14px;border:1px solid #4D6BA8;border-radius:999px;padding:2px 10px}
+.game{background:#fff;border:2px solid var(--navy);border-radius:18px;padding:14px 16px;margin:18px 0;scroll-margin-top:110px;box-shadow:0 8px 0 -2px var(--gold)}
+.game>h3{margin:0 0 4px}
+.game .hint{font-size:15.5px;color:var(--muted);margin:0 0 8px}
+.game svg{width:100%;height:auto;display:block}
+.game .clue{font:700 18px 'Baloo 2',sans-serif;color:var(--navy);margin:4px 0 8px}
+.bignum{font:800 26px 'Baloo 2',sans-serif;min-width:1.6em;text-align:center;color:var(--redd)}
+#ss-svg.level{background:#E7F6EC;border-radius:12px}
+.game input[type=range]{width:100%;accent-color:#E3B23C}
+.opts.three{grid-template-columns:repeat(3,1fr)}
+.mem{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:6px 0 10px}
+.mcard{position:relative;min-height:86px;border-radius:12px;border:2px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer;padding:6px;font:600 14px/1.25 'Mukta',sans-serif;transition:transform .25s}
+.mcard .face{display:none}
+.mcard .back{font:800 30px 'Baloo 2',sans-serif;color:var(--gold)}
+.mcard.up,.mcard.done{background:#fff;color:var(--ink);transform:rotateY(180deg) scaleX(-1)}
+.mcard.up .face,.mcard.done .face{display:block}
+.mcard.up .back,.mcard.done .back{display:none}
+.mcard .face.sym{font:800 22px 'Baloo 2',sans-serif;color:var(--navy)}
+.mcard.done{border-color:var(--green);background:#E7F6EC}
+.case{background:#FBF7EC;border:1.5px dashed var(--goldd);border-radius:12px;padding:10px 12px}
+.case-tag{display:inline-block;background:var(--navy);color:var(--gold);font:700 13px 'Mukta',sans-serif;border-radius:6px;padding:2px 8px;margin-bottom:6px}
+.speed-top{display:flex;gap:16px;align-items:center}
+.timer{width:58px;height:58px;border-radius:50%;border:4px solid var(--gold);display:grid;place-items:center;font:800 22px 'Baloo 2',sans-serif;color:var(--navy)}
+.timer.low{border-color:var(--red);color:var(--redd);animation:pop 1s infinite}
+.game.flash-ok{box-shadow:0 0 0 4px var(--green)}
+.game.flash-bad{box-shadow:0 0 0 4px var(--red)}
+.slots{display:flex;flex-wrap:wrap;gap:6px;min-height:46px;background:#F4F7FC;border-radius:12px;padding:8px;margin:6px 0 10px}
+.slot{min-width:34px;height:32px;border-bottom:3px solid #B9CBEA;display:grid;place-items:center;font:700 17px 'Baloo 2',sans-serif;color:var(--navy);padding:0 4px}
+.slot.ok{border-color:var(--green)}
+.chip:disabled{opacity:.35;cursor:default}
+input.rung{width:84px;font:600 16px 'Mukta',sans-serif;padding:3px 6px;border:1.5px solid var(--line);border-radius:8px;text-align:center}
+input.rung.good{border-color:var(--green);background:#E7F6EC}
+input.rung.bad{border-color:var(--red);background:var(--redt)}
+@media (max-width:760px){.mem{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.mcard{min-height:78px;font-size:12px;padding:4px}.mcard .face.sym{font-size:18px}.opts.three{grid-template-columns:repeat(3,1fr)}.starbar>div:first-child{font-size:16px}.game{padding:12px}}
+@media (max-width:420px){.mcard{font-size:11px}}
+@media print{.tcap{margin-top:8px}tr.tot td{background:#fff!important}}
+</style>
+<style>
+/* chapter 12 surface areas and volumes */
+.kit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.kcard{background:#fff;border:1px solid var(--line);border-top:5px solid var(--gold);border-radius:14px;padding:10px 12px;text-align:center}
+.kcard svg{width:100%;max-width:130px;height:auto;display:block;margin:0 auto}
+.kcard svg text{font-family:'Mukta',sans-serif;fill:#0E2148;font-weight:700}
+.kcard h4{margin:4px 0 2px}
+.kcard p{margin:0;font:600 16px/1.55 'Mukta',sans-serif;color:var(--navy)}
+.kcard small{font-weight:400;color:var(--muted);font-size:13.5px}
+.fig.tiny img{max-width:200px}
+.proof .duo{align-items:start}
+.proof .duo .fig{margin:0}
+#sb-svg,#hu-svg{max-width:360px;margin:0 auto;background:linear-gradient(#F4F8FD,#fff);border-radius:12px}
+#sb-svg .vis,#hu-svg .vis{fill:#FFD978;stroke:#0E2148;stroke-width:2;stroke-linejoin:round}
+#sb-svg .vis2,#hu-svg .vis2{fill:#E8A93A;stroke:#0E2148;stroke-width:1.6;stroke-dasharray:5 3}
+#sb-svg .hid,#hu-svg .hid{fill:rgba(217,83,79,.14);stroke:#D9534F;stroke-width:2.4;stroke-dasharray:7 5}
+#sb-svg .wat{fill:#5DB7F0;stroke:#0E2148;stroke-width:2;stroke-linejoin:round}
+#sb-svg .air{fill:#fff;stroke:#0E2148;stroke-width:2}
+#sb-svg .ol{fill:#F2F6FB;stroke:#0E2148;stroke-width:2;stroke-linejoin:round}
+#sb-svg .ol2{fill:none;stroke:#0E2148;stroke-width:2;stroke-linejoin:round}
+#sb-svg .olh{fill:none;stroke:#7C8AA5;stroke-width:1.5;stroke-dasharray:4 4}
+.dg .lab,svg .lab{font:600 13px 'Mukta',sans-serif;fill:#0E2148}
+.sb-grid{align-items:start}
+.sb-title{font-size:16px;margin:0 0 8px}
+.sb-mode{margin:10px 0 0;justify-content:center}
+.sb-out ul{margin:2px 0 8px}
+.sb-out p{margin:4px 0}
+.sb-out .sb-hid{color:var(--redd);font-weight:500;font-size:15.5px}
+.sb-out .sb-total{font:700 19px 'Baloo 2',sans-serif;color:var(--navy)}
+.sb-out .sb-total b{color:var(--goldd)}
+#sh-svg{max-width:320px;margin:0 auto}
+.melt-row{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:start}
+.melt-row>div>b{display:block;margin-bottom:4px}
+.melt-arrow{font:800 30px 'Baloo 2',sans-serif;color:var(--goldd);align-self:center}
+.mt-in{display:flex!important;align-items:center;gap:6px;margin:6px 0;font-size:15.5px}
+.mt-in input{width:90px;font:600 16px 'Mukta',sans-serif;padding:4px 8px;border:1.5px solid var(--line);border-radius:10px}
+.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip.ok{background:#E3F4EA!important;border-color:var(--green)!important;color:#1F5A38!important}
+.de-lines{flex-direction:column;align-items:stretch}
+.de-lines .chip{text-align:left}
+.mcard .face{font-size:13.5px}
+.cards3 .idea h4{font-size:17px}
+@media (max-width:760px){
+  .kit{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kcard p{font-size:15px}
+  .melt-row{grid-template-columns:1fr}
+  .proof .duo .fig img{max-height:240px;width:auto;max-width:100%;margin:0 auto}
+  .melt-arrow{transform:rotate(90deg);justify-self:center}
+}
+@media print{.kit{grid-template-columns:repeat(3,1fr)}.kcard,.proof{break-inside:avoid}.fig.tiny img{max-height:180px!important}}
+.flow li:last-child b{color:var(--gold)}
+
+/* chapter 11 areas related to circles */
+#ex-svg,#ck-svg,#gz-svg,#sl-svg,#dz-svg,#nm-svg,#gs-svg{max-width:320px;margin:0 auto}
+.kcard p .fr{font-size:.8em}
+.tbl-c .fr{font-size:.85em}
+.cards2 .flow{width:100%}
+.tool .mini-lab input{vertical-align:middle;margin-right:4px}
+#ex-mode,#gz-mode{justify-content:center}
+.sb-out ul{padding-left:1.1em}
+.yr{white-space:normal}
+.pyq .qnum{flex:0 1 auto;min-width:0}
+@media (max-width:760px){#nm-opts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<style>
+/* chapter 10 circles */
+#tx-svg{max-width:360px;margin:0 auto}
+#qd-svg,#ic-svg,#an-svg,#pa-svg,#ls-svg,#tc-svg{max-width:330px;margin:0 auto}
+#tx-mode{justify-content:center}
+#pb-done{margin:6px 0 10px}
+#pb-done li{font-size:16px}
+.chip:disabled{opacity:.55;cursor:default}
+.figrow .fig img{max-height:220px;width:auto;max-width:100%;margin:0 auto}
+@media (max-width:760px){#ls-opts{grid-template-columns:1fr}}
+@media print{.figrow{grid-template-columns:repeat(3,1fr)}}
+</style>
+<style>
+/* class 8 chapter 8 matter */
+.hero-pic img{border-radius:18px}
+.mk{display:inline-block;background:#E7F6EC;color:#185C34;border:1px solid #2E7D4F;border-radius:6px;font:700 12.5px/1.4 'Mukta',sans-serif;padding:0 6px;margin-left:4px;vertical-align:middle}
+#pv-svg,#el-svg,#fs-svg{max-width:360px;margin:0 auto}
+#mx-svg{max-width:260px;margin:0 auto}
+#mo-svg{max-width:420px;margin:0 auto 8px}
+#pv-svg text,#mo-svg text,#el-svg text,#fs-svg text,#mx-svg text{font-family:'Mukta',sans-serif}
+.jig{animation:jig 2.4s ease-in-out infinite}
+@keyframes jig{0%,100%{transform:translate(0,0)}25%{transform:translate(1.5px,-1px)}50%{transform:translate(-1px,1.5px)}75%{transform:translate(1px,1px)}}
+.bub{animation:bub 1.8s linear infinite}
+@keyframes bub{0%{transform:translateY(0);opacity:1}100%{transform:translateY(-34px);opacity:0}}
+#pv-seg button,#mx-seg button{font-size:14.5px;padding:5px 11px}
+.fig.plain{margin:0}
+.duo>.fig{margin:0}
+.cards2>.fig{display:flex;flex-direction:column;justify-content:space-between}
+.mcard .face{font-size:13px}
+.qa .ans .fig{max-width:260px}
+.bank-intro{background:var(--bluet);border-radius:10px;padding:8px 12px;font-size:16px}
+.chip span{vertical-align:middle}
+@media (prefers-reduced-motion:reduce){.jig,.bub{animation:none}}
+@media (max-width:760px){.mem{grid-template-columns:repeat(4,minmax(0,1fr))}.mcard .face{font-size:11.5px}}
+@media print{.mk{border-color:#2E7D4F}#water .cards2 .fig img,#ironsulfur .cards2 .fig img{max-height:300px!important}}
+</style>
+<style>
+/* class 8 chapter 3 health: colourful section themes */
+.t-sun{--c:#F59E0B;--cg:#F97316;--cd:#9A4A05;--ct:#FFF4DC;--cl:#FBD38D}
+.t-violet{--c:#7C5CD6;--cg:#C054D6;--cd:#4B2E99;--ct:#F3EEFF;--cl:#D6C8F7}
+.t-leaf{--c:#2E9E5B;--cg:#8BC34A;--cd:#1D6B3C;--ct:#EAF8EE;--cl:#B7E2C4}
+.t-sky{--c:#1E88E5;--cg:#26C6DA;--cd:#0D4F8B;--ct:#E7F3FD;--cl:#B5D8F7}
+.t-coral{--c:#E8574A;--cg:#F59E42;--cd:#9C2A20;--ct:#FFEEEA;--cl:#F8C3BB}
+.t-rose{--c:#D6407A;--cg:#F27BA8;--cd:#8E1F4D;--ct:#FDEBF2;--cl:#F4BCD2}
+.t-teal{--c:#0F9D8F;--cg:#3CC3D0;--cd:#0A5F57;--ct:#E3F7F5;--cl:#A8E3DC}
+.t-indigo{--c:#3949AB;--cg:#8E24AA;--cd:#222D7A;--ct:#ECEEFB;--cl:#C3C9EF}
+.t-navy{--c:#0E2148;--cg:#2A4A86;--cd:#0E2148;--ct:#EEF3FB;--cl:#C9D6EC}
+
+/* hero */
+.hero{background:radial-gradient(90% 120% at 90% 10%,#20B39A 0,transparent 60%),radial-gradient(80% 110% at 0% 100%,#7C5CD6 0,transparent 55%),linear-gradient(135deg,#0B5E6B,#0E2148)}
+.hero h1{font-size:clamp(34px,5.6vw,58px)}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#FFD25E,#FF8A5B);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ecg-hero{display:block;width:100%;max-width:440px;height:44px;margin:0 0 8px}
+.ecg-hero path{stroke-dasharray:900;stroke-dashoffset:900;animation:ecg 3.2s ease-in-out infinite}
+@keyframes ecg{0%{stroke-dashoffset:900}45%{stroke-dashoffset:0}100%{stroke-dashoffset:0}}
+
+/* colourful contents */
+.toc ol{gap:6px 14px}
+.toc a{border:0;border-radius:12px;padding:6px 8px;background:var(--ct);align-items:center}
+.toc a span{background:linear-gradient(120deg,var(--c),var(--cg));color:#fff;border-radius:8px;padding:0 6px;font-size:14px;min-width:3.2em;text-align:center}
+.toc a:hover{outline:2px solid var(--cl)}
+
+/* themed section cards */
+main>section.th{position:relative;background:linear-gradient(180deg,var(--ct) 0,#fff 300px);border:2px solid var(--cl);border-radius:24px;padding:20px 16px 12px;box-shadow:0 14px 30px -24px var(--cd)}
+main>section.th::before{content:attr(data-emoji);position:absolute;right:10px;top:78px;font-size:96px;line-height:1;opacity:.09;pointer-events:none}
+.th>.sec-head{background:linear-gradient(115deg,var(--c),var(--cg));margin:-20px -16px 18px;padding:14px 16px;border-radius:22px 22px 0 0;position:relative;overflow:hidden}
+.th>.sec-head::after{content:"";position:absolute;right:-10px;top:-10px;bottom:-10px;width:45%;background-image:radial-gradient(rgba(255,255,255,.28) 2px,transparent 2.6px);background-size:14px 14px;pointer-events:none}
+.th.pat-wave>.sec-head::after{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.16) 0 8px,transparent 8px 18px)}
+.th.pat-ring>.sec-head::after{background-image:radial-gradient(circle at 80% 50%,rgba(255,255,255,.22) 0 22px,transparent 23px 34px,rgba(255,255,255,.14) 35px 44px,transparent 45px)}
+.th>.sec-head h2{color:#fff;text-shadow:0 1px 0 rgba(0,0,0,.12);position:relative;z-index:1}
+.th .sec-num{border-color:#fff;color:var(--cd);background:#fff;box-shadow:0 4px 0 rgba(0,0,0,.12);position:relative;z-index:1}
+.th .sec-num::after{background:var(--cg);border-color:#fff}
+.th h3{color:var(--cd);display:flex;gap:10px;align-items:stretch}
+.th h3::before{content:"";flex:none;width:6px;border-radius:3px;background:linear-gradient(var(--c),var(--cg))}
+.th h4{color:var(--cd)}
+.th b,.th strong{color:var(--cd)}
+.th .term{color:var(--cd);background:linear-gradient(transparent 60%,var(--cl) 0)}
+.th .box.key{background:#fff;border-left:6px solid var(--c);box-shadow:0 6px 18px -14px var(--cd)}
+.th .box.think{background:var(--ct);border:1.5px dashed var(--c)}
+.th .box.wow{background:linear-gradient(135deg,var(--cd),#0E2148);color:#F3F6FC}
+.th .box.wow b,.th .box.wow h4{color:#FFD25E}
+.th .tool{border:2px solid var(--c);border-top-width:7px;box-shadow:0 8px 0 -3px var(--cl)}
+.th .tool>h4{color:var(--cd)}
+.th .seg button.on{background:var(--cd);border-color:var(--cd)}
+.th .tbtn.solid{background:var(--c);border-color:var(--c);color:#fff}
+.th .readout{background:var(--ct);border-color:var(--c)}
+.th th{background:var(--cd)}
+.th .tbl-wrap{border-color:var(--cl)}
+.th tr:nth-child(even) td{background:var(--ct)}
+.th .fig{border-color:var(--cl)}
+.th .idea{border-left-color:var(--c)}
+.th input[type=range]{accent-color:var(--c)}
+
+/* themed bottom sections */
+#bank>.sec-head,#quiz>.sec-head,#answers>.sec-head,#exam>.sec-head,#map>.sec-head,#arcade>.sec-head{border-radius:18px;padding:10px 14px;background:var(--ct)}
+#bank .qa summary::before,#answers .qa summary::before{background:var(--cl);color:var(--cd)}
+
+/* ECG divider */
+.ecg{height:34px;margin:-18px 0 22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 34'%3E%3Cpath d='M0 17h60l6-10 6 22 8-30 7 26 5-8h108' fill='none' stroke='%23E8574A' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' opacity='.55'/%3E%3C/svg%3E") center/200px 34px repeat-x}
+
+/* aspects of health cards */
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.tri>div{border-radius:16px;padding:12px;color:#fff;box-shadow:0 10px 20px -16px #000}
+.tri>div h4{color:#fff;margin:0 0 4px;font-size:19px}
+.tri>div p{margin:0;font-size:15.5px}
+.tri .ph{background:linear-gradient(135deg,#F59E0B,#F97316)}
+.tri .me{background:linear-gradient(135deg,#7C5CD6,#C054D6)}
+.tri .so{background:linear-gradient(135deg,#0F9D8F,#3CC3D0)}
+
+/* habits picture grid */
+.habits{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:12px 0}
+.habits figure{margin:0;background:#fff;border-radius:14px;padding:6px;text-align:center;border:2px solid var(--cl)}
+.habits img{width:100%;height:96px;object-fit:contain}
+.habits figcaption{font:700 14px/1.2 'Mukta',sans-serif;color:var(--cd);margin-top:4px}
+.dolist{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.dolist>div{border-radius:14px;padding:10px 14px}
+.dolist .do{background:#E7F6EC;border:2px solid #7CCB98}
+.dolist .dont{background:#FFEDEA;border:2px solid #F3A79D}
+.dolist h4{margin:0 0 4px}
+.dolist .do h4{color:#1D6B3C}.dolist .dont h4{color:#9C2A20}
+.dolist ul{margin:0}
+
+/* disease cards */
+.dgroup{display:flex;align-items:center;gap:8px;margin:18px 0 8px;font:800 18px 'Baloo 2',sans-serif;color:#fff;padding:6px 14px;border-radius:999px;width:fit-content}
+.dgroup.air{background:linear-gradient(90deg,#1E88E5,#26C6DA)}
+.dgroup.water{background:linear-gradient(90deg,#0F9D8F,#3CC3D0)}
+.dgroup.insect{background:linear-gradient(90deg,#E8574A,#F59E42)}
+.dcards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.dcard{display:grid;grid-template-columns:84px 1fr;gap:10px;background:#fff;border:2px solid #E3E8F2;border-radius:16px;padding:10px;break-inside:avoid}
+.dcard.air{border-color:#B5D8F7}.dcard.water{border-color:#A8E3DC}.dcard.insect{border-color:#F8C3BB}
+.dcard img{width:84px;height:96px;object-fit:contain;background:#F7FAF4;border-radius:10px}
+.dcard h4{margin:0 0 2px;font-size:18px}
+.dcard .chips{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 4px}
+.chip{display:inline-block;border-radius:999px;padding:0 8px;font:700 13px/1.6 'Mukta',sans-serif}
+.chip.v{background:#EDE7FF;color:#4B2E99}.chip.b{background:#E3F2FD;color:#0D4F8B}.chip.p{background:#FFF1D6;color:#8A5300}.chip.w{background:#FDE7EF;color:#8E1F4D}.chip.o{background:#EEF2F7;color:#3B4A63}
+.dcard p{margin:0;font-size:14.5px;line-height:1.45}
+.dcard p+p{margin-top:3px}
+
+/* people grid for spread lab */
+.ppl{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;max-width:380px;margin:8px auto}
+.ppl span{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-size:15px;background:#E8F5E9;transition:background .25s}
+.ppl span.i{background:#FFCDD2}.ppl span.r{background:#E3F2FD}.ppl span.v{background:#EDE7FF}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:center;font-size:14px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+.sw{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}
+.sw label{display:flex;align-items:center;gap:6px;background:#fff;border:1.5px solid var(--cl);border-radius:999px;padding:3px 12px;font:600 15px 'Mukta',sans-serif;cursor:pointer}
+.sw input{accent-color:var(--c);width:18px;height:18px}
+.meter{height:16px;border-radius:999px;background:#EEF2F7;overflow:hidden}
+.meter i{display:block;height:100%;border-radius:999px;transition:width .35s,background .35s}
+.mrow{display:grid;grid-template-columns:90px 1fr 44px;gap:8px;align-items:center;margin:6px 0;font-weight:700;font-size:15px}
+.slid{display:grid;gap:4px;margin:6px 0}
+.slid label{display:flex;justify-content:space-between;font-weight:600;font-size:15.5px}
+#im-svg,#dg-svg{width:100%;max-width:440px;margin:0 auto;display:block}
+#aq-svg{width:100%;max-width:360px;margin:0 auto;display:block}
+.aqi-scale{display:grid;grid-template-columns:repeat(6,1fr);gap:2px;font-size:12px;text-align:center;margin-top:6px}
+.aqi-scale div{padding:3px 0;border-radius:6px;color:#fff;font-weight:700}
+.wash{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:8px 0}
+.wash div{border:2px solid var(--cl);border-radius:12px;padding:6px 4px;text-align:center;font-size:13.5px;line-height:1.25;background:#fff;color:#8A93A6;transition:all .25s}
+.wash div span{display:block;font-size:24px}
+.wash div.on{border-color:var(--c);background:var(--ct);color:var(--cd);font-weight:700;transform:scale(1.04)}
+.wash div.done{border-color:#7CCB98;color:#1D6B3C}
+.bigtime{font:800 44px 'Baloo 2',sans-serif;color:var(--cd);text-align:center;line-height:1}
+.sci-row{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:center;background:#fff;border:2px solid var(--cl);border-radius:16px;padding:12px;margin:14px 0}
+.sci-row img{width:110px;height:auto;border-radius:12px}
+.sci-row h4{margin:0 0 4px}
+.sci-row p{margin:0}
+.steps4{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:12px 0}
+.steps4>div{background:#fff;border-radius:14px;padding:10px 12px;border-top:5px solid var(--c)}
+.steps4>div:nth-child(2){border-top-color:var(--cg)}
+.steps4>div:nth-child(3){border-top-color:#F59E0B}
+.steps4>div:nth-child(4){border-top-color:#2E9E5B}
+.steps4 h4{margin:0 0 2px}
+.steps4 p{margin:0;font-size:15.5px}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.vs>div{border-radius:16px;padding:12px 14px;color:#fff}
+.vs>div h4{color:#fff;margin:0 0 4px}
+.vs>div b{color:#fff}
+.vs ul{margin:0}
+.vs .a{background:linear-gradient(135deg,#E8574A,#F59E42)}
+.vs .b2{background:linear-gradient(135deg,#7C5CD6,#3949AB)}
+.vs .s1{background:linear-gradient(135deg,#1E88E5,#26C6DA)}
+.vs .s2{background:linear-gradient(135deg,#D6407A,#F27BA8)}
+.pic-mid{display:flex;justify-content:center;margin-bottom:8px}
+.pic-mid img{width:120px;height:120px;object-fit:contain;background:#fff;border-radius:50%;border:5px solid var(--c);padding:6px}
+.tool svg text,.game svg text{font-family:'Mukta',sans-serif}
+.game{box-shadow:0 8px 0 -2px var(--gc,#E3B23C)}
+#arcade .game:nth-of-type(8n+1){--gc:#F59E0B;border-color:#9A4A05}
+#arcade .game:nth-of-type(8n+2){--gc:#7C5CD6;border-color:#4B2E99}
+#arcade .game:nth-of-type(8n+3){--gc:#2E9E5B;border-color:#1D6B3C}
+#arcade .game:nth-of-type(8n+4){--gc:#1E88E5;border-color:#0D4F8B}
+#arcade .game:nth-of-type(8n+5){--gc:#E8574A;border-color:#9C2A20}
+#arcade .game:nth-of-type(8n+6){--gc:#D6407A;border-color:#8E1F4D}
+#arcade .game:nth-of-type(8n+7){--gc:#0F9D8F;border-color:#0A5F57}
+#arcade .game:nth-of-type(8n+8){--gc:#3949AB;border-color:#222D7A}
+.labs-menu a{background:#fff!important}
+@media (max-width:760px){
+  main>section.th{padding:18px 12px 10px;border-radius:20px}
+  .th>.sec-head{margin:-18px -12px 16px;padding:12px;border-radius:18px 18px 0 0}
+  main>section.th::before{font-size:72px}
+  .tri,.dolist,.vs,.dcards{grid-template-columns:1fr}
+  .habits{grid-template-columns:repeat(3,1fr)}
+  .habits img{height:80px}
+  .wash{grid-template-columns:repeat(2,1fr)}
+  .steps4{grid-template-columns:1fr}
+  .sci-row{grid-template-columns:84px 1fr}
+  .sci-row img{width:84px}
+  .toc a span{font-size:13px}
+}
+@media print{
+  main>section.th{box-shadow:none;break-inside:auto}
+  main>section.th::before{display:none}
+  .ecg-hero path{animation:none;stroke-dashoffset:0}
+  .habits{grid-template-columns:repeat(5,1fr)!important}
+  .dcards,.tri,.dolist,.vs{grid-template-columns:repeat(2,1fr)!important}
+  .tri{grid-template-columns:repeat(3,1fr)!important}
+}
+@media (prefers-reduced-motion:reduce){.ecg-hero path{animation:none;stroke-dashoffset:0}}
+
+.ab-row{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:12px;align-items:center;margin:8px 0}
+#ab-svg{width:100%;display:block}
+.ab-info{background:#fff;border:1.5px solid var(--cl);border-radius:12px;padding:8px 12px;font-size:16px;line-height:1.6}
+@media (max-width:480px){.ab-row{grid-template-columns:1fr}#ab-svg{max-width:220px;margin:0 auto}}
+.wb-row{display:grid;grid-template-columns:minmax(0,210px) 1fr;gap:12px;align-items:center;margin:8px 0}
+#wb-svg{width:100%;display:block}
+@media (max-width:480px){.wb-row{grid-template-columns:1fr}#wb-svg{max-width:230px;margin:0 auto}}
+@media print{.hero{background:#fff!important}.ecg-hero path{stroke:#E8574A}.hero h1 em{background:none;color:#E8574A}}
+</style>
+<style>
+/* class 10 chapter 9 light */
+.hero{background:radial-gradient(70% 90% at 92% 20%,rgba(255,210,94,.38) 0,transparent 60%),radial-gradient(80% 110% at 0% 100%,#1E88E5 0,transparent 55%),linear-gradient(135deg,#0B3C6B,#0E2148 60%,#2A1460)}
+.hero h1{font-size:clamp(34px,5.6vw,58px)}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#FFD25E,#FF8A5B);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-art svg{width:100%;max-width:430px;display:block;margin:0 auto}
+.hray path{stroke-dasharray:14 8;animation:hflow 1.4s linear infinite}
+@keyframes hflow{to{stroke-dashoffset:-44}}
+@media (prefers-reduced-motion:reduce){.hray path{animation:none}}
+.cards3 .mini{background:#fff;border:2px solid var(--cl,#D5DDEB);border-radius:16px;padding:10px 12px}
+.mini .em{font-size:28px;line-height:1}
+.mini h4{margin:4px 0 2px;font-size:18px}
+.mini p{margin:0;font-size:15.5px;line-height:1.45}
+.act{position:relative;background:linear-gradient(135deg,#FFFDF5,#FFF6E0);border:2px dashed #F59E0B;border-radius:18px;padding:14px 16px 12px;margin:18px 0}
+.act h4{margin:0 0 6px;font-size:19px;color:#7A3E00!important;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.act h4 span{background:linear-gradient(90deg,#F59E0B,#F97316);color:#fff;font:700 13.5px/1.6 'Mukta',sans-serif;border-radius:999px;padding:0 10px}
+.act ol,.act ul{margin-bottom:6px}
+.act p:last-child{margin-bottom:0}
+.warn{background:#FFEDEA;border-radius:10px;padding:6px 10px;color:#9C2A20;font-weight:600;font-size:15.5px}
+.legend2{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.legend2 li{background:#fff;border:1.5px solid var(--cl,#D5DDEB);border-radius:12px;padding:8px 12px;margin:0;font-size:16px;line-height:1.45}
+.rules{display:grid;gap:12px;margin:14px 0}
+.rule{margin:0;position:relative;background:#fff;border:2px solid var(--cl,#D5DDEB);border-radius:16px;padding:10px 10px 10px 46px;display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:center}
+.rule svg{width:100%;height:auto;display:block;background:#FBFCFF;border-radius:10px}
+.rule figcaption{grid-column:1/-1;font-size:16px;line-height:1.45}
+.rn{position:absolute;left:10px;top:10px;width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--c,#0E2148),var(--cg,#2A4A86));color:#fff;font:800 15px/28px 'Baloo 2',sans-serif;text-align:center}
+.rdgrid{display:grid;grid-template-columns:1fr;gap:12px;margin:14px 0}
+.rdgrid .fig svg.rd,.cards2 .fig svg.rd{max-width:600px;margin:0 auto}
+.rdgrid .fig,.cards2 .fig{margin:0;position:relative}
+.fig .ctag{position:absolute;top:8px;left:8px;background:linear-gradient(90deg,var(--c,#0E2148),var(--cg,#2A4A86));color:#fff;font:700 13px/1.6 'Mukta',sans-serif;border-radius:999px;padding:0 9px;z-index:1}
+svg.rd{background:#FFFEFB;border-radius:10px}
+.uses{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:14px 0}
+.uses>div{background:#fff;border:2px solid var(--cl,#D5DDEB);border-radius:16px;padding:10px 12px;line-height:1.35}
+.uses span{font-size:30px;display:block;line-height:1.1}
+.uses>div>b{display:block;font-size:16.5px;margin:2px 0}
+.uses p{margin:0;font-size:15px;color:var(--ink)}
+.solve-row{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:6px 0}
+.solve-row label{display:flex;align-items:center;gap:6px;font-weight:700}
+.solve-row input{width:92px;font:600 16px 'Mukta',sans-serif;padding:5px 8px;border:1.5px solid var(--line);border-radius:10px}
+.small{font-size:14.5px}
+.readout p{margin:0 0 4px}
+.readout .ok{color:#1D6B3C}.readout .bad{color:#9C2A20}
+.speedbars{display:grid;gap:6px;background:#fff;border:2px solid var(--cl,#D5DDEB);border-radius:14px;padding:10px 12px}
+.speedbars h4{margin:0 0 2px;font-size:16px}
+.sp-row{display:grid;grid-template-columns:86px 1fr 70px;gap:8px;align-items:center;font-size:14.5px;font-weight:600}
+.sp-row .meter i{background:linear-gradient(90deg,#D6407A,#F27BA8)}
+.mindmap{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0;position:relative}
+.mm-core{grid-column:1/-1;justify-self:center;background:linear-gradient(135deg,#FFD25E,#FF8A5B);color:#0E2148;font:800 24px 'Baloo 2',sans-serif;border-radius:999px;padding:6px 28px;box-shadow:0 8px 20px -12px #9A4A05}
+.mm-b{border-radius:16px;padding:12px 14px;color:#fff}
+.mm-b h4{color:#fff!important;margin:0 0 4px}
+.mm-b ul{margin:0;padding-left:1.1em;font-size:15.5px}
+.mm-b.refl{background:linear-gradient(135deg,#1E88E5,#26C6DA)}
+.mm-b.refr{background:linear-gradient(135deg,#7C5CD6,#C054D6)}
+.mm-b.lens{background:linear-gradient(135deg,#E8574A,#F59E42)}
+.gq{font:700 18px 'Baloo 2',sans-serif;color:var(--navy);min-height:1.4em;margin:6px 0 8px}
+.opts.two{grid-template-columns:1fr 1fr}
+.game .opts{margin-bottom:6px}
+.stars-total{display:inline-block;background:var(--goldt);border:1.5px solid var(--gold);border-radius:999px;padding:0 10px;font-weight:700}
+#arcade .tool{border-color:#F59E0B}
+#pyq>.sec-head,#practice>.sec-head,#cbse>.sec-head,#quiz>.sec-head,#answers>.sec-head,#map>.sec-head{border-radius:18px;padding:10px 14px;background:var(--ct)}
+#arcade>.sec-head{border-radius:18px;padding:10px 14px;background:var(--ct)}
+#practice .qa summary::before,#answers .qa summary::before,#pyq .qa summary::before{background:var(--cl);color:var(--cd)}
+.pyq details.qa summary>span:last-child{flex:1 1 100%}
+.yr{white-space:normal}
+.pyq .qnum{flex:0 1 auto;min-width:0}
+.ans .fig{max-width:none}
+.ans .cards2 .fig{margin:0}
+#rf-svg svg,#sn-svg svg{max-width:480px;margin:0 auto;display:block}
+@media (max-width:760px){
+  .rdgrid{grid-template-columns:1fr}
+  .rule{padding:40px 8px 8px;grid-template-columns:1fr 1fr}
+  .mindmap{grid-template-columns:1fr}
+  .cards3{grid-template-columns:1fr}
+  .sp-row{grid-template-columns:70px 1fr 62px;font-size:13.5px}
+}
+@media print{
+  .rdgrid{grid-template-columns:1fr 1fr}
+  .rule{grid-template-columns:1fr 1fr}
+  .act{break-inside:avoid}
+  .rule,.uses>div,.mm-b{break-inside:avoid}
+  .fig svg.dg.rd{max-height:250px}
+  .hero{background:#fff!important}
+  .hero h1 em{-webkit-text-fill-color:#0E2148;color:#0E2148;background:none}
+  .hero-art svg{max-width:200px}
+  .hero-art svg rect,.hero-art{background:#0E2148;border-radius:14px}
+}
+.fig.narrow>svg.dg{max-width:500px;margin:0 auto}
+.cards2:has(svg.rd){grid-template-columns:1fr}
+.readout:empty{display:none}
+
+</style>
+<!-- Vercel Web Analytics: counts visitors (see Vercel dashboard > Analytics) -->
+<style>
+.blindspot{display:flex;justify-content:space-between;align-items:center;max-width:340px;margin:10px auto;padding:22px 26px;background:#fff;border:2px solid #E2E8F0;border-radius:12px;font:800 30px/1 'Mukta',sans-serif;color:#0E2148}
+.bs-dot{width:22px;height:22px;border-radius:50%;background:#E53935;display:inline-block}
+.see-row{display:grid;grid-template-columns:180px 1fr;gap:14px;align-items:start;margin-top:10px}
+.see-card{background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px;text-align:center}
+.see-card>span{display:block;font-size:13px;color:var(--muted);margin-top:6px}
+.see-txt{font:800 22px/1.25 'Baloo 2',sans-serif;color:#0E2148;transition:filter .25s;min-height:84px;display:grid;place-items:center}
+.see-txt small{font:600 13px 'Mukta',sans-serif}
+.see-txt.chart{font:800 20px/1.25 'Mukta',monospace;letter-spacing:4px}
+@media (max-width:600px){.see-row{grid-template-columns:1fr}}
+.spectrum-bar{display:grid;grid-template-columns:repeat(7,1fr);border-radius:12px;overflow:hidden;margin:10px 0 4px;box-shadow:0 6px 18px -10px rgba(0,0,0,.5)}
+.spectrum-bar span{color:#fff;text-align:center;font:800 18px/2.2 'Baloo 2',sans-serif}
+.center-txt{text-align:center;font-size:15px}
+#tw-c{width:100%;height:auto;display:block;border-radius:12px}
+.fig.narrow .dg{max-width:560px;margin:0 auto}
+.duo .fig{margin:8px 0}
+</style>
+
+<style>
+/* class 10 shared extras */
+.center-txt{text-align:center;font-size:15.5px}
+.fig.narrow .dg{max-width:560px;margin:0 auto}
+.duo .fig{margin:8px 0}
+.gnum{display:inline-block;background:#0E2148;color:#fff;border-radius:999px;padding:0 10px;font:700 13px/1.7 'Mukta',sans-serif;margin-right:6px;vertical-align:middle}
+.bignum{display:inline-block;font:800 34px/1.2 'Baloo 2',sans-serif;color:#0E2148;margin:4px 0}
+.gq{font-size:17px;text-align:center;min-height:30px}
+.gtime{font-weight:800;color:#9C2A20}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chips .chip{text-align:left;font:600 14.5px/1.4 'Mukta',sans-serif;cursor:pointer}
+.row-in{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0}
+.row-in label{display:flex;gap:6px;align-items:center;font-weight:700}
+.row-in input[type=number]{width:120px;font:700 16px 'Mukta',sans-serif;padding:6px 8px;border:2px solid #C9D6EC;border-radius:10px}
+.tool .seg{flex-wrap:wrap}
+.steps>li{margin-bottom:6px}
+.mk{white-space:nowrap}
+.formula + .formula{margin-top:8px}
+</style>
+<style>
+#ft-svg .dg,#vn-svg .dg{max-width:560px;margin:0 auto;display:block}
+#mt-svg .dg{max-width:340px;margin:0 auto;display:block}
+.opts .opt[data-p]{text-align:center}
+
+.eq-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-weight:700}
+.eq-row input[type=number]{width:80px}
+.gs-viz{overflow-x:auto;margin:10px 0;padding-bottom:4px}
+.gs-row{display:flex;gap:4px;margin:4px 0}
+.gs-cell{min-width:46px;flex:0 0 auto;text-align:center;padding:5px 6px;border-radius:8px;font:700 14px 'Mukta',sans-serif}
+.gs-cell.f{background:#DCEBFF;color:#1E4E8C}.gs-cell.b{background:#FFE6C7;color:#9A4F00}.gs-cell.s{background:#DFF5E6;color:#1F6B3A}
+.row-in input[type=text]{width:120px;font:700 16px 'Mukta',sans-serif;padding:6px 8px;border:2px solid #C9D6EC;border-radius:10px}
+.row-in select.sel{max-width:calc(100vw - 110px)}
+</style>
+
+<style>
+.tl-step{padding:10px 10px 10px 42px;text-align:left;align-items:flex-start}.ov{text-decoration:overline}
+</style>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<!-- SEO:START (made by tools/seo.mjs, do not edit by hand) -->
+<link rel="canonical" href="https://www.mtclassesmotihari.com/notes/class9-maths-world-of-numbers.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta property="og:url" content="https://www.mtclassesmotihari.com/notes/class9-maths-world-of-numbers.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MT Classes Motihari">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://www.mtclassesmotihari.com/assets/img/logo-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="The World of Numbers | Class 9 Maths Chapter 3 Notes (Ganita Manjari): Rational, Irrational and Real Numbers | MT Classes Motihari">
+<meta name="twitter:description" content="Class 9 Maths (NCERT Ganita Manjari) Chapter 3, The World of Numbers. Easy notes with textbook pictures: natural numbers and the Ishango bone, shunya and Brahmagupta's rules for zero and integers, rational numbers and their arithmetic, number line and density, irrational numbers and the proof that root 2 is irrational, constructing root 2, Madhava's series for pi, terminating and repeating decimals, converting recurring decimals to p/q, cyclic numbers, a fraction calculator, decimal detective and recurring-decimal converter, 3 games, a quiz and all exercise answers.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","@id":"https://www.mtclassesmotihari.com/notes/class9-maths-world-of-numbers.html#notes","name":"The World of Numbers: Class 9 Maths notes","headline":"The World of Numbers | Class 9 Maths Chapter 3 Notes (Ganita Manjari): Rational, Irrational and Real Numbers | MT Classes Motihari","description":"Class 9 Maths (NCERT Ganita Manjari) Chapter 3, The World of Numbers. Easy notes with textbook pictures: natural numbers and the Ishango bone, shunya and Brahmagupta's rules for zero and integers, rational numbers and their arithmetic, number line and density, irrational numbers and the proof that root 2 is irrational, constructing root 2, Madhava's series for pi, terminating and repeating decimals, converting recurring decimals to p/q, cyclic numbers, a fraction calculator, decimal detective and recurring-decimal converter, 3 games, a quiz and all exercise answers.","url":"https://www.mtclassesmotihari.com/notes/class9-maths-world-of-numbers.html","learningResourceType":["Notes","Interactive resource","Practice questions"],"educationalLevel":"Class 9","educationalAlignment":{"@type":"AlignmentObject","alignmentType":"educationalSubject","educationalFramework":"CBSE / NCERT","targetName":"Maths, NCERT Ganita Manjari"},"about":{"@type":"Thing","name":"The World of Numbers"},"teaches":"The World of Numbers","isBasedOn":{"@type":"Book","name":"NCERT Ganita Manjari","publisher":{"@type":"Organization","name":"NCERT"}},"inLanguage":"en","isAccessibleForFree":true,"audience":{"@type":"EducationalAudience","educationalRole":"student"},"provider":{"@id":"https://www.mtclassesmotihari.com/#organization"},"publisher":{"@id":"https://www.mtclassesmotihari.com/#organization"},"encoding":{"@type":"MediaObject","contentUrl":"https://www.mtclassesmotihari.com/notes/class9-maths-world-of-numbers.pdf","encodingFormat":"application/pdf"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.mtclassesmotihari.com/"},{"@type":"ListItem","position":2,"name":"Notes","item":"https://www.mtclassesmotihari.com/notes.html"},{"@type":"ListItem","position":3,"name":"Class 9 Maths: The World of Numbers","item":"https://www.mtclassesmotihari.com/notes/class9-maths-world-of-numbers.html"}]}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<header class="hero"><div class="hero-in"><div>
+<a class="brand" href="/"><span class="mono">MT</span>MT Classes, Motihari</a>
+<h1>The World of <em>Numbers</em></h1>
+<p class="sub">Class 9 Maths, Chapter 3 · NCERT Ganita Manjari (2026-27) · easy notes with textbook pictures</p>
+<p class="pitch">From notches on a 20,000-year-old bone to <b>śhūnya</b>, from Brahmagupta's <b>debts and fortunes</b> to <b>fractions</b>, the shocking <b>irrational √2</b>, Mādhava's series for <b>π</b> and the complete <b>real number line</b>. Learn to tell <b>terminating, repeating and non-repeating decimals</b> apart and turn any recurring decimal into p/q. With a <b>fraction calculator</b>, a <b>decimal detective</b>, a <b>recurring-decimal converter</b>, <b>3 games</b>, a quiz and answers to every exercise.</p>
+<div class="btns"><a class="btn solid" href="#start">Start reading</a><a class="btn ghost" href="class9-maths-world-of-numbers-ncert-solutions.html">📗 NCERT solutions (step by step)</a><a class="btn ghost" href="#lab-frac">➗ Fraction calculator</a><a class="btn ghost" href="#lab-dec">🔍 Decimal detective</a><a class="btn ghost" href="#arcade">🎮 Games</a><button class="btn ghost" type="button" data-print>Print or save as PDF</button></div>
+<a class="back no-print" href="/notes.html">← All notes</a>
+</div><div class="hero-art">
+<svg class="anim" viewBox="0 0 420 300" role="img" aria-label="Nested sets of numbers: natural inside integers inside rationals, beside irrationals, together the real numbers" font-family="Mukta,sans-serif">
+<rect x="20" y="20" width="380" height="260" rx="22" fill="none" stroke="#FFD25E" stroke-width="3"/><text x="40" y="50" font-size="20" font-weight="800" fill="#FFD25E">ℝ Real numbers</text>
+<rect x="40" y="66" width="230" height="196" rx="18" fill="rgba(157,211,255,.16)" stroke="#9DD3FF" stroke-width="2.5"/><text x="56" y="92" font-size="17" font-weight="700" fill="#9DD3FF">ℚ Rational</text>
+<rect x="60" y="104" width="190" height="140" rx="14" fill="rgba(185,243,201,.16)" stroke="#B9F3C9" stroke-width="2.5"/><text x="74" y="128" font-size="16" font-weight="700" fill="#B9F3C9">ℤ Integers</text>
+<rect x="80" y="142" width="150" height="86" rx="12" fill="rgba(255,180,174,.18)" stroke="#FFB4AE" stroke-width="2.5"/><text x="96" y="168" font-size="15" font-weight="700" fill="#FFB4AE">ℕ 1, 2, 3, …</text>
+<text x="290" y="120" font-size="16" font-weight="700" fill="#E1D0FF">Irrational</text><text x="300" y="160" font-size="22" fill="#E1D0FF">√2   π</text><text x="300" y="200" font-size="22" fill="#E1D0FF">√5   √10</text>
+<text x="100" y="210" font-size="15" fill="#fff">0 · −3 · ¾<animate attributeName="opacity" values="0;1;1;0" dur="5s" repeatCount="indefinite"/></text>
+</svg></div></div></header>
+<main>
+<nav class="toc" aria-label="Chapter contents">
+<h2>In this chapter</h2>
+<ol>
+<li><a class="t-sky" href="#start"><span>3.1</span>The need to count: natural numbers</a></li>
+<li><a class="t-sun" href="#zero"><span>3.2</span>Śhūnya: when nothing became something</a></li>
+<li><a class="t-coral" href="#integers"><span>3.3</span>Integers: debts and fortunes</a></li>
+<li><a class="t-leaf" href="#rational"><span>3.4</span>Fractions and rational numbers</a></li>
+<li><a class="t-sun no-print" href="#lab-frac"><span>➗</span>Fraction Calculator</a></li>
+<li><a class="t-teal" href="#line"><span>3.4.1</span>Number line, absolute value, density</a></li>
+<li><a class="t-violet" href="#irrational"><span>3.5</span>Irrational numbers: √2 and π</a></li>
+<li><a class="t-indigo" href="#decimals"><span>3.6</span>Real numbers and decimals</a></li>
+<li><a class="t-sun no-print" href="#lab-dec"><span>🔍</span>Decimal Detective + Converter</a></li>
+<li><a class="t-rose" href="#cyclic"><span>3.6.2</span>Cyclic numbers and the number family</a></li>
+<li><a class="t-navy" href="#map"><span>Map</span>Summary, mind map and mistakes</a></li>
+<li><a class="t-sun no-print" href="#arcade"><span>🎮</span>Number Arcade: 3 games</a></li>
+<li><a class="t-rose" href="#quiz"><span>Quiz</span>Test yourself (15 questions)</a></li>
+<li><a class="t-violet" href="#answers"><span>NCERT</span>All exercise answers</a></li>
+</ol>
+</nav>
+
+<div class="box key"><h4>📌 Chapter snapshot</h4><ul>
+<li><b>ℕ</b> {1, 2, 3, …} ⊂ <b>ℤ</b> {…, −1, 0, 1, …} ⊂ <b>ℚ</b> (p/q, q ≠ 0). <b>Irrationals</b> (√2, π) are not p/q. Rationals + irrationals = <b>ℝ</b>, the full number line.</li>
+<li>Brahmagupta (628 CE): a − a = 0, a + 0 = a, a × 0 = 0; debt × debt = fortune: (−)(−) = +.</li>
+<li>Rationals are <b>dense</b>: (a + b)/2 always lies between a and b.</li>
+<li>√2 is irrational: proof by <b>contradiction</b> (p and q would both be even).</li>
+<li>p/q in lowest terms <b>terminates</b> iff q has only the primes 2 and 5; otherwise it <b>repeats</b>. Irrationals never end and never repeat.</li>
+<li>Recurring → p/q: let x = decimal, multiply by powers of 10, subtract. 0.<span class="ov">9</span> = 1.</li></ul></div>
+
+<section id="start" class="th t-sky pat-ring" data-emoji="🦴">
+<div class="sec-head"><span class="sec-num">3.1</span><h2>The need to count: natural numbers</h2></div>
+<p class="lead">A herder puts one pebble in a pot for every cow that goes out, and removes one for every cow that returns. Matching one object to one object, <span class="term">one-to-one correspondence</span>, is the birth of the <span class="term">natural numbers</span> ℕ = {1, 2, 3, 4, …}.</p>
+<figure class="fig zoomable"><img src="img/numbers-9/fig3-1.webp" alt="The Ishango bone with groups of 11, 13, 17 and 19 notches" loading="lazy" decoding="async"><figcaption>Fig. 3.1 (NCERT): the Ishango bone (about 20,000 BCE) groups notches as 11, 13, 17, 19: the primes between 10 and 20.</figcaption></figure>
+<div class="tl-grid">
+<div class="tl-step"><span class="tl-num">1</span><p><b>Lebombo bone</b> (≈ 35,000 years old): 29 notches, probably a lunar calendar.</p></div>
+<div class="tl-step"><span class="tl-num">2</span><p><b>Ishango bone</b> (≈ 20,000 BCE): primes 11, 13, 17, 19 and doubling.</p></div>
+<div class="tl-step"><span class="tl-num">3</span><p><b>Lothal, Harappa:</b> standard weights and measures for trade.</p></div>
+<div class="tl-step"><span class="tl-num">4</span><p><b>Vedas:</b> names for powers of 10 up to 10¹² (<i>parārdha</i>); <b>Lalitavistara</b> up to 10⁵³ (<i>tallakṣhaṇa</i>).</p></div>
+<div class="tl-step"><span class="tl-num">5</span><p>Powers of 10 + place value in India → the way to <b>zero</b>.</p></div>
+</div>
+<div class="box calc"><h4>Exercise Set 3.1 in short</h4><ol>
+<li>15 ingots per 2 bags; 12 bags = 6 lots of 2 ⇒ 6 × 15 = <b>90 ingots</b>.</li>
+<li>11, 13, 17, 19 are all <b>prime</b> (the primes between 10 and 20). Next three primes: <b>23, 29, 31</b>.</li>
+<li><b>No.</b> 3 − 5 = −2 and 4 − 4 = 0 are not natural numbers (only sometimes, e.g. 7 − 2 = 5, is the answer natural).</li>
+<li>4 fingers × 3 joints = <b>12</b> on one hand, counted with the thumb: this is why <b>base 12</b> (a dozen) was natural. Keeping track of dozens on the 5 fingers of the other hand gives 12 × 5 = 60.</li></ol></div>
+</section>
+
+<section id="zero" class="th t-sun pat-wave" data-emoji="⭕">
+<div class="sec-head"><span class="sec-num">3.2</span><h2>Śhūnya: when nothing became something</h2></div>
+<p class="lead">Babylonians and Mayans had a placeholder for an empty column, but not zero as a <b>number</b>. In India, <span class="term">śhūnyatā</span> (emptiness), the goal of meditation in the Upanishads, Buddhist texts and Patanjali's Yoga Sutras, gave thinkers a way to treat “nothing” as something.</p>
+<ul><li>The <b>Bakhśhālī manuscript</b> (early centuries CE) uses a dot (<i>bindu</i>) for zero.</li><li><b>Brahmagupta</b>'s <i>Brāhmasphuṭasiddhānta</i> (628 CE) defines zero as a − a and gives it rules.</li></ul>
+<div class="box key"><h4>📌 Brahmagupta's rules for zero</h4><p>a + 0 = a · a − 0 = a · a × 0 = 0</p></div>
+</section>
+
+<section id="integers" class="th t-coral pat-ring" data-emoji="💰">
+<div class="sec-head"><span class="sec-num">3.3</span><h2>Integers: debts and fortunes</h2></div>
+<p class="lead">What is 3 − 5? Brahmagupta answered with <b>fortunes</b> (<i>dhana</i>, positive) and <b>debts</b> (<i>ṛiṇa</i>, negative). Positives, negatives and zero make the <span class="term">integers</span> ℤ (from German <i>Zahlen</i>).</p>
+<figure class="fig zoomable"><svg viewBox="0 0 460 110" width="460" style="max-width:100%;height:auto" role="img" aria-label="Integers on the number line: debts to the left of zero, fortunes to the right" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><line x1="12" y1="60" x2="448" y2="60" stroke="#0E2148" stroke-width="2"/><path d="M10 60l8 -5v10z M450 60l-8 -5v10z" fill="#0E2148"/><line x1="24" y1="52" x2="24" y2="68" stroke="#0E2148" stroke-width="2"/><text x="24" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">−5</text><line x1="65.2" y1="52" x2="65.2" y2="68" stroke="#0E2148" stroke-width="2"/><text x="65.2" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">−4</text><line x1="106.4" y1="52" x2="106.4" y2="68" stroke="#0E2148" stroke-width="2"/><text x="106.4" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">−3</text><line x1="147.60000000000002" y1="52" x2="147.60000000000002" y2="68" stroke="#0E2148" stroke-width="2"/><text x="147.60000000000002" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">−2</text><line x1="188.8" y1="52" x2="188.8" y2="68" stroke="#0E2148" stroke-width="2"/><text x="188.8" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">−1</text><line x1="230" y1="52" x2="230" y2="68" stroke="#0E2148" stroke-width="2"/><text x="230" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">0</text><line x1="271.20000000000005" y1="52" x2="271.20000000000005" y2="68" stroke="#0E2148" stroke-width="2"/><text x="271.20000000000005" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">1</text><line x1="312.40000000000003" y1="52" x2="312.40000000000003" y2="68" stroke="#0E2148" stroke-width="2"/><text x="312.40000000000003" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">2</text><line x1="353.6" y1="52" x2="353.6" y2="68" stroke="#0E2148" stroke-width="2"/><text x="353.6" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">3</text><line x1="394.8" y1="52" x2="394.8" y2="68" stroke="#0E2148" stroke-width="2"/><text x="394.8" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">4</text><line x1="436" y1="52" x2="436" y2="68" stroke="#0E2148" stroke-width="2"/><text x="436" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">5</text><text x="120" y="20" font-size="14" text-anchor="middle" fill="#D9534F" font-weight="700">← Debts (ṛiṇa)</text><text x="340" y="20" font-size="14" text-anchor="middle" fill="#2E7D4F" font-weight="700">Fortunes (dhana) →</text><text x="230" y="104" font-size="14" text-anchor="middle" fill="#E3B23C" font-weight="700">Zero (śhūnya)</text></svg><figcaption>Fig. 3.2 redrawn: debts to the left of zero, fortunes to the right.</figcaption></figure>
+<div class="tbl-wrap"><table class="compact"><thead><tr><th>Brahmagupta's rule</th><th>Example</th></tr></thead><tbody>
+<tr><td>fortune + fortune = fortune</td><td>5 + 4 = 9</td></tr>
+<tr><td>debt + debt = debt</td><td>(−5) + (−4) = −9</td></tr>
+<tr><td>fortune − 0 = fortune; debt − 0 = debt</td><td>7 − 0 = 7; −6 − 0 = −6</td></tr>
+<tr><td>debt × fortune = debt</td><td>(−3) × 4 = −12</td></tr>
+<tr><td>debt × debt = fortune</td><td>(−3) × (−4) = 12</td></tr></tbody></table></div>
+<div class="box think"><h4>💭 Why is (−) × (−) = (+)?</h4><p>Multiplying by a negative means <b>taking away</b>. If someone takes away four of your debts of ₹3 each, you are ₹12 richer: (−3) × (−4) = +12.</p></div>
+<div class="box calc"><h4>Exercise Set 3.2 in short</h4><ol>
+<li>4 − 15 = <b>−11 °C</b>.</li>
+<li>−850 + 1200 − 450 = <b>−100</b>: he is still in debt by ₹100.</li>
+<li>(i) −60 (ii) 56 (iii) 0 − (−14) = 14 (iv) −5</li>
+<li>You have ₹10 and owe ₹5 (that is −5). If the debt of ₹5 is cancelled (subtracting −5), you are better off by ₹5: 10 − (−5) = 15.</li></ol></div>
+</section>
+
+<section id="rational" class="th t-leaf pat-wave" data-emoji="🍰">
+<div class="sec-head"><span class="sec-num">3.4</span><h2>Fractions and rational numbers</h2></div>
+<p class="lead">A <span class="term">rational number</span> is any number that can be written as <b>p/q</b>, where p, q are integers and <b>q ≠ 0</b>. ℚ stands for <i>quotient</i>.</p>
+<ul><li>Integers are rational too: 5 = 5/1, −10 = −10/1.</li><li>−1/5 = (−1)/5 = 1/(−5).</li><li>Many names, one number: −1/3 = −2/6 = −10/30. We use the <b>lowest form</b> (p, q co-prime).</li></ul>
+<div class="box why"><h4>❓ Why q ≠ 0?</h4><p>p/q means “the number which multiplied by q gives p”. If q = 0, then (number) × 0 = 0, never p (if p ≠ 0); and if p = 0 too, every number works. So division by 0 has no single answer: it is <b>undefined</b>.</p></div>
+<div class="tbl-wrap"><table class="compact"><thead><tr><th>Law</th><th>Rule</th></tr></thead><tbody>
+<tr><td>Equality</td><td>a/b = c/d if ad = bc</td></tr>
+<tr><td>Add / subtract</td><td>same denominator first: a/b ± c/b = (a ± c)/b</td></tr>
+<tr><td>Multiply</td><td>a/b × c/d = ac/bd</td></tr>
+<tr><td>Divide</td><td>a/b ÷ c/d = a/b × d/c = ad/bc (c ≠ 0)</td></tr>
+<tr><td>Properties</td><td>commutative; distributive p(q + r) = pq + pr; closed under +, −, ×, ÷ (not by 0)</td></tr></tbody></table></div>
+<div class="box think"><h4>💭 Think and Reflect</h4><ol><li>Make denominators equal using the <b>LCM</b>: 7/12 + 5/8 → LCM 24 → 14/24 + 15/24.</li><li>Distributive check: ½ × (⅓ + ¼) = ½ × 7/12 = 7/24, and ½ × ⅓ + ½ × ¼ = 1/6 + 1/8 = 4/24 + 3/24 = 7/24 ✓</li></ol></div>
+<h3 class="group-title">Exercise Set 3.3 in short</h3>
+<div class="tbl-wrap"><table class="compact"><thead><tr><th>Q</th><th>(i)</th><th>(ii)</th><th>(iii)</th><th>(iv)</th></tr></thead><tbody>
+<tr><td>1 equal? (ad = bc)</td><td>2×6 = 3×4 = 12</td><td>5×8 = 4×10 = 40</td><td>(−3)×10 = 5×(−6)</td><td>9×1 = 3×3</td></tr>
+<tr><td>2 sum</td><td>7/10</td><td>29/24</td><td>−5/14</td><td></td></tr>
+<tr><td>3 difference</td><td>7/12</td><td>5/8</td><td>−1/9</td><td></td></tr>
+<tr><td>4 product</td><td>1/5</td><td>35/88</td><td>−10/49</td><td></td></tr>
+<tr><td>5 quotient</td><td>20/9</td><td>56/55</td><td>−8/5</td><td></td></tr></tbody></table></div>
+<div class="box calc"><ol start="6"><li>(½ + ¾) × 8/3 = 5/4 × 8/3 = 10/3, and ½ × 8/3 + ¾ × 8/3 = 4/3 + 2 = 10/3 ✓</li><li>7/9 × (6/7 − 3/4) = 7/9 × 6/7 − 7/9 × 3/4 = 2/3 − 7/12 = <b>1/12</b></li><li>5/6 (x + 3/5) = 5/6 x + 1/2. The left side opens to 5/6 x + 1/2, the same as the right side, so it is true for <b>every rational x</b> (an identity).</li></ol>
+<p><a href="class9-maths-world-of-numbers-ncert-solutions.html#ex33-1">Step-by-step working →</a></p></div>
+</section>
+
+<section id="lab-frac" class="no-print th t-sun pat-ring" data-emoji="➗">
+<div class="sec-head"><span class="sec-num word">Lab 1</span><h2>Fraction Calculator (Brahmagupta's rules)</h2></div>
+<div class="tool" id="lab-fc"><h4>➗ Type two rational numbers and pick an operation</h4><p class="hint">Write fractions like −4/7 or whole numbers like 3. The calculator shows every step and the answer in lowest form, plus its decimal type.</p>
+<div class="row-in"><label>a <input type="text" id="fc-a" value="7/12"></label><label>b <input type="text" id="fc-b" value="5/8"></label></div>
+<div class="seg" id="fc-op"><button type="button" class="on" data-v="+">a + b</button><button type="button" data-v="-">a − b</button><button type="button" data-v="*">a × b</button><button type="button" data-v="/">a ÷ b</button><button type="button" data-v="m">rational between</button></div>
+<div class="readout" id="fc-out"></div></div>
+</section>
+
+<section id="line" class="th t-teal pat-wave" data-emoji="📏">
+<div class="sec-head"><span class="sec-num">3.4.1</span><h2>Number line, absolute value and density</h2></div>
+<p class="lead">To mark p/q: divide each unit into <b>q equal parts</b>, then move <b>p parts</b> from 0 (right if positive, left if negative). 9/4 = 2¼, so it is 1 part past 2.</p>
+<figure class="fig zoomable"><svg viewBox="0 0 460 110" width="460" style="max-width:100%;height:auto" role="img" aria-label="Rationals on a number line: minus three quarters, one half, three quarters and nine quarters" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><line x1="12" y1="50" x2="448" y2="50" stroke="#0E2148" stroke-width="2"/><path d="M10 50l8 -5v10z M450 50l-8 -5v10z" fill="#0E2148"/><line x1="24" y1="46" x2="24" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="44.6" y1="46" x2="44.6" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="65.2" y1="46" x2="65.2" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="85.80000000000001" y1="46" x2="85.80000000000001" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="106.4" y1="46" x2="106.4" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="127" y1="46" x2="127" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="147.60000000000002" y1="46" x2="147.60000000000002" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="168.20000000000002" y1="46" x2="168.20000000000002" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="188.8" y1="46" x2="188.8" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="209.4" y1="46" x2="209.4" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="230" y1="46" x2="230" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="250.60000000000002" y1="46" x2="250.60000000000002" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="271.20000000000005" y1="46" x2="271.20000000000005" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="291.8" y1="46" x2="291.8" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="312.40000000000003" y1="46" x2="312.40000000000003" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="333" y1="46" x2="333" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="353.6" y1="46" x2="353.6" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="374.20000000000005" y1="46" x2="374.20000000000005" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="394.8" y1="46" x2="394.8" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="415.40000000000003" y1="46" x2="415.40000000000003" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="436" y1="46" x2="436" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="24" y1="42" x2="24" y2="58" stroke="#0E2148" stroke-width="2"/><text x="24" y="76" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">−2</text><line x1="106.4" y1="42" x2="106.4" y2="58" stroke="#0E2148" stroke-width="2"/><text x="106.4" y="76" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">−1</text><line x1="188.8" y1="42" x2="188.8" y2="58" stroke="#0E2148" stroke-width="2"/><text x="188.8" y="76" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">0</text><line x1="271.20000000000005" y1="42" x2="271.20000000000005" y2="58" stroke="#0E2148" stroke-width="2"/><text x="271.20000000000005" y="76" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">1</text><line x1="353.6" y1="42" x2="353.6" y2="58" stroke="#0E2148" stroke-width="2"/><text x="353.6" y="76" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">2</text><line x1="436" y1="42" x2="436" y2="58" stroke="#0E2148" stroke-width="2"/><text x="436" y="76" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">3</text><circle cx="127" cy="50" r="6" fill="#D9534F"/><text x="127" y="21" font-size="13" text-anchor="middle" fill="#D9534F" font-weight="700">−3</text><line x1="119" y1="25" x2="135" y2="25" stroke="#D9534F" stroke-width="1.3"/><text x="127" y="38" font-size="13" text-anchor="middle" fill="#D9534F" font-weight="700">4</text><circle cx="230" cy="50" r="6" fill="#2A4A86"/><text x="230" y="21" font-size="13" text-anchor="middle" fill="#2A4A86" font-weight="700">1</text><line x1="222" y1="25" x2="238" y2="25" stroke="#2A4A86" stroke-width="1.3"/><text x="230" y="38" font-size="13" text-anchor="middle" fill="#2A4A86" font-weight="700">2</text><circle cx="250.60000000000002" cy="50" r="6" fill="#2E7D4F"/><text x="250.60000000000002" y="73" font-size="13" text-anchor="middle" fill="#2E7D4F" font-weight="700">3</text><line x1="242.60000000000002" y1="77" x2="258.6" y2="77" stroke="#2E7D4F" stroke-width="1.3"/><text x="250.60000000000002" y="90" font-size="13" text-anchor="middle" fill="#2E7D4F" font-weight="700">4</text><circle cx="374.20000000000005" cy="50" r="6" fill="#7C5CD6"/><text x="374.20000000000005" y="21" font-size="13" text-anchor="middle" fill="#7C5CD6" font-weight="700">9</text><line x1="366.20000000000005" y1="25" x2="382.20000000000005" y2="25" stroke="#7C5CD6" stroke-width="1.3"/><text x="374.20000000000005" y="38" font-size="13" text-anchor="middle" fill="#7C5CD6" font-weight="700">4</text></svg><figcaption>Figs. 3.4–3.6 redrawn: quarters marked between −2 and 3.</figcaption></figure>
+<figure class="fig zoomable"><svg viewBox="0 0 460 110" width="460" style="max-width:100%;height:auto" role="img" aria-label="Eight fifths and minus seven quarters on a number line" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><line x1="12" y1="50" x2="448" y2="50" stroke="#0E2148" stroke-width="2"/><path d="M10 50l8 -5v10z M450 50l-8 -5v10z" fill="#0E2148"/><line x1="24" y1="46" x2="24" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="29.150000000000006" y1="46" x2="29.150000000000006" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="34.30000000000001" y1="46" x2="34.30000000000001" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="39.45000000000002" y1="46" x2="39.45000000000002" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="44.60000000000002" y1="46" x2="44.60000000000002" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="49.75000000000002" y1="46" x2="49.75000000000002" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="54.90000000000003" y1="46" x2="54.90000000000003" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="60.05000000000003" y1="46" x2="60.05000000000003" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="65.20000000000005" y1="46" x2="65.20000000000005" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="70.35000000000005" y1="46" x2="70.35000000000005" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="75.50000000000004" y1="46" x2="75.50000000000004" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="80.65000000000005" y1="46" x2="80.65000000000005" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="85.80000000000005" y1="46" x2="85.80000000000005" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="90.95000000000006" y1="46" x2="90.95000000000006" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="96.10000000000007" y1="46" x2="96.10000000000007" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="101.25000000000007" y1="46" x2="101.25000000000007" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="106.40000000000008" y1="46" x2="106.40000000000008" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="111.55000000000008" y1="46" x2="111.55000000000008" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="116.70000000000009" y1="46" x2="116.70000000000009" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="121.8500000000001" y1="46" x2="121.8500000000001" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="127.00000000000009" y1="46" x2="127.00000000000009" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="132.1500000000001" y1="46" x2="132.1500000000001" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="137.3000000000001" y1="46" x2="137.3000000000001" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="142.4500000000001" y1="46" x2="142.4500000000001" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="147.6000000000001" y1="46" x2="147.6000000000001" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="152.7500000000001" y1="46" x2="152.7500000000001" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="157.90000000000012" y1="46" x2="157.90000000000012" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="163.05000000000013" y1="46" x2="163.05000000000013" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="168.20000000000013" y1="46" x2="168.20000000000013" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="173.35000000000014" y1="46" x2="173.35000000000014" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="178.50000000000014" y1="46" x2="178.50000000000014" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="183.65000000000012" y1="46" x2="183.65000000000012" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="188.80000000000013" y1="46" x2="188.80000000000013" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="193.95000000000013" y1="46" x2="193.95000000000013" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="199.10000000000014" y1="46" x2="199.10000000000014" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="204.25000000000014" y1="46" x2="204.25000000000014" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="209.40000000000012" y1="46" x2="209.40000000000012" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="214.55000000000013" y1="46" x2="214.55000000000013" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="219.70000000000013" y1="46" x2="219.70000000000013" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="224.85000000000014" y1="46" x2="224.85000000000014" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="230.00000000000014" y1="46" x2="230.00000000000014" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="235.15000000000012" y1="46" x2="235.15000000000012" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="240.30000000000015" y1="46" x2="240.30000000000015" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="245.45000000000013" y1="46" x2="245.45000000000013" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="250.6000000000001" y1="46" x2="250.6000000000001" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="255.75000000000014" y1="46" x2="255.75000000000014" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="260.9000000000001" y1="46" x2="260.9000000000001" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="266.0500000000002" y1="46" x2="266.0500000000002" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="271.20000000000016" y1="46" x2="271.20000000000016" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="276.35000000000014" y1="46" x2="276.35000000000014" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="281.5000000000001" y1="46" x2="281.5000000000001" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="286.6500000000001" y1="46" x2="286.6500000000001" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="291.8000000000001" y1="46" x2="291.8000000000001" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="296.9500000000001" y1="46" x2="296.9500000000001" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="302.10000000000014" y1="46" x2="302.10000000000014" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="307.2500000000001" y1="46" x2="307.2500000000001" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="312.40000000000015" y1="46" x2="312.40000000000015" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="317.5500000000001" y1="46" x2="317.5500000000001" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="322.70000000000016" y1="46" x2="322.70000000000016" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="327.85000000000014" y1="46" x2="327.85000000000014" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="333.00000000000017" y1="46" x2="333.00000000000017" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="338.15000000000015" y1="46" x2="338.15000000000015" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="343.3000000000001" y1="46" x2="343.3000000000001" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="348.45000000000016" y1="46" x2="348.45000000000016" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="353.6000000000002" y1="46" x2="353.6000000000002" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="358.75000000000017" y1="46" x2="358.75000000000017" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="363.90000000000015" y1="46" x2="363.90000000000015" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="369.0500000000002" y1="46" x2="369.0500000000002" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="374.2000000000002" y1="46" x2="374.2000000000002" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="379.3500000000002" y1="46" x2="379.3500000000002" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="384.50000000000017" y1="46" x2="384.50000000000017" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="389.6500000000002" y1="46" x2="389.6500000000002" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="394.80000000000024" y1="46" x2="394.80000000000024" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="399.9500000000002" y1="46" x2="399.9500000000002" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="405.1000000000002" y1="46" x2="405.1000000000002" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="410.2500000000002" y1="46" x2="410.2500000000002" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="415.40000000000026" y1="46" x2="415.40000000000026" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="420.55000000000024" y1="46" x2="420.55000000000024" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="425.7000000000002" y1="46" x2="425.7000000000002" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="430.85000000000025" y1="46" x2="430.85000000000025" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="436.00000000000017" y1="46" x2="436.00000000000017" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="24" y1="42" x2="24" y2="58" stroke="#0E2148" stroke-width="2"/><text x="24" y="76" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">−2</text><line x1="127" y1="42" x2="127" y2="58" stroke="#0E2148" stroke-width="2"/><text x="127" y="76" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">−1</text><line x1="230" y1="42" x2="230" y2="58" stroke="#0E2148" stroke-width="2"/><text x="230" y="76" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">0</text><line x1="333" y1="42" x2="333" y2="58" stroke="#0E2148" stroke-width="2"/><text x="333" y="76" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">1</text><line x1="436" y1="42" x2="436" y2="58" stroke="#0E2148" stroke-width="2"/><text x="436" y="76" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">2</text><circle cx="394.8" cy="50" r="6" fill="#2A4A86"/><text x="394.8" y="21" font-size="13" text-anchor="middle" fill="#2A4A86" font-weight="700">8</text><line x1="386.8" y1="25" x2="402.8" y2="25" stroke="#2A4A86" stroke-width="1.3"/><text x="394.8" y="38" font-size="13" text-anchor="middle" fill="#2A4A86" font-weight="700">5</text><circle cx="49.75" cy="50" r="6" fill="#D9534F"/><text x="49.75" y="21" font-size="13" text-anchor="middle" fill="#D9534F" font-weight="700">−7</text><line x1="41.75" y1="25" x2="57.75" y2="25" stroke="#D9534F" stroke-width="1.3"/><text x="49.75" y="38" font-size="13" text-anchor="middle" fill="#D9534F" font-weight="700">4</text></svg><figcaption>Think and Reflect: 8/5 = 1⅗ (3 fifths past 1) and −7/4 = −1¾ (3 quarters past −1, to the left).</figcaption></figure>
+<div class="duo">
+<div class="box key"><h4>📌 Absolute value |x|</h4><p>|x| = distance of x from 0, always ≥ 0: |5/3| = |−5/3| = 5/3, |0| = 0. Distance between a and b = <b>|a − b|</b>.</p></div>
+<figure class="fig zoomable"><svg viewBox="0 0 460 100" width="460" style="max-width:100%;height:auto" role="img" aria-label="Distance between -4 and 3 is 7" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><line x1="12" y1="60" x2="448" y2="60" stroke="#0E2148" stroke-width="2"/><path d="M10 60l8 -5v10z M450 60l-8 -5v10z" fill="#0E2148"/><line x1="24" y1="52" x2="24" y2="68" stroke="#0E2148" stroke-width="2"/><text x="24" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">−5</text><line x1="69.77777777777777" y1="52" x2="69.77777777777777" y2="68" stroke="#0E2148" stroke-width="2"/><text x="69.77777777777777" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">−4</text><line x1="115.55555555555556" y1="52" x2="115.55555555555556" y2="68" stroke="#0E2148" stroke-width="2"/><text x="115.55555555555556" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">−3</text><line x1="161.33333333333334" y1="52" x2="161.33333333333334" y2="68" stroke="#0E2148" stroke-width="2"/><text x="161.33333333333334" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">−2</text><line x1="207.11111111111111" y1="52" x2="207.11111111111111" y2="68" stroke="#0E2148" stroke-width="2"/><text x="207.11111111111111" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">−1</text><line x1="252.88888888888889" y1="52" x2="252.88888888888889" y2="68" stroke="#0E2148" stroke-width="2"/><text x="252.88888888888889" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">0</text><line x1="298.6666666666667" y1="52" x2="298.6666666666667" y2="68" stroke="#0E2148" stroke-width="2"/><text x="298.6666666666667" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">1</text><line x1="344.44444444444446" y1="52" x2="344.44444444444446" y2="68" stroke="#0E2148" stroke-width="2"/><text x="344.44444444444446" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">2</text><line x1="390.22222222222223" y1="52" x2="390.22222222222223" y2="68" stroke="#0E2148" stroke-width="2"/><text x="390.22222222222223" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">3</text><line x1="436" y1="52" x2="436" y2="68" stroke="#0E2148" stroke-width="2"/><text x="436" y="86" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">4</text><circle cx="69.77777777777777" cy="60" r="6" fill="#2A4A86"/><text x="69.77777777777777" y="46" font-size="13" text-anchor="middle" fill="#2A4A86" font-weight="700">b</text><circle cx="390.22222222222223" cy="60" r="6" fill="#2A4A86"/><text x="390.22222222222223" y="46" font-size="13" text-anchor="middle" fill="#2A4A86" font-weight="700">a</text><line x1="69.8" y1="22" x2="390.4" y2="22" stroke="#D9534F" stroke-width="2"/><text x="230.1" y="16" font-size="14" text-anchor="middle" fill="#D9534F" font-weight="700">|a − b| = 7</text></svg><figcaption>Fig. 3.8 redrawn: |3 − (−4)| = 7.</figcaption></figure></div>
+<h3 class="group-title">Density: always room for one more</h3>
+<figure class="fig zoomable"><svg viewBox="0 0 460 200" width="460" style="max-width:100%;height:auto" role="img" aria-label="Zooming in: between any two rationals there is another, their average" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><line x1="40" y1="30" x2="420" y2="30" stroke="#0E2148" stroke-width="2"/><line x1="40" y1="23" x2="40" y2="37" stroke="#0E2148" stroke-width="2"/><text x="40" y="54" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">1</text><line x1="420" y1="23" x2="420" y2="37" stroke="#0E2148" stroke-width="2"/><text x="420" y="54" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">2</text><line x1="230" y1="23" x2="230" y2="37" stroke="#0E2148" stroke-width="2"/><text x="230" y="54" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">3/2</text><circle cx="230" cy="30" r="6" fill="#D9534F"/><line x1="40" y1="95" x2="420" y2="95" stroke="#0E2148" stroke-width="2"/><line x1="40" y1="88" x2="40" y2="102" stroke="#0E2148" stroke-width="2"/><text x="40" y="119" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">1</text><line x1="420" y1="88" x2="420" y2="102" stroke="#0E2148" stroke-width="2"/><text x="420" y="119" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">3/2</text><line x1="230" y1="88" x2="230" y2="102" stroke="#0E2148" stroke-width="2"/><text x="230" y="119" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">5/4</text><circle cx="230" cy="95" r="6" fill="#D9534F"/><line x1="40" y1="160" x2="420" y2="160" stroke="#0E2148" stroke-width="2"/><line x1="40" y1="153" x2="40" y2="167" stroke="#0E2148" stroke-width="2"/><text x="40" y="184" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">1</text><line x1="420" y1="153" x2="420" y2="167" stroke="#0E2148" stroke-width="2"/><text x="420" y="184" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">5/4</text><line x1="230" y1="153" x2="230" y2="167" stroke="#0E2148" stroke-width="2"/><text x="230" y="184" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">9/8</text><circle cx="230" cy="160" r="6" fill="#D9534F"/><path d="M230 52 L40 75 M230 52 L420 75 M230 117 L40 140 M230 117 L420 140" stroke="#5B6475" stroke-dasharray="4 4" fill="none"/></svg><figcaption>Fig. 3.9 extended: 3/2 between 1 and 2, 5/4 between 1 and 3/2, 9/8 between 1 and 5/4, … forever.</figcaption></figure>
+<div class="box key"><h4>📌 Why (a + b)/2 works</h4><p>It is rational (sum and division of rationals). If a &lt; b: (a + b)/2 − a = (b − a)/2 &gt; 0 and b − (a + b)/2 = (b − a)/2 &gt; 0. So it lies <b>exactly half-way</b> between a and b. Hence there are <b>infinitely many</b> rationals between any two.</p></div>
+<div class="box calc"><h4>Exercise Set 3.4 in short</h4><ol>
+<li>See the number line below: 2/3, −5/4 = −1¼, 1½.</li>
+<li>Between −1/2 and 1/4: for example <b>−1/4, 0, 1/8</b>.</li>
+<li>(−1/4) + (5/12) = −3/12 + 5/12 = 2/12 = <b>1/6</b>.</li>
+<li>15¾ ÷ 2¼ = 63/4 ÷ 9/4 = 63/9 = <b>7 kurtas</b>.</li>
+<li>Between 3.1415 and 3.1416: <b>3.14151, 3.14155, 3.14158</b>.</li>
+<li>Other ways: write both with a bigger common denominator (−1/2 = −4/8, 1/4 = 2/8 → −3/8, …, 1/8); use decimals; or the <b>mediant</b> (a + c)/(b + d) of a/b and c/d.</li></ol></div>
+<figure class="fig zoomable"><svg viewBox="0 0 460 110" width="460" style="max-width:100%;height:auto" role="img" aria-label="Two thirds, minus five quarters and one and a half on one number line" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><line x1="12" y1="50" x2="448" y2="50" stroke="#0E2148" stroke-width="2"/><path d="M10 50l8 -5v10z M450 50l-8 -5v10z" fill="#0E2148"/><line x1="24" y1="46" x2="24" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="32.58333333333333" y1="46" x2="32.58333333333333" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="41.16666666666665" y1="46" x2="41.16666666666665" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="49.74999999999998" y1="46" x2="49.74999999999998" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="58.3333333333333" y1="46" x2="58.3333333333333" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="66.91666666666663" y1="46" x2="66.91666666666663" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="75.49999999999996" y1="46" x2="75.49999999999996" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="84.08333333333329" y1="46" x2="84.08333333333329" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="92.6666666666666" y1="46" x2="92.6666666666666" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="101.24999999999993" y1="46" x2="101.24999999999993" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="109.83333333333326" y1="46" x2="109.83333333333326" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="118.41666666666659" y1="46" x2="118.41666666666659" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="126.99999999999991" y1="46" x2="126.99999999999991" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="135.58333333333326" y1="46" x2="135.58333333333326" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="144.16666666666657" y1="46" x2="144.16666666666657" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="152.74999999999991" y1="46" x2="152.74999999999991" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="161.33333333333326" y1="46" x2="161.33333333333326" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="169.9166666666666" y1="46" x2="169.9166666666666" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="178.49999999999994" y1="46" x2="178.49999999999994" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="187.08333333333326" y1="46" x2="187.08333333333326" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="195.6666666666666" y1="46" x2="195.6666666666666" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="204.24999999999994" y1="46" x2="204.24999999999994" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="212.83333333333326" y1="46" x2="212.83333333333326" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="221.41666666666657" y1="46" x2="221.41666666666657" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="229.99999999999994" y1="46" x2="229.99999999999994" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="238.58333333333326" y1="46" x2="238.58333333333326" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="247.1666666666666" y1="46" x2="247.1666666666666" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="255.74999999999991" y1="46" x2="255.74999999999991" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="264.33333333333326" y1="46" x2="264.33333333333326" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="272.91666666666663" y1="46" x2="272.91666666666663" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="281.4999999999999" y1="46" x2="281.4999999999999" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="290.08333333333326" y1="46" x2="290.08333333333326" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="298.66666666666663" y1="46" x2="298.66666666666663" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="307.2499999999999" y1="46" x2="307.2499999999999" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="315.83333333333326" y1="46" x2="315.83333333333326" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="324.41666666666663" y1="46" x2="324.41666666666663" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="332.9999999999999" y1="46" x2="332.9999999999999" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="341.58333333333326" y1="46" x2="341.58333333333326" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="350.16666666666663" y1="46" x2="350.16666666666663" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="358.7499999999999" y1="46" x2="358.7499999999999" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="367.3333333333332" y1="46" x2="367.3333333333332" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="375.9166666666666" y1="46" x2="375.9166666666666" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="384.4999999999999" y1="46" x2="384.4999999999999" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="393.0833333333332" y1="46" x2="393.0833333333332" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="401.6666666666665" y1="46" x2="401.6666666666665" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="410.2499999999999" y1="46" x2="410.2499999999999" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="418.8333333333332" y1="46" x2="418.8333333333332" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="427.4166666666665" y1="46" x2="427.4166666666665" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="435.99999999999983" y1="46" x2="435.99999999999983" y2="54" stroke="#5B6475" stroke-width="1"/><line x1="24" y1="42" x2="24" y2="58" stroke="#0E2148" stroke-width="2"/><text x="24" y="76" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">−2</text><line x1="127" y1="42" x2="127" y2="58" stroke="#0E2148" stroke-width="2"/><text x="127" y="76" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">−1</text><line x1="230" y1="42" x2="230" y2="58" stroke="#0E2148" stroke-width="2"/><text x="230" y="76" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">0</text><line x1="333" y1="42" x2="333" y2="58" stroke="#0E2148" stroke-width="2"/><text x="333" y="76" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">1</text><line x1="436" y1="42" x2="436" y2="58" stroke="#0E2148" stroke-width="2"/><text x="436" y="76" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">2</text><circle cx="298.66666666666663" cy="50" r="6" fill="#2A4A86"/><text x="298.66666666666663" y="21" font-size="13" text-anchor="middle" fill="#2A4A86" font-weight="700">2</text><line x1="290.66666666666663" y1="25" x2="306.66666666666663" y2="25" stroke="#2A4A86" stroke-width="1.3"/><text x="298.66666666666663" y="38" font-size="13" text-anchor="middle" fill="#2A4A86" font-weight="700">3</text><circle cx="101.25" cy="50" r="6" fill="#D9534F"/><text x="101.25" y="21" font-size="13" text-anchor="middle" fill="#D9534F" font-weight="700">−5</text><line x1="93.25" y1="25" x2="109.25" y2="25" stroke="#D9534F" stroke-width="1.3"/><text x="101.25" y="38" font-size="13" text-anchor="middle" fill="#D9534F" font-weight="700">4</text><circle cx="384.5" cy="50" r="6" fill="#2E7D4F"/><text x="384.5" y="73" font-size="13" text-anchor="middle" fill="#2E7D4F" font-weight="700">3</text><line x1="376.5" y1="77" x2="392.5" y2="77" stroke="#2E7D4F" stroke-width="1.3"/><text x="384.5" y="90" font-size="13" text-anchor="middle" fill="#2E7D4F" font-weight="700">2</text></svg><figcaption>Exercise 3.4 Q1: 2/3, −5/4 and 1½ on one number line (each unit cut into 12 parts).</figcaption></figure>
+</section>
+
+<section id="irrational" class="th t-violet pat-ring" data-emoji="√">
+<div class="sec-head"><span class="sec-num">3.5</span><h2>Irrational numbers: √2 and π</h2></div>
+<p class="lead">A square of side 1 has diagonal d with d² = 1² + 1² = 2, so d = √2. Baudhāyana (≈ 800 BCE) met such lengths while building altars. √2 <b>cannot</b> be written as p/q: it is <span class="term">irrational</span>.</p>
+<figure class="fig zoomable narrow"><img src="img/numbers-9/fig3-11.webp" alt="A student at a blackboard: assume root 2 = p/q in lowest terms, p squared = 2 q squared, p even, q even, contradiction" loading="lazy" decoding="async"><figcaption>NCERT: the proof in one picture.</figcaption></figure>
+<div class="box proof"><h4>✍️ Proof that √2 is irrational (Hippasus, c. 400 BCE)</h4><ol>
+<li><b>Assume</b> √2 = p/q in lowest terms (p, q co-prime, q ≠ 0).</li>
+<li>Square: 2 = p²/q² ⇒ <b>p² = 2q²</b>.</li>
+<li>p² is even ⇒ p is even (an odd number squared is odd). Write p = 2k.</li>
+<li>4k² = 2q² ⇒ <b>q² = 2k²</b> ⇒ q² even ⇒ q even.</li>
+<li>Now p and q are both even: common factor 2. This <b>contradicts</b> “lowest terms”.</li>
+<li>So the assumption is false: <b>√2 is irrational</b>.</li></ol></div>
+<div class="box think"><h4>💭 √3, √5, √7, √10?</h4><p>The same proof works for √3: p² = 3q² ⇒ 3 divides p (3 is prime) ⇒ p = 3k ⇒ q² = 3k² ⇒ 3 divides q: contradiction. It works for √5, √7 (primes) and √10 (10 = 2 × 5: use the factor 2). It fails for √4 or √9, which are whole numbers.</p></div>
+<h3 class="group-title">Constructing √2 (and √3) with a compass</h3>
+<figure class="fig zoomable"><svg viewBox="0 0 460 240" width="460" style="max-width:100%;height:auto" role="img" aria-label="Constructing root 2 and root 3 on the number line with a compass" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><line x1="20" y1="210" x2="440" y2="210" stroke="#0E2148" stroke-width="2"/><line x1="90" y1="203" x2="90" y2="217" stroke="#0E2148" stroke-width="2"/><text x="90" y="234" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="500">−1</text><line x1="200" y1="203" x2="200" y2="217" stroke="#0E2148" stroke-width="2"/><text x="200" y="234" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="500">0</text><line x1="310" y1="203" x2="310" y2="217" stroke="#0E2148" stroke-width="2"/><text x="310" y="234" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="500">1</text><line x1="420" y1="203" x2="420" y2="217" stroke="#0E2148" stroke-width="2"/><text x="420" y="234" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="500">2</text><polygon points="200,210 310,210 310,100" fill="rgba(42,74,134,.12)" stroke="#2A4A86" stroke-width="2.5"/><polygon points="200,210 310,100 232.2,22.2" fill="rgba(46,125,79,.12)" stroke="#2E7D4F" stroke-width="2.5"/><path d="M310 100 A155.56349186104046 155.56349186104046 0 0 1 355.56349186104046 210" fill="none" stroke="#D9534F" stroke-width="2" stroke-dasharray="6 5"/><path d="M232.2 22.2 A190.5255888325765 190.5255888325765 0 0 1 390.5255888325765 210" fill="none" stroke="#7C5CD6" stroke-width="2" stroke-dasharray="6 5"/><circle cx="355.56349186104046" cy="210" r="6" fill="#D9534F"/><circle cx="390.5255888325765" cy="210" r="6" fill="#7C5CD6"/><text x="351.56349186104046" y="198" font-size="14" text-anchor="end" fill="#D9534F" font-weight="700">P = √2</text><text x="396.5255888325765" y="198" font-size="14" text-anchor="start" fill="#7C5CD6" font-weight="700">√3</text><text x="194" y="234" font-size="14" text-anchor="end" fill="#0E2148" font-weight="700">O</text><text x="320" y="204" font-size="14" text-anchor="start" fill="#0E2148" font-weight="700">A</text><text x="318" y="104" font-size="14" text-anchor="start" fill="#0E2148" font-weight="700">B</text><text x="226.21825406947977" y="16.21825406947977" font-size="14" text-anchor="end" fill="#0E2148" font-weight="700">C</text><text x="322" y="155" font-size="14" text-anchor="start" fill="#2A4A86" font-weight="700">1</text><text x="244" y="149.5" font-size="14" text-anchor="middle" fill="#2A4A86" font-weight="700">√2</text><text x="275.1091270347399" y="55.109127034739885" font-size="14" text-anchor="middle" fill="#2E7D4F" font-weight="700">1</text></svg><figcaption>Fig. 3.11 redrawn and extended: OA = 1, AB = 1 ⟂ OA ⇒ OB = √2. Arc with centre O, radius OB, meets the line at P = √2. A further unit BC ⟂ OB gives OC = √3.</figcaption></figure>
+<div class="box trick"><h4>⚡ The square root spiral</h4><p>Keep adding a unit side at right angles: √2, √3, √4 = 2, √5, … Each new hypotenuse is √(n + 1) because (√n)² + 1² = n + 1. This gives any √n.</p></div>
+<figure class="fig zoomable narrow"><img src="img/numbers-9/fig3-14.webp" alt="The square root spiral of right triangles with unit outer sides" loading="lazy" decoding="async"><figcaption>Fig. 3.14 (NCERT): the square root spiral. Hypotenuses √2, √3, …, √11.</figcaption></figure>
+<div class="box calc"><h4>π and Mādhava's infinite series</h4><p>Āryabhaṭa (499 CE): π ≈ 3927/1250 = 3.1416, “only <i>āsanna</i> (approximate)”. Lambert (1761) proved π irrational. <b>Mādhava</b> (14th century, Kerala school) found an exact formula as an <b>infinite sum</b>:</p><p class="big-formula">π = 4 × (1 − ⅓ + ⅕ − 1/7 + …)</p></div>
+</section>
+
+<section id="decimals" class="th t-indigo pat-wave" data-emoji="🔢">
+<div class="sec-head"><span class="sec-num">3.6</span><h2>Real numbers and decimals</h2></div>
+<p class="lead">Rationals + irrationals = the <span class="term">real numbers</span> ℝ: a line with <b>no gaps</b>. The decimal expansion tells them apart.</p>
+<figure class="fig zoomable"><svg viewBox="0 0 460 190" width="460" style="max-width:100%;height:auto" role="img" aria-label="Decision chart: terminating, repeating or non-repeating decimals" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><rect x="150" y="6" width="160" height="44" rx="12" fill="#EAF0FA" stroke="#0E2148" stroke-width="2"/><text x="230" y="28" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="700">Decimal expansion</text><text x="230" y="46" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="500">of a real number</text><rect x="6" y="90" width="140" height="90" rx="12" fill="#E7F5EC" stroke="#2E7D4F" stroke-width="2"/><text x="76" y="112" font-size="13" text-anchor="middle" fill="#2E7D4F" font-weight="700">Terminates</text><text x="76" y="130" font-size="13" text-anchor="middle" fill="#2E7D4F" font-weight="500">3/8 = 0.375</text><text x="76" y="148" font-size="13" text-anchor="middle" fill="#2E7D4F" font-weight="500">q = 2ᵐ × 5ⁿ</text><text x="76" y="166" font-size="13" text-anchor="middle" fill="#2E7D4F" font-weight="500">RATIONAL</text><rect x="160" y="90" width="140" height="90" rx="12" fill="#EAF0FA" stroke="#2A4A86" stroke-width="2"/><text x="230" y="112" font-size="13" text-anchor="middle" fill="#2A4A86" font-weight="700">Repeats</text><text x="230" y="130" font-size="13" text-anchor="middle" fill="#2A4A86" font-weight="500">5/11 = 0.4545…</text><text x="230" y="148" font-size="13" text-anchor="middle" fill="#2A4A86" font-weight="500">other primes in q</text><text x="230" y="166" font-size="13" text-anchor="middle" fill="#2A4A86" font-weight="500">RATIONAL</text><rect x="314" y="90" width="140" height="90" rx="12" fill="#FDEDEC" stroke="#D9534F" stroke-width="2"/><text x="384" y="112" font-size="13" text-anchor="middle" fill="#D9534F" font-weight="700">Never ends,</text><text x="384" y="130" font-size="13" text-anchor="middle" fill="#D9534F" font-weight="500">never repeats</text><text x="384" y="148" font-size="13" text-anchor="middle" fill="#D9534F" font-weight="500">√2, π</text><text x="384" y="166" font-size="13" text-anchor="middle" fill="#D9534F" font-weight="500">IRRATIONAL</text><path d="M230 50 L76 90 M230 50 L230 90 M230 50 L384 90" stroke="#5B6475" stroke-width="2" fill="none"/></svg><figcaption>Three kinds of decimal expansion.</figcaption></figure>
+<div class="duo">
+<div class="box key"><h4>📌 Terminating test</h4><p>p/q in lowest terms terminates <b>exactly when q = 2ᵐ × 5ⁿ</b>, because then we can multiply up to a power of 10: 3/20 = 3/(2² × 5) = 15/100 = 0.15.</p></div>
+<figure class="fig zoomable"><svg viewBox="0 0 460 230" width="460" style="max-width:100%;height:auto" role="img" aria-label="Remainders when dividing 1 by 7 repeat in a cycle: 1, 3, 2, 6, 4, 5" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><circle cx="230.0" cy="35.0" r="22" fill="#FFF5DA" stroke="#E3B23C" stroke-width="2"/><text x="230" y="40" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">r 1</text><text x="230" y="-4" font-size="13" text-anchor="middle" fill="#D9534F" font-weight="700">digit 1</text><circle cx="299.3" cy="75.0" r="22" fill="#FFF5DA" stroke="#E3B23C" stroke-width="2"/><text x="299.28203230275506" y="80" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">r 3</text><text x="337.3871500692704" y="58" font-size="13" text-anchor="middle" fill="#D9534F" font-weight="700">digit 4</text><circle cx="299.3" cy="155.0" r="22" fill="#FFF5DA" stroke="#E3B23C" stroke-width="2"/><text x="299.2820323027551" y="160" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">r 2</text><text x="337.38715006927043" y="181.99999999999997" font-size="13" text-anchor="middle" fill="#D9534F" font-weight="700">digit 2</text><circle cx="230.0" cy="195.0" r="22" fill="#FFF5DA" stroke="#E3B23C" stroke-width="2"/><text x="230" y="200" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">r 6</text><text x="230" y="244" font-size="13" text-anchor="middle" fill="#D9534F" font-weight="700">digit 8</text><circle cx="160.7" cy="155.0" r="22" fill="#FFF5DA" stroke="#E3B23C" stroke-width="2"/><text x="160.71796769724492" y="160.00000000000003" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">r 4</text><text x="122.61284993072962" y="182.00000000000006" font-size="13" text-anchor="middle" fill="#D9534F" font-weight="700">digit 5</text><circle cx="160.7" cy="75.0" r="22" fill="#FFF5DA" stroke="#E3B23C" stroke-width="2"/><text x="160.71796769724492" y="80" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">r 5</text><text x="122.61284993072961" y="57.999999999999986" font-size="13" text-anchor="middle" fill="#D9534F" font-weight="700">digit 7</text><text x="230" y="111" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">1/7 =</text><text x="230" y="131" font-size="14" text-anchor="middle" fill="#D9534F" font-weight="700">0.142857…</text></svg><figcaption>Why decimals repeat: dividing by 7, the remainder can only be 1–6, so a remainder must come back, and then the digits loop.</figcaption></figure></div>
+<div class="box think"><h4>💭 10/3 and 11/12</h4><p>10/3 = 3.333… = 3.<span class="ov">3</span> (repeats at once). 11/12 = 0.91666… = 0.91<span class="ov">6</span> (two digits, then 6 repeats, because 12 = 2² × 3 has both kinds of factor).</p></div>
+<h3 class="group-title">Recurring decimal → p/q</h3>
+<div class="tbl-wrap"><table class="compact"><thead><tr><th>Decimal</th><th>Equations</th><th>p/q</th></tr></thead><tbody>
+<tr><td>0.35</td><td>35/100</td><td>7/20</td></tr>
+<tr><td>0.<span class="ov">6</span></td><td>10x − x = 6.<span class="ov">6</span> − 0.<span class="ov">6</span> ⇒ 9x = 6</td><td>2/3</td></tr>
+<tr><td>0.<span class="ov">45</span></td><td>100x − x ⇒ 99x = 45</td><td>5/11</td></tr>
+<tr><td>0.1<span class="ov">6</span></td><td>100x − 10x = 16.<span class="ov">6</span> − 1.<span class="ov">6</span> ⇒ 90x = 15</td><td>1/6</td></tr>
+<tr><td>2.35<span class="ov">7</span></td><td>1000x − 100x ⇒ 900x = 2122</td><td>1061/450</td></tr>
+<tr><td>2.45<span class="ov">37</span></td><td>10000x − 100x ⇒ 9900x = 24292</td><td>6073/2475</td></tr></tbody></table></div>
+<div class="box trick"><h4>⚡ Recipe</h4><ol><li>Let x = the decimal.</li><li>Multiply by 10ᵐ (m = non-repeating digits after the point) to get the repeating part right after the point.</li><li>Multiply by a further 10ⁿ (n = digits in the repeating block).</li><li>Subtract the two equations: the endless tails cancel. Solve for x and simplify.</li></ol></div>
+<div class="box alert"><h4>⚠️ Surprise: 0.<span class="ov">9</span> = 1</h4><p>x = 0.999… ⇒ 10x = 9.999… ⇒ 9x = 9 ⇒ x = 1. Every terminating decimal has a twin with repeating 9s: 2.47 = 2.46999…</p></div>
+</section>
+
+<section id="lab-dec" class="no-print th t-sun pat-ring" data-emoji="🔍">
+<div class="sec-head"><span class="sec-num word">Lab 2</span><h2>Decimal Detective and Converter</h2></div>
+<div class="tool" id="lab-dd"><h4>🔍 Decimal detective: type p and q</h4><p class="hint">It predicts the type from the prime factors of q, then does the long division showing each remainder until it stops or repeats.</p>
+<div class="row-in"><label>p <input type="number" id="dd-p" value="1" step="1"></label><label>q <input type="number" id="dd-q" value="7" step="1"></label></div>
+<div class="seg" id="dd-quick"><button type="button" data-v="1,7">1/7</button><button type="button" data-v="3,8">3/8</button><button type="button" data-v="5,11">5/11</button><button type="button" data-v="7,20">7/20</button><button type="button" data-v="4,15">4/15</button><button type="button" data-v="1,13">1/13</button><button type="button" data-v="18,125">18/125</button></div>
+<div class="readout" id="dd-out"></div></div>
+<div class="tool" id="lab-cv"><h4>🔁 Recurring decimal → p/q</h4><p class="hint">Split the number: whole part · digits that do not repeat · the repeating block (the part under the bar).</p>
+<div class="row-in"><label>whole <input type="text" id="cv-i" value="2"></label><label>non-repeating <input type="text" id="cv-n" value="35"></label><label>repeating <input type="text" id="cv-r" value="7"></label></div>
+<div class="seg" id="cv-quick"><button type="button" data-v="0,,6">0.6̄</button><button type="button" data-v="0,1,6">0.16̄</button><button type="button" data-v="2,35,7">2.357̄</button><button type="button" data-v="3,0,52">3.0 52̄</button><button type="button" data-v="2,,1625">2.1625̄</button><button type="button" data-v="0,,9">0.9̄</button></div>
+<div class="readout" id="cv-out"></div></div>
+</section>
+
+<section id="cyclic" class="th t-rose pat-wave" data-emoji="♻️">
+<div class="sec-head"><span class="sec-num">3.6.2</span><h2>Cyclic numbers and the number family</h2></div>
+<div class="duo"><div class="box calc"><h4>142857: the cyclic number of 1/7</h4><p>142857 × 1 = 142857<br>× 2 = 285714<br>× 3 = 428571<br>× 4 = 571428<br>× 5 = 714285<br>× 6 = 857142</p><p>The same six digits just rotate! Other n whose 1/n gives a cyclic block: <b>17, 19, 23, 29, 47, 59, 61, 97</b> (block length n − 1).</p></div>
+<div class="box calc"><h4>Irrational decimals</h4><p>√2 = 1.41421356237…<br>π = 3.14159265358…<br>1.01001000100001… (more zeros each time): never ends, <b>never repeats</b> a fixed block.</p></div></div>
+<figure class="fig zoomable"><img src="img/numbers-9/fig3-13.webp" alt="Real numbers: irrational numbers beside rational numbers, which contain integers, which contain natural numbers" loading="lazy" decoding="async"><figcaption>Fig. 3.13 (NCERT): the family of real numbers.</figcaption></figure>
+<div class="box think"><h4>💭 Beyond the real line: √−1</h4><p>No real number squared is negative, so √−1 is not on the number line. Mathematicians created the <b>imaginary</b> unit <i>i</i>, used in electrical engineering, quantum physics and your phone. That journey comes in a later class.</p></div>
+<div class="box calc"><h4>Exercise Set 3.5 in short</h4><ol>
+<li>7/20 (20 = 2² × 5) → <b>terminates</b>, 0.35. 4/15 (15 = 3 × 5) → <b>repeats</b>, 0.2<span class="ov">6</span>. 13/250 (250 = 2 × 5³) → <b>terminates</b>, 0.052.</li>
+<li>1/13 = 0.<span class="ov">076923</span>. 3/13, 4/13, 9/13, 10/13, 12/13 rotate these digits; but 2/13 = 0.<span class="ov">153846</span> has a different block (5/13, 6/13, 7/13, 8/13, 11/13 rotate that one). So 13 makes <b>two</b> cycles of 6 digits, not one cyclic number.</li>
+<li>(i) √81 = 9 = 9/1 rational (ii) √12 = 2√3 irrational (iii) 0.333… = 1/3 rational (iv) 0.<span class="ov">12345</span> = 12345/99999 = 4115/33333 rational (v) 1.0100100010… irrational (no repeating block) (vi) terminating ⇒ rational: 2356018561223987479012/10²⁰ (= 589004640305996869753/25000000000000000000).</li>
+<li>x = 0.<span class="ov">9</span>, 10x = 9.<span class="ov">9</span> ⇒ 9x = 9 ⇒ <b>x = 1</b>.</li>
+<li>Cyclic: n = 7, 17, 19, 23, 29, 47, 59, 61, 97, …</li></ol></div>
+</section>
+
+<section id="map" class="t-navy">
+<div class="sec-head"><span class="sec-num word">Map</span><h2>Summary, mind map and common mistakes</h2></div>
+<div class="mindmap">
+<div class="mm-core">THE WORLD OF NUMBERS</div>
+<div class="mm-b refl"><h4>🦴 ℕ, 0, ℤ</h4><ul><li>Counting: ℕ = {1, 2, 3, …}</li><li>Śhūnya: a − a = 0</li><li>Debts and fortunes</li><li>(−)(−) = (+)</li></ul></div>
+<div class="mm-b lens"><h4>🍰 ℚ</h4><ul><li>p/q, q ≠ 0, lowest form</li><li>Dense: (a + b)/2</li><li>Terminating or repeating</li><li>q = 2ᵐ5ⁿ ⇒ terminates</li></ul></div>
+<div class="mm-b refr"><h4>√ Irrational, ℝ</h4><ul><li>√2 by contradiction</li><li>Construct √n: spiral</li><li>π: Mādhava's series</li><li>Never ends, never repeats</li></ul></div></div>
+<div class="box alert"><h4>⚠️ Top 6 mistakes</h4><ol>
+<li>Saying 0 is a natural number (ℕ starts at 1 in this book).</li>
+<li>Adding fractions straight across: 2/5 + 3/10 ≠ 5/15. Use a common denominator.</li>
+<li>Calling 3/12 non-terminating because 12 has a 3: first reduce to 1/4 (lowest form!).</li>
+<li>Calling √12 or √81 irrational without simplifying: √81 = 9 is rational.</li>
+<li>Thinking 22/7 = π. It is only an approximation; π is irrational.</li>
+<li>Forgetting the non-repeating part: 0.1<span class="ov">6</span> needs 100x − 10x, not 10x − x.</li></ol></div>
+</section>
+
+<section id="arcade" class="no-print t-sun">
+<div class="sec-head"><span class="sec-num word">🎮</span><h2>Number Arcade: 3 games</h2></div>
+<p class="lead">Play to revise. Every game gives ⭐ stars, saved on this phone. Collect all 15 to become a <b>Number Master</b>. <span class="stars-total" id="ga-total"></span></p>
+<div class="tool game" id="g-sg"><h4>💰 Game 1: Debts and Fortunes</h4><p class="hint">Integer sums and products by Brahmagupta's rules. 12 rounds in 60 seconds. <span id="gs-t" class="gtime"></span></p>
+<p class="gq" id="gs-q"></p><div class="opts" id="gs-opts"></div><p class="readout" id="gs-out"></p><button type="button" class="tbtn solid" id="gs-start">Start</button></div>
+<div class="tool game" id="g-ri"><h4>√ Game 2: Rational or Irrational?</h4><p class="hint">Sort the number. 10 rounds.</p>
+<p class="gq" id="gi-q"></p><div class="opts" id="gi-opts"></div><p class="readout" id="gi-out"></p><button type="button" class="tbtn solid" id="gi-start">Start</button></div>
+<div class="tool game" id="g-tr"><h4>🔢 Game 3: Terminate or Repeat?</h4><p class="hint">Look at the denominator, decide without dividing. 10 rounds.</p>
+<p class="gq" id="gt-q"></p><div class="opts" id="gt-opts"></div><p class="readout" id="gt-out"></p><button type="button" class="tbtn solid" id="gt-start">Start</button></div>
+</section>
+
+<section id="quiz" class="t-rose">
+<div class="sec-head"><span class="sec-num word">Quiz</span><h2>Test yourself</h2></div>
+<p>Tap an answer. <span class="score">Score: 0 / 15</span></p>
+<div class="quiz">
+<div class="q"><p>1. Who first gave rules for zero and negative numbers (628 CE)?</p><div class="opts"><button type="button" class="opt" data-c>Brahmagupta</button><button type="button" class="opt">Mādhava</button><button type="button" class="opt">Āryabhaṭa</button><button type="button" class="opt">Baudhāyana</button></div></div>
+<div class="q"><p>2. (−3) × (−4) equals</p><div class="opts"><button type="button" class="opt" data-c>12</button><button type="button" class="opt">−12</button><button type="button" class="opt">7</button><button type="button" class="opt">−7</button></div></div>
+<div class="q"><p>3. 0 − (−14) equals</p><div class="opts"><button type="button" class="opt">undefined</button><button type="button" class="opt">−14</button><button type="button" class="opt" data-c>14</button><button type="button" class="opt">0</button></div></div>
+<div class="q"><p>4. In p/q (a rational number) we need</p><div class="opts"><button type="button" class="opt">p &gt; q</button><button type="button" class="opt" data-c>q ≠ 0</button><button type="button" class="opt">p ≠ 0</button><button type="button" class="opt">q &gt; 0 only</button></div></div>
+<div class="q"><p>5. 2/5 + 3/10 equals</p><div class="opts"><button type="button" class="opt">6/50</button><button type="button" class="opt">1/3</button><button type="button" class="opt">5/15</button><button type="button" class="opt" data-c>7/10</button></div></div>
+<div class="q"><p>6. A rational number between 1 and 3/2 is</p><div class="opts"><button type="button" class="opt" data-c>5/4</button><button type="button" class="opt">2</button><button type="button" class="opt">1/2</button><button type="button" class="opt">7/4</button></div></div>
+<div class="q"><p>7. Which is irrational?</p><div class="opts"><button type="button" class="opt" data-c>√12</button><button type="button" class="opt">22/7</button><button type="button" class="opt">√81</button><button type="button" class="opt">0.333…</button></div></div>
+<div class="q"><p>8. Which fraction has a terminating decimal?</p><div class="opts"><button type="button" class="opt">4/15</button><button type="button" class="opt">5/11</button><button type="button" class="opt" data-c>13/250</button><button type="button" class="opt">2/9</button></div></div>
+<div class="q"><p>9. 0.<span class="ov">45</span> as p/q is</p><div class="opts"><button type="button" class="opt">4/9</button><button type="button" class="opt">45/100</button><button type="button" class="opt" data-c>5/11</button><button type="button" class="opt">9/20</button></div></div>
+<div class="q"><p>10. 0.<span class="ov">9</span> is equal to</p><div class="opts"><button type="button" class="opt">9/10</button><button type="button" class="opt">slightly less than 1</button><button type="button" class="opt">0.99</button><button type="button" class="opt" data-c>1</button></div></div>
+<div class="q"><p>11. In the proof that √2 is irrational we reach a contradiction because</p><div class="opts"><button type="button" class="opt">q = 0</button><button type="button" class="opt">√2 &gt; 1</button><button type="button" class="opt">p is odd</button><button type="button" class="opt" data-c>p and q both turn out even</button></div></div>
+<div class="q"><p>12. The repeating block of 1/7 is</p><div class="opts"><button type="button" class="opt">076923</button><button type="button" class="opt">1428</button><button type="button" class="opt">714285</button><button type="button" class="opt" data-c>142857</button></div></div>
+<div class="q"><p>13. The distance between −4 and 3 on the number line is</p><div class="opts"><button type="button" class="opt">−7</button><button type="button" class="opt">−1</button><button type="button" class="opt">1</button><button type="button" class="opt" data-c>7</button></div></div>
+<div class="q"><p>14. 18/125 has how many decimal places?</p><div class="opts"><button type="button" class="opt">it repeats</button><button type="button" class="opt">2</button><button type="button" class="opt" data-c>3</button><button type="button" class="opt">5</button></div></div>
+<div class="q"><p>15. Mādhava's series gives π = 4 × (1 − ⅓ + ⅕ − …). This shows π is found as</p><div class="opts"><button type="button" class="opt" data-c>an infinite sum</button><button type="button" class="opt">22/7 exactly</button><button type="button" class="opt">a terminating decimal</button><button type="button" class="opt">one fraction</button></div></div>
+</div>
+</section>
+
+<section id="answers" class="t-violet">
+<div class="sec-head"><span class="sec-num word">NCERT</span><h2>All exercise answers</h2></div>
+<p class="lead">Exercise Sets 3.1 to 3.5 are answered in their sections above. Below are the end-of-chapter exercises. For <b>detailed step-by-step solutions with diagrams</b>, open the <a href="class9-maths-world-of-numbers-ncert-solutions.html">NCERT Solutions page</a>.</p>
+<h3 class="group-title">End-of-Chapter Exercises</h3>
+<details class="qa"><summary><span class="qnum">1</span><span>By long division: (i) 3/50 (ii) 2/9</span></summary><div class="ans">(i) <b>0.06</b> (terminating) (ii) <b>0.<span class="ov">2</span></b> = 0.222… (repeating)</div></details>
+<details class="qa"><summary><span class="qnum">2</span><span>Prove that √5 is irrational.</span></summary><div class="ans">Assume √5 = p/q in lowest terms ⇒ p² = 5q² ⇒ 5 | p² ⇒ 5 | p (5 is prime). p = 5k ⇒ 25k² = 5q² ⇒ q² = 5k² ⇒ 5 | q. Both divisible by 5: contradiction. So <b>√5 is irrational</b>.</div></details>
+<details class="qa"><summary><span class="qnum">3</span><span>Convert to p/q: 12.6, 0.0120, 3.0<span class="ov">52</span>, 1.2<span class="ov">35</span>, 0.<span class="ov">23</span>, 2.0<span class="ov">5</span>, 2.12<span class="ov">5</span>, 3.12<span class="ov">5</span>, 2.<span class="ov">1625</span></span></summary><div class="ans">(i) 63/5 (ii) 3/250 (iii) 1511/495 (iv) 1223/990 (v) 23/99 (vi) 37/18 (vii) 1913/900 (viii) 2813/900 (ix) 21623/9999</div></details>
+<details class="qa"><summary><span class="qnum">4</span><span>Locate (i) 0.532 (ii) 1.1<span class="ov">5</span> on the number line.</span></summary><div class="ans">Successive magnification: (i) 0.5 → 0.53 → 0.532 (between 0.53 and 0.54, 2 tenths of the way). (ii) 1.1555… lies between 1.15 and 1.16, just past 1.155. See the solutions page for the zoomed lines.</div></details>
+<details class="qa"><summary><span class="qnum">5</span><span>Find 6 rational numbers between 3 and 4.</span></summary><div class="ans">3 = 30/10, 4 = 40/10: <b>3.1, 3.2, 3.3, 3.4, 3.5, 3.6</b> (31/10, …, 36/10).</div></details>
+<details class="qa"><summary><span class="qnum">6</span><span>Find 5 rational numbers between 2/5 and 3/5.</span></summary><div class="ans">2/5 = 12/30, 3/5 = 18/30: <b>13/30, 14/30, 15/30, 16/30, 17/30</b>.</div></details>
+<details class="qa"><summary><span class="qnum">7</span><span>Find 5 rational numbers between 1/6 and 2/5.</span></summary><div class="ans">1/6 = 5/30, 2/5 = 12/30: <b>6/30, 7/30, 8/30, 9/30, 10/30</b> (= 1/5, 7/30, 4/15, 3/10, 1/3).</div></details>
+<details class="qa"><summary><span class="qnum">8</span><span>x/3 + x/5 = 16/15. Find x.</span></summary><div class="ans">(5x + 3x)/15 = 16/15 ⇒ 8x = 16 ⇒ <b>x = 2</b>.</div></details>
+<details class="qa"><summary><span class="qnum">9</span><span>a + 1/b = 0 (a, b non-zero rationals). Is ab positive or negative?</span></summary><div class="ans">a = −1/b ⇒ ab = −1 &lt; 0. <b>Negative</b>.</div></details>
+<details class="qa"><summary><span class="qnum">10</span><span>Last non-zero digit in the 4th decimal place: show it is p/10⁴ with 10 ∤ p. Must the lowest-form denominator be divisible by 2⁴ or 5⁴?</span></summary><div class="ans">x = 0.abcd… = (integer)/10⁴ with last digit d ≠ 0, so p is not divisible by 10. <b>Yes</b>: since 10 ∤ p, p is not divisible by both 2 and 5; whichever prime does not divide p survives to the 4th power in 10⁴ = 2⁴5⁴, so the reduced denominator is divisible by 2⁴ or by 5⁴.</div></details>
+<details class="qa"><summary><span class="qnum">11</span><span>Is 18/125 terminating? How many decimal places?</span></summary><div class="ans">125 = 5³ ⇒ <b>terminates</b>. 18/125 = 144/1000 = 0.144: <b>3 decimal places</b>.</div></details>
+<details class="qa"><summary><span class="qnum">12</span><span>Lowest-form denominator 2³ × 5. How many decimal places?</span></summary><div class="ans">Multiply by 5²: denominator 2³ × 5³ = 1000 ⇒ <b>3 decimal places</b>.</div></details>
+<details class="qa"><summary><span class="qnum">13</span><span>a = 7/12, b = 5/6 as k₁/m, k₂/m with k₂ − k₁ &gt; 6; five rationals between them; why k₂ − k₁ &gt; n + 1?</span></summary><div class="ans">7/12 = 21/36, 5/6 = 30/36 (k₂ − k₁ = 9). Five: <b>22/36, 23/36, 24/36, 25/36, 26/36</b>. Between k₁ and k₂ there are only k₂ − k₁ − 1 integers, so to get n numerators we need k₂ − k₁ − 1 ≥ n; the condition k₂ − k₁ &gt; n + 1 guarantees this with room to spare.</div></details>
+<details class="qa"><summary><span class="qnum">14</span><span>x + y + z = 0 and xy + yz + zx = 0. Show x = y = z = 0.</span></summary><div class="ans">(x + y + z)² = x² + y² + z² + 2(xy + yz + zx) ⇒ 0 = x² + y² + z². Squares are ≥ 0, so each is 0: <b>x = y = z = 0</b>.</div></details>
+<details class="qa"><summary><span class="qnum">15</span><span>Show (a + b)/2 lies between a and b.</span></summary><div class="ans">Let a &lt; b. (a + b)/2 − a = (b − a)/2 &gt; 0 and b − (a + b)/2 = (b − a)/2 &gt; 0, so <b>a &lt; (a + b)/2 &lt; b</b>.</div></details>
+<details class="qa"><summary><span class="qnum">16</span><span>Hypotenuses in the square root spiral (Fig. 3.14).</span></summary><div class="ans">Each triangle adds a unit leg to the previous hypotenuse: <b>√2, √3, √4 = 2, √5, √6, √7, √8, √9 = 3, √10, √11</b>. In general the n-th hypotenuse is √(n + 1).</div></details>
+</section>
+</main>
+<footer><p><b>MT Classes, Motihari</b> · Class 9 Maths notes · Chapter 3: The World of Numbers</p><p>Based on the NCERT Ganita Manjari textbook for Grade 9 (2026-27). Textbook pictures © NCERT; redrawn figures, labs, games and answers by MT Classes. <a href="class9-maths-world-of-numbers-ncert-solutions.html">NCERT solutions</a> · <a href="/notes.html">More notes</a></p></footer>
+
+<script>
+
+
+(function () {
+  // reading progress bar
+  var bar = document.querySelector('.progress');
+  function prog() {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    if (bar) bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+  }
+  window.addEventListener('scroll', prog, { passive: true }); prog();
+
+  // pause the hero animation for people who prefer less motion
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('svg.anim').forEach(function (s) { if (s.pauseAnimations) s.pauseAnimations(); });
+  }
+
+  // tap a diagram to see it full size
+  document.querySelectorAll('.zoomable').forEach(function (fig) {
+    fig.setAttribute('tabindex', '0');
+    fig.setAttribute('role', 'button');
+    fig.setAttribute('aria-label', 'Open this diagram full size');
+    function open() {
+      var src = fig.querySelector('svg, img'); if (!src) return;
+      var ov = document.createElement('div'); ov.className = 'overlay';
+      var close = document.createElement('button'); close.type = 'button'; close.textContent = 'Close';
+      var inner = document.createElement('div'); inner.className = 'ov-in';
+      var clone = src.cloneNode(true), w;
+      if (src.tagName.toLowerCase() === 'img') {
+        var nat = src.naturalWidth || +src.getAttribute('width') || 800;
+        w = Math.max(Math.min(nat, 1000), Math.min(window.innerWidth - 28, nat * 1.3));
+        clone.removeAttribute('loading');
+      } else {
+        var vb = (src.getAttribute('viewBox') || '0 0 760 400').split(/\s+/);
+        w = Math.max(+vb[2] * 1.05, Math.min(window.innerWidth - 28, +vb[2] * 1.6));
+      }
+      clone.style.width = w + 'px';
+      inner.appendChild(clone); ov.appendChild(close); ov.appendChild(inner);
+      document.body.appendChild(ov); document.body.style.overflow = 'hidden'; close.focus();
+      function shut() { ov.remove(); document.body.style.overflow = ''; fig.focus(); document.removeEventListener('keydown', esc); }
+      function esc(e) { if (e.key === 'Escape') shut(); }
+      close.addEventListener('click', shut);
+      ov.addEventListener('click', function (e) { if (e.target === ov || e.target === inner) shut(); });
+      document.addEventListener('keydown', esc);
+    }
+    fig.addEventListener('click', open);
+    fig.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+  });
+
+  // quick quiz
+  var total = document.querySelectorAll('.q').length, got = 0, done = 0;
+  var scoreEl = document.querySelector('.score');
+  document.querySelectorAll('.q').forEach(function (q) {
+    q.querySelectorAll('.opt').forEach(function (b) {
+      b.addEventListener('click', function () {
+        if (q.classList.contains('done')) return;
+        q.classList.add('done'); done++;
+        var right = q.querySelector('.opt[data-c]');
+        right.classList.add('right');
+        if (b === right) { got++; } else { b.classList.add('wrong'); }
+        if (scoreEl) scoreEl.textContent = 'Score: ' + got + ' / ' + total + (done === total ? (got === total ? '. Perfect!' : '. Read the notes again for the ones you missed.') : '');
+      });
+    });
+  });
+
+  // print or save as PDF: open all answers first
+  function openAll() { document.querySelectorAll('details').forEach(function (d) { d.open = true; }); }
+  window.addEventListener('beforeprint', openAll);
+  document.querySelectorAll('[data-print]').forEach(function (b) {
+    b.addEventListener('click', function () { openAll(); window.print(); });
+  });
+})();
+
+
+</script>
+<script>
+/* MT Classes shared runtime for notes pages: helpers, PYQ year filter, practice reveal, star store */
+(function () {
+  function $(id) { return document.getElementById(id); }
+  function fmt(x, d) { d = d === undefined ? 2 : d; if (!isFinite(x)) return '∞'; var s = (+x).toFixed(d); if (s.indexOf('.') >= 0) s = s.replace(/0+$/, '').replace(/\.$/, ''); s = s === '-0' ? '0' : s; return s.replace('-', '−'); }
+  function segPick(seg, cb) { if (!seg) return; seg.querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () { seg.querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); }); cb(b); }); }); }
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function rint(a, b) { return a + Math.floor(Math.random() * (b - a + 1)); }
+  function gcd(a, b) { a = Math.abs(a); b = Math.abs(b); while (b) { var t = a % b; a = b; b = t; } return a; }
+  function frac(n, d) { if (d < 0) { n = -n; d = -d; } var g = gcd(n, d) || 1; n /= g; d /= g; return d === 1 ? fmt(n, 0) : fmt(n, 0) + '/' + d; }
+  function stars(key, max, totalId, title) {
+    var st = {};
+    try { st = JSON.parse(localStorage.getItem(key) || '{}') || {}; } catch (e) { st = {}; }
+    function show() { var t = 0, mx = 0; for (var k in max) { mx += max[k]; t += st[k] || 0; } var el = $(totalId); if (el) el.textContent = '⭐ ' + t + ' / ' + mx + (t === mx ? ' · ' + title + '! 🏆' : ''); }
+    show();
+    return {
+      award: function (g, n) { n = Math.min(max[g], n); if ((st[g] || 0) >= n) return; st[g] = n; try { localStorage.setItem(key, JSON.stringify(st)); } catch (e) {} show(); },
+      forScore: function (got, total) { var f = got / total; return f === 1 ? 5 : f >= .85 ? 4 : f >= .7 ? 3 : f >= .5 ? 2 : got > 0 ? 1 : 0; }
+    };
+  }
+  // generic MCQ round runner used by games: qs = [{q, opts:[..], a:index, why}]
+  function mcqGame(o) {
+    var i = 0, got = 0, list = [], timer = null, left = 0;
+    function end(msg) { if (timer) clearInterval(timer); timer = null; $(o.q).innerHTML = msg; $(o.opts).innerHTML = ''; $(o.start).style.display = ''; $(o.start).textContent = 'Play again'; }
+    function next() {
+      if (i >= list.length) { var s = o.stars.forScore(got, list.length); o.stars.award(o.id, s); end('🏁 Score <b>' + got + ' / ' + list.length + '</b> · ' + '⭐'.repeat(s) + (s === 5 ? ' Perfect!' : '')); return; }
+      var it = list[i], ord = shuffle(it.opts.map(function (t, k) { return k; }));
+      $(o.q).innerHTML = '<span class="gnum">' + (i + 1) + '/' + list.length + '</span> ' + it.q;
+      $(o.opts).innerHTML = ord.map(function (k) { return '<button type="button" class="opt" data-k="' + k + '">' + it.opts[k] + '</button>'; }).join('');
+      $(o.opts).querySelectorAll('button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          if ($(o.opts).dataset.lock) return; $(o.opts).dataset.lock = 1;
+          var ok = +b.dataset.k === it.a; if (ok) got++;
+          b.classList.add(ok ? 'right' : 'wrong');
+          if (!ok) $(o.opts).querySelector('[data-k="' + it.a + '"]').classList.add('right');
+          $(o.out).innerHTML = (ok ? '✅ ' : '❌ ') + (it.why || '');
+          setTimeout(function () { delete $(o.opts).dataset.lock; i++; next(); }, ok ? 900 : 2200);
+        });
+      });
+    }
+    $(o.start).addEventListener('click', function () {
+      list = shuffle(o.bank()).slice(0, o.n || 10); i = 0; got = 0; $(o.out).innerHTML = ''; $(o.start).style.display = 'none';
+      if (o.time) { left = o.time; if (timer) clearInterval(timer); timer = setInterval(function () { left--; $(o.out).dataset.t = left; var t = $(o.timer); if (t) t.textContent = '⏱ ' + left + ' s'; if (left <= 0) { var s = o.stars.forScore(got, list.length); o.stars.award(o.id, s); end('⏰ Time up! Score <b>' + got + ' / ' + list.length + '</b> · ' + '⭐'.repeat(s)); } }, 1000); }
+      next();
+    });
+  }
+  window.MTC = { $: $, fmt: fmt, segPick: segPick, shuffle: shuffle, rint: rint, gcd: gcd, frac: frac, stars: stars, mcqGame: mcqGame };
+  // PYQ year filter
+  segPick($('pyq-seg'), function (b) { var y = b.dataset.y; document.querySelectorAll('.pyq').forEach(function (p) { p.style.display = (y === 'all' || p.dataset.y === y) ? '' : 'none'; }); });
+})();
+
+</script>
+<script>
+/* MSVG: SVG diagram generators for Class 10 Maths notes (works in Node at build time and in the browser for labs) */
+(function (root) {
+  var F = "font-family=\"Mukta,sans-serif\"";
+  var COL = { ink: '#0E2148', grid: '#E3E9F3', axis: '#33415C', blue: '#1E88E5', red: '#E53935', green: '#2E9E5B', violet: '#7C5CD6', orange: '#F97316', teal: '#0F9D8F', rose: '#D6407A', gold: '#F59E0B', muted: '#5B6475' };
+  function r2(x) { return Math.round(x * 100) / 100; }
+  function esc(s) { return String(s).replace(/&(?!#?\w+;)/g, '&amp;').replace(/</g, '&lt;'); }
+  function txt(x, y, t, o) {
+    o = o || {};
+    return '<text x="' + r2(x) + '" y="' + r2(y) + '" font-size="' + (o.s || 14) + '" fill="' + (o.c || COL.ink) + '" text-anchor="' + (o.a || 'start') + '"' + (o.w ? ' font-weight="' + o.w + '"' : ' font-weight="700"') + (o.i ? ' font-style="italic"' : '') + (o.halo ? ' paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round"' : '') + '>' + t + '</text>';
+  }
+  function open(W, H, aria, extra) { return '<svg class="dg' + (extra ? ' ' + extra : '') + '" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(aria || 'Diagram') + '" ' + F + '>'; }
+  function line(x1, y1, x2, y2, c, w, dash, extra) { return '<line x1="' + r2(x1) + '" y1="' + r2(y1) + '" x2="' + r2(x2) + '" y2="' + r2(y2) + '" stroke="' + (c || COL.ink) + '" stroke-width="' + (w || 2) + '"' + (dash ? ' stroke-dasharray="' + dash + '"' : '') + ' stroke-linecap="round"' + (extra || '') + '/>'; }
+  function dot(x, y, c, r) { return '<circle cx="' + r2(x) + '" cy="' + r2(y) + '" r="' + (r || 5) + '" fill="' + (c || COL.ink) + '" stroke="#fff" stroke-width="2"/>'; }
+  var arrowN = 0;
+  function arrowDef(c) { var id = 'ar' + (arrowN++) + Math.floor(Math.random() * 1e6); return { id: id, def: '<marker id="' + id + '" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="' + c + '"/></marker>' }; }
+
+  /* Coordinate plane.
+     o: {W,H,x:[min,max],y:[min,max],step, curves:[{f,c,w,label,lx,dash}], lines:[{p:[x1,y1],q:[x2,y2],c,label,ext}],
+         pts:[{x,y,l,c,pos:'ne'|'nw'|'se'|'sw'|'n'|'s'|'e'|'w'}], polys:[{pts:[[x,y]..],fill,c}], segs:[{p,q,c,dash,w}], aria, title, labels:true} */
+  function plane(o) {
+    var W = o.W || 520, H = o.H || 400, pad = o.pad || 26;
+    var x0 = o.x[0], x1 = o.x[1], y0 = o.y[0], y1 = o.y[1];
+    var sx = (W - 2 * pad) / (x1 - x0), sy = (H - 2 * pad) / (y1 - y0);
+    if (o.equal) { var s = Math.min(sx, sy); sx = sy = s; }
+    var ox = pad - x0 * sx, oy = H - pad + y0 * sy;
+    if (o.equal) { ox += ((W - 2 * pad) - (x1 - x0) * sx) / 2; oy -= ((H - 2 * pad) - (y1 - y0) * sy) / 2; }
+    function X(x) { return ox + x * sx; } function Y(y) { return oy - y * sy; }
+    var st = o.step || 1, out = open(W, H, o.aria, o.cls);
+    out += '<rect width="' + W + '" height="' + H + '" rx="14" fill="#FBFDFF"/>';
+    var g = '';
+    for (var gx = Math.ceil(x0 / st) * st; gx <= x1 + 1e-9; gx += st) g += line(X(gx), Y(y0), X(gx), Y(y1), COL.grid, 1);
+    var sty = o.ystep || st; for (var gy = Math.ceil(y0 / sty) * sty; gy <= y1 + 1e-9; gy += sty) g += line(X(x0), Y(gy), X(x1), Y(gy), COL.grid, 1);
+    out += g;
+    var A = arrowDef(COL.axis);
+    out += '<defs>' + A.def + '</defs>';
+    if (y0 <= 0 && y1 >= 0) out += line(X(x0), Y(0), X(x1) + 4, Y(0), COL.axis, 2, null, ' marker-end="url(#' + A.id + ')"') + txt(X(x1) - 4, Y(0) - 8, 'X', { a: 'end', c: COL.axis, s: 13 });
+    if (x0 <= 0 && x1 >= 0) out += line(X(0), Y(y0), X(0), Y(y1) - 4, COL.axis, 2, null, ' marker-end="url(#' + A.id + ')"') + txt(X(0) + 8, Y(y1) + 12, 'Y', { c: COL.axis, s: 13 });
+    if (o.labels !== false) {
+      var ls = o.lstep || st;
+      for (var lx = Math.ceil(x0 / ls) * ls; lx <= x1 - 1e-9; lx += ls) if (Math.abs(lx) > 1e-9) out += txt(X(lx), Y(0) + 16, fmtN(lx), { a: 'middle', s: 11, c: COL.muted, w: 600 });
+      var lsy = o.ylstep || ls; for (var ly = Math.ceil(y0 / lsy) * lsy; ly <= y1 - 1e-9; ly += lsy) if (Math.abs(ly) > 1e-9) out += txt(X(0) - 6, Y(ly) + 4, fmtN(ly), { a: 'end', s: 11, c: COL.muted, w: 600 });
+      if (x0 <= 0 && x1 >= 0 && y0 <= 0 && y1 >= 0) out += txt(X(0) - 6, Y(0) + 15, 'O', { a: 'end', s: 12, c: COL.muted });
+    }
+    out += '<clipPath id="clp' + A.id + '"><rect x="' + X(x0) + '" y="' + Y(y1) + '" width="' + (X(x1) - X(x0)) + '" height="' + (Y(y0) - Y(y1)) + '"/></clipPath><g clip-path="url(#clp' + A.id + ')">';
+    (o.polys || []).forEach(function (p) { out += '<polygon points="' + p.pts.map(function (q) { return r2(X(q[0])) + ',' + r2(Y(q[1])); }).join(' ') + '" fill="' + (p.fill || 'rgba(30,136,229,.15)') + '" stroke="' + (p.c || 'none') + '" stroke-width="2"/>'; });
+    (o.curves || []).forEach(function (cv) {
+      var d = '', n = 240, pen = false;
+      for (var i = 0; i <= n; i++) {
+        var x = x0 + (x1 - x0) * i / n, y = cv.f(x);
+        if (!isFinite(y) || y > y1 + (y1 - y0) || y < y0 - (y1 - y0)) { pen = false; continue; }
+        d += (pen ? 'L' : 'M') + r2(X(x)) + ' ' + r2(Y(y)); pen = true;
+      }
+      out += '<path d="' + d + '" fill="none" stroke="' + (cv.c || COL.blue) + '" stroke-width="' + (cv.w || 3) + '"' + (cv.dash ? ' stroke-dasharray="' + cv.dash + '"' : '') + ' stroke-linejoin="round"/>';
+    });
+    (o.lines || []).forEach(function (L) {
+      // infinite line through p and q, clipped by the box
+      var p = L.p, q = L.q, dx = q[0] - p[0], dy = q[1] - p[1], big = 1000;
+      out += line(X(p[0] - dx * big), Y(p[1] - dy * big), X(p[0] + dx * big), Y(p[1] + dy * big), L.c || COL.red, L.w || 3, L.dash);
+    });
+    (o.segs || []).forEach(function (S) { out += line(X(S.p[0]), Y(S.p[1]), X(S.q[0]), Y(S.q[1]), S.c || COL.ink, S.w || 2.5, S.dash); });
+    out += '</g>';
+    (o.curves || []).concat(o.lines || []).forEach(function (cv) {
+      if (!cv.label) return; var lx = cv.lx, ly = cv.ly;
+      if (lx === undefined) return;
+      if (ly === undefined) ly = cv.f(lx);
+      out += txt(X(lx), Y(ly), cv.label, { c: cv.c || COL.blue, s: cv.ls || 14, halo: true, a: cv.la || 'start' });
+    });
+    (o.pts || []).forEach(function (P) {
+      if (!P.nodot) out += dot(X(P.x), Y(P.y), P.c || COL.ink, P.r);
+      if (P.l) {
+        var pos = P.pos || 'ne', dx = pos.indexOf('e') >= 0 ? 9 : pos.indexOf('w') >= 0 ? -9 : 0, dy = pos.indexOf('n') >= 0 ? -10 : pos.indexOf('s') >= 0 ? 20 : 5;
+        out += txt(X(P.x) + dx, Y(P.y) + dy, P.l, { a: dx > 0 ? 'start' : dx < 0 ? 'end' : 'middle', c: P.lc || P.c || COL.ink, s: P.s || 13, halo: true });
+      }
+    });
+    if (o.title) out += txt(W / 2, 18, o.title, { a: 'middle', s: 14, c: COL.ink });
+    out += (o.extra ? o.extra({ X: X, Y: Y }) : '') + '</svg>';
+    return out;
+  }
+  function fmtN(v) { var s = (Math.round(v * 100) / 100).toString(); return s.replace('-', '−'); }
+
+  /* angle arc at vertex V between directions to A and B (screen coords) */
+  function arc(V, A, B, r, c, label, lr) {
+    var a1 = Math.atan2(A[1] - V[1], A[0] - V[0]), a2 = Math.atan2(B[1] - V[1], B[0] - V[0]);
+    var d = a2 - a1; while (d <= -Math.PI) d += 2 * Math.PI; while (d > Math.PI) d -= 2 * Math.PI;
+    var sweep = d > 0 ? 1 : 0;
+    var p1 = [V[0] + r * Math.cos(a1), V[1] + r * Math.sin(a1)], p2 = [V[0] + r * Math.cos(a1 + d), V[1] + r * Math.sin(a1 + d)];
+    var s = '<path d="M' + r2(p1[0]) + ' ' + r2(p1[1]) + ' A' + r + ' ' + r + ' 0 0 ' + sweep + ' ' + r2(p2[0]) + ' ' + r2(p2[1]) + '" fill="none" stroke="' + (c || COL.orange) + '" stroke-width="2.5"/>';
+    if (label) { var m = a1 + d / 2, R = lr || r + 14; s += txt(V[0] + R * Math.cos(m), V[1] + R * Math.sin(m) + 5, label, { a: 'middle', c: c || COL.orange, s: 13 }); }
+    return s;
+  }
+  function rightMark(V, A, B, s) {
+    s = s || 12;
+    var ua = unit(V, A), ub = unit(V, B);
+    var p1 = [V[0] + ua[0] * s, V[1] + ua[1] * s], p3 = [V[0] + ub[0] * s, V[1] + ub[1] * s], p2 = [p1[0] + ub[0] * s, p1[1] + ub[1] * s];
+    return '<path d="M' + r2(p1[0]) + ' ' + r2(p1[1]) + ' L' + r2(p2[0]) + ' ' + r2(p2[1]) + ' L' + r2(p3[0]) + ' ' + r2(p3[1]) + '" fill="none" stroke="' + COL.ink + '" stroke-width="1.8"/>';
+  }
+  function unit(P, Q) { var dx = Q[0] - P[0], dy = Q[1] - P[1], L = Math.hypot(dx, dy) || 1; return [dx / L, dy / L]; }
+  function lerp(P, Q, t) { return [P[0] + (Q[0] - P[0]) * t, P[1] + (Q[1] - P[1]) * t]; }
+  /* label placed outside a polygon vertex */
+  function vlab(P, C, t, o) { var u = unit(C, P); return txt(P[0] + u[0] * 16, P[1] + u[1] * 16 + 5, t, Object.assign({ a: 'middle', s: 15 }, o || {})); }
+  /* side label: midpoint pushed away from centroid */
+  function slab(P, Q, C, t, o) { var M = lerp(P, Q, 0.5), u = unit(C, M); return txt(M[0] + u[0] * 15, M[1] + u[1] * 15 + 5, t, Object.assign({ a: 'middle', s: 13.5, c: COL.muted, halo: true }, o || {})); }
+  function ticks(P, Q, n, c) { var M = lerp(P, Q, 0.5), u = unit(P, Q), nx = -u[1], ny = u[0], s = ''; for (var i = 0; i < n; i++) { var o = (i - (n - 1) / 2) * 5; var cx = M[0] + u[0] * o, cy = M[1] + u[1] * o; s += line(cx - nx * 6, cy - ny * 6, cx + nx * 6, cy + ny * 6, c || COL.ink, 2); } return s; }
+  function poly(pts, fill, c, w) { return '<polygon points="' + pts.map(function (p) { return r2(p[0]) + ',' + r2(p[1]); }).join(' ') + '" fill="' + (fill || 'none') + '" stroke="' + (c || COL.ink) + '" stroke-width="' + (w || 2.5) + '" stroke-linejoin="round"/>'; }
+  function centroid(pts) { var x = 0, y = 0; pts.forEach(function (p) { x += p[0]; y += p[1]; }); return [x / pts.length, y / pts.length]; }
+
+  /* Heights and distances scene.
+     o: {W,H, h (px height of object), d (px horizontal), kind:'tower'|'tree'|'building'|'kite'|'pole', angle label, obs:'person'|'none', depression:true, labels:{h:'h', d:'x', hyp:''}, ang:'60°'} */
+  function scene(o) {
+    var W = o.W || 560, H = o.H || 320, g = H - 46, ox = o.ox || 90, h = o.h || 200, d = o.d || 320, eye = o.eye || 0;
+    var Tx = ox + d, top = g - h, s = open(W, H, o.aria || 'Heights and distances diagram', o.cls);
+    s += '<defs><linearGradient id="sky' + (o.id || '') + '" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#CFE8FF"/><stop offset="1" stop-color="#F4FAFF"/></linearGradient></defs>';
+    s += '<rect width="' + W + '" height="' + H + '" rx="14" fill="url(#sky' + (o.id || '') + ')"/>';
+    s += '<rect x="0" y="' + g + '" width="' + W + '" height="' + (H - g) + '" fill="#CFE9C4"/>' + line(0, g, W, g, '#6B8F4E', 2);
+    // object
+    var k = o.kind || 'tower';
+    if (k === 'tower') s += '<path d="M' + (Tx - 16) + ' ' + g + ' L' + (Tx - 7) + ' ' + top + ' L' + (Tx + 7) + ' ' + top + ' L' + (Tx + 16) + ' ' + g + 'Z" fill="#B0BEC5" stroke="#546E7A" stroke-width="2"/>' + line(Tx - 12, g - h * 0.33, Tx + 12, g - h * 0.33, '#546E7A', 1.5) + line(Tx - 10, g - h * 0.66, Tx + 10, g - h * 0.66, '#546E7A', 1.5) + '<circle cx="' + Tx + '" cy="' + (top - 6) + '" r="6" fill="#E53935"/>';
+    else if (k === 'building') s += '<rect x="' + (Tx - 30) + '" y="' + top + '" width="60" height="' + h + '" fill="#FFE0B2" stroke="#A1662F" stroke-width="2"/>' + (function () { var w = ''; for (var yy = top + 12; yy < g - 20; yy += 26) { w += '<rect x="' + (Tx - 20) + '" y="' + yy + '" width="14" height="14" fill="#90CAF9"/><rect x="' + (Tx + 6) + '" y="' + yy + '" width="14" height="14" fill="#90CAF9"/>'; } return w; })();
+    else if (k === 'tree') s += '<rect x="' + (Tx - 6) + '" y="' + (top + h * 0.35) + '" width="12" height="' + (h * 0.65) + '" fill="#8D6E63"/><ellipse cx="' + Tx + '" cy="' + (top + h * 0.25) + '" rx="' + (h * 0.22) + '" ry="' + (h * 0.27) + '" fill="#43A047"/>';
+    else if (k === 'pole') s += line(Tx, g, Tx, top, '#455A64', 6);
+    else if (k === 'lighthouse') s += '<path d="M' + (Tx - 18) + ' ' + g + ' L' + (Tx - 9) + ' ' + (top + 14) + ' L' + (Tx + 9) + ' ' + (top + 14) + ' L' + (Tx + 18) + ' ' + g + 'Z" fill="#fff" stroke="#B71C1C" stroke-width="2"/><rect x="' + (Tx - 10) + '" y="' + top + '" width="20" height="14" fill="#FFD54F" stroke="#B71C1C" stroke-width="2"/>' + line(Tx - 14, g - h * 0.3, Tx + 14, g - h * 0.3, '#E53935', 7) + line(Tx - 12, g - h * 0.6, Tx + 12, g - h * 0.6, '#E53935', 7);
+    else if (k === 'kite') s += '<path d="M' + Tx + ' ' + (top - 16) + ' l12 16 l-12 22 l-12 -22z" fill="#E53935" stroke="#7F0000" stroke-width="1.5"/><path d="M' + Tx + ' ' + (top + 22) + ' q6 12 -4 20 q-8 8 2 18" fill="none" stroke="#7F0000" stroke-width="1.5"/>';
+    // observer
+    var Ox = ox, Oy = g - eye;
+    if (o.obs !== 'none') s += '<g transform="translate(' + (ox - 12) + ' ' + (g - 40) + ')"><circle cx="0" cy="6" r="6" fill="#FFCC80" stroke="#6D4C41"/><path d="M0 12 V28 M0 16 L-7 24 M0 16 L7 22 M0 28 L-5 40 M0 28 L5 40" stroke="#37474F" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>';
+    // lines
+    var P = [Ox, g], T = [Tx, top], B = [Tx, g];
+    s += line(P[0], P[1], B[0], B[1], COL.ink, 2.5);
+    s += line(B[0], B[1], T[0], T[1], COL.blue, 3);
+    s += line(P[0], P[1], T[0], T[1], o.string ? '#7F0000' : COL.red, 2.5, o.string ? null : '7 5');
+    s += rightMark(B, P, T, 13);
+    s += arc(P, B, T, 46, COL.orange, o.ang || 'θ', 64);
+    if (o.depression) { s += line(T[0], T[1], T[0] - d * 0.7, T[1], COL.muted, 1.8, '4 4') + arc(T, [T[0] - 50, T[1]], P, 40, COL.violet, o.dep || 'θ', 58); }
+    var L = o.labels || {};
+    if (L.h) s += txt(Tx + 22, (g + top) / 2 + 5, L.h, { c: COL.blue, s: 15, halo: true });
+    if (L.d) s += txt((Ox + Tx) / 2, g + 22, L.d, { a: 'middle', s: 15, halo: true });
+    if (L.hyp) { var M = lerp(P, T, 0.5); s += txt(M[0] - 12, M[1] - 10, L.hyp, { a: 'end', c: COL.red, s: 14, halo: true }); }
+    s += txt(Ox - 6, g + 22, L.A || 'A', { a: 'end', s: 15 }) + txt(Tx + 8, g + 22, L.B || 'B', { s: 15 }) + txt(Tx + 12, top - 2, L.C || 'C', { s: 15 });
+    if (o.title) s += txt(W / 2, 22, o.title, { a: 'middle', s: 15 });
+    return s + (o.extra || '') + '</svg>';
+  }
+
+  var MSVG = { COL: COL, txt: txt, open: open, line: line, dot: dot, plane: plane, arc: arc, rightMark: rightMark, unit: unit, lerp: lerp, vlab: vlab, slab: slab, ticks: ticks, poly: poly, centroid: centroid, scene: scene, r2: r2, esc: esc, arrowDef: arrowDef, fmtN: fmtN };
+  if (typeof module !== 'undefined' && module.exports) module.exports = MSVG; else root.MSVG = MSVG;
+})(this);
+
+</script>
+<script>
+(function () {
+  var $ = MTC.$, segPick = MTC.segPick, rint = MTC.rint, gcd = MTC.gcd;
+  function F(n, d) { if (d < 0) { n = -n; d = -d; } var g = gcd(n, d) || 1; return [n / g, d / g]; }
+  function S(f) { return (f[1] === 1 ? String(f[0]) : f[0] + '/' + f[1]).replace(/-/g, '−'); }
+  function parse(s) {
+    s = String(s).replace(/−/g, '-').replace(/\s/g, '');
+    var m = s.match(/^(-?\d+)(?:\/(-?\d+))?$/); if (m) { var d = m[2] ? +m[2] : 1; return d === 0 ? null : F(+m[1], d); }
+    m = s.match(/^(-?)(\d*)\.(\d+)$/); if (m) { var k = Math.pow(10, m[3].length); return F((m[1] ? -1 : 1) * (+(m[2] || 0) * k + +m[3]), k); }
+    return null;
+  }
+  function factors(n) { var out = [], p = 2; n = Math.abs(n); while (n > 1 && p * p <= n) { while (n % p === 0) { out.push(p); n /= p; } p++; } if (n > 1) out.push(n); return out; }
+  function pf(n) { var f = factors(n), c = {}; f.forEach(function (p) { c[p] = (c[p] || 0) + 1; }); return Object.keys(c).map(function (p) { return p + (c[p] > 1 ? '<sup>' + c[p] + '</sup>' : ''); }).join(' × ') || '1'; }
+  function kind(f) { var q = f[1]; while (q % 2 === 0) q /= 2; while (q % 5 === 0) q /= 5; return q === 1 ? 'terminating' : 'repeating'; }
+
+  // ---------- Lab 1: fraction calculator ----------
+  (function () {
+    if (!$('lab-fc')) return;
+    var op = '+';
+    function run() {
+      var a = parse($('fc-a').value), b = parse($('fc-b').value), o = '';
+      if (!a || !b) { $('fc-out').innerHTML = 'Type numbers like 7/12, −4/7, 3 or 0.25 (denominator not 0).'; return; }
+      var r;
+      if (op === '+' || op === '-') {
+        var L = a[1] / gcd(a[1], b[1]) * b[1], x = a[0] * (L / a[1]), y = b[0] * (L / b[1]);
+        o += '<p>LCM of ' + a[1] + ' and ' + b[1] + ' = ' + L + '</p><p>' + S(a) + ' = ' + x + '/' + L + ', ' + S(b) + ' = ' + y + '/' + L + '</p>'.replace(/-/g, '−');
+        r = F(op === '+' ? x + y : x - y, L);
+        o += '<p>(' + x + (op === '+' ? ' + ' : ' − ') + (y < 0 ? '(' + y + ')' : y) + ')/' + L + ' = ' + (op === '+' ? x + y : x - y) + '/' + L + ' = <b>' + S(r) + '</b></p>';
+      } else if (op === '*') { r = F(a[0] * b[0], a[1] * b[1]); o += '<p>(' + a[0] + ' × ' + b[0] + ')/(' + a[1] + ' × ' + b[1] + ') = ' + a[0] * b[0] + '/' + a[1] * b[1] + ' = <b>' + S(r) + '</b></p>'; }
+      else if (op === '/') { if (b[0] === 0) { $('fc-out').innerHTML = '<p>Division by 0 is not defined.</p>'; return; } r = F(a[0] * b[1], a[1] * b[0]); o += '<p>Flip the second: ' + S(a) + ' × ' + S([b[1], b[0]]) + ' = ' + a[0] * b[1] + '/' + a[1] * b[0] + ' = <b>' + S(r) + '</b></p>'; }
+      else { r = F(a[0] * b[1] + b[0] * a[1], 2 * a[1] * b[1]); o += '<p>Average: (' + S(a) + ' + ' + S(b) + ') ÷ 2 = <b>' + S(r) + '</b>, which lies exactly half-way between them.</p>'; }
+      o = o.replace(/(\d)-(\d)/g, '$1−$2');
+      o += '<p class="muted">Decimal: ' + (r[0] / r[1]).toFixed(6).replace(/0+$/, '').replace(/\.$/, '') + ' (' + kind(r) + ', denominator ' + pf(r[1]) + ')</p>';
+      $('fc-out').innerHTML = o;
+    }
+    ['fc-a', 'fc-b'].forEach(function (id) { $(id).addEventListener('input', run); });
+    segPick($('fc-op'), function (b) { op = b.dataset.v; run(); });
+    run();
+  })();
+
+  // ---------- Lab 2: decimal detective ----------
+  (function () {
+    if (!$('lab-dd')) return;
+    function run() {
+      var p = Math.round(+$('dd-p').value || 0), q = Math.round(+$('dd-q').value || 0);
+      if (!q) { $('dd-out').innerHTML = 'q cannot be 0.'; return; }
+      var f = F(p, q), neg = f[0] < 0, n = Math.abs(f[0]), d = f[1];
+      var o = '<p>Lowest form: <b>' + S(f) + '</b>. Denominator ' + d + ' = ' + pf(d) + '.</p>';
+      o += '<p>Prediction: ' + (kind(f) === 'terminating' ? 'only 2s and 5s ⇒ <b>terminating</b>.' : 'has a prime other than 2 and 5 ⇒ <b>repeating</b>.') + '</p>';
+      var whole = Math.floor(n / d), r = n % d, seen = {}, digits = '', rems = [], start = -1;
+      while (r !== 0 && digits.length < 60) { if (seen[r] !== undefined) { start = seen[r]; break; } seen[r] = digits.length; rems.push(r); r *= 10; digits += Math.floor(r / d); r = r % d; }
+      var dec = (neg ? '−' : '') + whole + (digits ? '.' : '') + (start < 0 ? digits : digits.slice(0, start) + '<span class="ov">' + digits.slice(start) + '</span>');
+      o += '<p>Long division remainders: ' + rems.slice(0, 24).join(', ') + (rems.length > 24 ? ', …' : '') + (start >= 0 ? ' → remainder ' + rems[start] + ' comes back, so the digits loop.' : r === 0 ? ' → remainder 0, the division stops.' : '') + '</p>';
+      o += '<p>' + S(f) + ' = <b>' + dec + '</b>' + (start >= 0 ? ' (block of ' + (digits.length - start) + ' digit' + (digits.length - start > 1 ? 's' : '') + ')' : '') + '</p>';
+      if (start === 0 && digits.length - start === d - 1) o += '<p class="muted">Block length is ' + (d - 1) + ' = q − 1: a candidate cyclic number!</p>';
+      $('dd-out').innerHTML = o;
+    }
+    ['dd-p', 'dd-q'].forEach(function (id) { $(id).addEventListener('input', run); });
+    segPick($('dd-quick'), function (b) { var v = b.dataset.v.split(','); $('dd-p').value = v[0]; $('dd-q').value = v[1]; run(); });
+    run();
+  })();
+
+  // ---------- Lab 3: recurring decimal → p/q ----------
+  (function () {
+    if (!$('lab-cv')) return;
+    function run() {
+      var I = ($('cv-i').value || '0').replace(/\D/g, '') || '0', N = $('cv-n').value.replace(/\D/g, ''), R = $('cv-r').value.replace(/\D/g, '');
+      if (!R) { $('cv-out').innerHTML = 'Type the repeating block (at least one digit).'; return; }
+      var m = N.length, k = R.length, A = +(I + N + R), B = +(I + N), den = Math.pow(10, m) * (Math.pow(10, k) - 1), f = F(A - B, den);
+      var show = I + '.' + N + '<span class="ov">' + R + '</span>', tail = R + R + '…';
+      var o = '<p>x = ' + show + ' = ' + I + '.' + N + tail + '</p>';
+      if (m) o += '<p>× 10<sup>' + m + '</sup>: ' + Math.pow(10, m) + 'x = ' + B + '.' + tail + '</p>';
+      o += '<p>× 10<sup>' + (m + k) + '</sup>: ' + Math.pow(10, m + k) + 'x = ' + A + '.' + tail + '</p>';
+      o += '<p>Subtract: ' + den + 'x = ' + A + ' − ' + B + ' = ' + (A - B) + '</p>';
+      o += '<p>x = ' + (A - B) + '/' + den + ' = <b>' + S(f) + '</b></p>';
+      $('cv-out').innerHTML = o;
+    }
+    ['cv-i', 'cv-n', 'cv-r'].forEach(function (id) { $(id).addEventListener('input', run); });
+    segPick($('cv-quick'), function (b) { var v = b.dataset.v.split(','); $('cv-i').value = v[0]; $('cv-n').value = v[1]; $('cv-r').value = v[2]; run(); });
+    run();
+  })();
+
+  // ================= games =================
+  var ST = MTC.stars('mt-numbers9-stars', { sg: 5, ri: 5, tr: 5 }, 'ga-total', 'Number Master');
+  function uniq(arr, filler) { var u = arr.filter(function (v, k) { return arr.indexOf(v) === k; }); var t = 1; while (u.length < 4) { u.push(filler(t++)); u = u.filter(function (v, k) { return u.indexOf(v) === k; }); } return u.slice(0, 4); }
+  function Z(x) { return String(x).replace('-', '−'); }
+  function B(x) { return x < 0 ? '(' + Z(x) + ')' : Z(x); }
+
+  MTC.mcqGame({ id: 'sg', q: 'gs-q', opts: 'gs-opts', out: 'gs-out', start: 'gs-start', timer: 'gs-t', time: 60, n: 12, stars: ST, bank: function () {
+    var out = [];
+    for (var i = 0; i < 16; i++) {
+      var a = rint(-12, 12) || -4, b = rint(-12, 12) || 5, t = i % 3, ans, q;
+      if (t === 0) { ans = a * b; q = B(a) + ' × ' + B(b); } else if (t === 1) { ans = a + b; q = B(a) + ' + ' + B(b); } else { ans = a - b; q = B(a) + ' − ' + B(b); }
+      out.push({ q: q + ' = ?', opts: uniq([Z(ans), Z(-ans || 1), Z(t === 0 ? a + b : a * b), Z(ans + (t === 0 ? a : 2))], function (k) { return Z(ans + k + 2); }), a: 0, why: t === 0 ? (a * b >= 0 ? 'Same signs ⇒ fortune (+).' : 'Different signs ⇒ debt (−).') : t === 2 ? 'Subtracting ' + B(b) + ' is adding ' + B(-b) + '.' : 'Combine the fortunes and debts.' });
+    }
+    return out;
+  } });
+
+  MTC.mcqGame({ id: 'ri', q: 'gi-q', opts: 'gi-opts', out: 'gi-out', start: 'gi-start', n: 10, stars: ST, bank: function () {
+    var R = [['√81', '= 9'], ['√49', '= 7'], ['0.333…', '= 1/3'], ['22/7', 'a fraction'], ['−5/8', 'p/q'], ['0.<span class="ov">142857</span>', 'repeating'], ['3.1416', 'terminating'], ['√(9/16)', '= 3/4'], ['0', '= 0/1'], ['2.<span class="ov">45</span>', 'repeating'], ['√0.25', '= 0.5'], ['−17', '= −17/1']];
+    var I = [['√2', 'not a perfect square'], ['√12', '= 2√3'], ['π', 'proved by Lambert'], ['√5', 'prime under root'], ['1.0100100010…', 'no repeating block'], ['√10', 'not a perfect square'], ['3 + √2', 'rational + irrational'], ['√3/2', 'irrational ÷ rational'], ['0.12112111211112…', 'never repeats']];
+    var out = [];
+    for (var i = 0; i < 14; i++) { var isR = rint(0, 1), p = isR ? R[rint(0, R.length - 1)] : I[rint(0, I.length - 1)]; out.push({ q: 'Is ' + p[0] + ' rational or irrational?', opts: isR ? ['Rational', 'Irrational'] : ['Irrational', 'Rational'], a: 0, why: (isR ? 'Rational: ' : 'Irrational: ') + p[1] }); }
+    return out;
+  } });
+
+  MTC.mcqGame({ id: 'tr', q: 'gt-q', opts: 'gt-opts', out: 'gt-out', start: 'gt-start', n: 10, stars: ST, bank: function () {
+    var dens = [2, 4, 5, 8, 10, 16, 20, 25, 40, 50, 125, 250, 3, 6, 7, 9, 11, 12, 13, 15, 18, 21, 30, 45], out = [];
+    for (var i = 0; i < 14; i++) {
+      var d = dens[rint(0, dens.length - 1)], p = rint(1, 3 * d); if (p % d === 0) p++;
+      var f = F(p, d), k = kind(f);
+      out.push({ q: p + '/' + d + ' has a … decimal', opts: k === 'terminating' ? ['terminating', 'repeating'] : ['repeating', 'terminating'], a: 0, why: 'Lowest form ' + S(f) + ', denominator ' + pf(f[1]).replace(/<\/?sup>/g, '') + (k === 'terminating' ? ': only 2s and 5s.' : ': has another prime.') });
+    }
+    return out;
+  } });
+})();
+
+</script>
+<script src="/assets/js/notes-kit.js" defer></script>
+</body>
+</html>
