@@ -14,6 +14,14 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 9 · Work, Energy and Simple Machines · DETAILED lesson Part 4, hosted on this site
+  { src: "videos/class9-science-work-energy-and-simple-machines-part4-detailed.mp4", poster: "videos/class9-science-work-energy-and-simple-machines-part4-detailed.jpg", id: "class9-science-work-energy-and-simple-machines-part4-detailed", cls: 9, subject: "Physics", chapter: "Work, Energy and Simple Machines", part: 4, title: "Work, Energy and Simple Machines, detailed Part 4: power and all 15 textbook exercises solved (22 min)" },
+  // Class 9 · Work, Energy and Simple Machines · DETAILED lesson Part 3, hosted on this site
+  { src: "videos/class9-science-work-energy-and-simple-machines-part3-detailed.mp4", poster: "videos/class9-science-work-energy-and-simple-machines-part3-detailed.jpg", id: "class9-science-work-energy-and-simple-machines-part3-detailed", cls: 9, subject: "Physics", chapter: "Work, Energy and Simple Machines", part: 3, title: "Work, Energy and Simple Machines, detailed Part 3: potential energy and conservation of mechanical energy (16 min)" },
+  // Class 9 · Work, Energy and Simple Machines · DETAILED lesson Part 2, hosted on this site
+  { src: "videos/class9-science-work-energy-and-simple-machines-part2-detailed.mp4", poster: "videos/class9-science-work-energy-and-simple-machines-part2-detailed.jpg", id: "class9-science-work-energy-and-simple-machines-part2-detailed", cls: 9, subject: "Physics", chapter: "Work, Energy and Simple Machines", part: 2, title: "Work, Energy and Simple Machines, detailed Part 2: work-energy theorem, forms of energy and kinetic energy (14 min)" },
+  // Class 9 · Work, Energy and Simple Machines · DETAILED lesson Part 1, hosted on this site
+  { src: "videos/class9-science-work-energy-and-simple-machines-part1-detailed.mp4", poster: "videos/class9-science-work-energy-and-simple-machines-part1-detailed.jpg", id: "class9-science-work-energy-and-simple-machines-part1-detailed", cls: 9, subject: "Physics", chapter: "Work, Energy and Simple Machines", part: 1, title: "Work, Energy and Simple Machines, detailed Part 1: work, the joule, zero, positive and negative work (16 min)" },
   // Class 10 · How do Organisms Reproduce? · DETAILED lesson Part 5 (Hinglish audio), hosted on this site
   { src: "videos/class10-science-how-do-organisms-reproduce-part5-detailed-hinglish.mp4", poster: "videos/class10-science-how-do-organisms-reproduce-part5-detailed-hinglish.jpg", id: "class10-science-how-do-organisms-reproduce-part5-detailed-hinglish", cls: 10, subject: "Biology", chapter: "How do Organisms Reproduce?", part: 5, title: "All exercise questions, mind map and quiz, Hinglish (9 min)" },
   // Class 10 · How do Organisms Reproduce? · DETAILED lesson Part 5, hosted on this site
