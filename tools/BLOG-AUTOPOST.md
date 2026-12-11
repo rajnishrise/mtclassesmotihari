@@ -134,6 +134,5 @@ Delete a line when you use it. Add good ideas you notice.
 * Class 9 Science: how to start strong
 * Class 8: Maths habits that make Class 9 and 10 easy
 * Class 11 stream choice after Class 10: Science, Commerce or Arts
-* The second (optional) board exam in May: who should take it
 * परीक्षा के तनाव में बच्चे से कैसे बात करें (parents, Hindi)
 * बोर्ड रिज़ल्ट के बाद: अभिभावकों के लिए ज़रूरी बातें (parents, Hindi)

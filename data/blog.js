@@ -16,6 +16,19 @@ window.MT_BLOG = {
   ],
   posts: [
     {
+      slug: "cbse-class-10-second-board-exam-may-who-should-take",
+      title: "CBSE Class 10 Second Board Exam in May: Who Should Take It",
+      excerpt: "Up to three subjects, and the better of your two scores counts. The rules in simple words, what happened in 2026, and a clear way to decide if the May exam is right for you.",
+      cat: "board-exam",
+      classes: [10],
+      date: "2026-12-11",
+      mins: 5,
+      kicker: "Second exam: yes or no?",
+      icon: "🔁",
+      coverTitle: "CBSE Class 10 Second Board Exam in May: Who Should Take It",
+      tags: ["CBSE second board exam", "two board exams", "improvement exam", "Class 10", "board exam 2027", "Essential Repeat"]
+    },
+    {
       slug: "cbse-class-10-sample-paper-marking-scheme-practice",
       title: "How to Use the CBSE Sample Paper and Marking Scheme for Class 10 Practice",
       excerpt: "The 2026-27 sample papers show exactly how the Maths and Science papers are built. A 4-round method to solve them, mark yourself with the official marking scheme and keep a mistake log.",
