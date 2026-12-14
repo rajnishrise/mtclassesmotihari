@@ -16,6 +16,19 @@ window.MT_BLOG = {
   ],
   posts: [
     {
+      slug: "class-10-light-ray-diagrams-sign-convention",
+      title: "Class 10 Light: Ray Diagrams and Sign Convention for Mirrors and Lenses",
+      excerpt: "The New Cartesian sign convention in one picture, the ray rules, where the image forms for every object position, all the formulas and four fully solved mirror and lens numericals.",
+      cat: "science",
+      classes: [10],
+      date: "2026-12-14",
+      mins: 6,
+      kicker: "Ray diagrams + signs",
+      icon: "🔦",
+      coverTitle: "Class 10 Light: Ray Diagrams and Sign Convention",
+      tags: ["Light Reflection and Refraction", "sign convention", "ray diagrams", "mirror formula", "lens formula", "Class 10 Science"]
+    },
+    {
       slug: "cbse-class-10-second-board-exam-may-who-should-take",
       title: "CBSE Class 10 Second Board Exam in May: Who Should Take It",
       excerpt: "Up to three subjects, and the better of your two scores counts. The rules in simple words, what happened in 2026, and a clear way to decide if the May exam is right for you.",
