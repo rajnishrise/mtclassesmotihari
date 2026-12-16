@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The World of Algorithms Class 9 NCERT Solutions (Ganita Manjari Part II Ch 11), Step by Step | MT Classes Motihari</title>
+<meta name="description" content="Class 9 Maths (NCERT Ganita Manjari Part II) Chapter 11 The World of Algorithms. Detailed step-by-step solutions for Exercise Sets 11.1 to 11.3, every Think and Reflect and all end-of-chapter exercises: column addition, divisors, gcd algorithms, Euclid's subtraction and Aryabhata's division method, prime and prime factorisation algorithms.">
+<meta property="og:title" content="The World of Algorithms Class 9 NCERT Solutions (Ganita Manjari Part II Ch 11), Step by Step | MT Classes Motihari">
+<meta property="og:description" content="Class 9 Maths (NCERT Ganita Manjari Part II) Chapter 11 The World of Algorithms. Detailed step-by-step solutions for Exercise Sets 11.1 to 11.3, every Think and Reflect and all end-of-chapter exercises: column addition, divisors, gcd algorithms, Euclid's subtraction and Aryabhata's division method, prime and prime factorisation algorithms.">
+<meta name="theme-color" content="#0E2148">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root{--navy:#0E2148;--navy2:#2A4A86;--gold:#E3B23C;--goldd:#8A6510;--goldt:#FFF5DA;--bluet:#EAF0FA;--ink:#1D2433;--muted:#5B6475;--line:#D5DDEB;--page:#F4F7FC;--green:#2E7D4F;--greent:#E7F5EC;--violet:#5B3FA8;--violett:#F0EBFB}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 18px/1.65 'Mukta','Noto Sans','Segoe UI',system-ui,sans-serif}
+h1,h2,h3{font-family:'Baloo 2','Mukta',system-ui,sans-serif;color:var(--navy);line-height:1.2;margin:0}
+a{color:var(--navy2)}sup,sub{line-height:0}
+.progress{position:fixed;top:0;left:0;height:4px;width:0;background:var(--gold);z-index:50}
+.hero{background:radial-gradient(120% 140% at 85% 20%,#1D3D7A 0,var(--navy) 55%,#081530 100%);color:#fff}
+.hero-in{max-width:880px;margin:0 auto;padding:24px 20px 54px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:600;color:#E9EEF8;text-decoration:none}
+.brand .mono{width:40px;height:40px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font:800 16px 'Baloo 2',sans-serif;color:var(--gold)}
+.kick{margin:22px 0 0;color:var(--gold);font-weight:700;letter-spacing:.3px}
+.hero h1{color:#fff;font-size:clamp(32px,6vw,54px);font-weight:800;margin:4px 0 8px}
+.hero .sub{color:#CBD6EE;margin:0 0 18px;max-width:60ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;font:700 16px 'Mukta',sans-serif;text-decoration:none;cursor:pointer;border:2px solid var(--gold)}
+.btn.solid{background:var(--gold);color:var(--navy)}.btn.ghost{background:transparent;color:#fff}
+.back{display:inline-block;margin-top:16px;color:#CBD6EE}
+button:focus-visible,a:focus-visible{outline:3px solid #7FB2FF;outline-offset:2px}
+main{max-width:880px;margin:0 auto;padding:0 16px 40px}
+.toc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin:-30px 0 30px;position:relative;box-shadow:0 10px 30px -18px rgba(14,33,72,.45)}
+.toc h2{font-size:21px;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips a{padding:6px 12px;border-radius:999px;background:var(--bluet);color:var(--navy);text-decoration:none;font-weight:600;font-size:16px}
+.chips a small{background:var(--navy);color:#fff;border-radius:999px;padding:0 7px;margin-left:4px;font-size:12px}
+.score{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:14px}
+.meter{flex:1 1 200px;height:10px;background:var(--bluet);border-radius:99px;overflow:hidden}.meter span{display:block;height:100%;width:0;background:linear-gradient(90deg,#3FA56B,#E3B23C);transition:width .3s}
+.score p{margin:0;font-weight:600;color:var(--green)}
+.how{margin-top:10px;font-size:16px;color:var(--muted);background:var(--goldt);border-radius:12px;padding:8px 12px}
+.ex{margin:0 0 34px;scroll-margin-top:10px}
+.exh{display:flex;align-items:baseline;justify-content:space-between;gap:10px;border-bottom:3px solid var(--gold);padding-bottom:6px;margin-bottom:12px}
+.exh h2{font-size:26px}.exh span{color:var(--muted);font-weight:600;white-space:nowrap}
+.exn{color:var(--muted);margin:0 0 12px}
+.q{background:#fff;border:1px solid var(--line);border-left:5px solid var(--navy2);border-radius:14px;padding:14px 16px;margin:0 0 14px;scroll-margin-top:12px}
+.q.solved{border-left-color:#3FA56B}
+.qh{display:flex;gap:12px;align-items:flex-start}
+.qn{flex:none;min-width:36px;height:36px;padding:0 6px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font:800 17px 'Baloo 2',sans-serif}
+.qt{flex:1;font-weight:600}
+.tick{flex:none;width:36px;height:36px;border-radius:50%;border:2px solid var(--line);background:#fff;color:#B8C2D6;font-size:18px;font-weight:800;cursor:pointer}
+.tick.on{background:#3FA56B;border-color:#3FA56B;color:#fff}
+.fig{margin:12px 0 4px;text-align:center}.fig img{max-width:100%;max-height:340px;height:auto;border-radius:10px;border:1px solid var(--line);cursor:zoom-in;background:#fff}
+.fig figcaption{font-size:14px;color:var(--muted)}
+.gvs{display:grid;gap:6px;margin:12px 0 2px}
+.gv{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline;background:var(--bluet);border-radius:10px;padding:6px 10px;font-size:16.5px}
+.gv b{color:var(--navy);min-width:92px;font-family:'Baloo 2',sans-serif}
+.gv>span:not(:last-child)::after{content:" ·";color:var(--muted)}
+.gv.fd{background:var(--goldt)}.gv.fd b{color:var(--goldd)}
+.gv.ky{background:var(--violett)}.gv.ky b{color:var(--violet)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.b{border:2px solid var(--navy2);background:#fff;color:var(--navy2);border-radius:999px;padding:5px 14px;font:700 15.5px 'Mukta',sans-serif;cursor:pointer}
+.b.step{background:var(--navy2);color:#fff}.b.reset{border-color:var(--line);color:var(--muted);padding:3px 12px;font-size:14px}
+.sol{display:none}.q.open .sol{display:block}
+.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.steps li.hide{display:none}
+.st{display:flex;gap:10px;align-items:flex-start;animation:pop .25s ease}
+.sn{flex:none;font:700 13px 'Mukta',sans-serif;background:var(--gold);color:var(--navy);border-radius:999px;padding:2px 9px;margin-top:3px;white-space:nowrap}
+.st div{flex:1;min-width:0;overflow-x:auto}
+.pt{font:800 18px 'Baloo 2',sans-serif;color:var(--navy2);border-top:1px dashed var(--line);padding-top:6px;margin-top:2px}
+.fa{overflow-x:auto;background:var(--greent);border:2px solid #9FD3B3;border-radius:12px;padding:8px 12px;font-weight:600;animation:pop .25s ease}
+.fa>.lb{display:inline-block;background:var(--green);color:#fff;border-radius:999px;padding:0 10px;margin-right:8px;font-size:14px}
+.tip{margin:10px 0 0;background:var(--goldt);border-radius:10px;padding:8px 12px;font-size:16.5px}.tip.hide{display:none}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.15;font-size:.92em;margin:0 2px}
+.fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 3px}.fr>span:last-child{padding:0 3px}
+table.t{border-collapse:collapse;margin:6px 0;font-size:16px}table.t td,table.t th{border:1px solid var(--line);padding:3px 9px;text-align:center}table.t th{background:var(--bluet)}
+.sj{background:#EEF7FF;border:1.5px dashed #8DB8E8;border-radius:12px;padding:8px 12px;font-size:16.5px;animation:pop .25s ease}.sj>.lb{display:inline-block;background:#2A6FB8;color:#fff;border-radius:999px;padding:0 10px;margin-right:8px;font-size:14px;font-weight:700}
+.dg{animation:pop .25s ease}.svg{margin:4px 0;text-align:center;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:8px}.svg svg{max-width:100%;height:auto;font-family:'Mukta',sans-serif}.svg figcaption{font-size:14px;color:var(--muted)}
+.tip.warn{background:#FDECEC;border-left:4px solid #D9534F}
+@keyframes pop{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.foot{color:var(--muted);font-size:15px;text-align:center;margin-top:30px}
+.zoom{position:fixed;inset:0;background:rgba(8,21,48,.88);display:grid;place-items:center;z-index:60;padding:16px;cursor:zoom-out}.zoom[hidden]{display:none}.zoom img{max-width:100%;max-height:100%;background:#fff;border-radius:8px}
+@media(max-width:600px){body{font-size:17px}.q{padding:12px}.gv b{min-width:0;width:100%}.hero-in{padding-bottom:48px}}
+@media print{.no-print,.progress,.tick{display:none!important}.hero{background:none;color:#000}.hero h1,.kick{color:#000!important}.hero .sub{color:#333}.toc{box-shadow:none;margin-top:0}.sol{display:block!important}.steps li.hide,.tip.hide{display:block!important}.st.hide{display:flex!important}.dg,.sj{break-inside:avoid}.q{break-inside:avoid;border-left-width:3px}body{background:#fff;font-size:14px}.fig img{max-height:230px}}</style>
+<!-- SEO:START (made by tools/seo.mjs, do not edit by hand) -->
+<link rel="canonical" href="https://www.mtclassesmotihari.com/notes/class9-maths-world-of-algorithms-ncert-solutions.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta property="og:url" content="https://www.mtclassesmotihari.com/notes/class9-maths-world-of-algorithms-ncert-solutions.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MT Classes Motihari">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://www.mtclassesmotihari.com/assets/img/logo-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="The World of Algorithms Class 9 NCERT Solutions (Ganita Manjari Part II Ch 11), Step by Step | MT Classes Motihari">
+<meta name="twitter:description" content="Class 9 Maths (NCERT Ganita Manjari Part II) Chapter 11 The World of Algorithms. Detailed step-by-step solutions for Exercise Sets 11.1 to 11.3, every Think and Reflect and all end-of-chapter exercises: column addition, divisors, gcd algorithms, Euclid's subtraction and Aryabhata's division method, prime and prime factorisation algorithms.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","@id":"https://www.mtclassesmotihari.com/notes/class9-maths-world-of-algorithms-ncert-solutions.html#solutions","name":"The World of Algorithms: Class 9 Maths NCERT solutions","headline":"The World of Algorithms Class 9 NCERT Solutions (Ganita Manjari Part II Ch 11), Step by Step | MT Classes Motihari","description":"Class 9 Maths (NCERT Ganita Manjari Part II) Chapter 11 The World of Algorithms. Detailed step-by-step solutions for Exercise Sets 11.1 to 11.3, every Think and Reflect and all end-of-chapter exercises: column addition, divisors, gcd algorithms, Euclid's subtraction and Aryabhata's division method, prime and prime factorisation algorithms.","url":"https://www.mtclassesmotihari.com/notes/class9-maths-world-of-algorithms-ncert-solutions.html","learningResourceType":["Solutions","Worked examples","Practice questions"],"educationalLevel":"Class 9","educationalAlignment":{"@type":"AlignmentObject","alignmentType":"educationalSubject","educationalFramework":"CBSE / NCERT","targetName":"Maths, NCERT Ganita Manjari"},"about":{"@type":"Thing","name":"The World of Algorithms"},"teaches":"The World of Algorithms","isBasedOn":{"@type":"Book","name":"NCERT Ganita Manjari","publisher":{"@type":"Organization","name":"NCERT"}},"inLanguage":"en","isAccessibleForFree":true,"audience":{"@type":"EducationalAudience","educationalRole":"student"},"provider":{"@id":"https://www.mtclassesmotihari.com/#organization"},"publisher":{"@id":"https://www.mtclassesmotihari.com/#organization"},"isPartOf":{"@id":"https://www.mtclassesmotihari.com/notes/class9-maths-world-of-algorithms.html#notes"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.mtclassesmotihari.com/"},{"@type":"ListItem","position":2,"name":"Notes","item":"https://www.mtclassesmotihari.com/notes.html"},{"@type":"ListItem","position":3,"name":"Class 9 Maths: The World of Algorithms","item":"https://www.mtclassesmotihari.com/notes/class9-maths-world-of-algorithms.html"},{"@type":"ListItem","position":4,"name":"NCERT Solutions","item":"https://www.mtclassesmotihari.com/notes/class9-maths-world-of-algorithms-ncert-solutions.html"}]}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+<div class="progress" id="bar"></div>
+<header class="hero"><div class="hero-in">
+<a class="brand" href="/"><span class="mono">MT</span>MT Classes, Motihari</a>
+<p class="kick">NCERT Solutions · Class 9 Maths · Chapter 11</p>
+<h1>The World of Algorithms</h1>
+<p class="sub">Every textbook question solved step by step (NCERT Ganita Manjari Part II, 2026-27). Try the question first, then open one step at a time.</p>
+<div class="btns no-print"><a class="btn solid" href="class9-maths-world-of-algorithms.html">📘 Read the chapter notes</a><button class="btn ghost" type="button" id="openall">Open all solutions</button><button class="btn ghost" type="button" id="print">Print or save as PDF</button></div>
+<a class="back no-print" href="/notes.html#class-9">← All Class 9 notes</a>
+</div></header>
+<main>
+<nav class="toc"><h2>Exercises in this chapter</h2><div class="chips"><a href="#ex111">Exercise Set 11.1 <small>5</small></a><a href="#tr111">Think and Reflect <small>3</small></a><a href="#ex112">Exercise Set 11.2 <small>3</small></a><a href="#ex113">Exercise Set 11.3 <small>2</small></a><a href="#end11">End-of-Chapter Exercises <small>5</small></a></div>
+<div class="score no-print"><div class="meter"><span id="meter"></span></div><p id="score">You have solved 0 of 18 questions.</p><button type="button" class="b reset" id="reset">Reset ticks</button></div>
+<div class="how"><b>How to use:</b> read the <b>Given</b> and <b>To find</b>, try it in your copy, then press <b>Step by step ▶</b> to check one step at a time. Tap <b>✓</b> when you have solved it.</div>
+</nav>
+<section id="ex111" class="ex"><div class="exh"><h2>Exercise Set 11.1</h2><span>5 questions</span></div>
+<article class="q" id="ex111-1" data-ex="ex111">
+<div class="qh"><span class="qn">1</span><div class="qt">Add two 4-digit numbers using the steps exactly as written. Do you get the correct result?</div><button class="tick" type="button" aria-pressed="false" title="Mark as solved" aria-label="Mark question 1 as solved">✓</button></div>
+<div class="gvs"><div class="gv"><b>Given</b><span>Example: 4738 + 2569</span></div></div>
+<div class="ctl no-print"><button type="button" class="b show">Show full solution</button><button type="button" class="b step">Step by step ▶</button></div>
+<div class="sol"><ol class="steps"><li class="dg"><figure class="svg"><svg viewBox="0 0 500 180" width="500" style="max-width:100%;height:auto" role="img" aria-label="Adding 473 and 695 column by column with carries" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><rect x="10" y="10" width="150" height="160" rx="12" fill="#F4F8FF" stroke="#C9D6EC"/><text x="115" y="62" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700" font-family="monospace">3</text><text x="90" y="62" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700" font-family="monospace">7</text><text x="65" y="62" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700" font-family="monospace">4</text><text x="30" y="94" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700">+</text><text x="115" y="94" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700" font-family="monospace">5</text><text x="90" y="94" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700" font-family="monospace">9</text><text x="65" y="94" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700" font-family="monospace">6</text><line x1="25" y1="104" x2="145" y2="104" stroke="#0E2148" stroke-width="2"/><text x="115" y="132" font-size="24" text-anchor="middle" fill="#2E7D4F" font-weight="700" font-family="monospace">8</text><text x="85" y="160" font-size="13" text-anchor="middle" fill="#5B6475" font-weight="500">Step 2: 3 + 5 = 8, carry 0</text><rect x="175" y="10" width="150" height="160" rx="12" fill="#F4F8FF" stroke="#C9D6EC"/><text x="230" y="34" font-size="14" text-anchor="middle" fill="#D9534F" font-weight="700">1</text><text x="280" y="62" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700" font-family="monospace">3</text><text x="255" y="62" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700" font-family="monospace">7</text><text x="230" y="62" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700" font-family="monospace">4</text><text x="195" y="94" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700">+</text><text x="280" y="94" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700" font-family="monospace">5</text><text x="255" y="94" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700" font-family="monospace">9</text><text x="230" y="94" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700" font-family="monospace">6</text><line x1="190" y1="104" x2="310" y2="104" stroke="#0E2148" stroke-width="2"/><text x="280" y="132" font-size="24" text-anchor="middle" fill="#2E7D4F" font-weight="700" font-family="monospace">8</text><text x="255" y="132" font-size="24" text-anchor="middle" fill="#2E7D4F" font-weight="700" font-family="monospace">6</text><text x="250" y="160" font-size="13" text-anchor="middle" fill="#5B6475" font-weight="500">Step 3: 7 + 9 = 16, carry 1</text><rect x="340" y="10" width="150" height="160" rx="12" fill="#F4F8FF" stroke="#C9D6EC"/><text x="395" y="34" font-size="14" text-anchor="middle" fill="#D9534F" font-weight="700">1</text><text x="370" y="34" font-size="14" text-anchor="middle" fill="#D9534F" font-weight="700">1</text><text x="445" y="62" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700" font-family="monospace">3</text><text x="420" y="62" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700" font-family="monospace">7</text><text x="395" y="62" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700" font-family="monospace">4</text><text x="360" y="94" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700">+</text><text x="445" y="94" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700" font-family="monospace">5</text><text x="420" y="94" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700" font-family="monospace">9</text><text x="395" y="94" font-size="24" text-anchor="middle" fill="#0E2148" font-weight="700" font-family="monospace">6</text><line x1="355" y1="104" x2="475" y2="104" stroke="#0E2148" stroke-width="2"/><text x="445" y="132" font-size="24" text-anchor="middle" fill="#2E7D4F" font-weight="700" font-family="monospace">8</text><text x="420" y="132" font-size="24" text-anchor="middle" fill="#2E7D4F" font-weight="700" font-family="monospace">6</text><text x="395" y="132" font-size="24" text-anchor="middle" fill="#2E7D4F" font-weight="700" font-family="monospace">1</text><text x="370" y="132" font-size="24" text-anchor="middle" fill="#2E7D4F" font-weight="700" font-family="monospace">1</text><text x="415" y="160" font-size="13" text-anchor="middle" fill="#5B6475" font-weight="500">Steps 3–5: 4 + 6 + 1 = 11</text></svg><figcaption>How the steps work (473 + 695 shown)</figcaption></figure></li><li class="st"><span class="sn">Step 1</span><div>Step 1: write 4738 above 2569, digits aligned from the right.</div></li><li class="st"><span class="sn">Step 2</span><div>Step 2: 8 + 9 = 17 (10 or more): write 7, carry = 1.</div></li><li class="st"><span class="sn">Step 3</span><div>Step 3: 3 + 6 + 1 = 10: write 0, carry = 1.</div></li><li class="st"><span class="sn">Step 4</span><div>Repeat Step 3: 7 + 5 + 1 = 13: write 3, carry = 1. Then 4 + 2 + 1 = 7: write 7, carry = 0.</div></li><li class="st"><span class="sn">Step 5</span><div>Step 5: carry is 0, nothing more to write.</div></li><li class="fa"><span class="lb">Answer</span><b>7307</b> ✔ (check: 4738 + 2569 = 7307)</li></ol><p class="tip">💡 The book says "if the sum is more than 10". Read exactly, a sum of exactly 10 (3 + 6 + 1 above) is not covered! The rule should say <b>"10 or more"</b>. Following steps precisely shows up such gaps.</p></div>
+</article>
+<article class="q" id="ex111-2" data-ex="ex111">
+<div class="qh"><span class="qn">2</span><div class="qt">What happens if you add a 5-digit number to a 3-digit number? Do the steps handle it?</div><button class="tick" type="button" aria-pressed="false" title="Mark as solved" aria-label="Mark question 2 as solved">✓</button></div>
+<div class="gvs"><div class="gv"><b>Given</b><span>Example: 25 478 + 695</span></div></div>
+<div class="ctl no-print"><button type="button" class="b show">Show full solution</button><button type="button" class="b step">Step by step ▶</button></div>
+<div class="sol"><ol class="steps"><li class="st"><span class="sn">Step 1</span><div>The first 3 columns work: 8 + 5 = 13, 7 + 9 + 1 = 17, 4 + 6 + 1 = 11.</div></li><li class="st"><span class="sn">Step 2</span><div>In the 4th column, Step 3 says "add the two digits", but 695 has no digit there.</div></li><li class="st"><span class="sn">Step 3</span><div>The written steps do not say what to do, so strictly they do <b>not</b> handle this case.</div></li><li class="st"><span class="sn">Step 4</span><div>Fix: treat a missing digit as 0 (write 695 as 00695). Then 5 + 0 + 1 = 6 and 2 + 0 = 2.</div></li><li class="fa"><span class="lb">Answer</span>With the fix the answer is <b>26 173</b>; the algorithm needs the extra rule "a missing digit counts as 0".</li></ol></div>
+</article>
+<article class="q" id="ex111-3" data-ex="ex111">
+<div class="qh"><span class="qn">3</span><div class="qt">Why is it important to align the columns from right to left?</div><button class="tick" type="button" aria-pressed="false" title="Mark as solved" aria-label="Mark question 3 as solved">✓</button></div>
+
+<div class="ctl no-print"><button type="button" class="b show">Show full solution</button><button type="button" class="b step">Step by step ▶</button></div>
+<div class="sol"><ol class="steps"><li class="st"><span class="sn">Step 1</span><div>The rightmost digit of every number is its units digit; the next is tens, and so on.</div></li><li class="st"><span class="sn">Step 2</span><div>Aligning from the right puts units under units, tens under tens.</div></li><li class="st"><span class="sn">Step 3</span><div>Aligned from the left, 473 + 95 would add 4 hundreds to 9 tens: wrong.</div></li><li class="fa"><span class="lb">Answer</span>So that we add digits of the <b>same place value</b>.</li></ol></div>
+</article>
+<article class="q" id="ex111-4" data-ex="ex111">
+<div class="qh"><span class="qn">4</span><div class="qt">In Step 3, why can the carry never be more than 1?</div><button class="tick" type="button" aria-pressed="false" title="Mark as solved" aria-label="Mark question 4 as solved">✓</button></div>
+
+<div class="ctl no-print"><button type="button" class="b show">Show full solution</button><button type="button" class="b step">Step by step ▶</button></div>
+<div class="sol"><ol class="steps"><li class="st"><span class="sn">Step 1</span><div>Largest digits: 9 + 9 = 18, plus a carry of at most 1 gives 19.</div></li><li class="st"><span class="sn">Step 2</span><div>19 < 20, so at most one ten is formed.</div></li><li class="fa"><span class="lb">Answer</span>The column sum is at most 19, so carry is <b>0 or 1</b>.</li></ol></div>
+</article>
+<article class="q" id="ex111-5" data-ex="ex111">
+<div class="qh"><span class="qn">5</span><div class="qt">What happens if we leave out Step 5? Give examples where it works and where it fails.</div><button class="tick" type="button" aria-pressed="false" title="Mark as solved" aria-label="Mark question 5 as solved">✓</button></div>
+
+<div class="ctl no-print"><button type="button" class="b show">Show full solution</button><button type="button" class="b step">Step by step ▶</button></div>
+<div class="sol"><ol class="steps"><li class="st"><span class="sn">Step 1</span><div>Step 5 writes the last carry.</div></li><li class="st"><span class="sn">Step 2</span><div>Works when there is no final carry: 123 + 456 = 579, 3047 + 2152 = 5199.</div></li><li class="st"><span class="sn">Step 3</span><div>Fails when there is a final carry: 473 + 695 would give 168 instead of 1168; 95 + 7 would give 02 instead of 102.</div></li><li class="fa"><span class="lb">Answer</span>Without Step 5 the answer is wrong <b>whenever the leftmost column sums to 10 or more</b>.</li></ol></div>
+</article></section>
+<section id="tr111" class="ex"><div class="exh"><h2>Think and Reflect</h2><span>3 questions</span></div>
+<article class="q" id="tr111-1" data-ex="tr111">
+<div class="qh"><span class="qn">1</span><div class="qt">Complete the argument about grouping into units, tens, hundreds to justify why the addition algorithm works.</div><button class="tick" type="button" aria-pressed="false" title="Mark as solved" aria-label="Mark question 1 as solved">✓</button></div>
+
+<div class="ctl no-print"><button type="button" class="b show">Show full solution</button><button type="button" class="b step">Step by step ▶</button></div>
+<div class="sol"><ol class="steps"><li class="st"><span class="sn">Step 1</span><div>473 = 4 hundreds + 7 tens + 3 units; 695 = 6 hundreds + 9 tens + 5 units.</div></li><li class="st"><span class="sn">Step 2</span><div>Adding = putting all the units together, all the tens together, all the hundreds together.</div></li><li class="st"><span class="sn">Step 3</span><div>Units: 3 + 5 = 8 units.</div></li><li class="st"><span class="sn">Step 4</span><div>Tens: 7 + 9 = 16 tens = 1 hundred + 6 tens. The 1 hundred is moved to the hundreds group: this is the carry.</div></li><li class="st"><span class="sn">Step 5</span><div>Hundreds: 4 + 6 + 1 = 11 hundreds = 1 thousand + 1 hundred (carry 1 to thousands).</div></li><li class="fa"><span class="lb">Answer</span>1 thousand + 1 hundred + 6 tens + 8 units = <b>1168</b>. Each column handles one group, and a carry turns ten of a group into one of the next group.</li></ol></div>
+</article>
+<article class="q" id="tr111-2" data-ex="tr111">
+<div class="qh"><span class="qn">2</span><div class="qt">How would you modify the algorithm to add two decimal fractions?</div><button class="tick" type="button" aria-pressed="false" title="Mark as solved" aria-label="Mark question 2 as solved">✓</button></div>
+
+<div class="ctl no-print"><button type="button" class="b show">Show full solution</button><button type="button" class="b step">Step by step ▶</button></div>
+<div class="sol"><ol class="steps"><li class="st"><span class="sn">Step 1</span><div>Align the <b>decimal points</b> one below the other (not the right ends).</div></li><li class="st"><span class="sn">Step 2</span><div>Fill empty places on the right with zeros so both numbers have the same number of decimal places.</div></li><li class="st"><span class="sn">Step 3</span><div>Add from the rightmost column exactly as before, with carries.</div></li><li class="st"><span class="sn">Step 4</span><div>Put the decimal point in the answer directly below the others.</div></li><li class="fa"><span class="lb">Answer</span>Example: 12.75 + 3.4 = 12.75 + 03.40 = <b>16.15</b></li></ol></div>
+</article>
+<article class="q" id="tr111-3" data-ex="tr111">
+<div class="qh"><span class="qn">3</span><div class="qt">Execute divisors(n) for 15, 135 and 775. How does the work grow?</div><button class="tick" type="button" aria-pressed="false" title="Mark as solved" aria-label="Mark question 3 as solved">✓</button></div>
+
+<div class="ctl no-print"><button type="button" class="b show">Show full solution</button><button type="button" class="b step">Step by step ▶</button></div>
+<div class="sol"><ol class="steps"><li class="st"><span class="sn">Step 1</span><div>divisors(15): check j = 1 to 15 ⇒ [1, 3, 5, 15] (15 checks)</div></li><li class="st"><span class="sn">Step 2</span><div>divisors(135): 135 = 3³ × 5 ⇒ [1, 3, 5, 9, 15, 27, 45, 135] (135 checks)</div></li><li class="st"><span class="sn">Step 3</span><div>divisors(775): 775 = 5² × 31 ⇒ [1, 5, 25, 31, 155, 775] (775 checks)</div></li><li class="fa"><span class="lb">Answer</span>The number of checks equals n: the work grows <b>in proportion to the value of n</b>.</li></ol></div>
+</article></section>
+<section id="ex112" class="ex"><div class="exh"><h2>Exercise Set 11.2</h2><span>3 questions</span></div>
+<article class="q" id="ex112-1" data-ex="ex112">
+<div class="qh"><span class="qn">1</span><div class="qt">List 1 and List 2 are in increasing order. (i) Write an algorithm to find elements of List 1 not in List 2. (ii) Elements of List 2 not in List 1.</div><button class="tick" type="button" aria-pressed="false" title="Mark as solved" aria-label="Mark question 1 as solved">✓</button></div>
+
+<div class="ctl no-print"><button type="button" class="b show">Show full solution</button><button type="button" class="b step">Step by step ▶</button></div>
+<div class="sol"><ol class="steps"><li class="pt">(i)</li><li class="st"><span class="sn">Step 1</span><div>Start with an empty list only-in-1.</div></li><li class="st"><span class="sn">Step 2</span><div>For each x in List 1: if x does not appear in List 2, add x to only-in-1.</div></li><li class="st"><span class="sn">Step 3</span><div>Report only-in-1.</div></li><li class="pt">Faster version using the order (two pointers)</li><li class="st"><span class="sn">Step 1</span><div>Point i at the start of List 1 and j at the start of List 2.</div></li><li class="st"><span class="sn">Step 2</span><div>While i is inside List 1: if List 2 is finished or List1[i] < List2[j], add List1[i] to the result and move i; if they are equal, move both; if List1[i] > List2[j], move j.</div></li><li class="fa"><span class="lb">Answer</span>(i) as above. (ii) <b>The same algorithm with List 1 and List 2 swapped.</b></li></ol><p class="tip">💡 Example: [1, 3, 5, 15, 25, 75, 125, 375] and [1, 3, 5, 11, 15, 25, 33, …] ⇒ only in List 1: [125, 375].</p></div>
+</article>
+<article class="q" id="ex112-2" data-ex="ex112">
+<div class="qh"><span class="qn">2</span><div class="qt">Describe an algorithm to compute lcm(m, n).</div><button class="tick" type="button" aria-pressed="false" title="Mark as solved" aria-label="Mark question 2 as solved">✓</button></div>
+
+<div class="ctl no-print"><button type="button" class="b show">Show full solution</button><button type="button" class="b step">Step by step ▶</button></div>
+<div class="sol"><ol class="steps"><li class="pt">Method 1: multiples</li><li class="st"><span class="sn">Step 1</span><div>Let M = max(m, n) and N = min(m, n).</div></li><li class="st"><span class="sn">Step 2</span><div>For k = 1, 2, 3, …: if N divides k × M, report k × M and stop.</div></li><li class="st"><span class="sn">Step 3</span><div>It must stop by k = N because M × N is a common multiple.</div></li><li class="pt">Method 2: using gcd</li><li class="st"><span class="sn">Step 1</span><div>Compute g = gcd(m, n) (Āryabhaṭa's algorithm), then report m × n ÷ g.</div></li><li class="fa"><span class="lb">Answer</span>Example: lcm(12, 18): 18 ✘, 36 ✔ ⇒ <b>36</b> (also 12 × 18 ÷ 6 = 36).</li></ol></div>
+</article>
+<article class="q" id="ex112-3" data-ex="ex112">
+<div class="qh"><span class="qn">3*</span><div class="qt">Divisors occur in pairs, e.g. 18: (1, 18), (2, 9), (3, 6). (i) How many numbers must we examine between 1 and n? (ii) Will our gcd algorithm still work?</div><button class="tick" type="button" aria-pressed="false" title="Mark as solved" aria-label="Mark question 3* as solved">✓</button></div>
+
+<div class="ctl no-print"><button type="button" class="b show">Show full solution</button><button type="button" class="b step">Step by step ▶</button></div>
+<div class="sol"><ol class="steps"><li class="dg"><figure class="svg"><svg viewBox="0 0 420 110" width="420" style="max-width:100%;height:auto" role="img" aria-label="Divisor pairs of 18: 1 and 18, 2 and 9, 3 and 6" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><circle cx="40" cy="40" r="16" fill="#fff" stroke="#0E2148" stroke-width="2"/><text x="40" y="45" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">1</text><circle cx="108" cy="40" r="16" fill="#fff" stroke="#0E2148" stroke-width="2"/><text x="108" y="45" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">2</text><circle cx="176" cy="40" r="16" fill="#fff" stroke="#0E2148" stroke-width="2"/><text x="176" y="45" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">3</text><circle cx="244" cy="40" r="16" fill="#fff" stroke="#0E2148" stroke-width="2"/><text x="244" y="45" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">6</text><circle cx="312" cy="40" r="16" fill="#fff" stroke="#0E2148" stroke-width="2"/><text x="312" y="45" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">9</text><circle cx="380" cy="40" r="16" fill="#fff" stroke="#0E2148" stroke-width="2"/><text x="380" y="45" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">18</text><path d="M40,58 Q210,118.57142857142857 380,58" fill="none" stroke="#1E4E8C" stroke-width="2.5"/><path d="M108,58 Q210,99.14285714285714 312,58" fill="none" stroke="#C76A12" stroke-width="2.5"/><path d="M176,58 Q210,79.71428571428571 244,58" fill="none" stroke="#2E7D4F" stroke-width="2.5"/><line x1="210" y1="12" x2="210" y2="66" stroke="#D9534F" stroke-dasharray="4 3"/><text x="210" y="10" font-size="11" text-anchor="middle" fill="#D9534F" font-weight="500">√18 ≈ 4.24</text></svg><figcaption>Partners meet at √18</figcaption></figure></li><li class="pt">(i)</li><li class="st"><span class="sn">Step 1</span><div>If j × k = n with j ≤ k, then j × j ≤ n, so j ≤ √n.</div></li><li class="st"><span class="sn">Step 2</span><div>So check j = 1, 2, … only while j × j ≤ n, and add both j and n ÷ j.</div></li><li class="fa"><span class="lb">Answer</span>About <b>√n</b> numbers (for 18: j = 1, 2, 3, 4), instead of n.</li><li class="pt">(ii)</li><li class="st"><span class="sn">Step 1</span><div>Listing in pairs gives [1, 18, 2, 9, 3, 6]: not in increasing order.</div></li><li class="st"><span class="sn">Step 2</span><div>Our gcd algorithm reports the <b>rightmost</b> common divisor, assuming increasing order.</div></li><li class="fa"><span class="lb">Answer</span><b>Not as written.</b> Sort the list first, or keep the largest common divisor seen.</li></ol></div>
+</article></section>
+<section id="ex113" class="ex"><div class="exh"><h2>Exercise Set 11.3</h2><span>2 questions</span></div>
+<article class="q" id="ex113-1" data-ex="ex113">
+<div class="qh"><span class="qn">1</span><div class="qt">How would the original algorithm change if divisors(n) examined numbers from n down to 1?</div><button class="tick" type="button" aria-pressed="false" title="Mark as solved" aria-label="Mark question 1 as solved">✓</button></div>
+
+<div class="ctl no-print"><button type="button" class="b show">Show full solution</button><button type="button" class="b step">Step by step ▶</button></div>
+<div class="sol"><ol class="steps"><li class="st"><span class="sn">Step 1</span><div>The lists come out in decreasing order: divisors(18) = [18, 9, 6, 3, 2, 1].</div></li><li class="st"><span class="sn">Step 2</span><div>The list of common divisors is then also decreasing.</div></li><li class="fa"><span class="lb">Answer</span>Step 5 must report the <b>leftmost (first)</b> element instead of the rightmost.</li></ol></div>
+</article>
+<article class="q" id="ex113-2" data-ex="ex113">
+<div class="qh"><span class="qn">2</span><div class="qt">In the last algorithm, what happens if we look at common divisors from min(m, n) down to 1?</div><button class="tick" type="button" aria-pressed="false" title="Mark as solved" aria-label="Mark question 2 as solved">✓</button></div>
+
+<div class="ctl no-print"><button type="button" class="b show">Show full solution</button><button type="button" class="b step">Step by step ▶</button></div>
+<div class="sol"><ol class="steps"><li class="st"><span class="sn">Step 1</span><div>The first k that divides both m and n is the largest common divisor.</div></li><li class="st"><span class="sn">Step 2</span><div>So we can report it at once and <b>stop</b>; no need to track most-recent-common-divisor.</div></li><li class="st"><span class="sn">Step 3</span><div>gcd(6, 12): check 6 ✔, done (1 check instead of 5).</div></li><li class="fa"><span class="lb">Answer</span>Often much faster; but in the worst case (gcd = 1, e.g. 99 and 98) it still checks all numbers down to 1.</li></ol></div>
+</article></section>
+<section id="end11" class="ex"><div class="exh"><h2>End-of-Chapter Exercises</h2><span>5 questions</span></div>
+<article class="q" id="end11-1" data-ex="end11">
+<div class="qh"><span class="qn">1</span><div class="qt">Use the improved Euclid algorithm: (i) gcd(375, 825) (ii) gcd(51000, 81000) (iii) gcd(1789287, 237656) (iv) gcd(2587392, 157656)</div><button class="tick" type="button" aria-pressed="false" title="Mark as solved" aria-label="Mark question 1 as solved">✓</button></div>
+<div class="gvs"><div class="gv ky"><b>Formula / idea</b><span>gcd(m, n) = gcd(n, m mod n); stop at gcd(g, 0) = g. Swap first if m < n.</span></div></div>
+<div class="ctl no-print"><button type="button" class="b show">Show full solution</button><button type="button" class="b step">Step by step ▶</button></div>
+<div class="sol"><ol class="steps"><li class="pt">(i)</li><li class="st"><span class="sn">Step 1</span><div>Swap: gcd(825, 375). 825 = 2 × 375 + 75 → gcd(375, 75)</div></li><li class="st"><span class="sn">Step 2</span><div>375 = 5 × 75 + 0 → gcd(75, 0)</div></li><li class="dg"><figure class="svg"><svg viewBox="0 0 480 249.0909090909091" width="480" style="max-width:100%;height:auto" role="img" aria-label="825 × 375: two 375-squares, then five 75-squares. gcd = 75" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><rect x="10" y="10" width="209.0909090909091" height="209.0909090909091" fill="#9DD3FF" stroke="#0E2148" stroke-width="1.5"/><text x="114.54545454545455" y="119.54545454545455" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="700">375</text><rect x="219.0909090909091" y="10" width="209.0909090909091" height="209.0909090909091" fill="#9DD3FF" stroke="#0E2148" stroke-width="1.5"/><text x="323.6363636363636" y="119.54545454545455" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="700">375</text><rect x="428.1818181818182" y="10" width="41.81818181818182" height="41.81818181818182" fill="#FFD25E" stroke="#0E2148" stroke-width="1.5"/><text x="449.0909090909091" y="35.90909090909091" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="700">75</text><rect x="428.1818181818182" y="51.81818181818182" width="41.81818181818182" height="41.81818181818182" fill="#FFD25E" stroke="#0E2148" stroke-width="1.5"/><text x="449.0909090909091" y="77.72727272727273" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="700">75</text><rect x="428.1818181818182" y="93.63636363636364" width="41.81818181818182" height="41.81818181818182" fill="#FFD25E" stroke="#0E2148" stroke-width="1.5"/><text x="449.0909090909091" y="119.54545454545455" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="700">75</text><rect x="428.1818181818182" y="135.45454545454547" width="41.81818181818182" height="41.81818181818182" fill="#FFD25E" stroke="#0E2148" stroke-width="1.5"/><text x="449.0909090909091" y="161.36363636363637" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="700">75</text><rect x="428.1818181818182" y="177.27272727272728" width="41.81818181818182" height="41.81818181818182" fill="#FFD25E" stroke="#0E2148" stroke-width="1.5"/><text x="449.0909090909091" y="203.1818181818182" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="700">75</text><text x="240" y="241.0909090909091" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="700">825 × 375: two 375-squares, then five 75-squares. gcd = 75</text></svg><figcaption>Square-tiling picture of the same steps</figcaption></figure></li><li class="fa"><span class="lb">Answer</span><b>75</b></li><li class="pt">(ii)</li><li class="st"><span class="sn">Step 1</span><div>Swap: gcd(81000, 51000). 81000 = 1 × 51000 + 30000</div></li><li class="st"><span class="sn">Step 2</span><div>51000 = 1 × 30000 + 21000; 30000 = 1 × 21000 + 9000</div></li><li class="st"><span class="sn">Step 3</span><div>21000 = 2 × 9000 + 3000; 9000 = 3 × 3000 + 0</div></li><li class="fa"><span class="lb">Answer</span><b>3000</b></li><li class="pt">(iii)</li><li class="st"><span class="sn">Step 1</span><div>1789287 = 7 × 237656 + 125695; 237656 = 1 × 125695 + 111961</div></li><li class="st"><span class="sn">Step 2</span><div>125695 = 1 × 111961 + 13734; 111961 = 8 × 13734 + 2089</div></li><li class="st"><span class="sn">Step 3</span><div>13734 = 6 × 2089 + 1200; 2089 = 1 × 1200 + 889; 1200 = 1 × 889 + 311</div></li><li class="st"><span class="sn">Step 4</span><div>889 = 2 × 311 + 267; 311 = 1 × 267 + 44; 267 = 6 × 44 + 3</div></li><li class="st"><span class="sn">Step 5</span><div>44 = 14 × 3 + 2; 3 = 1 × 2 + 1; 2 = 2 × 1 + 0</div></li><li class="fa"><span class="lb">Answer</span><b>1</b> (the numbers are coprime: 1789287 = 3 × 19 × 31391, 237656 = 2³ × 61 × 487)</li><li class="pt">(iv)</li><li class="st"><span class="sn">Step 1</span><div>2587392 = 16 × 157656 + 64896; 157656 = 2 × 64896 + 27864</div></li><li class="st"><span class="sn">Step 2</span><div>64896 = 2 × 27864 + 9168; 27864 = 3 × 9168 + 360</div></li><li class="st"><span class="sn">Step 3</span><div>9168 = 25 × 360 + 168; 360 = 2 × 168 + 24; 168 = 7 × 24 + 0</div></li><li class="fa"><span class="lb">Answer</span><b>24</b></li></ol><p class="tip">💡 Even for 7-digit numbers only about 7 to 13 divisions are needed. Try them in the GCD Race lab.</p></div>
+</article>
+<article class="q" id="end11-2" data-ex="end11">
+<div class="qh"><span class="qn">2</span><div class="qt">Assume m ≥ n. Verify that d divides m and n if and only if d divides n and m mod n.</div><button class="tick" type="button" aria-pressed="false" title="Mark as solved" aria-label="Mark question 2 as solved">✓</button></div>
+
+<div class="ctl no-print"><button type="button" class="b show">Show full solution</button><button type="button" class="b step">Step by step ▶</button></div>
+<div class="sol"><ol class="steps"><li class="st"><span class="sn">Step 1</span><div>Divide m by n: m = qn + r, where r = m mod n and 0 ≤ r < n.</div></li><li class="st"><span class="sn">Step 2</span><div>(⇒) If d | m and d | n, write m = ad, n = bd. Then r = m − qn = ad − qbd = (a − qb)d, so d | r.</div></li><li class="st"><span class="sn">Step 3</span><div>(⇐) If d | n and d | r, write n = xd, r = yd. Then m = qn + r = (qx + y)d, so d | m.</div></li><li class="fa"><span class="lb">Answer</span>Both pairs (m, n) and (n, m mod n) have exactly the same common divisors, hence <b>gcd(m, n) = gcd(n, m mod n)</b>.</li><li class="sj"><span class="lb">🤔 Samjho</span>Remainder r = m − (kuch multiple of n). Jo number m aur n dono ko divide karta hai, woh unke fark ko bhi divide karega.</li></ol></div>
+</article>
+<article class="q" id="end11-3" data-ex="end11">
+<div class="qh"><span class="qn">3</span><div class="qt">Write an algorithm prime(n) to check if n is prime.</div><button class="tick" type="button" aria-pressed="false" title="Mark as solved" aria-label="Mark question 3 as solved">✓</button></div>
+<div class="gvs"><div class="gv ky"><b>Formula / idea</b><span>A prime has exactly two distinct factors, 1 and itself.</span></div></div>
+<div class="ctl no-print"><button type="button" class="b show">Show full solution</button><button type="button" class="b step">Step by step ▶</button></div>
+<div class="sol"><ol class="steps"><li class="st"><span class="sn">Step 1</span><div>1. Compute list = divisors(n).</div></li><li class="st"><span class="sn">Step 2</span><div>2. If list has exactly 2 elements, report "n is prime"; otherwise report "n is not prime".</div></li><li class="st"><span class="sn">Step 3</span><div>(This handles n = 1 correctly: divisors(1) = [1] has only 1 element.)</div></li><li class="pt">Faster version</li><li class="st"><span class="sn">Step 1</span><div>If n < 2, report not prime. For j = 2, 3, … while j × j ≤ n: if j divides n, report not prime and stop.</div></li><li class="st"><span class="sn">Step 2</span><div>If the loop ends, report prime.</div></li><li class="fa"><span class="lb">Answer</span>prime(91): 7 divides 91 ⇒ <b>not prime</b>; prime(97): no j up to 9 divides ⇒ <b>prime</b>.</li></ol></div>
+</article>
+<article class="q" id="end11-4" data-ex="end11">
+<div class="qh"><span class="qn">4*</span><div class="qt">Write an algorithm primedivisors(n) for the prime divisors of n.</div><button class="tick" type="button" aria-pressed="false" title="Mark as solved" aria-label="Mark question 4* as solved">✓</button></div>
+
+<div class="ctl no-print"><button type="button" class="b show">Show full solution</button><button type="button" class="b step">Step by step ▶</button></div>
+<div class="sol"><ol class="steps"><li class="st"><span class="sn">Step 1</span><div>1. Start with an empty list result.</div></li><li class="st"><span class="sn">Step 2</span><div>2. For each d in divisors(n): if prime(d) reports prime, add d to result.</div></li><li class="st"><span class="sn">Step 3</span><div>3. Report result.</div></li><li class="fa"><span class="lb">Answer</span>primedivisors(180): divisors are 1, 2, 3, 4, 5, 6, 9, 10, 12, 15, 18, 20, 30, 36, 45, 60, 90, 180 ⇒ <b>[2, 3, 5]</b></li></ol></div>
+</article>
+<article class="q" id="end11-5" data-ex="end11">
+<div class="qh"><span class="qn">5*</span><div class="qt">Write an algorithm for the prime factorisation of a number. (i) How would you represent 180 = 2² × 3² × 5¹? (ii) How would you compare two factorisations?</div><button class="tick" type="button" aria-pressed="false" title="Mark as solved" aria-label="Mark question 5* as solved">✓</button></div>
+
+<div class="ctl no-print"><button type="button" class="b show">Show full solution</button><button type="button" class="b step">Step by step ▶</button></div>
+<div class="sol"><ol class="steps"><li class="st"><span class="sn">Step 1</span><div>1. Start with an empty list factors and j = 2.</div></li><li class="st"><span class="sn">Step 2</span><div>2. While n > 1: set count = 0; while j divides n, replace n by n ÷ j and add 1 to count. If count > 0, add the pair (j, count) to factors. Increase j by 1.</div></li><li class="st"><span class="sn">Step 3</span><div>3. Report factors.</div></li><li class="pt">(i)</li><li class="fa"><span class="lb">Answer</span>180 = <b>[(2, 2), (3, 2), (5, 1)]</b>: a list of (prime, power) pairs in increasing order of primes.</li><li class="pt">(ii)</li><li class="st"><span class="sn">Step 1</span><div>Go through the primes of both lists. For a prime in both lists, take the <b>smaller</b> power for the gcd; primes in only one list are left out.</div></li><li class="st"><span class="sn">Step 2</span><div>For the lcm take every prime that appears, with the <b>larger</b> power.</div></li><li class="fa"><span class="lb">Answer</span>180 = [(2, 2), (3, 2), (5, 1)] and 84 = [(2, 2), (3, 1), (7, 1)] ⇒ gcd = 2² × 3¹ = <b>12</b>, lcm = 2² × 3² × 5 × 7 = <b>1260</b>.</li></ol></div>
+</article></section>
+<p class="foot">Made by MT Classes, S.K. Nagar, Motihari for Class 9 CBSE students. Questions are from the NCERT Ganita Manjari Part II textbook; solutions are written by MT Classes. <a href="class9-maths-world-of-algorithms.html">Back to the chapter notes</a> · <a href="/notes.html#class-9">All notes</a></p>
+</main>
+<div class="zoom" id="zoom" hidden><img alt=""></div>
+<script>
+(function(){
+  var KEY="mt-sol9-maths-world-of-algorithms", TOTAL=18;
+  var done={}; try{done=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}}
+  function score(){var n=0;for(var k in done)if(done[k])n++;document.getElementById('score').textContent='You have solved '+n+' of '+TOTAL+' questions.'+(n===TOTAL?' Shabash! 🎉':'');document.getElementById('meter').style.width=(100*n/TOTAL)+'%';}
+  document.querySelectorAll('.q').forEach(function(q){
+    var steps=[].slice.call(q.querySelectorAll('.steps > li')), sol=q.querySelector('.sol'), show=q.querySelector('.show'), step=q.querySelector('.step'), tick=q.querySelector('.tick'), shown=0;
+    function setTick(){var on=!!done[q.id];tick.classList.toggle('on',on);tick.setAttribute('aria-pressed',on);q.classList.toggle('solved',on);}
+    setTick();
+    tick.addEventListener('click',function(){done[q.id]=!done[q.id];save();setTick();score();});
+    function upd(){steps.forEach(function(li,i){li.classList.toggle('hide',i>=shown)});q.classList.toggle('open',shown>0);
+      var tips=q.querySelectorAll('.tip');tips.forEach(function(t){t.classList.toggle('hide',shown<steps.length)});
+      step.textContent=shown>=steps.length?'Start again ↺':(shown?'Next step ▶ ('+shown+'/'+steps.length+')':'Step by step ▶');
+      show.textContent=shown>=steps.length?'Hide solution':'Show full solution';}
+    show.addEventListener('click',function(){shown=shown>=steps.length?0:steps.length;upd();});
+    step.addEventListener('click',function(){if(shown>=steps.length){shown=0;}shown++;while(shown<steps.length&&steps[shown-1].classList.contains('pt'))shown++;upd();var li=steps[shown-1];if(li&&li.getBoundingClientRect().bottom>innerHeight)li.scrollIntoView({block:'nearest',behavior:'smooth'});});
+    q._all=function(on){shown=on?steps.length:0;upd();};
+    upd();
+  });
+  score();
+  var all=false;document.getElementById('openall').addEventListener('click',function(){all=!all;document.querySelectorAll('.q').forEach(function(q){q._all(all)});this.textContent=all?'Close all solutions':'Open all solutions';});
+  document.getElementById('reset').addEventListener('click',function(){done={};save();document.querySelectorAll('.tick').forEach(function(t){t.classList.remove('on');t.setAttribute('aria-pressed','false');t.closest('.q').classList.remove('solved')});score();});
+  document.getElementById('print').addEventListener('click',function(){document.querySelectorAll('.q').forEach(function(q){q._all(true)});setTimeout(function(){print()},300);});
+  addEventListener('beforeprint',function(){document.querySelectorAll('.q').forEach(function(q){q._all(true)})});
+  var z=document.getElementById('zoom');document.querySelectorAll('.fig img').forEach(function(im){im.addEventListener('click',function(){z.querySelector('img').src=im.src;z.hidden=false;})});z.addEventListener('click',function(){z.hidden=true});
+  addEventListener('keydown',function(e){if(e.key==='Escape')z.hidden=true});
+  var bar=document.getElementById('bar');addEventListener('scroll',function(){var h=document.documentElement;bar.style.width=(100*h.scrollTop/(h.scrollHeight-h.clientHeight||1))+'%'},{passive:true});
+  if(location.hash){var t=document.querySelector(location.hash);if(t&&t.classList.contains('q'))t._all(true);}
+})();
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script src="/assets/js/notes-kit.js" defer></script>
+</body>
+</html>
