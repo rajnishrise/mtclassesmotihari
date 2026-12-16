@@ -16,6 +16,19 @@ window.MT_BLOG = {
   ],
   posts: [
     {
+      slug: "class-9-maths-world-of-numbers-rational-irrational",
+      title: "Class 9 Maths The World of Numbers: Rational, Irrational and Recurring Decimals Made Easy",
+      excerpt: "The new NCERT Ganita Manjari Chapter 3 in one page: the 2-and-5 test for terminating decimals, recurring decimals to p/q, the √2 proof, five solved questions and common mistakes.",
+      cat: "foundation",
+      classes: [9],
+      date: "2026-12-16",
+      mins: 6,
+      kicker: "Rational or irrational?",
+      icon: "🔢",
+      coverTitle: "Class 9 Maths: The World of Numbers",
+      tags: ["The World of Numbers", "Ganita Manjari", "Class 9 Maths", "rational numbers", "irrational numbers", "recurring decimals"]
+    },
+    {
       slug: "class-10-light-ray-diagrams-sign-convention",
       title: "Class 10 Light: Ray Diagrams and Sign Convention for Mirrors and Lenses",
       excerpt: "The New Cartesian sign convention in one picture, the ray rules, where the image forms for every object position, all the formulas and four fully solved mirror and lens numericals.",

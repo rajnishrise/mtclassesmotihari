@@ -129,7 +129,6 @@ Delete a line when you use it. Add good ideas you notice.
 * Daily study timetable for Class 10 with school and coaching
 * Mobile phone and study: a practical plan
 * Sleep, food and exam stress: what actually helps
-* Class 9 Maths: number systems and the new NCERT book
 * Class 9 Science: how to start strong
 * Class 8: Maths habits that make Class 9 and 10 easy
 * Class 11 stream choice after Class 10: Science, Commerce or Arts
