@@ -74,6 +74,19 @@
     </div><div class="copy">© ${new Date().getFullYear()} ${MT.esc(C.name)}, ${MT.esc(C.city)}. All rights reserved.</div></div></footer>
     <a class="fab" href="${MT.wa("Hello " + C.name + ", I want to know about admission.")}" target="_blank" rel="noopener">💬 WhatsApp</a>`;
 
+  // small floating back button on every page except home; shrinks to an icon once you scroll
+  if (!/^\/(index\.html)?$/.test(location.pathname)) {
+    const bk = document.createElement("a");
+    bk.className = "backfab"; bk.href = R + "index.html"; bk.setAttribute("aria-label", "Go back");
+    bk.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Back</span>';
+    bk.addEventListener("click", (e) => {
+      if (document.referrer.indexOf(location.origin) === 0 && history.length > 1) { e.preventDefault(); history.back(); }
+    });
+    document.body.appendChild(bk);
+    const sm = () => bk.classList.toggle("sm", window.scrollY > 120);
+    window.addEventListener("scroll", sm, { passive: true }); sm();
+  }
+
   // reveal on scroll
   if ("IntersectionObserver" in window) {
     const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: 0.1 });

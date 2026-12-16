@@ -99,7 +99,8 @@
     ".opts>*{min-width:0}.opt{overflow-wrap:anywhere}",
     /* small back button, top-left corner */
     ".kit-back{position:fixed;left:calc(10px + env(safe-area-inset-left,0px));top:calc(10px + env(safe-area-inset-top,0px));z-index:93;display:flex;align-items:center;gap:4px;height:38px;padding:0 13px 0 10px;border-radius:999px;background:rgba(14,33,72,.9);color:#fff;text-decoration:none;font:700 14px/1 'Mukta',system-ui,sans-serif;box-shadow:0 6px 18px -6px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.1) inset;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}",
-    ".kit-back:hover,.kit-back:focus-visible{background:#0E2148}.kit-back svg{flex:none}",
+    ".kit-back:hover,.kit-back:focus-visible{background:#0E2148}.kit-back svg{flex:none}.kit-back.sm{width:38px;padding:0;justify-content:center;font-size:0}",
+    ".kit-back{transition:padding .2s}",
     /* night mode: invert the page, then flip pictures back so they keep true colours */
     "html.kit-dark{filter:invert(.9) hue-rotate(180deg);background:#fff}",
     "html.kit-dark img,html.kit-dark video,html.kit-dark picture,html.kit-dark iframe,html.kit-dark .kit-keep{filter:invert(1) hue-rotate(180deg)}",
@@ -124,6 +125,8 @@
     if (ref && ref.indexOf(location.origin) === 0 && history.length > 1) { e.preventDefault(); history.back(); }
   });
   body.appendChild(back);
+  var bsm = function () { back.classList.toggle("sm", window.scrollY > 120); };
+  window.addEventListener("scroll", bsm, { passive: true }); bsm();
 
   /* ---------- study bar ---------- */
   var dock = el("nav", "kit-dock"); dock.setAttribute("aria-label", "Study tools");
