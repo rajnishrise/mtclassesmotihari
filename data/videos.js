@@ -14,6 +14,12 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 9 · The World of Algorithms · DETAILED lesson Part 3, hosted on this site
+  { src: "videos/class9-maths-world-of-algorithms-part3-detailed.mp4", poster: "videos/class9-maths-world-of-algorithms-part3-detailed.jpg", id: "class9-maths-world-of-algorithms-part3-detailed", cls: 9, subject: "Maths", chapter: "The World of Algorithms", part: 3, title: "The World of Algorithms, detailed Part 3: Euclid, Aryabhata and end exercises (18 min)" },
+  // Class 9 · The World of Algorithms · DETAILED lesson Part 2, hosted on this site
+  { src: "videos/class9-maths-world-of-algorithms-part2-detailed.mp4", poster: "videos/class9-maths-world-of-algorithms-part2-detailed.jpg", id: "class9-maths-world-of-algorithms-part2-detailed", cls: 9, subject: "Maths", chapter: "The World of Algorithms", part: 2, title: "The World of Algorithms, detailed Part 2: gcd from divisors, Exercises 11.2 and 11.3 (15 min)" },
+  // Class 9 · The World of Algorithms · DETAILED lesson Part 1, hosted on this site
+  { src: "videos/class9-maths-world-of-algorithms-part1-detailed.mp4", poster: "videos/class9-maths-world-of-algorithms-part1-detailed.jpg", id: "class9-maths-world-of-algorithms-part1-detailed", cls: 9, subject: "Maths", chapter: "The World of Algorithms", part: 1, title: "The World of Algorithms, detailed Part 1: the addition algorithm, Exercise 11.1 (13 min)" },
   // Class 9 · How Quantities Combine: Understanding Data · DETAILED lesson Part 4, hosted on this site
   { src: "videos/class9-maths-how-quantities-combine-understanding-data-part4-detailed.mp4", poster: "videos/class9-maths-how-quantities-combine-understanding-data-part4-detailed.jpg", id: "class9-maths-how-quantities-combine-understanding-data-part4-detailed", cls: 9, subject: "Maths", chapter: "How Quantities Combine: Understanding Data", part: 4, title: "How Quantities Combine, detailed Part 4: end-of-chapter exercises 1 to 16 (15 min)" },
   // Class 9 · How Quantities Combine: Understanding Data · DETAILED lesson Part 3, hosted on this site
