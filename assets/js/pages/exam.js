@@ -2,15 +2,19 @@
 (function () {
   const { $, esc } = MT, T = MT_TESTS, C = MT_CONFIG, root = $("#exam-root");
   let cls = 0, S = null, timer = null;
+  const SERIES = {
+    s: { id: "c10sci", hash: "#c10-science-series", pill: "Class 10 Science test series", head: "Class 10 Science · CBSE MCQ test series", text: "One 20-mark test per chapter, in the CBSE board Section A pattern: 18 MCQs + 2 Assertion–Reason questions, 1 mark each, 25 minutes. Questions follow the style of CBSE previous-year board papers. Answers and explanations appear after you submit." },
+    m: { id: "c10maths", hash: "#c10-maths-series", pill: "Class 10 Maths test series", head: "Class 10 Maths · CBSE MCQ test series", text: "One 20-mark test per chapter, in the CBSE board Section A pattern: 18 MCQs + 2 Assertion–Reason questions, 1 mark each, 30 minutes. Questions marked <b>CBSE 20xx</b> were asked in that year's board paper (30/1/1). <b>Based on CBSE 20xx</b> means a longer board question turned into an MCQ. The rest are the most expected questions for the board exam. Answers and step-wise explanations appear after you submit." }
+  };
   const fmt = (s) => String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0");
   const subTag = (t) => `<span class="tag gold">Class ${t.cls}</span> <span class="tag ${t.subject === "Maths" ? "m" : "s"}">${t.subject}</span>`;
 
   function list() {
     S = null; clearInterval(timer);
     const hist = MT.store.get("mt_results", []);
-    const sci = cls === "s", shown = sci ? T.filter((t) => t.series === "c10sci") : T.filter((t) => !cls || t.cls === cls).sort((a, b) => (b.series ? 1 : 0) - (a.series ? 1 : 0));
-    root.innerHTML = `<div class="filters">${[0, 10, 9, 8].map((c) => `<button class="pill ${c === cls ? "on" : ""}" data-c="${c}">${c ? "Class " + c : "All"}</button>`).join("")}<button class="pill ${sci ? "on" : ""}" data-c="s">⭐ Class 10 Science test series</button></div>
-      ${sci ? `<div class="card" style="margin-bottom:18px"><h3 style="margin:0 0 6px">Class 10 Science · CBSE MCQ test series</h3><p class="muted" style="margin:0">One 20-mark test per chapter, in the CBSE board Section A pattern: 18 MCQs + 2 Assertion–Reason questions, 1 mark each, 25 minutes. Questions follow the style of CBSE previous-year board papers. Answers and explanations appear after you submit.</p></div>` : ""}
+    const ser = SERIES[cls], shown = ser ? T.filter((t) => t.series === ser.id) : T.filter((t) => !cls || t.cls === cls).sort((a, b) => (b.series ? 1 : 0) - (a.series ? 1 : 0));
+    root.innerHTML = `<div class="filters">${[0, 10, 9, 8].map((c) => `<button class="pill ${c === cls ? "on" : ""}" data-c="${c}">${c ? "Class " + c : "All"}</button>`).join("")}${Object.keys(SERIES).map((k) => `<button class="pill ${k === cls ? "on" : ""}" data-c="${k}">⭐ ${SERIES[k].pill}</button>`).join("")}</div>
+      ${ser ? `<div class="card" style="margin-bottom:18px"><h3 style="margin:0 0 6px">${ser.head}</h3><p class="muted" style="margin:0">${ser.text}</p></div>` : ""}
       <div class="grid3">${shown.map((t) => `<div class="card">${subTag(t)}<h3 style="margin:10px 0 4px">${esc(t.title)}</h3>
         <p class="muted">📝 ${t.questions.length} questions · ⏱ ${t.minutes} min</p><button class="btn block" data-open="${t.id}">Start test</button></div>`).join("")}</div>
       ${hist.length ? `<h3 style="margin-top:34px">Your recent results (this device)</h3><div class="card scroll"><table><tr><th>Date</th><th>Test</th><th>Score</th></tr>
@@ -78,7 +82,7 @@
 
   root.addEventListener("click", async (e) => {
     const b = (s) => e.target.closest(s); let x;
-    if ((x = b("[data-c]"))) { cls = x.dataset.c === "s" ? "s" : +x.dataset.c; list(); }
+    if ((x = b("[data-c]"))) { cls = SERIES[x.dataset.c] ? x.dataset.c : +x.dataset.c; list(); }
     else if ((x = b("[data-open]"))) intro(T.find((t) => t.id === x.dataset.open));
     else if (b("[data-back]")) list();
     else if (!S) return;
@@ -90,6 +94,6 @@
   });
   window.addEventListener("beforeunload", (e) => { if (S) { e.preventDefault(); e.returnValue = ""; } });
   const direct = T.find((t) => t.id === location.hash.slice(1));
-  if (location.hash === "#c10-science-series") cls = "s";
+  for (const k in SERIES) if (location.hash === SERIES[k].hash) cls = k;
   direct ? intro(direct) : list();
 })();
