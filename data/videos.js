@@ -14,6 +14,12 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 9 · Propositions and their Converses · DETAILED lesson Part 3, hosted on this site
+  { src: "videos/class9-maths-propositions-and-converses-part3-detailed.mp4", poster: "videos/class9-maths-propositions-and-converses-part3-detailed.jpg", id: "class9-maths-propositions-and-converses-part3-detailed", cls: 9, subject: "Maths", chapter: "Propositions and their Converses", part: 3, title: "Propositions and their Converses, detailed Part 3: Exercise Set 9.1, all 17 questions step by step (18 min)" },
+  // Class 9 · Propositions and their Converses · DETAILED lesson Part 2, hosted on this site
+  { src: "videos/class9-maths-propositions-and-converses-part2-detailed.mp4", poster: "videos/class9-maths-propositions-and-converses-part2-detailed.jpg", id: "class9-maths-propositions-and-converses-part2-detailed", cls: 9, subject: "Maths", chapter: "Propositions and their Converses", part: 2, title: "Propositions and their Converses, detailed Part 2: four true/false cases, converse of the Pythagoras theorem, if and only if, the incentre puzzle (13 min)" },
+  // Class 9 · Propositions and their Converses · DETAILED lesson Part 1, hosted on this site
+  { src: "videos/class9-maths-propositions-and-converses-part1-detailed.mp4", poster: "videos/class9-maths-propositions-and-converses-part1-detailed.jpg", id: "class9-maths-propositions-and-converses-part1-detailed", cls: 9, subject: "Maths", chapter: "Propositions and their Converses", part: 1, title: "Propositions and their Converses, detailed Part 1: propositions, converses, counterexamples (Fermat vs Euler), Examples 2 to 4 (13 min)" },
   // Class 9 · Work, Energy and Simple Machines · DETAILED lesson Part 4, hosted on this site
   { src: "videos/class9-science-work-energy-and-simple-machines-part4-detailed.mp4", poster: "videos/class9-science-work-energy-and-simple-machines-part4-detailed.jpg", id: "class9-science-work-energy-and-simple-machines-part4-detailed", cls: 9, subject: "Physics", chapter: "Work, Energy and Simple Machines", part: 4, title: "Work, Energy and Simple Machines, detailed Part 4: power and all 15 textbook exercises solved (22 min)" },
   // Class 9 · Work, Energy and Simple Machines · DETAILED lesson Part 3, hosted on this site
