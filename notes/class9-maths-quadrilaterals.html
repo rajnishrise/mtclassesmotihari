@@ -1,0 +1,1682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quadrilaterals | Class 9 Maths Chapter 12 Notes (Ganita Manjari Part II), Parallelogram Tests, Midpoint Theorem, Centroid | MT Classes Motihari</title>
+<meta name="description" content="Class 9 Maths (NCERT Ganita Manjari Part II) Chapter 12, Quadrilaterals. Easy notes: precise definition of a quadrilateral, convex and non-convex 4-gons, parallelogram properties and their converses (Theorems 1 to 5), Midpoint Theorem and its converse, Centroid Theorem, Varignon parallelogram, tiling the plane with any quadrilateral, the hat aperiodic tile. With a quadrilateral explorer, parallelogram test bench, midpoint and centroid lab, tiling lab, 3 games, a quiz and all exercise answers.">
+<meta property="og:title" content="Quadrilaterals | Class 9 Maths Chapter 12 Notes (Ganita Manjari Part II), Parallelogram Tests, Midpoint Theorem, Centroid | MT Classes Motihari">
+<meta property="og:description" content="Class 9 Maths (NCERT Ganita Manjari Part II) Chapter 12, Quadrilaterals. Easy notes: precise definition of a quadrilateral, convex and non-convex 4-gons, parallelogram properties and their converses (Theorems 1 to 5), Midpoint Theorem and its converse, Centroid Theorem, Varignon parallelogram, tiling the plane with any quadrilateral, the hat aperiodic tile. With a quadrilateral explorer, parallelogram test bench, midpoint and centroid lab, tiling lab, 3 games, a quiz and all exercise answers.">
+<meta name="theme-color" content="#0E2148">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0E2148;--navy2:#2A4A86;--gold:#E3B23C;--goldd:#8A6510;--goldt:#FFF5DA;--bluet:#EAF0FA;
+--red:#D9534F;--redd:#9E2F2C;--redt:#FDEDEC;--ink:#1D2433;--muted:#5B6475;--line:#D5DDEB;--page:#F4F7FC;--green:#2E7D4F}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 18px/1.65 'Mukta','Noto Sans','Segoe UI',system-ui,sans-serif}
+h1,h2,h3,h4{font-family:'Baloo 2','Mukta',system-ui,sans-serif;color:var(--navy);line-height:1.2;margin:0}
+a{color:var(--navy2)}
+sup,sub{line-height:0}
+.progress{position:fixed;top:0;left:0;height:4px;width:0;background:var(--gold);z-index:50}
+
+/* hero */
+.hero{background:radial-gradient(120% 140% at 85% 20%,#1D3D7A 0,var(--navy) 55%,#081530 100%);color:#fff;overflow:hidden}
+.hero-in{max-width:1080px;margin:0 auto;padding:28px 22px 40px;display:grid;grid-template-columns:1.25fr 1fr;gap:12px;align-items:center}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;color:#E9EEF8;text-decoration:none}
+.brand .mono{width:42px;height:42px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font:800 17px 'Baloo 2',sans-serif;color:var(--gold)}
+.hero h1{color:#fff;font-size:clamp(40px,7vw,72px);font-weight:800;letter-spacing:-.5px;margin:22px 0 6px}
+.hero .sub{color:#CBD6EE;font-size:19px;margin:0 0 16px}
+.hero .pitch{color:#fff;max-width:34ch;font-size:19px;margin:0 0 22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;font:700 16px 'Mukta',sans-serif;text-decoration:none;cursor:pointer;border:2px solid var(--gold)}
+.btn.solid{background:var(--gold);color:var(--navy)}
+.btn.ghost{background:transparent;color:#fff}
+.btn:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #7FB2FF;outline-offset:2px}
+.hero-atom svg{width:100%;max-width:400px;display:block;margin:0 auto}
+
+/* layout */
+main{max-width:820px;margin:0 auto;padding:0 18px 40px}
+.toc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:-26px 0 34px;position:relative;box-shadow:0 10px 30px -18px rgba(14,33,72,.45)}
+.toc h2{font-size:22px;margin-bottom:8px}
+.toc ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:2px 18px}
+.toc a{display:flex;gap:10px;padding:5px 0;text-decoration:none;color:var(--ink);border-bottom:1px dashed var(--line)}
+.toc a span{color:var(--goldd);font-weight:700;min-width:2.4em}
+section{margin:0 0 46px;scroll-margin-top:14px}
+.sec-head{display:flex;align-items:center;gap:14px;margin:0 0 14px}
+.sec-num{flex:none;width:60px;height:60px;border-radius:50%;border:2.5px solid var(--gold);display:grid;place-items:center;font:800 19px 'Baloo 2',sans-serif;color:var(--navy);position:relative;background:#fff}
+.sec-num::after{content:"";position:absolute;width:11px;height:11px;border-radius:50%;background:var(--gold);border:2px solid var(--navy);top:2px;right:2px}
+.sec-head h2{font-size:clamp(26px,4.4vw,34px);font-weight:800}
+h3{font-size:23px;margin:28px 0 8px}
+h4{font-size:19px;margin:18px 0 6px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 14px;padding-left:1.25em}
+li{margin:3px 0}
+b,strong{color:var(--navy);font-weight:700}
+.term{color:var(--navy);font-weight:700;background:linear-gradient(transparent 62%,#FFE6A3 0)}
+.muted{color:var(--muted)}
+.lead{font-size:19.5px}
+
+/* callouts */
+.box{border-radius:14px;padding:14px 18px;margin:16px 0}
+.box>h4:first-child{margin-top:0;font-size:18px}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+.key{background:var(--goldt);border-left:6px solid var(--gold)}
+.think{background:var(--bluet);border:1.5px solid #B9CBEA}
+.alert{background:var(--redt);border-left:6px solid var(--red)}
+.alert h4{color:var(--redd)}
+.trick{background:#fff;border:2px dashed var(--gold)}
+.wow{background:var(--navy);color:#E9EEF8}
+.wow h4,.wow b{color:var(--gold)}
+.formula{display:grid;gap:8px;background:#fff;border:2px solid var(--navy);border-radius:14px;padding:16px 18px;margin:16px 0}
+.formula div{font:700 20px 'Baloo 2',sans-serif;color:var(--navy)}
+.formula small{display:block;font:400 15px 'Mukta',sans-serif;color:var(--muted)}
+
+/* figures */
+.fig{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:18px 0}
+.fig svg.dg{width:100%;height:auto;display:block}
+.dg text{font-family:'Mukta','Noto Sans',system-ui,sans-serif}
+.fig figcaption{font-size:15px;color:var(--muted);margin-top:10px;padding-top:8px;border-top:1px dashed var(--line)}
+.fig figcaption b{color:var(--navy)}
+.zoomable{cursor:zoom-in;position:relative}
+.zoom-hint{display:none}
+.overlay{position:fixed;inset:0;background:#F4F7FC;z-index:100;overflow:auto;-webkit-overflow-scrolling:touch}
+.overlay .ov-in{padding:58px 14px 24px;min-width:min-content}
+.overlay svg{display:block;margin:0 auto;height:auto}
+.overlay button{position:fixed;top:10px;right:12px;z-index:101;border:0;border-radius:999px;background:var(--navy);color:#fff;font:700 16px 'Mukta',sans-serif;padding:8px 16px;cursor:pointer}
+
+/* grids of small diagrams */
+.atom-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.atom-grid.four{grid-template-columns:repeat(4,1fr)}
+.atom-card{margin:0;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:6px 4px 8px;text-align:center}
+.atom-card svg{width:100%;max-width:120px;height:auto;display:block;margin:0 auto}
+.atom-card figcaption{font-size:14px;line-height:1.3;display:flex;flex-direction:column;border:0;margin:2px 0 0;padding:0}
+.atom-card .cfg{font-weight:700;color:var(--goldd)}
+.val-grid,.iso-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.val-card,.iso-card{margin:0;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.val-card h4{margin:0;color:var(--goldd)}
+.val-card svg,.iso-card svg{width:100%;height:auto;display:block}
+.val-card figcaption,.iso-card figcaption{font-size:14.5px;line-height:1.4;color:var(--ink);border:0;margin:4px 0 0;padding:0;display:flex;flex-direction:column}
+.dalton-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.dalton{margin:0;text-align:center}
+.dalton svg{width:62px;height:62px;display:block;margin:0 auto}
+.dalton figcaption{font-size:14px;border:0;margin:2px 0 0;padding:0}
+.tl-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;counter-reset:none}
+.tl-step{position:relative;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;align-items:center;text-align:center;font-size:15px;line-height:1.35;margin:0}
+.tl-step svg{width:96px;height:96px;margin:2px 0 4px}
+.tl-step .tl-yr{color:var(--goldd);font-weight:700;font-size:14px}
+.tl-num{position:absolute;top:8px;left:8px;width:26px;height:26px;border-radius:50%;background:var(--navy);color:var(--gold);font:800 14px/26px 'Baloo 2',sans-serif}
+.iso{display:inline-flex;align-items:center;font-weight:700}
+.iso-n{display:inline-flex;flex-direction:column;align-items:flex-end;font-size:.62em;line-height:1.05;margin-right:1px}
+.iso-n sup,.iso-n sub{line-height:1.05;vertical-align:baseline;position:static}
+
+/* tables */
+.tbl-wrap{overflow-x:auto;margin:14px 0;border-radius:12px;border:1px solid var(--line);background:#fff}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th{background:var(--navy);color:#fff;font-weight:600;text-align:left;padding:9px 10px}
+td{padding:8px 10px;border-top:1px solid var(--line)}
+tr:nth-child(even) td{background:#F7F9FD}
+.tbl-c td,.tbl-c th{text-align:center}
+.compact td,.compact th{padding:6px 7px;font-size:15px}
+
+/* element tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px;margin:14px 0}
+.tile{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:6px 6px 8px;text-align:center;line-height:1.2}
+.tile b{display:block;font:800 26px 'Baloo 2',sans-serif;color:var(--navy)}
+.tile span{font-size:13.5px;color:var(--ink)}
+.tile i{display:block;font-size:12.5px;color:var(--goldd)}
+.tile.latin{border-color:var(--gold);background:var(--goldt)}
+
+/* scientists */
+.sci-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.sci{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:start}
+.sci .ini{width:48px;height:48px;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;font:800 17px 'Baloo 2',sans-serif}
+.sci h4{margin:0;font-size:18px}
+.sci p{margin:2px 0 0;font-size:15.5px;line-height:1.45}
+.sci .yr{color:var(--goldd);font-weight:700}
+
+/* Q&A */
+details.qa{background:#fff;border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 14px}
+details.qa summary{cursor:pointer;padding:11px 0;font-weight:600;list-style:none;display:flex;gap:10px}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::before{content:"+";flex:none;width:24px;height:24px;border-radius:50%;background:var(--goldt);color:var(--goldd);font-weight:800;display:grid;place-items:center;margin-top:2px}
+details.qa[open] summary::before{content:"−"}
+details.qa .ans{padding:0 0 12px 34px}
+.qnum{color:var(--goldd);font-weight:800;flex:none}
+.group-title{font-size:21px;margin:26px 0 6px}
+
+/* quiz */
+.quiz{counter-reset:q}
+.q{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.q p{font-weight:600;margin-bottom:8px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opt{font:500 16px 'Mukta',sans-serif;text-align:left;padding:8px 12px;border-radius:10px;border:1.5px solid var(--line);background:#FBFCFF;color:var(--ink);cursor:pointer}
+.opt.right{background:#E7F6EC;border-color:var(--green);color:#185C34;font-weight:700}
+.opt.wrong{background:var(--redt);border-color:var(--red);color:var(--redd)}
+.why{display:none;margin:8px 0 0;font-size:15.5px;color:var(--muted)}
+.q.done .why{display:block}
+.score{font-weight:700;color:var(--navy)}
+
+footer{background:var(--navy);color:#CBD6EE;padding:28px 18px;text-align:center;font-size:15.5px}
+footer b{color:var(--gold)}
+footer a{color:#fff}
+
+@media (max-width:760px){
+  body{font-size:17px}
+  .hero-in{grid-template-columns:1fr;padding:20px 18px 46px}
+  .hero-atom{order:-1;margin:-4px 0 -18px}
+  .hero-atom svg{max-width:220px}
+  .hero h1{margin-top:8px}
+  .toc ol{grid-template-columns:1fr}
+  .atom-grid{grid-template-columns:repeat(3,1fr)}
+  .atom-grid.four{grid-template-columns:repeat(2,1fr)}
+  .val-grid{grid-template-columns:1fr}
+  .val-card svg{max-width:320px;margin:0 auto}
+  .dalton-grid{grid-template-columns:repeat(4,1fr)}
+  .tl-grid{grid-template-columns:repeat(2,1fr)}
+  .sci-grid{grid-template-columns:1fr}
+  .opts{grid-template-columns:1fr}
+  .fig{padding:10px;margin-left:-8px;margin-right:-8px}
+  .zoomable .zoom-hint{display:block;font-size:13px;color:var(--navy2);font-weight:600;margin-top:6px}
+  table{font-size:15px}
+}
+@media (max-width:420px){.iso-card figcaption{font-size:13px}.iso-grid{gap:6px}.iso-card{padding:6px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+  body{background:#fff;font-size:12pt}
+  .progress,.btns,.toc,.zoom-hint,.overlay,.no-print{display:none!important}
+  .hero{background:#fff;color:var(--navy);border-bottom:3px solid var(--gold)}
+  .hero h1,.hero .pitch,.hero .sub,.brand{color:var(--navy)!important}
+  .hero-atom svg{max-width:180px}
+  section{margin-bottom:18px}
+  .fig,.box,.q,details.qa,.sci,.tl-step,.atom-card,.card,.idea,.formula,tr{break-inside:avoid}
+  h2,h3,h4,.sec-head{break-after:avoid}
+  .hero-in{grid-template-columns:1fr 140px;padding:6px 0 10px}
+  .hero-atom{order:0;margin:0}
+  .hero h1{font-size:34pt;margin:8px 0 4px}
+  .hero .pitch{max-width:none}
+  main{padding:0}
+  .fig{padding:8px;margin:10px 0}
+  .fig svg.dg.narrow,.duo>svg{max-width:300px}
+  .fig svg.dg{max-height:330px}
+  .cards2 svg,.lith-grid svg{max-height:200px}
+  .atom-grid{grid-template-columns:repeat(6,1fr)}
+  .val-grid,.iso-grid{grid-template-columns:repeat(3,1fr)}
+  .tl-grid{grid-template-columns:repeat(6,1fr)}
+  .tl-step svg{width:70px;height:70px}
+  .sci-grid{grid-template-columns:1fr 1fr}
+  .duo{grid-template-columns:1fr 1fr}
+  .cards2.stack-m{grid-template-columns:1fr 1fr}
+  .opts{grid-template-columns:repeat(4,1fr)}
+  .opt[data-c]{background:#E7F6EC;border-color:var(--green);font-weight:700}
+  .why{display:block}
+  footer{background:#fff;color:var(--ink);border-top:2px solid var(--gold)}
+}
+
+/* phone-friendly figure layouts */
+.fig svg.dg.narrow{max-width:470px;margin:0 auto}
+.cards2{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:stretch}
+.card{margin:0;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;justify-content:space-between}
+.card svg{width:100%;height:auto;display:block}
+.card figcaption{font-size:15px;line-height:1.4;color:var(--ink);border:0;margin:8px 0 0;padding:0;display:flex;flex-direction:column;text-align:center}
+.card figcaption b{font-size:16px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:center}
+.duo>svg{width:100%;height:auto;max-width:440px;margin:0 auto;display:block}
+.legend{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.legend li{display:flex;gap:10px;align-items:flex-start;margin:0;font-size:16.5px;line-height:1.45}
+.nb{flex:none;width:28px;height:28px;border-radius:50%;background:var(--navy);color:var(--gold);font:800 15px/28px 'Baloo 2',sans-serif;text-align:center;margin-top:1px}
+.pkey{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;font-size:14.5px;margin-top:10px}
+.pkey span{display:inline-flex;align-items:center;gap:6px}
+.pkey i{width:14px;height:14px;border-radius:50%;display:inline-block}
+.pk-p{background:var(--red);border:1.5px solid var(--redd)}.pk-n{background:#8D9AB3;border:1.5px solid #56647F}.pk-e{background:var(--gold);border:1.5px solid var(--navy)}
+.sizes{display:grid;gap:10px}
+.sizes div{display:flex;align-items:baseline;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding-bottom:6px}
+.sizes div span{font-weight:600;color:var(--muted)}
+.sizes div b{font:800 28px 'Baloo 2',sans-serif;color:var(--navy)}
+.sizes div b.red{color:var(--redd)}
+.sizes p{margin:4px 0 0;font-size:16.5px}
+.lith-grid{display:grid;grid-template-columns:1fr 1fr 1.5fr;gap:10px;align-items:stretch}
+.nota{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;padding:6px 4px}
+.nota p{margin:0;display:flex;flex-direction:column;font-size:15.5px;line-height:1.3}
+.nota p b{font-size:17px}
+.nota-l{display:grid;gap:34px;text-align:right}
+.nota-l .z b{color:var(--redd)}
+.nota-sym{display:flex;align-items:center;font-family:'Baloo 2',sans-serif;color:var(--navy)}
+.nota-sym .nn{display:flex;flex-direction:column;align-items:flex-end;font-weight:800;font-size:34px;line-height:1.15;margin-right:4px}
+.nota-sym .zz{color:var(--redd)}
+.nota-sym .ss{font-weight:800;font-size:96px;line-height:1}
+.calc p{font-size:17px}
+.calc .big{font:700 21px 'Baloo 2',sans-serif;color:var(--navy);background:var(--goldt);border:1.5px solid var(--gold);border-radius:12px;padding:10px 14px}
+.gold{color:var(--goldd)!important}
+.ideas{display:grid;gap:10px;margin:14px 0}
+.idea{background:#fff;border:1px solid var(--line);border-left:6px solid var(--navy);border-radius:12px;padding:10px 14px}
+.idea h4{margin:0 0 2px;font-size:18px}
+.idea h4 span{font:600 14.5px 'Mukta',sans-serif;color:var(--goldd);margin-left:6px}
+.idea p{margin:0;font-size:16.5px}
+@media (max-width:760px){
+  .duo{grid-template-columns:1fr;gap:12px}
+  .cards2.stack-m{grid-template-columns:1fr}
+  .cards2.stack-m svg{max-width:360px;margin:0 auto}
+  .lith-grid{grid-template-columns:1fr 1fr}
+  .lith-grid .big{grid-column:1/-1}
+  .lith-grid .big svg{max-width:260px;margin:0 auto}
+  .card figcaption{font-size:14px}
+  .nota{gap:8px}
+  .nota p{font-size:13.5px}.nota p b{font-size:14.5px}
+  .nota-sym .ss{font-size:72px}.nota-sym .nn{font-size:26px}
+  .nota-l{gap:22px}
+  .legend li{font-size:16px}
+}
+.sec-num.word{font-size:14px;letter-spacing:-.2px}
+th small{font-weight:400;opacity:.85;font-size:12px}
+@media (max-width:760px){
+  .opts{grid-template-columns:1fr 1fr}
+  .formula div{font-size:17px}
+  .nota{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .nota-sym{order:-1}
+  .nota-l{display:flex;gap:18px;text-align:center}
+  .nota p{font-size:14.5px}.nota p b{font-size:15.5px}
+}
+
+
+/* photo/raster diagrams */
+.fig img{width:100%;height:auto;display:block;border-radius:8px}
+.fig.narrow img{max-width:min(520px,100%);margin:0 auto}
+.fig.small img{max-width:380px;margin:0 auto}
+.fig.tiny img{max-width:260px;margin:0 auto}
+.overlay img{display:block;margin:0 auto;height:auto;max-width:none;background:#fff;border-radius:8px}
+.figrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0;align-items:stretch}
+.figrow .fig{margin:0;display:flex;flex-direction:column;justify-content:space-between}
+.figrow .fig figcaption{font-size:14px;text-align:center}
+.inl{display:inline-block;vertical-align:middle;max-height:1.9em;width:auto}
+.steps{counter-reset:st;list-style:none;padding:0}
+.steps>li{counter-increment:st;position:relative;padding-left:40px;margin:10px 0}
+.steps>li::before{content:counter(st);position:absolute;left:0;top:1px;width:28px;height:28px;border-radius:50%;background:var(--navy);color:var(--gold);font:800 15px/28px 'Baloo 2',sans-serif;text-align:center}
+.proof{background:#fff;border:1px solid var(--line);border-left:6px solid var(--navy2);border-radius:12px;padding:12px 16px;margin:14px 0}
+.proof h4{margin-top:0}
+.proof .tbl-wrap{margin:8px 0}
+.chem{font-family:'Baloo 2',sans-serif;font-weight:700;color:var(--navy);background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:8px 12px;margin:8px 0;overflow-x:auto;white-space:nowrap}
+.chem small{font:400 14px 'Mukta',sans-serif;color:var(--muted);white-space:normal;display:block}
+.back{display:inline-block;margin:14px 0 0;color:#CBD6EE;font-size:15px}
+.hero .back{color:#CBD6EE;text-decoration:none}
+@media (max-width:760px){.figrow{grid-template-columns:repeat(2,minmax(0,1fr))}.chem{font-size:15px}}
+@media print{.overlay{display:none}.fig img{max-height:330px;width:auto;max-width:100%;margin:0 auto}}
+.flow{list-style:none;padding:0;margin:16px auto;display:grid;justify-items:center;max-width:540px}
+.flow li{background:#fff;border:1.5px solid var(--navy2);border-radius:12px;padding:8px 14px;text-align:center;width:100%;margin:0;font-weight:600;line-height:1.4}
+.flow li:first-child{background:var(--goldt);border-color:var(--gold)}
+.flow li:last-child{background:var(--navy);border-color:var(--navy);color:#fff}
+.flow li+li{margin-top:28px;position:relative}
+.flow li+li::before{content:"↓";position:absolute;top:-27px;left:50%;transform:translateX(-50%);color:var(--goldd);font:800 22px/26px 'Baloo 2',sans-serif}
+.snap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:14px 0}
+.box.calc{background:#fff;border:1.5px solid var(--line);border-left:6px solid var(--gold)}
+.box.calc .fig{margin:10px 0}
+.cards2>.fig{margin:0}
+
+
+/* chapter 9 extras */
+.snap .tbl-wrap table{font-size:15.5px}
+.snap .box.calc{margin:0}
+.box.calc .big{margin:6px 0 0}
+.ans .fig{margin:6px 0 10px}
+.chem{white-space:normal}
+
+/* chapter 3 extras: hero picture, tools, flowcharts */
+.hero-pic img{width:100%;height:auto;max-width:440px;display:block;margin:0 auto;border-radius:18px;border:3px solid var(--gold);box-shadow:0 18px 40px -20px rgba(0,0,0,.7)}
+.tool{background:#fff;border:2px solid var(--navy);border-radius:16px;padding:14px 16px;margin:18px 0}
+.tool>h4:first-child{margin:0 0 4px;font-size:19px}
+.tool .hint{font-size:15px;color:var(--muted);margin:0 0 10px}
+.tool input[type=range]{display:block;width:100%;accent-color:#0E2148;margin:6px 0 2px}
+.tool label{font-weight:600;font-size:16px}
+.tool svg{width:100%;height:auto;display:block}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.seg button,.tbtn{font:600 15.5px 'Mukta',sans-serif;padding:6px 14px;border-radius:999px;border:1.5px solid var(--line);background:#FBFCFF;color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.tbtn.solid{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.readout{background:var(--goldt);border:1.5px solid var(--gold);border-radius:12px;padding:8px 12px;font-weight:600;margin-top:10px}
+.readout b{font:800 19px 'Baloo 2',sans-serif}
+.tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center}
+.row-in{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:6px 0}
+.row-in input[type=number]{width:110px;font:600 17px 'Mukta',sans-serif;padding:5px 8px;border:1.5px solid var(--line);border-radius:10px}
+.bar{height:22px;border-radius:8px;background:#EEF2F9;overflow:hidden;margin:4px 0 8px}
+.bar i{display:block;height:100%;border-radius:8px}
+.tree{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.tree>div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}
+.tree h4{margin:0 0 8px;text-align:center;background:var(--navy);color:#fff;border-radius:10px;padding:6px}
+.tree .lvl{border-left:3px solid var(--gold);padding-left:10px;margin:8px 0}
+.tree .lvl b{display:block}
+.tree .lvl span{font-size:15px;color:var(--muted)}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.cards3 .fig{margin:0;display:flex;flex-direction:column}
+.cards3 .fig figcaption{font-size:14.5px}
+.cards3 .fig p{font-size:15px;margin:6px 0 0;line-height:1.45}
+.who{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px;margin:0}
+.who .clue{font:700 19px 'Baloo 2',sans-serif;color:var(--navy);min-height:3em;margin:4px 0 10px}
+.who .opts{margin-bottom:8px}
+.yes{color:var(--green);font-weight:700}.no{color:var(--redd);font-weight:700}
+@media (max-width:760px){
+  .tool-grid,.tree{grid-template-columns:1fr}
+  .cards3{grid-template-columns:1fr 1fr}
+  .hero-pic{order:-1;margin:0 0 -8px}
+  .hero-pic img{max-width:340px}
+}
+@media print{.hero-pic{order:0!important;margin:0!important}.hero-pic img{max-width:200px}.fig img{max-height:240px!important}.cards3 .fig img,.cards2 .fig img{max-height:200px!important}.duo{grid-template-columns:1fr 1fr!important}.ideas{gap:6px}.cards3{grid-template-columns:repeat(3,1fr)}.tree{grid-template-columns:1fr 1fr}.hero-in{grid-template-columns:1fr 200px}}
+
+/* chapter 11 extras */
+.hero h1{font-size:clamp(36px,6vw,60px)}
+hr.soft{border:0;border-top:1px dashed var(--line);margin:14px 0}
+.bead-found{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.bead-found span{display:inline-flex;gap:3px;padding:4px 7px;border:1.5px solid var(--line);border-radius:999px;background:#FBFCFF}
+.bead-found i{width:14px;height:14px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,.25)}
+.sci-photo{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:start}
+.sci-photo img{width:110px;height:auto;border-radius:12px;border:2px solid var(--gold);background:#fff}
+.sci-photo p{margin:0}
+.ans .fig{background:#fff}
+.cards2>.idea,.cards3>.idea{margin:0}
+.tool input[type=date]{font:600 16px 'Mukta',sans-serif;padding:5px 8px;border:1.5px solid var(--line);border-radius:10px}
+@media (max-width:760px){.sci-photo{grid-template-columns:84px 1fr}.sci-photo img{width:84px}.cards3{grid-template-columns:1fr}}
+@media print{.sci-photo img{width:80px}}
+.sec-num.long{font-size:15px;letter-spacing:-.3px}
+@media print{.cards3{grid-template-columns:repeat(3,1fr)!important}.cards3 .fig img,.cards2 .fig img{max-height:160px!important}}
+.vl{background:linear-gradient(135deg,#0E2148,#3730A3 60%,#7C3AED);border-radius:22px;padding:18px;color:#fff;box-shadow:0 14px 34px -18px rgba(14,33,72,.6)}
+.vl-head{display:flex;align-items:center;gap:12px;margin:2px 4px 12px}
+.vl-head .play{flex:none;width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:20px}
+.vl-head h2{color:#fff;font-size:clamp(22px,4vw,28px)}
+.vl-head p{margin:0;color:#CBD6EE;font-size:16px;line-height:1.3}
+.vl video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#000}
+.vl-ch{display:flex;flex-wrap:wrap;gap:8px;margin:12px 2px 2px}
+.vl-ch button{border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:5px 12px;font:600 15px 'Mukta',sans-serif;cursor:pointer}
+.vl-ch button b{color:var(--gold);font-weight:700;margin-right:4px}
+.vl-ch button.on,.vl-ch button:hover{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.vl-ch button.on b,.vl-ch button:hover b{color:var(--navy)}
+.vl-foot{margin:10px 4px 0;font-size:15px;color:#CBD6EE}
+@media(max-width:600px){.vl{padding:12px;border-radius:18px}.vl-ch{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}.vl-ch button{flex:none}}
+.vl-foot a{color:var(--gold)}
+.vl{background:linear-gradient(135deg,#0E2148,#3730A3 60%,#7C3AED);border-radius:22px;padding:18px;color:#fff;box-shadow:0 14px 34px -18px rgba(14,33,72,.6)}
+.vl-head{display:flex;align-items:center;gap:12px;margin:2px 4px 12px}
+.vl-head .play{flex:none;width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:20px}
+.vl-head h2{color:#fff;font-size:clamp(22px,4vw,28px)}
+.vl-head p{margin:0;color:#CBD6EE;font-size:16px;line-height:1.3}
+.vl video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#000}
+.vl-ch{display:flex;flex-wrap:wrap;gap:8px;margin:12px 2px 2px}
+.vl-ch button{border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:5px 12px;font:600 15px 'Mukta',sans-serif;cursor:pointer}
+.vl-ch button b{color:var(--gold);font-weight:700;margin-right:4px}
+.vl-ch button.on,.vl-ch button:hover{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.vl-ch button.on b,.vl-ch button:hover b{color:var(--navy)}
+.vl-foot{margin:10px 4px 0;font-size:15px;color:#CBD6EE}
+@media(max-width:600px){.vl{padding:12px;border-radius:18px}.vl-ch{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}.vl-ch button{flex:none}}
+.vl-foot a{color:var(--gold)}
+</style>
+<style>
+.pyq .qnum{flex:none}
+.yr{display:inline-block;background:var(--navy);color:var(--gold);font:700 13px/1.2 'Mukta',sans-serif;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.pyq details.qa summary{flex-wrap:wrap;row-gap:4px}
+.pyq{margin:6px 0}
+.score2{font-weight:700;color:var(--navy)}
+.stepper{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.stepper .st{border:1.5px solid var(--line);border-radius:12px;padding:6px;text-align:center;background:#FBFCFF;opacity:.55}
+.stepper .st.past{opacity:.85}
+.stepper .st.now{opacity:1;border-color:var(--gold);background:var(--goldt);box-shadow:0 0 0 2px var(--gold)}
+.stepper .em{display:block;font-size:24px;line-height:1.2}
+.stepper .nm{font-size:13.5px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:600 15.5px 'Mukta',sans-serif;padding:7px 14px;border-radius:12px;border:1.5px solid var(--navy2);background:#fff;color:var(--navy);cursor:pointer}
+.chip.ok{background:#E3F4EA;border-color:var(--green);color:#1F5A38}
+.chip.shake{animation:shk .35s}
+@keyframes shk{0%,100%{transform:none}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+#who .opts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fig.wide img{max-width:760px;margin:0 auto}
+@media (max-width:760px){.stepper{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.pyq{display:block!important}.yr{background:none;color:var(--navy);border:1px solid var(--navy)}}
+</style>
+<style>
+/* chapter 14 probability */
+#bag-svg{max-width:300px;margin:0 auto}
+#spin-svg{max-width:300px;margin:0 auto}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.12;font-size:.86em;margin:0 2px}
+.fr>span{display:block;padding:0 3px}
+.fr>span:first-child{border-bottom:1.6px solid currentColor}
+.formula .fr{font-size:.92em}
+.big .fr{font-size:.82em}
+.ebar{text-decoration:overline;text-decoration-thickness:2px}
+.quote{margin:0 0 16px;padding:12px 18px;border-left:5px solid var(--gold);background:#fff;border-radius:0 12px 12px 0;font-style:italic;color:var(--navy2)}
+.quote span{display:block;font-style:normal;color:var(--muted);font-size:15px;text-align:right}
+.sci-photo .fig img{width:110px}
+.snap{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.snap .big{font-size:18px}
+.tool select.sel{font:600 16px 'Mukta',sans-serif;padding:5px 8px;border:1.5px solid var(--line);border-radius:10px;background:#fff;max-width:100%}
+.deck{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:4px;margin:6px 0 4px}
+.pc{background:#fff;border:1.5px solid #9AA6BD;border-radius:6px;aspect-ratio:5/7;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;color:#1D2433;transition:opacity .2s,transform .2s}
+.pc b{font:800 15px 'Baloo 2',sans-serif;color:inherit}
+.pc i{font-style:normal;font-size:17px}
+.pc.red{color:#C0392B}
+.pc.off{opacity:.18}
+.pc:not(.off){border-color:var(--gold);background:#FFFBEF}
+.pc.pick{transform:scale(1.18);box-shadow:0 0 0 3px #2A4A86;opacity:1;z-index:1;position:relative}
+.bag-ctl{display:flex;flex-wrap:wrap;gap:8px 16px;margin:4px 0 8px}
+.bag-c{display:flex;align-items:center;gap:6px}
+.bag-c i{width:16px;height:16px;border-radius:50%;display:inline-block}
+.bag-c span{min-width:3.4em;font-weight:600}
+.bag-c b{min-width:1.4em;text-align:center;font:800 18px 'Baloo 2',sans-serif}
+.bag-c .tbtn{padding:2px 12px;font-size:18px;line-height:1.2}
+.bag-row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:600}
+.bag-row i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.dgrid{font-size:14.5px}
+.dgrid th,.dgrid td{text-align:center;padding:6px 4px}
+.dgrid th.g{background:#6B7280}
+.dgrid th.b{background:#2A4A86;width:44px}
+.dgrid th.corner{font-size:12px;font-weight:600;background:var(--navy);white-space:nowrap}
+.dgrid td{transition:background .2s;white-space:nowrap;border-left:1px solid var(--line)}
+.dgrid tr:nth-child(even) td{background:#fff}
+.dgrid td.on,.dgrid tr:nth-child(even) td.on{background:#FFE6A3;color:#6B4A00;font-weight:700}
+.numgrid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin:8px 0}
+.numgrid span{text-align:center;font-size:13.5px;padding:3px 0;border-radius:6px;background:#F4F7FC;color:#5B6475}
+.numgrid span.on{background:var(--gold);color:var(--navy);font-weight:700}
+.row-in input[type=number]{width:80px}
+.coin3d{width:96px;height:96px;border-radius:50%;margin:0 auto;display:grid;place-items:center;font:800 42px 'Baloo 2',sans-serif;color:var(--navy);background:radial-gradient(circle at 35% 35%,#FFE7A6,#E3B23C 60%,#8A6510);border:3px solid #8A6510;box-shadow:0 6px 14px -6px rgba(0,0,0,.5)}
+.coin3d.tail{background:radial-gradient(circle at 35% 35%,#E9EEF8,#9AA6BD 60%,#56647F);border-color:#56647F}
+.coin3d.flip{animation:flip .6s}
+@keyframes flip{0%{transform:rotateY(0) translateY(0)}50%{transform:rotateY(540deg) translateY(-26px)}100%{transform:rotateY(1080deg) translateY(0)}}
+.big-formula div{font-size:22px}
+@media (max-width:760px){
+  .deck{gap:2px}
+  .pc{border-radius:4px;border-width:1px}
+  .pc b{font-size:11px}.pc i{font-size:12px}
+  .dgrid{font-size:12px}
+  .dgrid th,.dgrid td{padding:5px 2px}
+  .dgrid th.corner{font-size:10px;white-space:normal}
+  .numgrid span{font-size:12px}
+  .big-formula div{font-size:17px}
+  .sci-photo .fig img{width:84px}
+}
+@media (prefers-reduced-motion:reduce){.coin3d.flip{animation:none}}
+@media print{.dgrid td{font-size:10pt}}
+</style>
+<style>
+/* chapter 13 statistics */
+.hero .pitch b,.hero .pitch i{color:var(--gold)}
+p.calc.big{font:700 20px 'Baloo 2',sans-serif;color:var(--navy);background:var(--goldt);border:1.5px solid var(--gold);border-radius:12px;padding:10px 14px}
+.starbar .gmenu{display:none}
+.gmenu.out{display:flex;margin:0 0 14px}
+.gmenu.out a{color:var(--navy);border-color:var(--line);background:#fff}
+.tcap{font:700 15px 'Mukta',sans-serif;color:var(--goldd);margin:14px 0 -8px}
+details.qa summary>span:last-child{min-width:0;flex:1}
+.pyq details.qa summary>span:last-child{flex:1 1 100%}
+details.qa summary .tbl-wrap{margin:8px 0 2px;font-weight:400}
+tr.tot td{background:var(--goldt)!important;font-weight:700;color:var(--navy);border-top:2px solid var(--gold)}
+table.horiz th:first-child,table.horiz td:first-child{text-align:left;white-space:nowrap}
+table.horiz td,table.horiz th{white-space:nowrap}
+.cards3 .idea p{font-size:16px}
+.proof .formula{margin:8px 0 0}
+.stp{display:inline-flex;align-items:center;gap:6px}
+.stp b{min-width:1.8em;text-align:center}
+.tbtn.mini{padding:0 9px;font-size:16px;line-height:1.5}
+.mini-lab{font-size:13.5px;color:var(--muted);margin-left:6px}
+#mo-btns{gap:4px 8px}
+.row-in label{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}
+.row-in input[type=number]{width:96px}
+/* arcade */
+.starbar{position:sticky;top:6px;z-index:5;background:var(--navy);color:#fff;border-radius:16px;padding:10px 14px;margin:0 0 16px;box-shadow:0 10px 24px -14px rgba(14,33,72,.7)}
+.starbar>div:first-child{font:700 18px 'Baloo 2',sans-serif}
+.starbar b{color:var(--gold);font-size:24px;display:inline-block}
+.starbar b.pop{animation:pop .5s}
+@keyframes pop{50%{transform:scale(1.6)}}
+.starbar .bar{background:#24407A;height:10px;margin:6px 0 8px}
+.badge{display:inline-block;margin-left:8px;background:var(--gold);color:var(--navy);border-radius:999px;padding:1px 10px;font:700 14px 'Mukta',sans-serif}
+.gmenu{display:flex;flex-wrap:wrap;gap:6px}
+.gmenu a{color:#fff;text-decoration:none;font-size:14px;border:1px solid #4D6BA8;border-radius:999px;padding:2px 10px}
+.game{background:#fff;border:2px solid var(--navy);border-radius:18px;padding:14px 16px;margin:18px 0;scroll-margin-top:110px;box-shadow:0 8px 0 -2px var(--gold)}
+.game>h3{margin:0 0 4px}
+.game .hint{font-size:15.5px;color:var(--muted);margin:0 0 8px}
+.game svg{width:100%;height:auto;display:block}
+.game .clue{font:700 18px 'Baloo 2',sans-serif;color:var(--navy);margin:4px 0 8px}
+.bignum{font:800 26px 'Baloo 2',sans-serif;min-width:1.6em;text-align:center;color:var(--redd)}
+#ss-svg.level{background:#E7F6EC;border-radius:12px}
+.game input[type=range]{width:100%;accent-color:#E3B23C}
+.opts.three{grid-template-columns:repeat(3,1fr)}
+.mem{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:6px 0 10px}
+.mcard{position:relative;min-height:86px;border-radius:12px;border:2px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer;padding:6px;font:600 14px/1.25 'Mukta',sans-serif;transition:transform .25s}
+.mcard .face{display:none}
+.mcard .back{font:800 30px 'Baloo 2',sans-serif;color:var(--gold)}
+.mcard.up,.mcard.done{background:#fff;color:var(--ink);transform:rotateY(180deg) scaleX(-1)}
+.mcard.up .face,.mcard.done .face{display:block}
+.mcard.up .back,.mcard.done .back{display:none}
+.mcard .face.sym{font:800 22px 'Baloo 2',sans-serif;color:var(--navy)}
+.mcard.done{border-color:var(--green);background:#E7F6EC}
+.case{background:#FBF7EC;border:1.5px dashed var(--goldd);border-radius:12px;padding:10px 12px}
+.case-tag{display:inline-block;background:var(--navy);color:var(--gold);font:700 13px 'Mukta',sans-serif;border-radius:6px;padding:2px 8px;margin-bottom:6px}
+.speed-top{display:flex;gap:16px;align-items:center}
+.timer{width:58px;height:58px;border-radius:50%;border:4px solid var(--gold);display:grid;place-items:center;font:800 22px 'Baloo 2',sans-serif;color:var(--navy)}
+.timer.low{border-color:var(--red);color:var(--redd);animation:pop 1s infinite}
+.game.flash-ok{box-shadow:0 0 0 4px var(--green)}
+.game.flash-bad{box-shadow:0 0 0 4px var(--red)}
+.slots{display:flex;flex-wrap:wrap;gap:6px;min-height:46px;background:#F4F7FC;border-radius:12px;padding:8px;margin:6px 0 10px}
+.slot{min-width:34px;height:32px;border-bottom:3px solid #B9CBEA;display:grid;place-items:center;font:700 17px 'Baloo 2',sans-serif;color:var(--navy);padding:0 4px}
+.slot.ok{border-color:var(--green)}
+.chip:disabled{opacity:.35;cursor:default}
+input.rung{width:84px;font:600 16px 'Mukta',sans-serif;padding:3px 6px;border:1.5px solid var(--line);border-radius:8px;text-align:center}
+input.rung.good{border-color:var(--green);background:#E7F6EC}
+input.rung.bad{border-color:var(--red);background:var(--redt)}
+@media (max-width:760px){.mem{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.mcard{min-height:78px;font-size:12px;padding:4px}.mcard .face.sym{font-size:18px}.opts.three{grid-template-columns:repeat(3,1fr)}.starbar>div:first-child{font-size:16px}.game{padding:12px}}
+@media (max-width:420px){.mcard{font-size:11px}}
+@media print{.tcap{margin-top:8px}tr.tot td{background:#fff!important}}
+</style>
+<style>
+/* chapter 12 surface areas and volumes */
+.kit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.kcard{background:#fff;border:1px solid var(--line);border-top:5px solid var(--gold);border-radius:14px;padding:10px 12px;text-align:center}
+.kcard svg{width:100%;max-width:130px;height:auto;display:block;margin:0 auto}
+.kcard svg text{font-family:'Mukta',sans-serif;fill:#0E2148;font-weight:700}
+.kcard h4{margin:4px 0 2px}
+.kcard p{margin:0;font:600 16px/1.55 'Mukta',sans-serif;color:var(--navy)}
+.kcard small{font-weight:400;color:var(--muted);font-size:13.5px}
+.fig.tiny img{max-width:200px}
+.proof .duo{align-items:start}
+.proof .duo .fig{margin:0}
+#sb-svg,#hu-svg{max-width:360px;margin:0 auto;background:linear-gradient(#F4F8FD,#fff);border-radius:12px}
+#sb-svg .vis,#hu-svg .vis{fill:#FFD978;stroke:#0E2148;stroke-width:2;stroke-linejoin:round}
+#sb-svg .vis2,#hu-svg .vis2{fill:#E8A93A;stroke:#0E2148;stroke-width:1.6;stroke-dasharray:5 3}
+#sb-svg .hid,#hu-svg .hid{fill:rgba(217,83,79,.14);stroke:#D9534F;stroke-width:2.4;stroke-dasharray:7 5}
+#sb-svg .wat{fill:#5DB7F0;stroke:#0E2148;stroke-width:2;stroke-linejoin:round}
+#sb-svg .air{fill:#fff;stroke:#0E2148;stroke-width:2}
+#sb-svg .ol{fill:#F2F6FB;stroke:#0E2148;stroke-width:2;stroke-linejoin:round}
+#sb-svg .ol2{fill:none;stroke:#0E2148;stroke-width:2;stroke-linejoin:round}
+#sb-svg .olh{fill:none;stroke:#7C8AA5;stroke-width:1.5;stroke-dasharray:4 4}
+.dg .lab,svg .lab{font:600 13px 'Mukta',sans-serif;fill:#0E2148}
+.sb-grid{align-items:start}
+.sb-title{font-size:16px;margin:0 0 8px}
+.sb-mode{margin:10px 0 0;justify-content:center}
+.sb-out ul{margin:2px 0 8px}
+.sb-out p{margin:4px 0}
+.sb-out .sb-hid{color:var(--redd);font-weight:500;font-size:15.5px}
+.sb-out .sb-total{font:700 19px 'Baloo 2',sans-serif;color:var(--navy)}
+.sb-out .sb-total b{color:var(--goldd)}
+#sh-svg{max-width:320px;margin:0 auto}
+.melt-row{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:start}
+.melt-row>div>b{display:block;margin-bottom:4px}
+.melt-arrow{font:800 30px 'Baloo 2',sans-serif;color:var(--goldd);align-self:center}
+.mt-in{display:flex!important;align-items:center;gap:6px;margin:6px 0;font-size:15.5px}
+.mt-in input{width:90px;font:600 16px 'Mukta',sans-serif;padding:4px 8px;border:1.5px solid var(--line);border-radius:10px}
+.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip.ok{background:#E3F4EA!important;border-color:var(--green)!important;color:#1F5A38!important}
+.de-lines{flex-direction:column;align-items:stretch}
+.de-lines .chip{text-align:left}
+.mcard .face{font-size:13.5px}
+.cards3 .idea h4{font-size:17px}
+@media (max-width:760px){
+  .kit{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kcard p{font-size:15px}
+  .melt-row{grid-template-columns:1fr}
+  .proof .duo .fig img{max-height:240px;width:auto;max-width:100%;margin:0 auto}
+  .melt-arrow{transform:rotate(90deg);justify-self:center}
+}
+@media print{.kit{grid-template-columns:repeat(3,1fr)}.kcard,.proof{break-inside:avoid}.fig.tiny img{max-height:180px!important}}
+.flow li:last-child b{color:var(--gold)}
+
+/* chapter 11 areas related to circles */
+#ex-svg,#ck-svg,#gz-svg,#sl-svg,#dz-svg,#nm-svg,#gs-svg{max-width:320px;margin:0 auto}
+.kcard p .fr{font-size:.8em}
+.tbl-c .fr{font-size:.85em}
+.cards2 .flow{width:100%}
+.tool .mini-lab input{vertical-align:middle;margin-right:4px}
+#ex-mode,#gz-mode{justify-content:center}
+.sb-out ul{padding-left:1.1em}
+.yr{white-space:normal}
+.pyq .qnum{flex:0 1 auto;min-width:0}
+@media (max-width:760px){#nm-opts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<style>
+/* chapter 10 circles */
+#tx-svg{max-width:360px;margin:0 auto}
+#qd-svg,#ic-svg,#an-svg,#pa-svg,#ls-svg,#tc-svg{max-width:330px;margin:0 auto}
+#tx-mode{justify-content:center}
+#pb-done{margin:6px 0 10px}
+#pb-done li{font-size:16px}
+.chip:disabled{opacity:.55;cursor:default}
+.figrow .fig img{max-height:220px;width:auto;max-width:100%;margin:0 auto}
+@media (max-width:760px){#ls-opts{grid-template-columns:1fr}}
+@media print{.figrow{grid-template-columns:repeat(3,1fr)}}
+</style>
+<style>
+/* class 8 chapter 8 matter */
+.hero-pic img{border-radius:18px}
+.mk{display:inline-block;background:#E7F6EC;color:#185C34;border:1px solid #2E7D4F;border-radius:6px;font:700 12.5px/1.4 'Mukta',sans-serif;padding:0 6px;margin-left:4px;vertical-align:middle}
+#pv-svg,#el-svg,#fs-svg{max-width:360px;margin:0 auto}
+#mx-svg{max-width:260px;margin:0 auto}
+#mo-svg{max-width:420px;margin:0 auto 8px}
+#pv-svg text,#mo-svg text,#el-svg text,#fs-svg text,#mx-svg text{font-family:'Mukta',sans-serif}
+.jig{animation:jig 2.4s ease-in-out infinite}
+@keyframes jig{0%,100%{transform:translate(0,0)}25%{transform:translate(1.5px,-1px)}50%{transform:translate(-1px,1.5px)}75%{transform:translate(1px,1px)}}
+.bub{animation:bub 1.8s linear infinite}
+@keyframes bub{0%{transform:translateY(0);opacity:1}100%{transform:translateY(-34px);opacity:0}}
+#pv-seg button,#mx-seg button{font-size:14.5px;padding:5px 11px}
+.fig.plain{margin:0}
+.duo>.fig{margin:0}
+.cards2>.fig{display:flex;flex-direction:column;justify-content:space-between}
+.mcard .face{font-size:13px}
+.qa .ans .fig{max-width:260px}
+.bank-intro{background:var(--bluet);border-radius:10px;padding:8px 12px;font-size:16px}
+.chip span{vertical-align:middle}
+@media (prefers-reduced-motion:reduce){.jig,.bub{animation:none}}
+@media (max-width:760px){.mem{grid-template-columns:repeat(4,minmax(0,1fr))}.mcard .face{font-size:11.5px}}
+@media print{.mk{border-color:#2E7D4F}#water .cards2 .fig img,#ironsulfur .cards2 .fig img{max-height:300px!important}}
+</style>
+<style>
+/* class 8 chapter 3 health: colourful section themes */
+.t-sun{--c:#F59E0B;--cg:#F97316;--cd:#9A4A05;--ct:#FFF4DC;--cl:#FBD38D}
+.t-violet{--c:#7C5CD6;--cg:#C054D6;--cd:#4B2E99;--ct:#F3EEFF;--cl:#D6C8F7}
+.t-leaf{--c:#2E9E5B;--cg:#8BC34A;--cd:#1D6B3C;--ct:#EAF8EE;--cl:#B7E2C4}
+.t-sky{--c:#1E88E5;--cg:#26C6DA;--cd:#0D4F8B;--ct:#E7F3FD;--cl:#B5D8F7}
+.t-coral{--c:#E8574A;--cg:#F59E42;--cd:#9C2A20;--ct:#FFEEEA;--cl:#F8C3BB}
+.t-rose{--c:#D6407A;--cg:#F27BA8;--cd:#8E1F4D;--ct:#FDEBF2;--cl:#F4BCD2}
+.t-teal{--c:#0F9D8F;--cg:#3CC3D0;--cd:#0A5F57;--ct:#E3F7F5;--cl:#A8E3DC}
+.t-indigo{--c:#3949AB;--cg:#8E24AA;--cd:#222D7A;--ct:#ECEEFB;--cl:#C3C9EF}
+.t-navy{--c:#0E2148;--cg:#2A4A86;--cd:#0E2148;--ct:#EEF3FB;--cl:#C9D6EC}
+
+/* hero */
+.hero{background:radial-gradient(90% 120% at 90% 10%,#20B39A 0,transparent 60%),radial-gradient(80% 110% at 0% 100%,#7C5CD6 0,transparent 55%),linear-gradient(135deg,#0B5E6B,#0E2148)}
+.hero h1{font-size:clamp(34px,5.6vw,58px)}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#FFD25E,#FF8A5B);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ecg-hero{display:block;width:100%;max-width:440px;height:44px;margin:0 0 8px}
+.ecg-hero path{stroke-dasharray:900;stroke-dashoffset:900;animation:ecg 3.2s ease-in-out infinite}
+@keyframes ecg{0%{stroke-dashoffset:900}45%{stroke-dashoffset:0}100%{stroke-dashoffset:0}}
+
+/* colourful contents */
+.toc ol{gap:6px 14px}
+.toc a{border:0;border-radius:12px;padding:6px 8px;background:var(--ct);align-items:center}
+.toc a span{background:linear-gradient(120deg,var(--c),var(--cg));color:#fff;border-radius:8px;padding:0 6px;font-size:14px;min-width:3.2em;text-align:center}
+.toc a:hover{outline:2px solid var(--cl)}
+
+/* themed section cards */
+main>section.th{position:relative;background:linear-gradient(180deg,var(--ct) 0,#fff 300px);border:2px solid var(--cl);border-radius:24px;padding:20px 16px 12px;box-shadow:0 14px 30px -24px var(--cd)}
+main>section.th::before{content:attr(data-emoji);position:absolute;right:10px;top:78px;font-size:96px;line-height:1;opacity:.09;pointer-events:none}
+.th>.sec-head{background:linear-gradient(115deg,var(--c),var(--cg));margin:-20px -16px 18px;padding:14px 16px;border-radius:22px 22px 0 0;position:relative;overflow:hidden}
+.th>.sec-head::after{content:"";position:absolute;right:-10px;top:-10px;bottom:-10px;width:45%;background-image:radial-gradient(rgba(255,255,255,.28) 2px,transparent 2.6px);background-size:14px 14px;pointer-events:none}
+.th.pat-wave>.sec-head::after{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.16) 0 8px,transparent 8px 18px)}
+.th.pat-ring>.sec-head::after{background-image:radial-gradient(circle at 80% 50%,rgba(255,255,255,.22) 0 22px,transparent 23px 34px,rgba(255,255,255,.14) 35px 44px,transparent 45px)}
+.th>.sec-head h2{color:#fff;text-shadow:0 1px 0 rgba(0,0,0,.12);position:relative;z-index:1}
+.th .sec-num{border-color:#fff;color:var(--cd);background:#fff;box-shadow:0 4px 0 rgba(0,0,0,.12);position:relative;z-index:1}
+.th .sec-num::after{background:var(--cg);border-color:#fff}
+.th h3{color:var(--cd);display:flex;gap:10px;align-items:stretch}
+.th h3::before{content:"";flex:none;width:6px;border-radius:3px;background:linear-gradient(var(--c),var(--cg))}
+.th h4{color:var(--cd)}
+.th b,.th strong{color:var(--cd)}
+.th .term{color:var(--cd);background:linear-gradient(transparent 60%,var(--cl) 0)}
+.th .box.key{background:#fff;border-left:6px solid var(--c);box-shadow:0 6px 18px -14px var(--cd)}
+.th .box.think{background:var(--ct);border:1.5px dashed var(--c)}
+.th .box.wow{background:linear-gradient(135deg,var(--cd),#0E2148);color:#F3F6FC}
+.th .box.wow b,.th .box.wow h4{color:#FFD25E}
+.th .tool{border:2px solid var(--c);border-top-width:7px;box-shadow:0 8px 0 -3px var(--cl)}
+.th .tool>h4{color:var(--cd)}
+.th .seg button.on{background:var(--cd);border-color:var(--cd)}
+.th .tbtn.solid{background:var(--c);border-color:var(--c);color:#fff}
+.th .readout{background:var(--ct);border-color:var(--c)}
+.th th{background:var(--cd)}
+.th .tbl-wrap{border-color:var(--cl)}
+.th tr:nth-child(even) td{background:var(--ct)}
+.th .fig{border-color:var(--cl)}
+.th .idea{border-left-color:var(--c)}
+.th input[type=range]{accent-color:var(--c)}
+
+/* themed bottom sections */
+#bank>.sec-head,#quiz>.sec-head,#answers>.sec-head,#exam>.sec-head,#map>.sec-head,#arcade>.sec-head{border-radius:18px;padding:10px 14px;background:var(--ct)}
+#bank .qa summary::before,#answers .qa summary::before{background:var(--cl);color:var(--cd)}
+
+/* ECG divider */
+.ecg{height:34px;margin:-18px 0 22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 34'%3E%3Cpath d='M0 17h60l6-10 6 22 8-30 7 26 5-8h108' fill='none' stroke='%23E8574A' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' opacity='.55'/%3E%3C/svg%3E") center/200px 34px repeat-x}
+
+/* aspects of health cards */
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.tri>div{border-radius:16px;padding:12px;color:#fff;box-shadow:0 10px 20px -16px #000}
+.tri>div h4{color:#fff;margin:0 0 4px;font-size:19px}
+.tri>div p{margin:0;font-size:15.5px}
+.tri .ph{background:linear-gradient(135deg,#F59E0B,#F97316)}
+.tri .me{background:linear-gradient(135deg,#7C5CD6,#C054D6)}
+.tri .so{background:linear-gradient(135deg,#0F9D8F,#3CC3D0)}
+
+/* habits picture grid */
+.habits{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:12px 0}
+.habits figure{margin:0;background:#fff;border-radius:14px;padding:6px;text-align:center;border:2px solid var(--cl)}
+.habits img{width:100%;height:96px;object-fit:contain}
+.habits figcaption{font:700 14px/1.2 'Mukta',sans-serif;color:var(--cd);margin-top:4px}
+.dolist{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.dolist>div{border-radius:14px;padding:10px 14px}
+.dolist .do{background:#E7F6EC;border:2px solid #7CCB98}
+.dolist .dont{background:#FFEDEA;border:2px solid #F3A79D}
+.dolist h4{margin:0 0 4px}
+.dolist .do h4{color:#1D6B3C}.dolist .dont h4{color:#9C2A20}
+.dolist ul{margin:0}
+
+/* disease cards */
+.dgroup{display:flex;align-items:center;gap:8px;margin:18px 0 8px;font:800 18px 'Baloo 2',sans-serif;color:#fff;padding:6px 14px;border-radius:999px;width:fit-content}
+.dgroup.air{background:linear-gradient(90deg,#1E88E5,#26C6DA)}
+.dgroup.water{background:linear-gradient(90deg,#0F9D8F,#3CC3D0)}
+.dgroup.insect{background:linear-gradient(90deg,#E8574A,#F59E42)}
+.dcards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.dcard{display:grid;grid-template-columns:84px 1fr;gap:10px;background:#fff;border:2px solid #E3E8F2;border-radius:16px;padding:10px;break-inside:avoid}
+.dcard.air{border-color:#B5D8F7}.dcard.water{border-color:#A8E3DC}.dcard.insect{border-color:#F8C3BB}
+.dcard img{width:84px;height:96px;object-fit:contain;background:#F7FAF4;border-radius:10px}
+.dcard h4{margin:0 0 2px;font-size:18px}
+.dcard .chips{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 4px}
+.chip{display:inline-block;border-radius:999px;padding:0 8px;font:700 13px/1.6 'Mukta',sans-serif}
+.chip.v{background:#EDE7FF;color:#4B2E99}.chip.b{background:#E3F2FD;color:#0D4F8B}.chip.p{background:#FFF1D6;color:#8A5300}.chip.w{background:#FDE7EF;color:#8E1F4D}.chip.o{background:#EEF2F7;color:#3B4A63}
+.dcard p{margin:0;font-size:14.5px;line-height:1.45}
+.dcard p+p{margin-top:3px}
+
+/* people grid for spread lab */
+.ppl{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;max-width:380px;margin:8px auto}
+.ppl span{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-size:15px;background:#E8F5E9;transition:background .25s}
+.ppl span.i{background:#FFCDD2}.ppl span.r{background:#E3F2FD}.ppl span.v{background:#EDE7FF}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:center;font-size:14px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+.sw{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}
+.sw label{display:flex;align-items:center;gap:6px;background:#fff;border:1.5px solid var(--cl);border-radius:999px;padding:3px 12px;font:600 15px 'Mukta',sans-serif;cursor:pointer}
+.sw input{accent-color:var(--c);width:18px;height:18px}
+.meter{height:16px;border-radius:999px;background:#EEF2F7;overflow:hidden}
+.meter i{display:block;height:100%;border-radius:999px;transition:width .35s,background .35s}
+.mrow{display:grid;grid-template-columns:90px 1fr 44px;gap:8px;align-items:center;margin:6px 0;font-weight:700;font-size:15px}
+.slid{display:grid;gap:4px;margin:6px 0}
+.slid label{display:flex;justify-content:space-between;font-weight:600;font-size:15.5px}
+#im-svg,#dg-svg{width:100%;max-width:440px;margin:0 auto;display:block}
+#aq-svg{width:100%;max-width:360px;margin:0 auto;display:block}
+.aqi-scale{display:grid;grid-template-columns:repeat(6,1fr);gap:2px;font-size:12px;text-align:center;margin-top:6px}
+.aqi-scale div{padding:3px 0;border-radius:6px;color:#fff;font-weight:700}
+.wash{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:8px 0}
+.wash div{border:2px solid var(--cl);border-radius:12px;padding:6px 4px;text-align:center;font-size:13.5px;line-height:1.25;background:#fff;color:#8A93A6;transition:all .25s}
+.wash div span{display:block;font-size:24px}
+.wash div.on{border-color:var(--c);background:var(--ct);color:var(--cd);font-weight:700;transform:scale(1.04)}
+.wash div.done{border-color:#7CCB98;color:#1D6B3C}
+.bigtime{font:800 44px 'Baloo 2',sans-serif;color:var(--cd);text-align:center;line-height:1}
+.sci-row{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:center;background:#fff;border:2px solid var(--cl);border-radius:16px;padding:12px;margin:14px 0}
+.sci-row img{width:110px;height:auto;border-radius:12px}
+.sci-row h4{margin:0 0 4px}
+.sci-row p{margin:0}
+.steps4{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:12px 0}
+.steps4>div{background:#fff;border-radius:14px;padding:10px 12px;border-top:5px solid var(--c)}
+.steps4>div:nth-child(2){border-top-color:var(--cg)}
+.steps4>div:nth-child(3){border-top-color:#F59E0B}
+.steps4>div:nth-child(4){border-top-color:#2E9E5B}
+.steps4 h4{margin:0 0 2px}
+.steps4 p{margin:0;font-size:15.5px}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.vs>div{border-radius:16px;padding:12px 14px;color:#fff}
+.vs>div h4{color:#fff;margin:0 0 4px}
+.vs>div b{color:#fff}
+.vs ul{margin:0}
+.vs .a{background:linear-gradient(135deg,#E8574A,#F59E42)}
+.vs .b2{background:linear-gradient(135deg,#7C5CD6,#3949AB)}
+.vs .s1{background:linear-gradient(135deg,#1E88E5,#26C6DA)}
+.vs .s2{background:linear-gradient(135deg,#D6407A,#F27BA8)}
+.pic-mid{display:flex;justify-content:center;margin-bottom:8px}
+.pic-mid img{width:120px;height:120px;object-fit:contain;background:#fff;border-radius:50%;border:5px solid var(--c);padding:6px}
+.tool svg text,.game svg text{font-family:'Mukta',sans-serif}
+.game{box-shadow:0 8px 0 -2px var(--gc,#E3B23C)}
+#arcade .game:nth-of-type(8n+1){--gc:#F59E0B;border-color:#9A4A05}
+#arcade .game:nth-of-type(8n+2){--gc:#7C5CD6;border-color:#4B2E99}
+#arcade .game:nth-of-type(8n+3){--gc:#2E9E5B;border-color:#1D6B3C}
+#arcade .game:nth-of-type(8n+4){--gc:#1E88E5;border-color:#0D4F8B}
+#arcade .game:nth-of-type(8n+5){--gc:#E8574A;border-color:#9C2A20}
+#arcade .game:nth-of-type(8n+6){--gc:#D6407A;border-color:#8E1F4D}
+#arcade .game:nth-of-type(8n+7){--gc:#0F9D8F;border-color:#0A5F57}
+#arcade .game:nth-of-type(8n+8){--gc:#3949AB;border-color:#222D7A}
+.labs-menu a{background:#fff!important}
+@media (max-width:760px){
+  main>section.th{padding:18px 12px 10px;border-radius:20px}
+  .th>.sec-head{margin:-18px -12px 16px;padding:12px;border-radius:18px 18px 0 0}
+  main>section.th::before{font-size:72px}
+  .tri,.dolist,.vs,.dcards{grid-template-columns:1fr}
+  .habits{grid-template-columns:repeat(3,1fr)}
+  .habits img{height:80px}
+  .wash{grid-template-columns:repeat(2,1fr)}
+  .steps4{grid-template-columns:1fr}
+  .sci-row{grid-template-columns:84px 1fr}
+  .sci-row img{width:84px}
+  .toc a span{font-size:13px}
+}
+@media print{
+  main>section.th{box-shadow:none;break-inside:auto}
+  main>section.th::before{display:none}
+  .ecg-hero path{animation:none;stroke-dashoffset:0}
+  .habits{grid-template-columns:repeat(5,1fr)!important}
+  .dcards,.tri,.dolist,.vs{grid-template-columns:repeat(2,1fr)!important}
+  .tri{grid-template-columns:repeat(3,1fr)!important}
+}
+@media (prefers-reduced-motion:reduce){.ecg-hero path{animation:none;stroke-dashoffset:0}}
+
+.ab-row{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:12px;align-items:center;margin:8px 0}
+#ab-svg{width:100%;display:block}
+.ab-info{background:#fff;border:1.5px solid var(--cl);border-radius:12px;padding:8px 12px;font-size:16px;line-height:1.6}
+@media (max-width:480px){.ab-row{grid-template-columns:1fr}#ab-svg{max-width:220px;margin:0 auto}}
+.wb-row{display:grid;grid-template-columns:minmax(0,210px) 1fr;gap:12px;align-items:center;margin:8px 0}
+#wb-svg{width:100%;display:block}
+@media (max-width:480px){.wb-row{grid-template-columns:1fr}#wb-svg{max-width:230px;margin:0 auto}}
+@media print{.hero{background:#fff!important}.ecg-hero path{stroke:#E8574A}.hero h1 em{background:none;color:#E8574A}}
+</style>
+<style>
+/* class 10 chapter 9 light */
+.hero{background:radial-gradient(70% 90% at 92% 20%,rgba(255,210,94,.38) 0,transparent 60%),radial-gradient(80% 110% at 0% 100%,#1E88E5 0,transparent 55%),linear-gradient(135deg,#0B3C6B,#0E2148 60%,#2A1460)}
+.hero h1{font-size:clamp(34px,5.6vw,58px)}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#FFD25E,#FF8A5B);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-art svg{width:100%;max-width:430px;display:block;margin:0 auto}
+.hray path{stroke-dasharray:14 8;animation:hflow 1.4s linear infinite}
+@keyframes hflow{to{stroke-dashoffset:-44}}
+@media (prefers-reduced-motion:reduce){.hray path{animation:none}}
+.cards3 .mini{background:#fff;border:2px solid var(--cl,#D5DDEB);border-radius:16px;padding:10px 12px}
+.mini .em{font-size:28px;line-height:1}
+.mini h4{margin:4px 0 2px;font-size:18px}
+.mini p{margin:0;font-size:15.5px;line-height:1.45}
+.act{position:relative;background:linear-gradient(135deg,#FFFDF5,#FFF6E0);border:2px dashed #F59E0B;border-radius:18px;padding:14px 16px 12px;margin:18px 0}
+.act h4{margin:0 0 6px;font-size:19px;color:#7A3E00!important;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.act h4 span{background:linear-gradient(90deg,#F59E0B,#F97316);color:#fff;font:700 13.5px/1.6 'Mukta',sans-serif;border-radius:999px;padding:0 10px}
+.act ol,.act ul{margin-bottom:6px}
+.act p:last-child{margin-bottom:0}
+.warn{background:#FFEDEA;border-radius:10px;padding:6px 10px;color:#9C2A20;font-weight:600;font-size:15.5px}
+.legend2{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.legend2 li{background:#fff;border:1.5px solid var(--cl,#D5DDEB);border-radius:12px;padding:8px 12px;margin:0;font-size:16px;line-height:1.45}
+.rules{display:grid;gap:12px;margin:14px 0}
+.rule{margin:0;position:relative;background:#fff;border:2px solid var(--cl,#D5DDEB);border-radius:16px;padding:10px 10px 10px 46px;display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:center}
+.rule svg{width:100%;height:auto;display:block;background:#FBFCFF;border-radius:10px}
+.rule figcaption{grid-column:1/-1;font-size:16px;line-height:1.45}
+.rn{position:absolute;left:10px;top:10px;width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--c,#0E2148),var(--cg,#2A4A86));color:#fff;font:800 15px/28px 'Baloo 2',sans-serif;text-align:center}
+.rdgrid{display:grid;grid-template-columns:1fr;gap:12px;margin:14px 0}
+.rdgrid .fig svg.rd,.cards2 .fig svg.rd{max-width:600px;margin:0 auto}
+.rdgrid .fig,.cards2 .fig{margin:0;position:relative}
+.fig .ctag{position:absolute;top:8px;left:8px;background:linear-gradient(90deg,var(--c,#0E2148),var(--cg,#2A4A86));color:#fff;font:700 13px/1.6 'Mukta',sans-serif;border-radius:999px;padding:0 9px;z-index:1}
+svg.rd{background:#FFFEFB;border-radius:10px}
+.uses{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:14px 0}
+.uses>div{background:#fff;border:2px solid var(--cl,#D5DDEB);border-radius:16px;padding:10px 12px;line-height:1.35}
+.uses span{font-size:30px;display:block;line-height:1.1}
+.uses>div>b{display:block;font-size:16.5px;margin:2px 0}
+.uses p{margin:0;font-size:15px;color:var(--ink)}
+.solve-row{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:6px 0}
+.solve-row label{display:flex;align-items:center;gap:6px;font-weight:700}
+.solve-row input{width:92px;font:600 16px 'Mukta',sans-serif;padding:5px 8px;border:1.5px solid var(--line);border-radius:10px}
+.small{font-size:14.5px}
+.readout p{margin:0 0 4px}
+.readout .ok{color:#1D6B3C}.readout .bad{color:#9C2A20}
+.speedbars{display:grid;gap:6px;background:#fff;border:2px solid var(--cl,#D5DDEB);border-radius:14px;padding:10px 12px}
+.speedbars h4{margin:0 0 2px;font-size:16px}
+.sp-row{display:grid;grid-template-columns:86px 1fr 70px;gap:8px;align-items:center;font-size:14.5px;font-weight:600}
+.sp-row .meter i{background:linear-gradient(90deg,#D6407A,#F27BA8)}
+.mindmap{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0;position:relative}
+.mm-core{grid-column:1/-1;justify-self:center;background:linear-gradient(135deg,#FFD25E,#FF8A5B);color:#0E2148;font:800 24px 'Baloo 2',sans-serif;border-radius:999px;padding:6px 28px;box-shadow:0 8px 20px -12px #9A4A05}
+.mm-b{border-radius:16px;padding:12px 14px;color:#fff}
+.mm-b h4{color:#fff!important;margin:0 0 4px}
+.mm-b ul{margin:0;padding-left:1.1em;font-size:15.5px}
+.mm-b.refl{background:linear-gradient(135deg,#1E88E5,#26C6DA)}
+.mm-b.refr{background:linear-gradient(135deg,#7C5CD6,#C054D6)}
+.mm-b.lens{background:linear-gradient(135deg,#E8574A,#F59E42)}
+.gq{font:700 18px 'Baloo 2',sans-serif;color:var(--navy);min-height:1.4em;margin:6px 0 8px}
+.opts.two{grid-template-columns:1fr 1fr}
+.game .opts{margin-bottom:6px}
+.stars-total{display:inline-block;background:var(--goldt);border:1.5px solid var(--gold);border-radius:999px;padding:0 10px;font-weight:700}
+#arcade .tool{border-color:#F59E0B}
+#pyq>.sec-head,#practice>.sec-head,#cbse>.sec-head,#quiz>.sec-head,#answers>.sec-head,#map>.sec-head{border-radius:18px;padding:10px 14px;background:var(--ct)}
+#arcade>.sec-head{border-radius:18px;padding:10px 14px;background:var(--ct)}
+#practice .qa summary::before,#answers .qa summary::before,#pyq .qa summary::before{background:var(--cl);color:var(--cd)}
+.pyq details.qa summary>span:last-child{flex:1 1 100%}
+.yr{white-space:normal}
+.pyq .qnum{flex:0 1 auto;min-width:0}
+.ans .fig{max-width:none}
+.ans .cards2 .fig{margin:0}
+#rf-svg svg,#sn-svg svg{max-width:480px;margin:0 auto;display:block}
+@media (max-width:760px){
+  .rdgrid{grid-template-columns:1fr}
+  .rule{padding:40px 8px 8px;grid-template-columns:1fr 1fr}
+  .mindmap{grid-template-columns:1fr}
+  .cards3{grid-template-columns:1fr}
+  .sp-row{grid-template-columns:70px 1fr 62px;font-size:13.5px}
+}
+@media print{
+  .rdgrid{grid-template-columns:1fr 1fr}
+  .rule{grid-template-columns:1fr 1fr}
+  .act{break-inside:avoid}
+  .rule,.uses>div,.mm-b{break-inside:avoid}
+  .fig svg.dg.rd{max-height:250px}
+  .hero{background:#fff!important}
+  .hero h1 em{-webkit-text-fill-color:#0E2148;color:#0E2148;background:none}
+  .hero-art svg{max-width:200px}
+  .hero-art svg rect,.hero-art{background:#0E2148;border-radius:14px}
+}
+.fig.narrow>svg.dg{max-width:500px;margin:0 auto}
+.cards2:has(svg.rd){grid-template-columns:1fr}
+.readout:empty{display:none}
+
+</style>
+<!-- Vercel Web Analytics: counts visitors (see Vercel dashboard > Analytics) -->
+<style>
+.blindspot{display:flex;justify-content:space-between;align-items:center;max-width:340px;margin:10px auto;padding:22px 26px;background:#fff;border:2px solid #E2E8F0;border-radius:12px;font:800 30px/1 'Mukta',sans-serif;color:#0E2148}
+.bs-dot{width:22px;height:22px;border-radius:50%;background:#E53935;display:inline-block}
+.see-row{display:grid;grid-template-columns:180px 1fr;gap:14px;align-items:start;margin-top:10px}
+.see-card{background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px;text-align:center}
+.see-card>span{display:block;font-size:13px;color:var(--muted);margin-top:6px}
+.see-txt{font:800 22px/1.25 'Baloo 2',sans-serif;color:#0E2148;transition:filter .25s;min-height:84px;display:grid;place-items:center}
+.see-txt small{font:600 13px 'Mukta',sans-serif}
+.see-txt.chart{font:800 20px/1.25 'Mukta',monospace;letter-spacing:4px}
+@media (max-width:600px){.see-row{grid-template-columns:1fr}}
+.spectrum-bar{display:grid;grid-template-columns:repeat(7,1fr);border-radius:12px;overflow:hidden;margin:10px 0 4px;box-shadow:0 6px 18px -10px rgba(0,0,0,.5)}
+.spectrum-bar span{color:#fff;text-align:center;font:800 18px/2.2 'Baloo 2',sans-serif}
+.center-txt{text-align:center;font-size:15px}
+#tw-c{width:100%;height:auto;display:block;border-radius:12px}
+.fig.narrow .dg{max-width:560px;margin:0 auto}
+.duo .fig{margin:8px 0}
+</style>
+
+<style>
+/* class 10 shared extras */
+.center-txt{text-align:center;font-size:15.5px}
+.fig.narrow .dg{max-width:560px;margin:0 auto}
+.duo .fig{margin:8px 0}
+.gnum{display:inline-block;background:#0E2148;color:#fff;border-radius:999px;padding:0 10px;font:700 13px/1.7 'Mukta',sans-serif;margin-right:6px;vertical-align:middle}
+.bignum{display:inline-block;font:800 34px/1.2 'Baloo 2',sans-serif;color:#0E2148;margin:4px 0}
+.gq{font-size:17px;text-align:center;min-height:30px}
+.gtime{font-weight:800;color:#9C2A20}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chips .chip{text-align:left;font:600 14.5px/1.4 'Mukta',sans-serif;cursor:pointer}
+.row-in{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0}
+.row-in label{display:flex;gap:6px;align-items:center;font-weight:700}
+.row-in input[type=number]{width:120px;font:700 16px 'Mukta',sans-serif;padding:6px 8px;border:2px solid #C9D6EC;border-radius:10px}
+.tool .seg{flex-wrap:wrap}
+.steps>li{margin-bottom:6px}
+.mk{white-space:nowrap}
+.formula + .formula{margin-top:8px}
+</style>
+<style>
+#ft-svg .dg,#vn-svg .dg{max-width:560px;margin:0 auto;display:block}
+#mt-svg .dg{max-width:340px;margin:0 auto;display:block}
+.opts .opt[data-p]{text-align:center}
+
+.eq-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-weight:700}
+.eq-row input[type=number]{width:80px}
+.gs-viz{overflow-x:auto;margin:10px 0;padding-bottom:4px}
+.gs-row{display:flex;gap:4px;margin:4px 0}
+.gs-cell{min-width:46px;flex:0 0 auto;text-align:center;padding:5px 6px;border-radius:8px;font:700 14px 'Mukta',sans-serif}
+.gs-cell.f{background:#DCEBFF;color:#1E4E8C}.gs-cell.b{background:#FFE6C7;color:#9A4F00}.gs-cell.s{background:#DFF5E6;color:#1F6B3A}
+.row-in input[type=text]{width:120px;font:700 16px 'Mukta',sans-serif;padding:6px 8px;border:2px solid #C9D6EC;border-radius:10px}
+.row-in select.sel{max-width:calc(100vw - 110px)}
+</style>
+
+<style>
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;align-items:start}.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.tl-step{padding:10px 10px 10px 42px;text-align:left;align-items:flex-start}.big-formula{text-align:center;font:700 20px/1.5 Mukta,sans-serif;background:#fff;border:2px dashed #7C5CD6;border-radius:12px;padding:10px 14px;margin:12px 0}#qx-pic,#mc-pic,#tl-pic,#pt-pic{max-width:520px;margin:8px auto}#qx-pic svg,#mc-pic svg,#tl-pic svg{border:1px solid #D5DCEB;border-radius:12px;background:#fff}.ans .fig{margin:10px 0 0}
+</style>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<!-- SEO:START (made by tools/seo.mjs, do not edit by hand) -->
+<link rel="canonical" href="https://www.mtclassesmotihari.com/notes/class9-maths-quadrilaterals.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta property="og:url" content="https://www.mtclassesmotihari.com/notes/class9-maths-quadrilaterals.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MT Classes Motihari">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://www.mtclassesmotihari.com/assets/img/logo-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Quadrilaterals | Class 9 Maths Chapter 12 Notes (Ganita Manjari Part II), Parallelogram Tests, Midpoint Theorem, Centroid | MT Classes Motihari">
+<meta name="twitter:description" content="Class 9 Maths (NCERT Ganita Manjari Part II) Chapter 12, Quadrilaterals. Easy notes: precise definition of a quadrilateral, convex and non-convex 4-gons, parallelogram properties and their converses (Theorems 1 to 5), Midpoint Theorem and its converse, Centroid Theorem, Varignon parallelogram, tiling the plane with any quadrilateral, the hat aperiodic tile. With a quadrilateral explorer, parallelogram test bench, midpoint and centroid lab, tiling lab, 3 games, a quiz and all exercise answers.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","@id":"https://www.mtclassesmotihari.com/notes/class9-maths-quadrilaterals.html#notes","name":"Quadrilaterals: Class 9 Maths notes","headline":"Quadrilaterals | Class 9 Maths Chapter 12 Notes (Ganita Manjari Part II), Parallelogram Tests, Midpoint Theorem, Centroid | MT Classes Motihari","description":"Class 9 Maths (NCERT Ganita Manjari Part II) Chapter 12, Quadrilaterals. Easy notes: precise definition of a quadrilateral, convex and non-convex 4-gons, parallelogram properties and their converses (Theorems 1 to 5), Midpoint Theorem and its converse, Centroid Theorem, Varignon parallelogram, tiling the plane with any quadrilateral, the hat aperiodic tile. With a quadrilateral explorer, parallelogram test bench, midpoint and centroid lab, tiling lab, 3 games, a quiz and all exercise answers.","url":"https://www.mtclassesmotihari.com/notes/class9-maths-quadrilaterals.html","learningResourceType":["Notes","Interactive resource","Practice questions"],"educationalLevel":"Class 9","educationalAlignment":{"@type":"AlignmentObject","alignmentType":"educationalSubject","educationalFramework":"CBSE / NCERT","targetName":"Maths, NCERT Ganita Manjari"},"about":{"@type":"Thing","name":"Quadrilaterals"},"teaches":"Quadrilaterals","isBasedOn":{"@type":"Book","name":"NCERT Ganita Manjari","publisher":{"@type":"Organization","name":"NCERT"}},"inLanguage":"en","isAccessibleForFree":true,"audience":{"@type":"EducationalAudience","educationalRole":"student"},"provider":{"@id":"https://www.mtclassesmotihari.com/#organization"},"publisher":{"@id":"https://www.mtclassesmotihari.com/#organization"},"encoding":{"@type":"MediaObject","contentUrl":"https://www.mtclassesmotihari.com/notes/class9-maths-quadrilaterals.pdf","encodingFormat":"application/pdf"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.mtclassesmotihari.com/"},{"@type":"ListItem","position":2,"name":"Notes","item":"https://www.mtclassesmotihari.com/notes.html"},{"@type":"ListItem","position":3,"name":"Class 9 Maths: Quadrilaterals","item":"https://www.mtclassesmotihari.com/notes/class9-maths-quadrilaterals.html"}]}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<header class="hero"><div class="hero-in"><div>
+<a class="brand" href="/"><span class="mono">MT</span>MT Classes, Motihari</a>
+<h1><em>Quadrilaterals</em></h1>
+<p class="sub">Class 9 Maths, Chapter 12 · NCERT Ganita Manjari Part II (2026-27) · easy notes with proofs you can see</p>
+<p class="pitch">What <b>exactly</b> is a quadrilateral? Learn the precise definition, <b>convex vs non-convex</b> 4-gons, the <b>four tests for a parallelogram</b> (converses of Theorem 1), the <b>Midpoint Theorem</b> and its converse, the <b>Centroid Theorem</b>, <b>Varignon's parallelogram</b> and the big surprise: <b>any quadrilateral tiles the plane</b>. With a <b>quadrilateral explorer</b>, a <b>parallelogram test bench</b>, a <b>midpoint and centroid lab</b>, a <b>tiling lab</b>, <b>3 games</b>, a quiz and answers to every exercise.</p>
+<div class="btns"><a class="btn solid" href="#start">Start reading</a><a class="btn ghost" href="class9-maths-quadrilaterals-ncert-solutions.html">📗 NCERT solutions (step by step)</a><a class="btn ghost" href="#lab-tl">🧩 Tiling lab</a><a class="btn ghost" href="#lab-qx">🔷 Quadrilateral explorer</a><a class="btn ghost" href="#arcade">🎮 Games</a><button class="btn ghost" type="button" data-print>Print or save as PDF</button></div>
+<a class="back no-print" href="/notes.html">← All notes</a>
+</div><div class="hero-art">
+<svg class="anim" viewBox="0 0 420 300" role="img" aria-label="A quadrilateral with its Varignon parallelogram appearing" font-family="Mukta,sans-serif">
+<rect x="20" y="20" width="380" height="260" rx="18" fill="rgba(255,255,255,.08)" stroke="#9DD3FF" stroke-width="2"/>
+<polygon points="70,230 300,250 350,70 130,50" fill="rgba(157,211,255,.18)" stroke="#9DD3FF" stroke-width="3"/>
+<polygon points="185,240 325,160 240,60 100,140" fill="rgba(255,210,94,.3)" stroke="#FFD25E" stroke-width="3" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.25;.4;.9;1" dur="6s" repeatCount="indefinite"/></polygon>
+<g fill="#FFD25E"><circle cx="185" cy="240" r="6"/><circle cx="325" cy="160" r="6"/><circle cx="240" cy="60" r="6"/><circle cx="100" cy="140" r="6"/></g>
+<text x="210" y="155" font-size="22" font-weight="800" fill="#fff" text-anchor="middle" opacity="0">parallelogram!<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.45;.55;.9;1" dur="6s" repeatCount="indefinite"/></text>
+</svg></div></div></header>
+<main>
+<nav class="toc" aria-label="Chapter contents">
+<h2>In this chapter</h2>
+<ol>
+<li><a class="t-sky" href="#start"><span>12.0</span>Can every quadrilateral tile a floor?</a></li>
+<li><a class="t-coral" href="#define"><span>12.1</span>What exactly is a quadrilateral?</a></li>
+<li><a class="t-sun no-print" href="#lab-qx"><span>🔷</span>Quadrilateral Explorer</a></li>
+<li><a class="t-leaf" href="#pgram"><span>12.2</span>Parallelograms: properties and their converses</a></li>
+<li><a class="t-sun no-print" href="#lab-pt"><span>🧪</span>Parallelogram Test Bench</a></li>
+<li><a class="t-teal" href="#midpoint"><span>12.3</span>Midpoint Theorem and its converse</a></li>
+<li><a class="t-violet" href="#centroid"><span>12.3.2</span>Medians, centroid and Varignon</a></li>
+<li><a class="t-sun no-print" href="#lab-mc"><span>📐</span>Midpoint and Centroid Lab</a></li>
+<li><a class="t-indigo" href="#tiling"><span>12.4</span>Tiling the plane with any 4-gon</a></li>
+<li><a class="t-sun no-print" href="#lab-tl"><span>🧩</span>Tiling Lab</a></li>
+<li><a class="t-navy" href="#map"><span>Map</span>Summary, mind map, mistakes</a></li>
+<li><a class="t-sun no-print" href="#arcade"><span>🎮</span>Quadrilateral Arcade (3 games)</a></li>
+<li><a class="t-rose" href="#quiz"><span>Quiz</span>Test yourself</a></li>
+<li><a class="t-violet" href="#answers"><span>Ans</span>All exercise answers</a></li>
+</ol></nav>
+
+<section id="start" class="th t-sky pat-ring" data-emoji="🧱">
+<div class="sec-head"><span class="sec-num">12.0</span><h2>Can every quadrilateral tile a floor?</h2></div>
+<p class="lead">Floors are often <b>tiled</b> with square tiles: copies of one shape cover the plane with <b>no gaps and no overlaps</b>. Squares and rectangles are easy. But what about a weird, irregular quadrilateral? Hold that question: we answer it at the end of the chapter (spoiler: <b>yes, always!</b>).</p>
+<figure class="fig narrow"><img src="img/quad-9/grid.webp" alt="A boy pushes a pinned grid of sticks; squares become parallelograms (Fig 12.1A and 12.1B)" width="386" height="243" loading="lazy" decoding="async"><figcaption>Fig 12.1: a grid of sticks pinned at the crossings. Push the side and the squares become parallelograms.</figcaption></figure>
+<div class="box think"><h4>💭 The stick grid</h4><p>Pin long sticks into a square grid so that they can turn at each crossing. Hold the bottom stick and push a side. Each set of sticks <b>stays parallel</b>, only the angle between the sets changes. So the grid now shows a tiling by <b>parallelograms</b>: the plane can be tiled with copies of <b>any</b> parallelogram.</p></div>
+</section>
+
+<section id="define" class="th t-coral pat-wave" data-emoji="✍️">
+<div class="sec-head"><span class="sec-num">12.1</span><h2>What exactly is a quadrilateral?</h2></div>
+<p class="lead">Informally, a quadrilateral is "a figure with four straight sides". But look at the figures below. Which of them should we call quadrilaterals?</p>
+<figure class="fig"><img src="img/quad-9/shapes.webp" alt="Seven four-sided figures ABCD, NOPE, SILY, DART, CUTS, OPENS and BENT (Fig 12.2)" width="481" height="209" loading="lazy" decoding="async"><figcaption>Fig 12.2: ABCD, NOPE, SILY, DART, CUTS, OPENS and the non-planar BENT</figcaption></figure>
+<div class="box key"><h4>🔑 Three problems to rule out</h4><ol>
+<li><b>Three vertices collinear</b> (NOPE, SILY): two sides lie along one line. NOPE is really a triangle; SILY has overlapping sides.</li>
+<li><b>Not in one plane</b> (BENT): a <b>non-planar</b> (skew) 4-gon. We study only planar ones (except a few exercises).</li>
+<li><b>Sides crossing</b> (CUTS): a <b>self-intersecting</b> 4-gon. OPENS also fails because some points lie on two sides.</li></ol>
+<p>A triangle needs only one condition: A, B, C <b>not collinear</b>. A quadrilateral needs more care.</p></div>
+<div class="big-formula">Definition 1: four distinct points A, B, C, D in a plane form <b>quadrilateral ABCD</b> (the points on segments AB, BC, CD, DA) if every point other than A, B, C, D lies on <b>exactly one</b> of these four segments.</div>
+<p class="hint">"Exactly one segment" stops sides crossing (CUTS) and overlapping (SILY, OPENS). It also needs no three vertices collinear.</p>
+<h3 class="group-title">Words you must know</h3>
+<figure class="fig narrow"><svg viewBox="0 0 520 240" width="520" style="max-width:100%;height:auto" role="img" aria-label="Quadrilateral ABCD with sides, diagonals, adjacent and opposite sides labelled" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><polygon points="70.0,200.0 300.0,200.0 340.0,60.0 110.0,50.0" fill="#EEF3FF" stroke="#1E4E8C" stroke-width="2.5" stroke-linejoin="round"/><line x1="70.0" y1="200.0" x2="340.0" y2="60.0" stroke="#C76A12" stroke-width="2" stroke-dasharray="7 5"/><line x1="300.0" y1="200.0" x2="110.0" y2="50.0" stroke="#C76A12" stroke-width="2" stroke-dasharray="7 5"/><line x1="70.0" y1="200.0" x2="300.0" y2="200.0" stroke="#D9534F" stroke-width="5"/><line x1="110.0" y1="50.0" x2="340.0" y2="60.0" stroke="#D9534F" stroke-width="5"/><circle cx="70.0" cy="200.0" r="3.5" fill="#0E2148"/><text x="58.0" y="214.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">A</text><circle cx="300.0" cy="200.0" r="3.5" fill="#0E2148"/><text x="310.0" y="218.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">B</text><circle cx="340.0" cy="60.0" r="3.5" fill="#0E2148"/><text x="352.0" y="56.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">C</text><circle cx="110.0" cy="50.0" r="3.5" fill="#0E2148"/><text x="100.0" y="42.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">D</text><text x="185" y="225" font-size="14" text-anchor="middle" fill="#D9534F" font-weight="700">side AB</text><text x="225" y="40" font-size="14" text-anchor="middle" fill="#D9534F" font-weight="700">side DC (opposite to AB)</text><text x="230" y="120" font-size="14" text-anchor="middle" fill="#C76A12" font-weight="700">diagonals AC, BD</text><rect x="370" y="40" width="140" height="160" rx="12" fill="#fff" stroke="#C9D3E8"/><text x="440" y="64" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">For ABCD</text><text x="440" y="88" font-size="13" text-anchor="middle" fill="#5B6475" font-weight="500">adjacent to AB:</text><text x="440" y="106" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">BC and DA</text><text x="440" y="130" font-size="13" text-anchor="middle" fill="#5B6475" font-weight="500">opposite to AB:</text><text x="440" y="148" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">CD</text><text x="440" y="172" font-size="13" text-anchor="middle" fill="#5B6475" font-weight="500">opposite to ∠A:</text><text x="440" y="190" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">∠C</text></svg></figure>
+<div class="tl-grid">
+<div class="tl-step"><span class="tl-num">1</span><p><b>Vertices</b> A, B, C, D; <b>sides</b> AB, BC, CD, DA; <b>diagonals</b> AC and BD.</p></div>
+<div class="tl-step"><span class="tl-num">2</span><p><b>Adjacent</b> vertices are the two ends of a side; adjacent sides share an endpoint.</p></div>
+<div class="tl-step"><span class="tl-num">3</span><p><b>Opposite</b> sides share no endpoint (AB and CD). Opposite angles are at vertices that are not ends of one side (∠A and ∠C).</p></div>
+<div class="tl-step"><span class="tl-num">4</span><p>ABCD can also be named BCDA, CDAB, DABC, DCBA, ADCB, BADC, CBAD: <b>8 names</b>, all following the boundary. ABDC is a <b>different</b> 4-gon!</p></div>
+</div>
+<h3 class="group-title">Convex and non-convex quadrilaterals</h3>
+<figure class="fig narrow"><svg viewBox="0 0 540 230" width="540" style="max-width:100%;height:auto" role="img" aria-label="A convex quadrilateral ABCD whose diagonals cross, and a non-convex quadrilateral DART with a dent at T" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><polygon points="40.0,170.0 190.0,170.0 215.0,50.0 70.0,40.0" fill="#E3F4EA" stroke="#2E7D4F" stroke-width="2.5" stroke-linejoin="round"/><line x1="40.0" y1="170.0" x2="215.0" y2="50.0" stroke="#2E7D4F" stroke-width="1.6" stroke-dasharray="6 4"/><line x1="190.0" y1="170.0" x2="70.0" y2="40.0" stroke="#2E7D4F" stroke-width="1.6" stroke-dasharray="6 4"/><circle cx="40.0" cy="170.0" r="3.5" fill="#0E2148"/><text x="30.0" y="186.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">A</text><circle cx="190.0" cy="170.0" r="3.5" fill="#0E2148"/><text x="200.0" y="188.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">B</text><circle cx="215.0" cy="50.0" r="3.5" fill="#0E2148"/><text x="227.0" y="46.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">C</text><circle cx="70.0" cy="40.0" r="3.5" fill="#0E2148"/><text x="60.0" y="34.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">D</text><text x="135" y="215" font-size="14" text-anchor="middle" fill="#2E7D4F" font-weight="700">Convex: angles &lt; 180°, diagonals cross</text><polygon points="330.0,170.0 470.0,40.0 500.0,170.0 420.0,120.0" fill="#FFE6E0" stroke="#D9534F" stroke-width="2.5" stroke-linejoin="round"/><line x1="330.0" y1="170.0" x2="500.0" y2="170.0" stroke="#D9534F" stroke-width="1.6" stroke-dasharray="6 4"/><line x1="470.0" y1="40.0" x2="420.0" y2="120.0" stroke="#D9534F" stroke-width="1.6" stroke-dasharray="6 4"/><path d="M433.6,128.5 A16,16 0 1 0 406.0,127.8" fill="none" stroke="#C76A12" stroke-width="2.4"/><text x="395" y="92" font-size="13" text-anchor="middle" fill="#C76A12" font-weight="700">∠T &gt; 180°</text><circle cx="330.0" cy="170.0" r="3.5" fill="#0E2148"/><text x="320.0" y="186.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">D</text><circle cx="470.0" cy="40.0" r="3.5" fill="#0E2148"/><text x="474.0" y="32.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">A</text><circle cx="500.0" cy="170.0" r="3.5" fill="#0E2148"/><text x="512.0" y="186.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">R</text><circle cx="420.0" cy="120.0" r="3.5" fill="#0E2148"/><text x="426.0" y="142.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">T</text><text x="410" y="215" font-size="14" text-anchor="middle" fill="#D9534F" font-weight="700">Non-convex: dent at T, diagonals miss</text></svg><figcaption>Fig 12.4–12.5: DART has a dent at T, where its internal angle is more than 180°.</figcaption></figure>
+<div class="grid2">
+<div class="box calc"><h4>✅ Convex</h4><p>A quadrilateral is <b>convex</b> when <b>all its internal angles are less than 180°</b>. Equivalent test: its <b>diagonals intersect</b>.</p></div>
+<div class="box alert"><h4>↩️ Non-convex</h4><p>One internal angle is more than 180° (a "bite" out of a triangle, like DART). Its diagonals <b>do not</b> intersect. The angle sum is still 360°.</p></div></div>
+<figure class="fig narrow"><img src="img/quad-9/venn.webp" alt="Venn diagram of figures with 4 vertices and 4 sides: non-planar, self-intersecting, non-convex and convex" width="443" height="242" loading="lazy" decoding="async"><figcaption>Venn diagram: all figures with 4 vertices and 4 sides</figcaption></figure>
+<div class="box wow"><h4>🔧 Why care about strange 4-gons?</h4><p><b>4-bar linkages</b> (bars joined by pins, some ends fixed) are used in machines, wipers and bicycles. As they move they become convex, self-intersecting and non-convex, so engineers must think about all of them.</p>
+<figure class="fig narrow"><img src="img/quad-9/linkages.webp" alt="Three positions of a 4-bar linkage: convex, self-intersecting and non-convex" width="464" height="144" loading="lazy" decoding="async"></figure></div>
+<h3 class="group-title">Exercise Set 12.1 in short</h3>
+<div class="tbl-wrap"><table class="compact"><thead><tr><th>Q</th><th>Answer</th></tr></thead><tbody>
+<tr><td>1 (i) Sides adjacent/opposite to AB</td><td>Adjacent: <b>BC and DA</b>. Opposite: <b>CD</b>.</td></tr>
+<tr><td>1 (ii) Angles adjacent/opposite to ∠A</td><td>Adjacent: <b>∠B and ∠D</b>. Opposite: <b>∠C</b>.</td></tr>
+<tr><td>1 (iii) Define without names</td><td>Opposite sides: two sides with <b>no common endpoint</b>. Opposite angles: angles at two vertices that are <b>not the ends of one side</b>.</td></tr>
+<tr><td>2 Internal angle at A</td><td>Let B, D be the neighbours of A and C the opposite vertex. Internal angle = ∠DAB if A and C lie on <b>opposite sides</b> of line BD; = <b>360° − ∠DAB</b> if they lie on the <b>same side</b> (a dent at A).</td></tr>
+<tr><td>3 AB ∥ DC, non-convex?</td><td><b>No</b>, it must be convex (a trapezium); if DC pointed the other way, sides AD and BC would cross. AB = CD: <b>yes</b>, it can be non-convex. ∠A = ∠C: <b>yes</b> (a dart symmetric about BD).</td></tr>
+<tr><td>4 Seven regions for D</td><td>Inside △ABC: <b>non-convex</b>. Beyond side AC: <b>convex</b>. Beyond side AB or side BC: <b>self-intersecting</b>. In the three corner regions beyond A, B or C: <b>non-convex</b>.</td></tr>
+<tr><td>5 Self-intersecting and non-planar?</td><td><b>No.</b> If sides AB and CD cross, the two lines meet, so they lie in one plane, and all four points are in that plane.</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="lab-qx" class="no-print th t-sun pat-wave" data-emoji="🔷">
+<div class="sec-head"><span class="sec-num word">Lab 1</span><h2>Quadrilateral Explorer</h2></div>
+<div class="tool" id="qx-tool"><h4>🔷 Drag the corners A, B, C, D</h4><p class="hint">The explorer tells you if your 4-gon is convex, non-convex, self-intersecting or not a quadrilateral, measures every internal angle and names special types. Try making the angle sum anything but 360°!</p>
+<div class="row-in"><label><input type="checkbox" id="qx-diag" checked> Show diagonals</label><label><input type="checkbox" id="qx-var"> Show midpoint parallelogram (Varignon)</label></div>
+<div class="seg"><button type="button" data-pre="sq">Square</button><button type="button" data-pre="pg">Parallelogram</button><button type="button" data-pre="rh">Rhombus</button><button type="button" data-pre="tr">Trapezium</button><button type="button" data-pre="kt">Kite</button><button type="button" data-pre="dart">DART</button><button type="button" data-pre="cuts">CUTS</button><button type="button" data-pre="line">3 collinear</button></div>
+<div id="qx-pic" class="fig"></div><div class="readout" id="qx-out"></div></div>
+</section>
+
+<section id="pgram" class="th t-leaf pat-ring" data-emoji="▱">
+<div class="sec-head"><span class="sec-num">12.2</span><h2>Parallelograms: properties and their converses</h2></div>
+<p class="lead">A <b>parallelogram</b> is a quadrilateral whose <b>opposite sides are parallel</b>. Rhombuses, rectangles and squares are special parallelograms. Must we always check parallel sides to know a shape is a parallelogram? No: there are easier tests, and they come from <b>converses</b>.</p>
+<div class="box key"><h4>🔑 Theorem 1 (from Grade 8): in a parallelogram</h4><ol type="a"><li>the <b>opposite sides are equal</b>;</li><li>the <b>opposite angles are equal</b>;</li><li>the <b>diagonals bisect each other</b>.</li></ol></div>
+<figure class="fig"><svg viewBox="0 0 600 215" width="600" style="max-width:100%;height:auto" role="img" aria-label="Three parallelograms: diagonal AC gives congruent triangles, adjacent angles x and 180° − x, diagonals meeting at E" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><polygon points="25.5,150.0 135.5,150.0 170.5,50.0 60.5,50.0" fill="#FFF3D6" stroke="#C76A12" stroke-width="2" stroke-linejoin="round"/><line x1="25.5" y1="150.0" x2="170.5" y2="50.0" stroke="#1E4E8C" stroke-width="2"/><line x1="80.5" y1="144.0" x2="80.5" y2="156.0" stroke="#D9534F" stroke-width="2"/><line x1="115.5" y1="44.0" x2="115.5" y2="56.0" stroke="#D9534F" stroke-width="2"/><line x1="36.7" y1="99.9" x2="48.0" y2="103.9" stroke="#D9534F" stroke-width="2"/><line x1="38.0" y1="96.1" x2="49.3" y2="100.1" stroke="#D9534F" stroke-width="2"/><line x1="146.7" y1="99.9" x2="158.0" y2="103.9" stroke="#D9534F" stroke-width="2"/><line x1="148.0" y1="96.1" x2="159.3" y2="100.1" stroke="#D9534F" stroke-width="2"/><path d="M76.5,155.0 L86.5,150.0 L76.5,145.0" fill="none" stroke="#1E4E8C" stroke-width="2.2"/><path d="M111.5,55.0 L121.5,50.0 L111.5,45.0" fill="none" stroke="#1E4E8C" stroke-width="2.2"/><circle cx="25.5" cy="150.0" r="3.5" fill="#0E2148"/><text x="15.5" y="164.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">A</text><circle cx="135.5" cy="150.0" r="3.5" fill="#0E2148"/><text x="143.5" y="166.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">B</text><circle cx="170.5" cy="50.0" r="3.5" fill="#0E2148"/><text x="180.5" y="46.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">C</text><circle cx="60.5" cy="50.0" r="3.5" fill="#0E2148"/><text x="52.5" y="44.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">D</text><text x="95" y="188" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="700">(a) △ACD ≅ △CAB</text><text x="95" y="206" font-size="12" text-anchor="middle" fill="#5B6475" font-weight="500">so AB = DC, AD = BC</text><polygon points="219.8,150.0 329.8,150.0 364.8,50.0 254.8,50.0" fill="#E7F6EC" stroke="#2E7D4F" stroke-width="2" stroke-linejoin="round"/><path d="M239.8,150.0 A20,20 0 0 0 226.4,131.1" fill="none" stroke="#D9534F" stroke-width="2.2"/><text x="246.7" y="135.9" font-size="14" text-anchor="middle" fill="#D9534F" font-weight="700">x</text><path d="M335.7,133.0 A18,18 0 0 0 311.8,150.0" fill="none" stroke="#1E4E8C" stroke-width="2.2"/><path d="M344.8,50.0 A20,20 0 0 0 358.1,68.9" fill="none" stroke="#D9534F" stroke-width="2.2"/><text x="337.8" y="74.1" font-size="14" text-anchor="middle" fill="#D9534F" font-weight="700">x</text><path d="M248.8,67.0 A18,18 0 0 0 272.8,50.0" fill="none" stroke="#1E4E8C" stroke-width="2.2"/><text x="321.75" y="126" font-size="12" text-anchor="middle" fill="#1E4E8C" font-weight="700">180°−x</text><text x="266.75" y="84" font-size="12" text-anchor="middle" fill="#1E4E8C" font-weight="700">180°−x</text><circle cx="219.8" cy="150.0" r="3.5" fill="#0E2148"/><text x="209.8" y="164.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">A</text><circle cx="329.8" cy="150.0" r="3.5" fill="#0E2148"/><text x="337.8" y="166.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">B</text><circle cx="364.8" cy="50.0" r="3.5" fill="#0E2148"/><text x="374.8" y="46.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">C</text><circle cx="254.8" cy="50.0" r="3.5" fill="#0E2148"/><text x="246.8" y="44.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">D</text><text x="290" y="188" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="700">(b) adjacent angles</text><text x="290" y="206" font-size="12" text-anchor="middle" fill="#5B6475" font-weight="500">add to 180°</text><polygon points="414.0,150.0 524.0,150.0 559.0,50.0 449.0,50.0" fill="#EEF0FF" stroke="#6B4FC8" stroke-width="2" stroke-linejoin="round"/><line x1="414.0" y1="150.0" x2="559.0" y2="50.0" stroke="#6B4FC8" stroke-width="2"/><line x1="524.0" y1="150.0" x2="449.0" y2="50.0" stroke="#6B4FC8" stroke-width="2"/><line x1="446.8" y1="120.1" x2="453.7" y2="129.9" stroke="#D9534F" stroke-width="2"/><line x1="519.3" y1="70.1" x2="526.2" y2="79.9" stroke="#D9534F" stroke-width="2"/><line x1="501.6" y1="130.2" x2="511.3" y2="123.0" stroke="#D9534F" stroke-width="2"/><line x1="499.3" y1="127.0" x2="508.9" y2="119.8" stroke="#D9534F" stroke-width="2"/><line x1="464.1" y1="80.2" x2="473.8" y2="73.0" stroke="#D9534F" stroke-width="2"/><line x1="461.8" y1="77.0" x2="471.4" y2="69.8" stroke="#D9534F" stroke-width="2"/><circle cx="414.0" cy="150.0" r="3.5" fill="#0E2148"/><text x="404.0" y="164.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">A</text><circle cx="524.0" cy="150.0" r="3.5" fill="#0E2148"/><text x="532.0" y="166.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">B</text><circle cx="559.0" cy="50.0" r="3.5" fill="#0E2148"/><text x="569.0" y="46.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">C</text><circle cx="449.0" cy="50.0" r="3.5" fill="#0E2148"/><text x="441.0" y="44.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">D</text><circle cx="486.5" cy="100.0" r="3.5" fill="#D9534F"/><text x="486.5" y="122.0" font-size="16" text-anchor="middle" fill="#D9534F" font-weight="700">E</text><text x="495" y="188" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="700">(c) diagonals</text><text x="495" y="206" font-size="12" text-anchor="middle" fill="#5B6475" font-weight="500">bisect each other</text></svg><figcaption>Fig 12.6: the three proofs</figcaption></figure>
+<div class="grid3">
+<div class="box proof"><h4>Proof of (a)</h4><p>AC is a transversal for AB ∥ DC and for AD ∥ BC, giving two pairs of equal alternate angles. With AC common, <b>△ACD ≅ △CAB (ASA)</b>. So AB = DC and AD = BC.</p></div>
+<div class="box proof"><h4>Proof of (b)</h4><p>BC ∥ AD with transversal AB, so ∠A + ∠B = 180° (co-interior). Likewise every pair of adjacent angles adds to 180°. Then ∠A = 180° − ∠B = ∠C and ∠B = ∠D.</p></div>
+<div class="box proof"><h4>Proof of (c)</h4><p>Let the diagonals meet at E. Using AD = BC from (a) and alternate angles, <b>△AED ≅ △CEB</b> (ASA). So EA = EC and EB = ED: E is the midpoint of both.</p></div></div>
+<h3 class="group-title">Run the proofs backwards: the converses</h3>
+<p>Write each property as "If ABCD is a parallelogram, then …" and swap. All three converses turn out to be <b>true</b>. The trick is to retrace the proof backwards, but justify every step again.</p>
+<div class="tbl-wrap"><table class="compact"><thead><tr><th>Theorem</th><th>If a quadrilateral has…</th><th>Why it is a parallelogram</th></tr></thead><tbody>
+<tr><td><b>2</b> (converse of a)</td><td>both pairs of <b>opposite sides equal</b></td><td>△ACD ≅ △CAB by <b>SSS</b> (not ASA this time) → equal alternate angles on transversal AC → AB ∥ DC, AD ∥ BC.</td></tr>
+<tr><td><b>3</b> (converse of b)</td><td>both pairs of <b>opposite angles equal</b></td><td>360° = 2(∠A + ∠B) = 2(∠B + ∠C), so ∠A + ∠B = 180° ⇒ BC ∥ AD, and ∠B + ∠C = 180° ⇒ AB ∥ DC.</td></tr>
+<tr><td><b>4</b> (converse of c)</td><td><b>diagonals that bisect each other</b></td><td>EA = EC, EB = ED, vertical angles ⇒ △AED ≅ △CEB (<b>SAS</b>) ⇒ ∠DAE = ∠ECB ⇒ AD ∥ BC. Similarly △EAB ≅ △ECD ⇒ AB ∥ DC.</td></tr>
+<tr><td><b>5</b> (equal parallel sides)</td><td><b>one pair</b> of opposite sides <b>equal and parallel</b></td><td>AB ∥ DC, AB = DC ⇒ △EAB ≅ △ECD (ASA) ⇒ diagonals bisect each other ⇒ parallelogram by Theorem 4.</td></tr>
+</tbody></table></div>
+<figure class="fig"><svg viewBox="0 0 620 310" width="620" style="max-width:100%;height:auto" role="img" aria-label="Four tests that prove a quadrilateral is a parallelogram" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><rect x="14" y="4" width="192" height="142" rx="14" fill="#FFF6E8" stroke="#C76A12" stroke-width="2"/><text x="110" y="132" font-size="13" text-anchor="middle" fill="#C76A12" font-weight="700">Th 2: opposite sides equal</text><polygon points="35.0,105.0 145.0,105.0 180.0,30.0 70.0,30.0" fill="none" stroke="#C76A12" stroke-width="2" stroke-linejoin="round"/><line x1="90.0" y1="99.0" x2="90.0" y2="111.0" stroke="#D9534F" stroke-width="2"/><line x1="125.0" y1="24.0" x2="125.0" y2="36.0" stroke="#D9534F" stroke-width="2"/><line x1="46.2" y1="66.8" x2="57.1" y2="71.8" stroke="#D9534F" stroke-width="2"/><line x1="47.9" y1="63.2" x2="58.8" y2="68.2" stroke="#D9534F" stroke-width="2"/><line x1="156.2" y1="66.8" x2="167.1" y2="71.8" stroke="#D9534F" stroke-width="2"/><line x1="157.9" y1="63.2" x2="168.8" y2="68.2" stroke="#D9534F" stroke-width="2"/><rect x="214" y="4" width="192" height="142" rx="14" fill="#ECF8F0" stroke="#2E7D4F" stroke-width="2"/><text x="310" y="132" font-size="13" text-anchor="middle" fill="#2E7D4F" font-weight="700">Th 3: opposite angles equal</text><polygon points="235.0,105.0 345.0,105.0 380.0,30.0 270.0,30.0" fill="none" stroke="#2E7D4F" stroke-width="2" stroke-linejoin="round"/><path d="M251.0,105.0 A16,16 0 0 0 241.8,90.5" fill="none" stroke="#D9534F" stroke-width="2.2"/><path d="M364.0,30.0 A16,16 0 0 0 373.2,44.5" fill="none" stroke="#D9534F" stroke-width="2.2"/><path d="M350.9,92.3 A14,14 0 0 0 331.0,105.0" fill="none" stroke="#1E4E8C" stroke-width="2.2"/><path d="M353.0,87.8 A19,19 0 0 0 326.0,105.0" fill="none" stroke="#1E4E8C" stroke-width="2.2"/><path d="M264.1,42.7 A14,14 0 0 0 284.0,30.0" fill="none" stroke="#1E4E8C" stroke-width="2.2"/><path d="M262.0,47.2 A19,19 0 0 0 289.0,30.0" fill="none" stroke="#1E4E8C" stroke-width="2.2"/><rect x="414" y="4" width="192" height="142" rx="14" fill="#F1EEFF" stroke="#6B4FC8" stroke-width="2"/><text x="510" y="132" font-size="13" text-anchor="middle" fill="#6B4FC8" font-weight="700">Th 4: diagonals bisect</text><polygon points="435.0,105.0 545.0,105.0 580.0,30.0 470.0,30.0" fill="none" stroke="#6B4FC8" stroke-width="2" stroke-linejoin="round"/><line x1="435.0" y1="105.0" x2="580.0" y2="30.0" stroke="#6B4FC8" stroke-width="1.6"/><line x1="545.0" y1="105.0" x2="470.0" y2="30.0" stroke="#6B4FC8" stroke-width="1.6"/><line x1="468.5" y1="80.9" x2="474.0" y2="91.6" stroke="#D9534F" stroke-width="2"/><line x1="541.0" y1="43.4" x2="546.5" y2="54.1" stroke="#D9534F" stroke-width="2"/><line x1="523.4" y1="91.9" x2="531.9" y2="83.4" stroke="#D9534F" stroke-width="2"/><line x1="520.6" y1="89.1" x2="529.1" y2="80.6" stroke="#D9534F" stroke-width="2"/><line x1="485.9" y1="54.4" x2="494.4" y2="45.9" stroke="#D9534F" stroke-width="2"/><line x1="483.1" y1="51.6" x2="491.6" y2="43.1" stroke="#D9534F" stroke-width="2"/><circle cx="507.5" cy="67.5" r="3.5" fill="#D9534F"/><rect x="114" y="159" width="192" height="142" rx="14" fill="#EAF2FF" stroke="#1E4E8C" stroke-width="2"/><text x="210" y="287" font-size="13" text-anchor="middle" fill="#1E4E8C" font-weight="700">Th 5: one pair equal and ∥</text><polygon points="135.0,260.0 245.0,260.0 280.0,185.0 170.0,185.0" fill="none" stroke="#1E4E8C" stroke-width="2" stroke-linejoin="round"/><line x1="135.0" y1="260.0" x2="245.0" y2="260.0" stroke="#D9534F" stroke-width="4"/><line x1="170.0" y1="185.0" x2="280.0" y2="185.0" stroke="#D9534F" stroke-width="4"/><line x1="162.5" y1="254.0" x2="162.5" y2="266.0" stroke="#0E2148" stroke-width="2"/><line x1="197.5" y1="179.0" x2="197.5" y2="191.0" stroke="#0E2148" stroke-width="2"/><path d="M213.5,265.0 L223.5,260.0 L213.5,255.0" fill="none" stroke="#0E2148" stroke-width="2.2"/><path d="M248.5,190.0 L258.5,185.0 L248.5,180.0" fill="none" stroke="#0E2148" stroke-width="2.2"/><rect x="314" y="159" width="192" height="142" rx="14" fill="#FFEFEC" stroke="#D9534F" stroke-width="2"/><text x="410" y="287" font-size="13" text-anchor="middle" fill="#D9534F" font-weight="700">Definition: both pairs ∥</text><polygon points="335.0,260.0 445.0,260.0 480.0,185.0 370.0,185.0" fill="none" stroke="#D9534F" stroke-width="2" stroke-linejoin="round"/><path d="M386.0,265.0 L396.0,260.0 L386.0,255.0" fill="none" stroke="#1E4E8C" stroke-width="2.2"/><path d="M421.0,190.0 L431.0,185.0 L421.0,180.0" fill="none" stroke="#1E4E8C" stroke-width="2.2"/><path d="M355.3,228.2 L355.0,217.1 L346.3,224.0" fill="none" stroke="#C76A12" stroke-width="2.2"/><path d="M465.3,228.2 L465.0,217.1 L456.3,224.0" fill="none" stroke="#C76A12" stroke-width="2.2"/></svg><figcaption>Four quick tests, plus the definition</figcaption></figure>
+<div class="box think"><h4>💭 Think and Reflect: adjacent angles</h4><p>If opposite angles are equal, then each pair of adjacent angles adds to <b>180°</b>. The converse is also true (co-interior angles). So Theorem 3 can be stated: "If <b>each pair of adjacent angles in ABCD adds up to 180°</b>, then ABCD is a parallelogram."</p></div>
+<div class="box alert"><h4>⚠️ Careful: reversing a proof can fail</h4><p>"If x = y then x² = y²" cannot be reversed: x = 3, y = −3. A backward proof must justify each step afresh. Notice how Theorem 2 uses <b>SSS</b> where Theorem 1(a) used <b>ASA</b>: same congruence, different reason.</p></div>
+<h3 class="group-title">Exercise Set 12.2 in short</h3>
+<div class="tbl-wrap"><table class="compact"><thead><tr><th>Q</th><th>Answer</th></tr></thead><tbody>
+<tr><td>1 (i) Parallelogram with a right angle is a rectangle</td><td><b>True.</b> Adjacent angles add to 180°, opposite angles are equal, so all four are 90°.</td></tr>
+<tr><td>1 (ii) Rhombus with perpendicular diagonals is a square</td><td><b>False.</b> Every rhombus has perpendicular diagonals, yet most rhombuses are not squares.</td></tr>
+<tr><td>1 (iii) Parallelogram with equal diagonals is a rectangle</td><td><b>True.</b> △ABC ≅ △BAD (SSS: AB common, BC = AD, AC = BD) ⇒ ∠A = ∠B, and ∠A + ∠B = 180° ⇒ 90° each.</td></tr>
+<tr><td>2 AC bisects ∠A</td><td>∠DAC = ∠CAB. Alternate angles: ∠CAB = ∠ACD and ∠DAC = ∠ACB ⇒ ∠ACD = ∠ACB: <b>AC bisects ∠C</b>. Also ∠DAC = ∠DCA ⇒ AD = DC; with opposite sides equal, all four sides are equal: <b>rhombus</b>.</td></tr>
+<tr><td>3 (i) Diagonals bisect the angles ⇒ rhombus?</td><td><b>Yes.</b> AC bisects ∠A and ∠C ⇒ △ABC ≅ △ADC (ASA) ⇒ AB = AD, CB = CD. BD bisects ∠B, ∠D ⇒ BA = BC. So all sides are equal.</td></tr>
+<tr><td>3 (ii) Diagonals bisect each other at right angles ⇒ rhombus?</td><td><b>Yes.</b> Bisecting ⇒ parallelogram (Th 4). Perpendicular ⇒ △AEB ≅ △AED (SAS) ⇒ AB = AD ⇒ all sides equal.</td></tr>
+<tr><td>3 (iii) Equal diagonals ⇒ rectangle?</td><td><b>No</b> (an isosceles trapezium, or a kite with equal diagonals). Add: "and the diagonals <b>bisect each other</b>". Then it is a parallelogram with equal diagonals: a rectangle.</td></tr>
+<tr><td>4 Angle bisectors of a parallelogram</td><td>∠A + ∠D = 180° ⇒ ½∠A + ½∠D = 90° ⇒ the bisectors from A and D meet at 90°. Same at all four meeting points: <b>rectangle PQRS</b>. If AB = BC (rhombus) the bisectors are the diagonals and all meet at one point, so there is no rectangle.</td></tr>
+</tbody></table></div>
+<figure class="fig narrow"><svg viewBox="0 0 530 250" width="530" style="max-width:100%;height:auto" role="img" aria-label="Angle bisectors of parallelogram ABCD meet to form rectangle PQRS" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><polygon points="40.0,210.0 380.0,210.0 480.0,36.8 140.0,36.8" fill="#F3F6FF" stroke="#1E4E8C" stroke-width="2.5" stroke-linejoin="round"/><line x1="40.0" y1="210.0" x2="307.8" y2="55.4" stroke="#5B6475" stroke-width="1.4" stroke-dasharray="5 4"/><line x1="380.0" y1="210.0" x2="326.0" y2="116.5" stroke="#5B6475" stroke-width="1.4" stroke-dasharray="5 4"/><line x1="480.0" y1="36.8" x2="212.2" y2="191.4" stroke="#5B6475" stroke-width="1.4" stroke-dasharray="5 4"/><line x1="140.0" y1="36.8" x2="194.0" y2="130.3" stroke="#5B6475" stroke-width="1.4" stroke-dasharray="5 4"/><polygon points="190.0,123.4 295.0,62.8 330.0,123.4 225.0,184.0" fill="rgba(217,83,79,.18)" stroke="#D9534F" stroke-width="2.5" stroke-linejoin="round"/><circle cx="40.0" cy="210.0" r="3.5" fill="#0E2148"/><text x="30.0" y="226.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">A</text><circle cx="380.0" cy="210.0" r="3.5" fill="#0E2148"/><text x="390.0" y="226.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">B</text><circle cx="480.0" cy="36.8" r="3.5" fill="#0E2148"/><text x="490.0" y="30.8" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">C</text><circle cx="140.0" cy="36.8" r="3.5" fill="#0E2148"/><text x="130.0" y="30.8" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">D</text><circle cx="190.0" cy="123.4" r="3.5" fill="#D9534F"/><text x="178.0" y="119.4" font-size="16" text-anchor="middle" fill="#D9534F" font-weight="700">P</text><circle cx="295.0" cy="62.8" r="3.5" fill="#D9534F"/><text x="309.0" y="68.8" font-size="16" text-anchor="middle" fill="#D9534F" font-weight="700">Q</text><circle cx="330.0" cy="123.4" r="3.5" fill="#D9534F"/><text x="342.0" y="129.4" font-size="16" text-anchor="middle" fill="#D9534F" font-weight="700">R</text><circle cx="225.0" cy="184.0" r="3.5" fill="#D9534F"/><text x="225.0" y="174.0" font-size="16" text-anchor="middle" fill="#D9534F" font-weight="700">S</text></svg><figcaption>Fig 12.11: angle bisectors of a parallelogram form a rectangle PQRS</figcaption></figure>
+</section>
+
+<section id="lab-pt" class="no-print th t-sun pat-wave" data-emoji="🧪">
+<div class="sec-head"><span class="sec-num word">Lab 2</span><h2>Parallelogram Test Bench</h2></div>
+<div class="tool" id="pt-tool"><h4>🧪 Is this condition enough?</h4><p class="hint">Pick a condition and press the button many times. The bench draws random quadrilaterals with that property. If <b>every</b> one is a parallelogram, the test works. If not, you get a counterexample.</p>
+<div class="row-in"><label>Condition <select id="pt-sel"></select></label><button type="button" class="tbtn solid" id="pt-go">🎲 Make another</button></div>
+<div id="pt-pic" class="fig"></div><div class="readout" id="pt-out"></div></div>
+</section>
+
+<section id="midpoint" class="th t-teal pat-wave" data-emoji="✂️">
+<div class="sec-head"><span class="sec-num">12.3</span><h2>Applications: the Midpoint Theorem</h2></div>
+<p class="lead">Parallelograms are everywhere: forces combine by a <b>parallelogram law</b> (physics), James Watt used a <b>parallel motion linkage</b> in his steam engine, and a <b>pantograph</b> copies a drawing at a larger scale. Inside geometry, they are a powerful <b>tool for proofs</b>.</p>
+<figure class="fig narrow"><img src="img/quad-9/pantograph.webp" alt="Schematic drawing of a pantograph making a scaled copy of a flower drawing" width="372" height="190" loading="lazy" decoding="async"><figcaption>Schematic drawing of a pantograph: the sticks always form a parallelogram</figcaption></figure>
+<h3 class="group-title">12.3.1 Cut a triangle at its midpoints</h3>
+<p>Cut out a triangle, fold to mark the midpoints of its sides, join them and cut. The <b>four small triangles are congruent</b>, and each is a half-size copy of the original! Why? Look at <b>one</b> new segment first.</p>
+<figure class="fig narrow"><svg viewBox="0 0 430 262" width="430" style="max-width:100%;height:auto" role="img" aria-label="Triangle ABC cut along the lines joining the midpoints of its sides into four congruent triangles" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><polygon points="190.0,25.0 110.0,120.0 295.0,120.0" fill="#FFE3A8" stroke="#C76A12" stroke-width="2" stroke-linejoin="round"/><polygon points="110.0,120.0 30.0,215.0 215.0,215.0" fill="#CFEFD9" stroke="#2E7D4F" stroke-width="2" stroke-linejoin="round"/><polygon points="295.0,120.0 215.0,215.0 400.0,215.0" fill="#D7E5FF" stroke="#1E4E8C" stroke-width="2" stroke-linejoin="round"/><polygon points="110.0,120.0 215.0,215.0 295.0,120.0" fill="#F7D3EA" stroke="#B0407E" stroke-width="2" stroke-linejoin="round"/><line x1="154.6" y1="76.4" x2="145.4" y2="68.6" stroke="#D9534F" stroke-width="2"/><line x1="74.6" y1="171.4" x2="65.4" y2="163.6" stroke="#D9534F" stroke-width="2"/><line x1="245.0" y1="66.7" x2="237.0" y2="75.6" stroke="#D9534F" stroke-width="2"/><line x1="248.0" y1="69.4" x2="240.0" y2="78.3" stroke="#D9534F" stroke-width="2"/><line x1="350.0" y1="161.7" x2="342.0" y2="170.6" stroke="#D9534F" stroke-width="2"/><line x1="353.0" y1="164.4" x2="345.0" y2="173.3" stroke="#D9534F" stroke-width="2"/><line x1="118.5" y1="209.0" x2="118.5" y2="221.0" stroke="#D9534F" stroke-width="2"/><line x1="122.5" y1="209.0" x2="122.5" y2="221.0" stroke="#D9534F" stroke-width="2"/><line x1="126.5" y1="209.0" x2="126.5" y2="221.0" stroke="#D9534F" stroke-width="2"/><line x1="303.5" y1="209.0" x2="303.5" y2="221.0" stroke="#D9534F" stroke-width="2"/><line x1="307.5" y1="209.0" x2="307.5" y2="221.0" stroke="#D9534F" stroke-width="2"/><line x1="311.5" y1="209.0" x2="311.5" y2="221.0" stroke="#D9534F" stroke-width="2"/><circle cx="190.0" cy="25.0" r="3.5" fill="#0E2148"/><text x="190.0" y="17.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">A</text><circle cx="30.0" cy="215.0" r="3.5" fill="#0E2148"/><text x="20.0" y="231.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">B</text><circle cx="400.0" cy="215.0" r="3.5" fill="#0E2148"/><text x="410.0" y="231.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">C</text><circle cx="110.0" cy="120.0" r="3.5" fill="#0E2148"/><text x="96.0" y="120.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">P</text><circle cx="295.0" cy="120.0" r="3.5" fill="#0E2148"/><text x="309.0" y="120.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">Q</text><circle cx="215.0" cy="215.0" r="3.5" fill="#0E2148"/><text x="227.0" y="235.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">R</text><text x="215" y="256" font-size="13" text-anchor="middle" fill="#5B6475" font-weight="700">4 copies of a half-size triangle</text></svg><figcaption>Fig 12.12–12.13</figcaption></figure>
+<div class="box proof"><h4>🔍 The magic construction (Fig 12.14)</h4><p>P, Q are midpoints of AB and AC. Draw line <i>l</i> through C <b>parallel to BA</b>; let it meet line PQ at R.</p><ol>
+<li>In △APQ and △CRQ: AQ = CQ, ∠AQP = ∠CQR (vertically opposite), ∠APQ = ∠CRQ (alternate, AP ∥ RC). So <b>△APQ ≅ △CRQ (AAS)</b>.</li>
+<li>Hence PQ = QR = PR/2 and CR = AP = BP.</li>
+<li>CR = BP and CR ∥ BP ⇒ <b>BCRP is a parallelogram</b> (Theorem 5).</li>
+<li>So PQ ∥ BC and PQ = PR/2 = <b>BC/2</b>.</li></ol></div>
+<figure class="fig narrow"><svg viewBox="0 0 530 262" width="530" style="max-width:100%;height:auto" role="img" aria-label="Midpoint Theorem proof: line l through C parallel to BA meets PQ extended at R" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><polygon points="40.0,230.0 380.0,230.0 445.0,130.0 105.0,130.0" fill="rgba(46,125,79,.10)" stroke="none" stroke-width="0" stroke-linejoin="round"/><polygon points="170.0,30.0 105.0,130.0 275.0,130.0" fill="rgba(199,106,18,.22)" stroke="none" stroke-width="0" stroke-linejoin="round"/><polygon points="380.0,230.0 445.0,130.0 275.0,130.0" fill="rgba(199,106,18,.22)" stroke="none" stroke-width="0" stroke-linejoin="round"/><polygon points="170.0,30.0 40.0,230.0 380.0,230.0" fill="none" stroke="#0E2148" stroke-width="2.5" stroke-linejoin="round"/><line x1="347.5" y1="280.0" x2="555.5" y2="-40.0" stroke="#2E7D4F" stroke-width="2" stroke-dasharray="7 5"/><text x="565.5" y="-36" font-size="18" text-anchor="middle" fill="#2E7D4F" font-weight="700" font-style="italic">l</text><line x1="105.0" y1="130.0" x2="445.0" y2="130.0" stroke="#D9534F" stroke-width="2.5"/><line x1="142.5" y1="83.3" x2="132.5" y2="76.7" stroke="#D9534F" stroke-width="2"/><line x1="77.5" y1="183.3" x2="67.5" y2="176.7" stroke="#D9534F" stroke-width="2"/><line x1="225.2" y1="74.3" x2="216.9" y2="83.0" stroke="#D9534F" stroke-width="2"/><line x1="228.1" y1="77.0" x2="219.8" y2="85.7" stroke="#D9534F" stroke-width="2"/><line x1="330.2" y1="174.3" x2="321.9" y2="183.0" stroke="#D9534F" stroke-width="2"/><line x1="333.1" y1="177.0" x2="324.8" y2="185.7" stroke="#D9534F" stroke-width="2"/><path d="M107.0,136.1 L108.3,125.0 L98.6,130.6" fill="none" stroke="#2E7D4F" stroke-width="2.2"/><path d="M414.5,186.1 L415.8,175.0 L406.1,180.6" fill="none" stroke="#2E7D4F" stroke-width="2.2"/><circle cx="170.0" cy="30.0" r="3.5" fill="#0E2148"/><text x="170.0" y="21.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">A</text><circle cx="40.0" cy="230.0" r="3.5" fill="#0E2148"/><text x="30.0" y="246.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">B</text><circle cx="380.0" cy="230.0" r="3.5" fill="#0E2148"/><text x="390.0" y="246.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">C</text><circle cx="105.0" cy="130.0" r="3.5" fill="#0E2148"/><text x="91.0" y="130.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">P</text><circle cx="275.0" cy="130.0" r="3.5" fill="#0E2148"/><text x="273.0" y="152.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">Q</text><circle cx="445.0" cy="130.0" r="3.5" fill="#0E2148"/><text x="457.0" y="126.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">R</text><text x="260" y="256" font-size="13" text-anchor="middle" fill="#5B6475" font-weight="700">△APQ ≅ △CRQ (AAS) ⇒ BCRP is a parallelogram</text></svg></figure>
+<div class="big-formula">Theorem 6 (Midpoint Theorem): the segment joining the midpoints of two sides of a triangle is <b>parallel to the third side</b> and <b>half its length</b>.</div>
+<div class="box wow"><h4>✨ Feel the wonder</h4><p>The line <i>l</i> seemed to come from nowhere! Such <b>auxiliary constructions</b> are classic tricks learnt with experience, so don't be discouraged. End-of-chapter Q15 gives another proof (extend PQ to S with QS = PQ).</p></div>
+<h3 class="group-title">Theorem 7: the converse of the Midpoint Theorem</h3>
+<figure class="fig narrow"><svg viewBox="0 0 380 262" width="380" style="max-width:100%;height:auto" role="img" aria-label="Line through the midpoint P of AB parallel to BC meets AC at its midpoint Q" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><polygon points="150.0,25.0 40.0,210.0 340.0,210.0" fill="#F2F6FF" stroke="#0E2148" stroke-width="2.5" stroke-linejoin="round"/><line x1="57.5" y1="117.5" x2="290.0" y2="117.5" stroke="#D9534F" stroke-width="2.5"/><path d="M186.0,215.0 L196.0,210.0 L186.0,205.0" fill="none" stroke="#D9534F" stroke-width="2.2"/><path d="M166.0,122.5 L176.0,117.5 L166.0,112.5" fill="none" stroke="#D9534F" stroke-width="2.2"/><line x1="127.7" y1="74.3" x2="117.3" y2="68.2" stroke="#D9534F" stroke-width="2"/><line x1="72.7" y1="166.8" x2="62.3" y2="160.7" stroke="#D9534F" stroke-width="2"/><line x1="200.3" y1="65.6" x2="191.9" y2="74.2" stroke="#2E7D4F" stroke-width="2"/><line x1="203.1" y1="68.3" x2="194.7" y2="76.9" stroke="#2E7D4F" stroke-width="2"/><line x1="295.3" y1="158.1" x2="286.9" y2="166.7" stroke="#2E7D4F" stroke-width="2"/><line x1="298.1" y1="160.8" x2="289.7" y2="169.4" stroke="#2E7D4F" stroke-width="2"/><circle cx="150.0" cy="25.0" r="3.5" fill="#0E2148"/><text x="150.0" y="16.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">A</text><circle cx="40.0" cy="210.0" r="3.5" fill="#0E2148"/><text x="30.0" y="226.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">B</text><circle cx="340.0" cy="210.0" r="3.5" fill="#0E2148"/><text x="350.0" y="226.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">C</text><circle cx="95.0" cy="117.5" r="3.5" fill="#0E2148"/><text x="81.0" y="117.5" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">P</text><circle cx="245.0" cy="117.5" r="3.5" fill="#2E7D4F"/><text x="259.0" y="113.5" font-size="16" text-anchor="middle" fill="#2E7D4F" font-weight="700">Q</text><text x="190" y="236" font-size="13" text-anchor="middle" fill="#5B6475" font-weight="700">PQ ∥ BC through the midpoint P</text><text x="190" y="255" font-size="13" text-anchor="middle" fill="#2E7D4F" font-weight="700">⇒ Q is the midpoint of AC and PQ = ½BC</text></svg><figcaption>Fig 12.15–12.16</figcaption></figure>
+<div class="big-formula">Theorem 7: the line through the <b>midpoint of one side</b> of a triangle, <b>parallel to another side</b>, <b>bisects the third side</b> (and the segment is half the parallel side).</div>
+<div class="grid2">
+<div class="box proof"><h4>Proof 1: run it backwards</h4><p>Draw CR ∥ BA meeting PQ at R. BCRP is a parallelogram (both pairs parallel) ⇒ CR = BP = PA. With vertical angles at Q and alternate angles, △APQ ≅ △CRQ (AAS) ⇒ <b>AQ = QC</b> and PQ = QR = BC/2.</p></div>
+<div class="box proof"><h4>Proof 2: use the theorem itself!</h4><p>Let M be the midpoint of AC. By the Midpoint Theorem PM ∥ BC. But there is <b>only one line through P parallel to BC</b>, so line PM = line PQ, and both meet AC at the same point: <b>M = Q</b>.</p></div></div>
+<p class="hint">In Grade 10 you will drop "P is the midpoint" and only assume PQ ∥ BC: the <b>Basic Proportionality Theorem</b>.</p>
+</section>
+
+<section id="centroid" class="th t-violet pat-ring" data-emoji="⚖️">
+<div class="sec-head"><span class="sec-num">12.3.2</span><h2>A surprising property of medians, and Varignon</h2></div>
+<p class="lead">A <b>median</b> joins a vertex to the midpoint of the opposite side. Draw all three medians AR, BQ, CP in many triangles: they always seem to pass through <b>one point</b>, and that point cuts each median in the ratio <b>2 : 1</b>!</p>
+<figure class="fig"><svg viewBox="0 0 720 262" width="720" style="max-width:100%;height:auto" role="img" aria-label="Medians of a triangle meet at the centroid, which divides each median 2 to 1" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><polygon points="130.0,25.0 30.0,230.0 330.0,230.0" fill="#FFF6E8" stroke="#C76A12" stroke-width="2.5" stroke-linejoin="round"/><line x1="130.0" y1="25.0" x2="180.0" y2="230.0" stroke="#1E4E8C" stroke-width="2"/><line x1="30.0" y1="230.0" x2="230.0" y2="127.5" stroke="#2E7D4F" stroke-width="2"/><line x1="330.0" y1="230.0" x2="80.0" y2="127.5" stroke="#D9534F" stroke-width="2"/><line x1="110.4" y1="78.9" x2="99.6" y2="73.6" stroke="#D9534F" stroke-width="2"/><line x1="60.4" y1="181.4" x2="49.6" y2="176.1" stroke="#D9534F" stroke-width="2"/><line x1="182.9" y1="70.6" x2="174.3" y2="79.0" stroke="#D9534F" stroke-width="2"/><line x1="185.7" y1="73.5" x2="177.1" y2="81.9" stroke="#D9534F" stroke-width="2"/><line x1="282.9" y1="173.1" x2="274.3" y2="181.5" stroke="#D9534F" stroke-width="2"/><line x1="285.7" y1="176.0" x2="277.1" y2="184.4" stroke="#D9534F" stroke-width="2"/><line x1="101.0" y1="224.0" x2="101.0" y2="236.0" stroke="#D9534F" stroke-width="2"/><line x1="105.0" y1="224.0" x2="105.0" y2="236.0" stroke="#D9534F" stroke-width="2"/><line x1="109.0" y1="224.0" x2="109.0" y2="236.0" stroke="#D9534F" stroke-width="2"/><line x1="251.0" y1="224.0" x2="251.0" y2="236.0" stroke="#D9534F" stroke-width="2"/><line x1="255.0" y1="224.0" x2="255.0" y2="236.0" stroke="#D9534F" stroke-width="2"/><line x1="259.0" y1="224.0" x2="259.0" y2="236.0" stroke="#D9534F" stroke-width="2"/><circle cx="130.0" cy="25.0" r="3.5" fill="#0E2148"/><text x="130.0" y="16.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">A</text><circle cx="30.0" cy="230.0" r="3.5" fill="#0E2148"/><text x="20.0" y="246.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">B</text><circle cx="330.0" cy="230.0" r="3.5" fill="#0E2148"/><text x="340.0" y="246.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">C</text><circle cx="80.0" cy="127.5" r="3.5" fill="#0E2148"/><text x="66.0" y="127.5" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">P</text><circle cx="230.0" cy="127.5" r="3.5" fill="#0E2148"/><text x="244.0" y="127.5" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">Q</text><circle cx="180.0" cy="230.0" r="3.5" fill="#0E2148"/><text x="192.0" y="250.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">R</text><circle cx="163.3" cy="161.7" r="3.5" fill="#6B4FC8"/><text x="177.3" y="155.7" font-size="16" text-anchor="middle" fill="#6B4FC8" font-weight="700">M</text><text x="180" y="256" font-size="13" text-anchor="middle" fill="#5B6475" font-weight="700">Medians meet at M (the centroid)</text><polygon points="490.0,25.0 390.0,230.0 690.0,230.0" fill="#F1EEFF" stroke="#6B4FC8" stroke-width="2.5" stroke-linejoin="round"/><line x1="390.0" y1="230.0" x2="590.0" y2="127.5" stroke="#2E7D4F" stroke-width="2"/><line x1="690.0" y1="230.0" x2="440.0" y2="127.5" stroke="#D9534F" stroke-width="2"/><line x1="440.0" y1="127.5" x2="590.0" y2="127.5" stroke="#1E4E8C" stroke-width="2.5"/><line x1="456.7" y1="195.8" x2="606.7" y2="195.8" stroke="#1E4E8C" stroke-width="2.5"/><polygon points="440.0,127.5 590.0,127.5 606.7,195.8 456.7,195.8" fill="rgba(30,78,140,.12)" stroke="none" stroke-width="0" stroke-linejoin="round"/><line x1="483.9" y1="139.0" x2="479.4" y2="150.1" stroke="#D9534F" stroke-width="2"/><line x1="567.3" y1="173.2" x2="562.7" y2="184.3" stroke="#D9534F" stroke-width="2"/><line x1="650.6" y1="207.4" x2="646.1" y2="218.5" stroke="#D9534F" stroke-width="2"/><line x1="561.2" y1="149.0" x2="555.7" y2="138.3" stroke="#D9534F" stroke-width="2"/><line x1="557.6" y1="150.8" x2="552.2" y2="140.2" stroke="#D9534F" stroke-width="2"/><line x1="494.5" y1="183.2" x2="489.0" y2="172.5" stroke="#D9534F" stroke-width="2"/><line x1="491.0" y1="185.0" x2="485.5" y2="174.3" stroke="#D9534F" stroke-width="2"/><line x1="427.8" y1="217.3" x2="422.4" y2="206.7" stroke="#D9534F" stroke-width="2"/><line x1="424.3" y1="219.2" x2="418.8" y2="208.5" stroke="#D9534F" stroke-width="2"/><circle cx="490.0" cy="25.0" r="3.5" fill="#0E2148"/><text x="490.0" y="16.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">A</text><circle cx="390.0" cy="230.0" r="3.5" fill="#0E2148"/><text x="380.0" y="246.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">B</text><circle cx="690.0" cy="230.0" r="3.5" fill="#0E2148"/><text x="700.0" y="246.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">C</text><circle cx="440.0" cy="127.5" r="3.5" fill="#0E2148"/><text x="426.0" y="127.5" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">P</text><circle cx="590.0" cy="127.5" r="3.5" fill="#0E2148"/><text x="604.0" y="127.5" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">Q</text><circle cx="523.3" cy="161.7" r="3.5" fill="#6B4FC8"/><text x="523.3" y="149.7" font-size="16" text-anchor="middle" fill="#6B4FC8" font-weight="700">M</text><circle cx="456.7" cy="195.8" r="3.5" fill="#1E4E8C"/><text x="452.7" y="215.8" font-size="16" text-anchor="middle" fill="#1E4E8C" font-weight="700">X</text><circle cx="606.7" cy="195.8" r="3.5" fill="#1E4E8C"/><text x="612.7" y="215.8" font-size="16" text-anchor="middle" fill="#1E4E8C" font-weight="700">Y</text><text x="540" y="256" font-size="13" text-anchor="middle" fill="#5B6475" font-weight="700">PQ = XY = ½BC ⇒ CY = YM = MP</text></svg><figcaption>Fig 12.17–12.18</figcaption></figure>
+<div class="box proof"><h4>🔍 Why CM : MP = 2 : 1</h4><ol>
+<li>Take just two medians CP and BQ, meeting at M. Let Y, X be the midpoints of CM and BM.</li>
+<li>Midpoint Theorem in △ABC: PQ ∥ BC, PQ = BC/2. In △MBC: XY ∥ BC, XY = BC/2.</li>
+<li>So PQ ∥ XY and PQ = XY ⇒ △MPQ ≅ △MYX (ASA, alternate angles).</li>
+<li>Hence MP = MY = YC and MQ = MX = XB: <b>CM : MP = 2 : 1 = BM : MQ</b>.</li>
+<li>Now use medians AR and BQ meeting at N: the same reasoning gives BN : NQ = 2 : 1. Only one point divides BQ in the ratio 2 : 1, so <b>N = M</b>.</li></ol></div>
+<div class="big-formula">Theorem 8 (Centroid Theorem): the three medians meet at one point, the <b>centroid</b>, which divides each median <b>2 : 1</b>, the longer part towards the vertex.</div>
+<div class="box think"><h4>💭 Think and Reflect: a second proof</h4><p>Extend AM to S with <b>MS = AM</b>. In △ABS, P and M are midpoints of AB and AS, so PM ∥ BS, that is, MC ∥ BS. In △ACS, Q and M are midpoints, so MB ∥ CS. So <b>BSCM is a parallelogram</b>, its diagonals bisect each other, and AM meets BC at its midpoint X. Also MX = MS/2 = AM/2, giving AM : MX = 2 : 1.</p></div>
+<h3 class="group-title">Theorem 9: midpoints of a quadrilateral</h3>
+<figure class="fig"><svg viewBox="0 0 640 260" width="640" style="max-width:100%;height:auto" role="img" aria-label="Joining the midpoints of the sides of any quadrilateral gives a parallelogram (Varignon)" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><polygon points="30.0,200.0 250.0,220.0 280.0,70.0 90.0,30.0" fill="#EEF4FF" stroke="#1E4E8C" stroke-width="2.5" stroke-linejoin="round"/><line x1="30.0" y1="200.0" x2="280.0" y2="70.0" stroke="#5B6475" stroke-width="1.4" stroke-dasharray="6 4"/><polygon points="140.0,210.0 265.0,145.0 185.0,50.0 60.0,115.0" fill="rgba(107,79,200,.16)" stroke="#6B4FC8" stroke-width="2.5" stroke-linejoin="round"/><path d="M201.3,183.8 L207.8,174.7 L196.6,174.9" fill="none" stroke="#6B4FC8" stroke-width="2.2"/><path d="M121.3,88.8 L127.8,79.7 L116.6,79.9" fill="none" stroke="#6B4FC8" stroke-width="2.2"/><circle cx="30.0" cy="200.0" r="3.5" fill="#0E2148"/><text x="20.0" y="214.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">A</text><circle cx="250.0" cy="220.0" r="3.5" fill="#0E2148"/><text x="260.0" y="236.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">B</text><circle cx="280.0" cy="70.0" r="3.5" fill="#0E2148"/><text x="292.0" y="66.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">C</text><circle cx="90.0" cy="30.0" r="3.5" fill="#0E2148"/><text x="84.0" y="22.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">D</text><circle cx="140.0" cy="210.0" r="3.5" fill="#6B4FC8"/><text x="140.0" y="230.0" font-size="16" text-anchor="middle" fill="#6B4FC8" font-weight="700">P</text><circle cx="265.0" cy="145.0" r="3.5" fill="#6B4FC8"/><text x="279.0" y="149.0" font-size="16" text-anchor="middle" fill="#6B4FC8" font-weight="700">Q</text><circle cx="185.0" cy="50.0" r="3.5" fill="#6B4FC8"/><text x="185.0" y="41.0" font-size="16" text-anchor="middle" fill="#6B4FC8" font-weight="700">R</text><circle cx="60.0" cy="115.0" r="3.5" fill="#6B4FC8"/><text x="46.0" y="115.0" font-size="16" text-anchor="middle" fill="#6B4FC8" font-weight="700">S</text><text x="150" y="248" font-size="13" text-anchor="middle" fill="#1E4E8C" font-weight="700">convex ABCD</text><polygon points="350.0,210.0 620.0,200.0 480.0,140.0 420.0,30.0" fill="#FFF0EC" stroke="#D9534F" stroke-width="2.5" stroke-linejoin="round"/><line x1="350.0" y1="210.0" x2="480.0" y2="140.0" stroke="#5B6475" stroke-width="1.4" stroke-dasharray="6 4"/><polygon points="485.0,205.0 550.0,170.0 450.0,85.0 385.0,120.0" fill="rgba(107,79,200,.16)" stroke="#6B4FC8" stroke-width="2.5" stroke-linejoin="round"/><path d="M516.3,193.8 L522.8,184.7 L511.6,185.0" fill="none" stroke="#6B4FC8" stroke-width="2.2"/><path d="M416.3,108.8 L422.8,99.7 L411.6,100.0" fill="none" stroke="#6B4FC8" stroke-width="2.2"/><circle cx="350.0" cy="210.0" r="3.5" fill="#0E2148"/><text x="340.0" y="224.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">A</text><circle cx="620.0" cy="200.0" r="3.5" fill="#0E2148"/><text x="630.0" y="216.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">B</text><circle cx="480.0" cy="140.0" r="3.5" fill="#0E2148"/><text x="492.0" y="136.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">C</text><circle cx="420.0" cy="30.0" r="3.5" fill="#0E2148"/><text x="414.0" y="22.0" font-size="16" text-anchor="middle" fill="#0E2148" font-weight="700">D</text><circle cx="485.0" cy="205.0" r="3.5" fill="#6B4FC8"/><text x="485.0" y="225.0" font-size="16" text-anchor="middle" fill="#6B4FC8" font-weight="700">P</text><circle cx="550.0" cy="170.0" r="3.5" fill="#6B4FC8"/><text x="564.0" y="174.0" font-size="16" text-anchor="middle" fill="#6B4FC8" font-weight="700">Q</text><circle cx="450.0" cy="85.0" r="3.5" fill="#6B4FC8"/><text x="450.0" y="76.0" font-size="16" text-anchor="middle" fill="#6B4FC8" font-weight="700">R</text><circle cx="385.0" cy="120.0" r="3.5" fill="#6B4FC8"/><text x="371.0" y="120.0" font-size="16" text-anchor="middle" fill="#6B4FC8" font-weight="700">S</text><text x="480" y="248" font-size="13" text-anchor="middle" fill="#D9534F" font-weight="700">non-convex ABCD: still a parallelogram!</text></svg><figcaption>Fig 12.21: works for non-convex quadrilaterals too</figcaption></figure>
+<div class="box proof"><h4>🔍 Varignon's theorem</h4><p>P, Q, R, S are midpoints of AB, BC, CD, DA. Midpoint Theorem in △ABC and △ADC: <b>PQ ∥ AC ∥ SR</b> (and PQ = SR = AC/2). In △BCD and △BAD: <b>QR ∥ BD ∥ PS</b>. So PQRS is a parallelogram.</p></div>
+<div class="big-formula">Theorem 9: the midpoints of the four sides of any quadrilateral are the vertices of a <b>parallelogram</b> (the <b>Varignon parallelogram</b>). Its perimeter = AC + BD.</div>
+<h3 class="group-title">Exercise Set 12.3 in short</h3>
+<div class="tbl-wrap"><table class="compact"><thead><tr><th>Q</th><th>Answer</th></tr></thead><tbody>
+<tr><td>1 (i) Congruent triangles</td><td>By the Midpoint Theorem PQ = BC/2 = BR = RC, QR = AB/2 = AP = PB, RP = AC/2 = AQ = QC. So by SSS <b>△PQR ≅ △QPA ≅ △RBP ≅ △CRQ</b>.</td></tr>
+<tr><td>1 (ii) Rebuild ABC from PQR</td><td>Through each vertex of △PQR draw the line <b>parallel to the opposite side</b>. The three lines meet at A, B, C (through P ∥ QR, through Q ∥ PR, through R ∥ PQ).</td></tr>
+<tr><td>2 MN bisects AD</td><td>Let MN meet AD at X. In △ABD, M is the midpoint of AB and MX ∥ BD (MN ∥ BC). By Theorem 7, <b>X is the midpoint of AD</b>.</td></tr>
+<tr><td>3 GH ∥ AB in a trapezium</td><td>Let E be the midpoint of AD. △ADC: EG ∥ DC. △DAB: EH ∥ AB. Both lines pass through E and are ∥ AB, so E, G, H lie on one line: <b>GH ∥ AB</b> (and GH = |AB − CD|/2). If AB = CD it is a parallelogram, G = H and there is no segment.</td></tr>
+<tr><td>4 (i) PR, QS bisect each other</td><td>They are the diagonals of the Varignon <b>parallelogram</b> PQRS (Theorem 1c).</td></tr>
+<tr><td>4 (ii) AC = BD ⇒ PR ⊥ QS</td><td>PQ = AC/2 = BD/2 = QR, so PQRS is a <b>rhombus</b> and its diagonals are perpendicular. <b>Converse true</b>: a parallelogram with perpendicular diagonals is a rhombus, so AC = 2PQ = 2QR = BD.</td></tr>
+<tr><td>5 (i)–(ii) Rebuild ABCD from PQRS</td><td>Copy △SAP to place A′ (A′S = AS, A′P = AP). Then B′ = point with P the midpoint of A′B′, C′ with Q the midpoint of B′C′, D′ with R the midpoint of C′D′. S is automatically the midpoint of D′A′, and the copy is congruent (each step copies a triangle, e.g. △SDR ≅ △SD′R).</td></tr>
+<tr><td>5 (iii) PQRS square</td><td>PQ = QR ⇒ AC = BD; PQ ⊥ QR with PQ ∥ AC, QR ∥ BD ⇒ <b>AC ⊥ BD</b>. Converse: equal diagonals give a rhombus, perpendicular diagonals give a right angle: a <b>square</b>.</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="lab-mc" class="no-print th t-sun pat-wave" data-emoji="📐">
+<div class="sec-head"><span class="sec-num word">Lab 3</span><h2>Midpoint and Centroid Lab</h2></div>
+<div class="tool" id="lab-mcx"><h4>📐 Drag A, B, C and watch the numbers stay put</h4><p class="hint">However you change the triangle, PQ is always half of BC, the four small triangles always match and the medians always meet at a 2 : 1 point.</p>
+<div class="seg" id="mc-seg"><button type="button" class="on" data-m="mid">Midpoint Theorem</button><button type="button" data-m="four">4 congruent triangles</button><button type="button" data-m="med">Medians and centroid</button></div>
+<div id="mc-pic" class="fig"></div><div class="readout" id="mc-out"></div></div>
+</section>
+
+<section id="tiling" class="th t-indigo pat-ring" data-emoji="🧩">
+<div class="sec-head"><span class="sec-num">12.4</span><h2>Tiling the plane using any 4-gon</h2></div>
+<p class="lead">Tilings appear in ancient mosaics, in M. C. Escher's art, in a <b>honeycomb</b> and on floors. Now the answer to our opening question: the plane can be tiled with <b>any</b> quadrilateral, even a lopsided one like <b>SOME</b>.</p>
+<div class="box key"><h4>🔑 The key idea: 360° around a point</h4><p>At every corner of a tiling the angles fit around a point, so they total <b>360°</b>. The four angles 1, 2, 3, 4 of any quadrilateral also add to <b>360°</b>. So fit <b>4 copies</b> of SOME around a point, using each angle once.</p></div>
+<figure class="fig"><img src="img/quad-9/around.webp" alt="Three ways to fit four copies of SOME around a point (Fig 12.27)" width="482" height="134" loading="lazy" decoding="async"><figcaption>Fig 12.27: three ways to put angles 1, 2, 3, 4 around a point</figcaption></figure>
+<figure class="fig narrow"><img src="img/quad-9/tiling.webp" alt="A tiling of the plane by copies of the irregular quadrilateral SOME (Fig 12.28)" width="237" height="169" loading="lazy" decoding="async"><figcaption>Fig 12.28: a tiling by SOME</figcaption></figure>
+<div class="grid2">
+<div class="box calc"><h4>Method 1: half-turns about midpoints</h4><p>Take a copy of SOME and <b>rotate it 180° about the midpoint of side OM</b>. The new copy fits exactly along OM (the midpoint swaps O and M). Repeat at every edge of every copy you add. Each new copy can be got by turning <b>either</b> neighbour, both give the same result, and they fit perfectly.</p></div>
+<div class="box calc"><h4>Method 2: start from Varignon grid</h4><p>Draw the Varignon parallelogram inside every copy of SOME in the tiling: they form a <b>parallelogram grid</b>! So start with that grid, place SOME on every other cell (like black squares on a chessboard) using Ex 12.3 Q5, and the gaps turn out to be copies of SOME too.</p></div></div>
+<figure class="fig"><img src="img/quad-9/method1.webp" alt="Method 1: rotate SOME by 180 degrees about the midpoint of side OM (Fig 12.29)" width="477" height="128" loading="lazy" decoding="async"><figcaption>Fig 12.29: rotate the top copy by 180° about the midpoint of OM</figcaption></figure>
+<figure class="fig"><img src="img/quad-9/method1b.webp" alt="Method 1 continued: 4 copies, then 4 more copies (Fig 12.30 A and B)" width="431" height="224" loading="lazy" decoding="async"><figcaption>Fig 12.30: 4 copies around the first, then 4 more</figcaption></figure>
+<div class="grid2">
+<figure class="fig"><img src="img/quad-9/varignon-tiles.webp" alt="Varignon parallelograms drawn inside each tile form a parallelogram grid (Fig 12.31)" width="472" height="351" loading="lazy" decoding="async"><figcaption>Fig 12.31: Varignon parallelograms (white dashes) form a grid</figcaption></figure>
+<figure class="fig"><img src="img/quad-9/grid-vp.webp" alt="Grid of Varignon parallelograms with 9 shaded cells (Fig 12.32)" width="495" height="354" loading="lazy" decoding="async"><figcaption>Fig 12.32: place 9 copies on the shaded cells first</figcaption></figure></div>
+<div class="box wow"><h4>🔬 Quasicrystals and a 2023 discovery</h4><div class="grid2"><div><p><b>Aperiodic tilings</b> never repeat exactly. They turned out to describe <b>quasicrystals</b>, found by <b>Dan Shechtman</b> (Chemistry Nobel Prize 2011). For decades mathematicians asked: is there <b>one</b> shape that tiles only aperiodically? In <b>2023</b> Smith, Myers, Kaplan and Goodman-Strauss found the <b>"hat"</b>: it tiles the plane forever but never repeats.</p><figure class="fig"><img src="img/quad-9/hat.webp" alt="The hat: an aperiodic monotile discovered in 2023" width="172" height="138" loading="lazy" decoding="async"></figure></div><figure class="fig"><img src="img/quad-9/hat-tiling.webp" alt="A tiling by the hat shape that never repeats" width="286" height="204" loading="lazy" decoding="async"><figcaption>The hat tiling</figcaption></figure></div></div>
+<h3 class="group-title">Exercise Set 12.4 in short</h3>
+<div class="grid2">
+<div class="box alert"><h4>Q1 Regular pentagons can't tile</h4><p>Each angle of a regular pentagon is <b>108°</b>. Angles meeting at a corner must total 360°, but 3 × 108° = 324° leaves a 36° gap and 4 × 108° = 432° overlaps. (A corner touching the middle of an edge needs 180° + 108k = 360°, impossible too.) So <b>no tiling</b>. Some <b>irregular</b> pentagons do tile (the latest found in 2015).</p><figure class="fig"><svg viewBox="0 0 520 290" width="520" style="max-width:100%;height:auto" role="img" aria-label="Three regular pentagons around a point leave a 36 degree gap, four overlap" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><polygon points="200.0,150.0 200.0,240.0 114.4,267.8 61.5,195.0 114.4,122.2" fill="#FFE3A8" stroke="#0E2148" stroke-width="2" stroke-linejoin="round"/><polygon points="200.0,150.0 114.4,122.2 114.4,32.2 200.0,4.4 252.9,77.2" fill="#CFEFD9" stroke="#0E2148" stroke-width="2" stroke-linejoin="round"/><polygon points="200.0,150.0 252.9,77.2 338.5,105.0 338.5,195.0 252.9,222.8" fill="#D7E5FF" stroke="#0E2148" stroke-width="2" stroke-linejoin="round"/><path d="M220.0,177.5 A34,34 0 0 1 200.0,184.0" fill="none" stroke="#D9534F" stroke-width="2.2"/><text x="430" y="220" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">3 × 108° = 324°</text><text x="430" y="242" font-size="14" text-anchor="middle" fill="#D9534F" font-weight="700">gap 36° (too small)</text><text x="430" y="264" font-size="14" text-anchor="middle" fill="#D9534F" font-weight="700">4 × 108° = 432° &gt; 360°</text></svg></figure></div>
+<div class="box calc"><h4>Q2 Tiling with DART</h4><p>Both methods work for a non-convex DART too: rotate by 180° about the midpoint of each side (Method 1), or use its Varignon parallelogram grid (Method 2). The reflex angle at T is filled by the other three angles of neighbouring copies. Method 1 is simpler to carry out; try both in the Tiling Lab below.</p></div></div>
+</section>
+
+<section id="lab-tl" class="no-print th t-sun pat-wave" data-emoji="🧩">
+<div class="sec-head"><span class="sec-num word">Lab 4</span><h2>Tiling Lab: tile with ANY quadrilateral</h2></div>
+<div class="tool" id="tl-tool"><h4>🧩 Drag S, O, M, E of the green tile</h4><p class="hint">The lab builds the tiling with Method 1 (half-turns about the midpoints of the sides). Make the tile as strange as you like, even non-convex. Use the slider to grow the tiling ring by ring.</p>
+<div class="row-in"><label>Tiles shown <input type="range" id="tl-n" min="1" max="100" value="100"></label><label><input type="checkbox" id="tl-var"> Show Varignon grid</label></div>
+<div class="seg"><button type="button" data-pre="any">Any 4-gon</button><button type="button" data-pre="dart">DART (non-convex)</button><button type="button" data-pre="tr">Trapezium</button><button type="button" data-pre="wild">Wild one</button></div>
+<div id="tl-pic" class="fig"></div><div class="readout" id="tl-out"></div></div>
+</section>
+
+<section id="map" class="t-navy">
+<div class="sec-head"><span class="sec-num word">Map</span><h2>Summary, mind map and common mistakes</h2></div>
+<div class="mindmap">
+<div class="mm-core">QUADRILATERALS</div>
+<div class="mm-b refl"><h4>✍️ Definition</h4><ul><li>4 points in a plane, no 3 collinear</li><li>Every non-vertex point on exactly one side</li><li>Convex: all angles &lt; 180° ⇔ diagonals cross</li><li>Angle sum 360° (even non-convex)</li></ul></div>
+<div class="mm-b lens"><h4>▱ Parallelogram tests</h4><ul><li>Opposite sides equal (Th 2)</li><li>Opposite angles equal (Th 3)</li><li>Diagonals bisect each other (Th 4)</li><li>One pair equal and parallel (Th 5)</li></ul></div>
+<div class="mm-b refr"><h4>✂️ Midpoints</h4><ul><li>Midpoint Th: PQ ∥ BC, PQ = ½BC</li><li>Converse: line through midpoint ∥ side bisects third side</li><li>Centroid: medians meet, 2 : 1</li><li>Varignon: midpoints of 4-gon ⇒ parallelogram</li><li>Any 4-gon tiles the plane</li></ul></div></div>
+<div class="box alert"><h4>⚠️ Top 6 mistakes</h4><ol>
+<li>Calling CUTS or a figure with 3 collinear vertices a quadrilateral.</li>
+<li>Thinking "equal diagonals" or "perpendicular diagonals" alone proves a parallelogram (isosceles trapezium, kite!).</li>
+<li>Using "one pair of opposite sides equal" as a test: you need one pair <b>equal and parallel</b>.</li>
+<li>Saying the centroid divides a median 1 : 2 from the vertex. It is <b>2 : 1</b>, longer part at the vertex.</li>
+<li>Proving a converse by just copying the original proof without new reasons (Th 2 needs SSS, not ASA).</li>
+<li>Forgetting that the Midpoint Theorem gives <b>two</b> facts: parallel <b>and</b> half the length.</li></ol></div>
+</section>
+
+<section id="arcade" class="no-print t-sun">
+<div class="sec-head"><span class="sec-num word">🎮</span><h2>Quadrilateral Arcade: 3 games</h2></div>
+<p class="lead">Play to revise. Every game gives ⭐ stars, saved on this phone. Collect all 15 to become a <b>Quadrilateral Master</b>. <span class="stars-total" id="ga-total"></span></p>
+<div class="tool game" id="g-nm"><h4>🔷 Game 1: Name that Shape</h4><p class="hint">Read the clues, name the quadrilateral. 10 rounds in 100 seconds. <span id="gn-t" class="gtime"></span></p>
+<p class="gq" id="gn-q"></p><div class="opts" id="gn-opts"></div><p class="readout" id="gn-out"></p><button type="button" class="tbtn solid" id="gn-start">Start</button></div>
+<div class="tool game" id="g-pg"><h4>▱ Game 2: Parallelogram or Not?</h4><p class="hint">Is the condition enough to be sure? 10 rounds in 90 seconds. <span id="gp-t" class="gtime"></span></p>
+<p class="gq" id="gp-q"></p><div class="opts" id="gp-opts"></div><p class="readout" id="gp-out"></p><button type="button" class="tbtn solid" id="gp-start">Start</button></div>
+<div class="tool game" id="g-mc"><h4>📏 Game 3: Midpoint and Centroid Sprint</h4><p class="hint">Quick calculations. 10 rounds in 120 seconds. <span id="gm-t" class="gtime"></span></p>
+<p class="gq" id="gm-q"></p><div class="opts" id="gm-opts"></div><p class="readout" id="gm-out"></p><button type="button" class="tbtn solid" id="gm-start">Start</button></div>
+</section>
+
+<section id="quiz" class="t-rose">
+<div class="sec-head"><span class="sec-num word">Quiz</span><h2>Test yourself</h2></div>
+<p>Tap an answer. <span class="score">Score: 0 / 15</span></p>
+<div class="quiz">
+<div class="q"><p>1. Which figure is NOT a quadrilateral by Definition 1?</p><div class="opts"><button type="button" class="opt" data-c>CUTS, whose sides cross</button><button type="button" class="opt">a trapezium</button><button type="button" class="opt">a non-convex DART</button><button type="button" class="opt">a kite</button></div></div>
+<div class="q"><p>2. A quadrilateral is convex exactly when</p><div class="opts"><button type="button" class="opt">two sides are parallel</button><button type="button" class="opt">all sides are equal</button><button type="button" class="opt">its angle sum is 360°</button><button type="button" class="opt" data-c>its diagonals intersect</button></div></div>
+<div class="q"><p>3. How many different names (vertex orders) does quadrilateral ABCD have?</p><div class="opts"><button type="button" class="opt" data-c>8</button><button type="button" class="opt">12</button><button type="button" class="opt">4</button><button type="button" class="opt">24</button></div></div>
+<div class="q"><p>4. Theorem 2 (opposite sides equal ⇒ parallelogram) uses the congruence test</p><div class="opts"><button type="button" class="opt">RHS</button><button type="button" class="opt">AAS</button><button type="button" class="opt" data-c>SSS</button><button type="button" class="opt">ASA</button></div></div>
+<div class="q"><p>5. Which condition does NOT guarantee a parallelogram?</p><div class="opts"><button type="button" class="opt">one pair of opposite sides equal and parallel</button><button type="button" class="opt" data-c>diagonals are equal</button><button type="button" class="opt">diagonals bisect each other</button><button type="button" class="opt">opposite angles are equal</button></div></div>
+<div class="q"><p>6. In parallelogram ABCD, ∠B = 112°. Then ∠A =</p><div class="opts"><button type="button" class="opt" data-c>68°</button><button type="button" class="opt">112°</button><button type="button" class="opt">78°</button><button type="button" class="opt">90°</button></div></div>
+<div class="q"><p>7. P, Q are midpoints of AB and AC; BC = 13 cm. PQ =</p><div class="opts"><button type="button" class="opt">4.3 cm</button><button type="button" class="opt">26 cm</button><button type="button" class="opt" data-c>6.5 cm</button><button type="button" class="opt">13 cm</button></div></div>
+<div class="q"><p>8. In the proof of the Midpoint Theorem, the line l through C is drawn</p><div class="opts"><button type="button" class="opt">perpendicular to BC</button><button type="button" class="opt" data-c>parallel to BA</button><button type="button" class="opt">through the midpoint of BC</button><button type="button" class="opt">parallel to PQ</button></div></div>
+<div class="q"><p>9. The line through the midpoint of AB parallel to BC meets AC at</p><div class="opts"><button type="button" class="opt">A</button><button type="button" class="opt" data-c>the midpoint of AC</button><button type="button" class="opt">C</button><button type="button" class="opt">a point dividing AC 2 : 1</button></div></div>
+<div class="q"><p>10. Median AD = 18 cm and G is the centroid. AG =</p><div class="opts"><button type="button" class="opt">6 cm</button><button type="button" class="opt">13.5 cm</button><button type="button" class="opt">9 cm</button><button type="button" class="opt" data-c>12 cm</button></div></div>
+<div class="q"><p>11. Joining the midpoints of the sides of any quadrilateral gives a</p><div class="opts"><button type="button" class="opt" data-c>parallelogram</button><button type="button" class="opt">rectangle</button><button type="button" class="opt">trapezium only</button><button type="button" class="opt">rhombus</button></div></div>
+<div class="q"><p>12. The Varignon parallelogram of ABCD is a rhombus when</p><div class="opts"><button type="button" class="opt">ABCD is convex</button><button type="button" class="opt">AC ⊥ BD</button><button type="button" class="opt" data-c>AC = BD</button><button type="button" class="opt">AB ∥ CD</button></div></div>
+<div class="q"><p>13. Four copies of any quadrilateral can meet at a point because</p><div class="opts"><button type="button" class="opt">it has a right angle</button><button type="button" class="opt" data-c>its four angles add up to 360°</button><button type="button" class="opt">its sides are equal</button><button type="button" class="opt">its diagonals are equal</button></div></div>
+<div class="q"><p>14. A regular pentagon cannot tile the plane because 108° does not divide</p><div class="opts"><button type="button" class="opt">180°</button><button type="button" class="opt" data-c>360°</button><button type="button" class="opt">540°</button><button type="button" class="opt">720°</button></div></div>
+<div class="q"><p>15. The "hat" discovered in 2023 is a shape that</p><div class="opts"><button type="button" class="opt">cannot tile the plane</button><button type="button" class="opt">tiles only like a square grid</button><button type="button" class="opt" data-c>tiles the plane but never periodically</button><button type="button" class="opt">is a regular hexagon</button></div></div>
+</div></section>
+
+<section id="answers" class="t-violet">
+<div class="sec-head"><span class="sec-num word">Ans</span><h2>End-of-chapter exercises: answers</h2></div>
+<p>Full step-by-step working for every exercise is on the <a href="class9-maths-quadrilaterals-ncert-solutions.html">NCERT solutions page</a>. Exercise Sets 12.1 to 12.4 are answered in the tables above.</p>
+<details class="qa"><summary><span class="qnum">1</span><span>Tile the plane with any triangle</span></summary><div class="ans">Rotate a copy of the triangle by 180° about the midpoint of one side. The two copies form a <b>parallelogram</b> (its diagonals bisect each other, Theorem 4). Parallelograms tile the plane (the stick grid), so the triangle does too.</div></details>
+<details class="qa"><summary><span class="qnum">2</span><span>Midpoint of the slanted line</span></summary><div class="ans">The line goes from one ruled line to another 4 gaps higher. Equally spaced parallel lines cut <b>equal pieces</b> on any line crossing them (Theorem 7 used again and again, or End Q7). So the midpoint is where the line crosses the <b>middle ruled line</b>, 2 gaps from each end.<figure class="fig narrow"><img src="img/quad-9/fig1233.webp" alt="A slanted red line crossing equally spaced horizontal ruled lines (Fig 12.33)" width="188" height="150" loading="lazy" decoding="async"></figure></div></details>
+<details class="qa"><summary><span class="qnum">3</span><span>Angle sum of a self-intersecting 4-gon</span></summary><div class="ans">AB and CD cross at E, making △EAD and △EBC. ∠A + ∠D = 180° − ∠AED and ∠B + ∠C = 180° − ∠BEC. Vertically opposite angles are equal, so the sum = <b>360° − 2∠AED &lt; 360°</b>. Choose ∠AED = 179° (two very flat triangles) to get a sum of <b>2°</b>.</div></details>
+<details class="qa"><summary><span class="qnum">4</span><span>APCQ is a parallelogram</span></summary><div class="ans">Let the diagonals meet at O: OA = OC, OB = OD. Then OP = OD − DP = OB − BQ = OQ. So the diagonals AC and PQ of APCQ <b>bisect each other</b> ⇒ parallelogram (Theorem 4).</div></details>
+<details class="qa"><summary><span class="qnum">5</span><span>Fold A onto B</span></summary><div class="ans">The crease is the perpendicular bisector of AB, so it passes through the midpoint of AB. The right angle is at B, so BC ⊥ AB and the crease is <b>parallel to BC</b>. A line through the midpoint of AB parallel to BC bisects AC (Theorem 7): the crease also marks the <b>midpoint of AC</b>.<figure class="fig narrow"><img src="img/quad-9/fold.webp" alt="A right triangle folded so that A touches B (Fig 12.35)" width="264" height="145" loading="lazy" decoding="async"></figure></div></details>
+<details class="qa"><summary><span class="qnum">6</span><span>Cut and reassemble triangles</span></summary><div class="ans">(i) Turn △MPB by 180° about P: B goes to C (PB = PC) and M goes to M′ with MP = PM′. Since ∠MPB + ∠MPC = 180°, M, P, M′ are collinear, so △MPC + the turned piece = a <b>triangle MCM′</b> with sides MM′ = ⅔ AP, MC = ⅔ CR, M′C = MB = ⅔ BQ. The other two pairs give triangles with the same sides: 3 congruent triangles with sides <b>⅔ of the medians</b>.<br>(ii) Repeating on a triangle whose sides are ⅔ of the medians of ABC gives triangles with sides ⅓AB, ⅓BC, ⅓AC (9 triangles).<br>(iii) Cut along median AP, then cut △APB along its median PN (N the midpoint of AB). Turn △PNB by 180° about N: with △PNA it forms a triangle with sides AP, PB = PC and 2PN = AC (Midpoint Theorem), so it is <b>congruent to △APC</b> (SSS).</div></details>
+<details class="qa"><summary><span class="qnum">7</span><span>Midpoint theorem for a trapezium</span></summary><div class="ans">(i) Let EF meet diagonal BD at M. △DAB: E is the midpoint of AD and EM ∥ AB ⇒ M is the midpoint of BD and EM = AB/2. △BDC: MF ∥ DC through midpoint M ⇒ F is the midpoint of BC and MF = DC/2. So <b>EF = (AB + CD)/2</b>.<br>(ii) M the midpoint of BD: EM ∥ AB (△DAB) and MF ∥ DC ∥ AB (△BDC). Both lines through M are parallel to AB, so they are one line: <b>EF ∥ AB</b>.</div></details>
+<details class="qa"><summary><span class="qnum">8</span><span>O is the midpoint of PQ</span></summary><div class="ans">OA = OC, ∠AOP = ∠COQ (vertically opposite), ∠OAP = ∠OCQ (alternate, AB ∥ DC) ⇒ △OAP ≅ △OCQ (ASA) ⇒ <b>OP = OQ</b>.</div></details>
+<details class="qa"><summary><span class="qnum">9</span><span>Ratio of areas in a trapezium</span></summary><div class="ans">EF = (3 + 5)/2 = 4 cm and EF is halfway up, so both parts have height h/2. Areas: AEFD = ½(3 + 4)(h/2), EBCF = ½(4 + 5)(h/2). Ratio = <b>7 : 9</b>.</div></details>
+<details class="qa"><summary><span class="qnum">10</span><span>Quadrilaterals on 4 points</span></summary><div class="ans">(i) <b>3</b> quadrilaterals: ABCD, ABDC, ACBD (each has 8 names). (ii) If the 4 points are in "convex position": <b>1 convex, 2 self-intersecting</b>. If one point lies inside the triangle of the other three: all <b>3 non-convex</b>, 0 convex, 0 self-intersecting.</div></details>
+<details class="qa"><summary><span class="qnum">11</span><span>Parallel line divides sides in the same ratio</span></summary><div class="ans">AP = 1, AQ = √5. (i) PB = 2: cut AB into 3 equal parts and draw parallels to BC; they cut AC into 3 equal parts, so <b>QC = 2√5</b>. (ii) PB = ⅓: cut AP into 3 parts of ⅓; <b>QC = √5/3</b>. (iii) PB = ⅔: parts of ⅓; AP = 3 parts, PB = 2 parts ⇒ <b>QC = 2√5/3</b>. (iv) If AP/PB = m/n, cut AB into m + n equal parts; parallels to BC cut AC into m + n equal parts, so AQ/QC = m/n = AP/PB.</div></details>
+<details class="qa"><summary><span class="qnum">12</span><span>Trisecting a segment</span></summary><div class="ans">(i) MB = DN and MB ∥ DN ⇒ MBND is a parallelogram ⇒ DM ∥ BN. Let DM, BN meet AC at X, Y. △ABY: MX ∥ BY through midpoint M ⇒ AX = XY. △CDX: NY ∥ DX ⇒ XY = YC. So <b>AX = XY = YC</b>.<br>(ii) Method 1: make PQ a diagonal of a parallelogram and use (i). Method 2 (Ex 11): draw a ray from P, mark 3 equal steps, join the last mark to Q, draw parallels. Method 3 (centroid): choose X, let Y be such that Q is the midpoint of XY; PQ is a median of △PXY, the centroid G is ⅔ of the way from P, and the midpoint of PG gives ⅓.</div></details>
+<details class="qa"><summary><span class="qnum">13</span><span>Varignon for strange 4-gons</span></summary><div class="ans">(i) The proof only uses the Midpoint Theorem in △ABC, △ADC, △BCD, △BAD, which works for non-convex and self-intersecting 4-gons too. (ii) It becomes a segment when <b>AC ∥ BD</b> (possible for a self-intersecting 4-gon), since PQ ∥ AC and QR ∥ BD then lie on one line. (iii) Yes: each triangle is flat, PQ ∥ AC ∥ SR, so PQRS is still a (flat) parallelogram even for a non-planar ABCD.</div></details>
+<details class="qa"><summary><span class="qnum">14</span><span>Must P, Q, R, S be midpoints?</span></summary><div class="ans"><b>No.</b> In a square ABCD with centre O, take P on AB and R on CD with AP = CR, and Q on BC and S on DA with BQ = DS (not midpoints). PR and QS both pass through O and are bisected there, so PQRS is a parallelogram.</div></details>
+<details class="qa"><summary><span class="qnum">15</span><span>Another proof of the Midpoint Theorem</span></summary><div class="ans">(i) Extend PQ to S with <b>QS = PQ</b>. △APQ ≅ △CSQ (SAS) ⇒ CS = AP = PB and ∠QCS = ∠QAP ⇒ CS ∥ AB. So PBCS has PB = CS, PB ∥ CS ⇒ parallelogram ⇒ PS ∥ BC and PS = BC ⇒ PQ = BC/2.<br>(ii) Converse: extend PQ to S with PS = BC. PS ∥ BC and PS = BC ⇒ PBCS is a parallelogram ⇒ CS ∥ AB, CS = PB = AP. Then △APQ ≅ △CSQ (ASA) ⇒ AQ = QC.</div></details>
+<details class="qa"><summary><span class="qnum">16</span><span>Converses for rhombus, rectangle, square</span></summary><div class="ans">Examples: "A parallelogram with equal diagonals is a rectangle" (true). "A quadrilateral with equal diagonals is a rectangle" (false: isosceles trapezium). "If the diagonals are perpendicular bisectors of each other, it is a rhombus" (true). "If the diagonals are perpendicular, it is a rhombus" (false: kite). "If the diagonals are equal and are perpendicular bisectors of each other, it is a square" (true). "If all sides are equal, it is a rhombus" (true).</div></details>
+<details class="qa"><summary><span class="qnum">17</span><span>Non-planar angle sum</span></summary><div class="ans">Hinge △ABC and △ADC along AC. ∠B and ∠D do not change, but in space ∠BAD &lt; ∠BAC + ∠CAD and ∠BCD &lt; ∠BCA + ∠ACD. Adding, the sum &lt; 180° + 180° = <b>360°</b>. Folding two congruent very thin triangles (∠B = ∠D just under 1°) almost shut makes ∠A and ∠C nearly 0, giving a sum of <b>2°</b>.</div></details>
+<details class="qa"><summary><span class="qnum">18</span><span>Third tiling method: sliding along diagonals</span></summary><div class="ans">(i) Sliding by the vector from E to O moves S to S′, O to O′, M to M′ and E to E′ by equal parallel steps, so SS′O′O, OO′M′M, MM′E′E, EE′S′S are parallelograms and SOME lands exactly on S′O′M′E′. (ii) Sliding along both diagonals in both directions gives a 3 × 3 block of copies meeting only at vertices; the holes are copies of SOME turned by 180°.</div></details>
+<details class="qa"><summary><span class="qnum">19</span><span>Side lengths of a 4-gon</span></summary><div class="ans">(i) A triangle exists iff a + b &gt; c (a ≤ b ≤ c). (ii) The longest side must be <b>less than the sum of the other three</b>. With 2, 5, 11, x: if x is longest, x &lt; 18; else 11 &lt; 7 + x ⇒ x &gt; 4. So <b>4 &lt; x &lt; 18</b>: 100 no, 10 yes, 1 no. (iii) A 4-gon exists iff the largest number is less than the sum of the other three.</div></details>
+<details class="qa"><summary><span class="qnum">20</span><span>Counting diagonals</span></summary><div class="ans">A diagonal joins two <b>non-adjacent</b> vertices. n = 3, 4, 5, 6, 7, 8 → 0, 2, 5, 9, 14, 20. Formula <b>n(n − 3)/2</b> (each vertex joins n − 3 others; each diagonal counted twice). Going from n to n + 1 sides adds <b>n − 1</b> diagonals.</div></details>
+<details class="qa"><summary><span class="qnum">21</span><span>Angle sum of an n-gon</span></summary><div class="ans">180°, 360°, 540°, 720°, 900° for n = 3 to 7. Formula <b>(n − 2) × 180°</b>: diagonals from one vertex of a convex n-gon cut it into n − 2 triangles. (For any simple n-gon, one can always find an inside diagonal and use induction.)</div></details>
+<details class="qa"><summary><span class="qnum">22</span><span>Many converses of the Midpoint Theorem</span></summary><div class="ans">(i) "If PQ ∥ BC and PQ = BC/2 (P on AB, Q on AC), then P and Q are midpoints": <b>true</b>. Draw CR ∥ AB meeting PQ at R; BCRP is a parallelogram so PR = BC, hence Q is the midpoint of PR, △APQ ≅ △CRQ, AQ = QC and AP = CR = PB.<br>(ii) Theorem 7 = "If (P MID) and (PRLL), then (Q MID) and (HALF)".<br>(iii) "If (P MID) and (HALF), then (Q MID)?" <b>Not necessarily</b>: the circle with centre P and radius BC/2 can meet AC at a second point Q′ besides the midpoint; then PQ′ = BC/2 but Q′ is not the midpoint and PQ′ ∦ BC.</div></details>
+<details class="qa"><summary><span class="qnum">23</span><span>Why the tiling methods work</span></summary><div class="ans">Proving a tiling means: every point of the plane is covered, and no two copies overlap. For Method 1, a copy and its half-turned neighbour form a centrally symmetric hexagon; its translates by the diagonal vectors AC and BD fill the plane in rows, like a parallelogram grid, with angles 1 + 2 + 3 + 4 = 360° at each corner. Methods 2 and 3 reduce to the same grid of Varignon parallelograms.</div></details>
+<details class="qa"><summary><span class="qnum">24</span><span>What fraction of the square is shaded?</span></summary><div class="ans">The four lines cut off 4 right triangles; each can be moved to fill a square congruent to the pink one, so the big square = 5 pink squares. Shaded fraction = <b>1/5</b>.<figure class="fig narrow"><img src="img/quad-9/fig1243.webp" alt="A square with lines from each vertex to the midpoint of a side, enclosing a pink inner square (Fig 12.43)" width="207" height="194" loading="lazy" decoding="async"></figure></div></details>
+</section>
+</main>
+<footer><p><b>MT Classes, Motihari</b> · Class 9 Maths notes · Chapter 12: Quadrilaterals</p><p>Based on the NCERT Ganita Manjari textbook for Grade 9, Part II (2026-27). Redrawn figures, labs, games and answers by MT Classes. <a href="class9-maths-quadrilaterals-ncert-solutions.html">NCERT solutions</a> · <a href="/notes.html">More notes</a></p></footer>
+
+<script>
+
+
+(function () {
+  // reading progress bar
+  var bar = document.querySelector('.progress');
+  function prog() {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    if (bar) bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+  }
+  window.addEventListener('scroll', prog, { passive: true }); prog();
+
+  // pause the hero animation for people who prefer less motion
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('svg.anim').forEach(function (s) { if (s.pauseAnimations) s.pauseAnimations(); });
+  }
+
+  // tap a diagram to see it full size
+  document.querySelectorAll('.zoomable').forEach(function (fig) {
+    fig.setAttribute('tabindex', '0');
+    fig.setAttribute('role', 'button');
+    fig.setAttribute('aria-label', 'Open this diagram full size');
+    function open() {
+      var src = fig.querySelector('svg, img'); if (!src) return;
+      var ov = document.createElement('div'); ov.className = 'overlay';
+      var close = document.createElement('button'); close.type = 'button'; close.textContent = 'Close';
+      var inner = document.createElement('div'); inner.className = 'ov-in';
+      var clone = src.cloneNode(true), w;
+      if (src.tagName.toLowerCase() === 'img') {
+        var nat = src.naturalWidth || +src.getAttribute('width') || 800;
+        w = Math.max(Math.min(nat, 1000), Math.min(window.innerWidth - 28, nat * 1.3));
+        clone.removeAttribute('loading');
+      } else {
+        var vb = (src.getAttribute('viewBox') || '0 0 760 400').split(/\s+/);
+        w = Math.max(+vb[2] * 1.05, Math.min(window.innerWidth - 28, +vb[2] * 1.6));
+      }
+      clone.style.width = w + 'px';
+      inner.appendChild(clone); ov.appendChild(close); ov.appendChild(inner);
+      document.body.appendChild(ov); document.body.style.overflow = 'hidden'; close.focus();
+      function shut() { ov.remove(); document.body.style.overflow = ''; fig.focus(); document.removeEventListener('keydown', esc); }
+      function esc(e) { if (e.key === 'Escape') shut(); }
+      close.addEventListener('click', shut);
+      ov.addEventListener('click', function (e) { if (e.target === ov || e.target === inner) shut(); });
+      document.addEventListener('keydown', esc);
+    }
+    fig.addEventListener('click', open);
+    fig.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+  });
+
+  // quick quiz
+  var total = document.querySelectorAll('.q').length, got = 0, done = 0;
+  var scoreEl = document.querySelector('.score');
+  document.querySelectorAll('.q').forEach(function (q) {
+    q.querySelectorAll('.opt').forEach(function (b) {
+      b.addEventListener('click', function () {
+        if (q.classList.contains('done')) return;
+        q.classList.add('done'); done++;
+        var right = q.querySelector('.opt[data-c]');
+        right.classList.add('right');
+        if (b === right) { got++; } else { b.classList.add('wrong'); }
+        if (scoreEl) scoreEl.textContent = 'Score: ' + got + ' / ' + total + (done === total ? (got === total ? '. Perfect!' : '. Read the notes again for the ones you missed.') : '');
+      });
+    });
+  });
+
+  // print or save as PDF: open all answers first
+  function openAll() { document.querySelectorAll('details').forEach(function (d) { d.open = true; }); }
+  window.addEventListener('beforeprint', openAll);
+  document.querySelectorAll('[data-print]').forEach(function (b) {
+    b.addEventListener('click', function () { openAll(); window.print(); });
+  });
+})();
+
+
+</script>
+<script>
+/* MT Classes shared runtime for notes pages: helpers, PYQ year filter, practice reveal, star store */
+(function () {
+  function $(id) { return document.getElementById(id); }
+  function fmt(x, d) { d = d === undefined ? 2 : d; if (!isFinite(x)) return '∞'; var s = (+x).toFixed(d); if (s.indexOf('.') >= 0) s = s.replace(/0+$/, '').replace(/\.$/, ''); s = s === '-0' ? '0' : s; return s.replace('-', '−'); }
+  function segPick(seg, cb) { if (!seg) return; seg.querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () { seg.querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); }); cb(b); }); }); }
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function rint(a, b) { return a + Math.floor(Math.random() * (b - a + 1)); }
+  function gcd(a, b) { a = Math.abs(a); b = Math.abs(b); while (b) { var t = a % b; a = b; b = t; } return a; }
+  function frac(n, d) { if (d < 0) { n = -n; d = -d; } var g = gcd(n, d) || 1; n /= g; d /= g; return d === 1 ? fmt(n, 0) : fmt(n, 0) + '/' + d; }
+  function stars(key, max, totalId, title) {
+    var st = {};
+    try { st = JSON.parse(localStorage.getItem(key) || '{}') || {}; } catch (e) { st = {}; }
+    function show() { var t = 0, mx = 0; for (var k in max) { mx += max[k]; t += st[k] || 0; } var el = $(totalId); if (el) el.textContent = '⭐ ' + t + ' / ' + mx + (t === mx ? ' · ' + title + '! 🏆' : ''); }
+    show();
+    return {
+      award: function (g, n) { n = Math.min(max[g], n); if ((st[g] || 0) >= n) return; st[g] = n; try { localStorage.setItem(key, JSON.stringify(st)); } catch (e) {} show(); },
+      forScore: function (got, total) { var f = got / total; return f === 1 ? 5 : f >= .85 ? 4 : f >= .7 ? 3 : f >= .5 ? 2 : got > 0 ? 1 : 0; }
+    };
+  }
+  // generic MCQ round runner used by games: qs = [{q, opts:[..], a:index, why}]
+  function mcqGame(o) {
+    var i = 0, got = 0, list = [], timer = null, left = 0;
+    function end(msg) { if (timer) clearInterval(timer); timer = null; $(o.q).innerHTML = msg; $(o.opts).innerHTML = ''; $(o.start).style.display = ''; $(o.start).textContent = 'Play again'; }
+    function next() {
+      if (i >= list.length) { var s = o.stars.forScore(got, list.length); o.stars.award(o.id, s); end('🏁 Score <b>' + got + ' / ' + list.length + '</b> · ' + '⭐'.repeat(s) + (s === 5 ? ' Perfect!' : '')); return; }
+      var it = list[i], ord = shuffle(it.opts.map(function (t, k) { return k; }));
+      $(o.q).innerHTML = '<span class="gnum">' + (i + 1) + '/' + list.length + '</span> ' + it.q;
+      $(o.opts).innerHTML = ord.map(function (k) { return '<button type="button" class="opt" data-k="' + k + '">' + it.opts[k] + '</button>'; }).join('');
+      $(o.opts).querySelectorAll('button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          if ($(o.opts).dataset.lock) return; $(o.opts).dataset.lock = 1;
+          var ok = +b.dataset.k === it.a; if (ok) got++;
+          b.classList.add(ok ? 'right' : 'wrong');
+          if (!ok) $(o.opts).querySelector('[data-k="' + it.a + '"]').classList.add('right');
+          $(o.out).innerHTML = (ok ? '✅ ' : '❌ ') + (it.why || '');
+          setTimeout(function () { delete $(o.opts).dataset.lock; i++; next(); }, ok ? 900 : 2200);
+        });
+      });
+    }
+    $(o.start).addEventListener('click', function () {
+      list = shuffle(o.bank()).slice(0, o.n || 10); i = 0; got = 0; $(o.out).innerHTML = ''; $(o.start).style.display = 'none';
+      if (o.time) { left = o.time; if (timer) clearInterval(timer); timer = setInterval(function () { left--; $(o.out).dataset.t = left; var t = $(o.timer); if (t) t.textContent = '⏱ ' + left + ' s'; if (left <= 0) { var s = o.stars.forScore(got, list.length); o.stars.award(o.id, s); end('⏰ Time up! Score <b>' + got + ' / ' + list.length + '</b> · ' + '⭐'.repeat(s)); } }, 1000); }
+      next();
+    });
+  }
+  window.MTC = { $: $, fmt: fmt, segPick: segPick, shuffle: shuffle, rint: rint, gcd: gcd, frac: frac, stars: stars, mcqGame: mcqGame };
+  // PYQ year filter
+  segPick($('pyq-seg'), function (b) { var y = b.dataset.y; document.querySelectorAll('.pyq').forEach(function (p) { p.style.display = (y === 'all' || p.dataset.y === y) ? '' : 'none'; }); });
+})();
+
+</script>
+<script>
+(function () {
+  var $ = MTC.$, rint = MTC.rint, shuffle = MTC.shuffle;
+  var NAVY = '#0E2148', RED = '#D9534F', GREEN = '#2E7D4F', BLUE = '#1E4E8C', ORANGE = '#C76A12', VIO = '#6B4FC8', MUTED = '#5B6475';
+
+  // ---------- geometry helpers ----------
+  function sub(p, q) { return [p[0] - q[0], p[1] - q[1]]; }
+  function add(p, q) { return [p[0] + q[0], p[1] + q[1]]; }
+  function mid(p, q) { return [(p[0] + q[0]) / 2, (p[1] + q[1]) / 2]; }
+  function len(p, q) { return Math.hypot(p[0] - q[0], p[1] - q[1]); }
+  function cross(u, v) { return u[0] * v[1] - u[1] * v[0]; }
+  function dot(u, v) { return u[0] * v[0] + u[1] * v[1]; }
+  function area2(a, b, c) { return cross(sub(b, a), sub(c, a)); }
+  function segX(p1, p2, q1, q2) { var d1 = area2(q1, q2, p1), d2 = area2(q1, q2, p2), d3 = area2(p1, p2, q1), d4 = area2(p1, p2, q2); return d1 * d2 < 0 && d3 * d4 < 0; }
+  function angAt(U, V, W) { var a = sub(U, V), b = sub(W, V); return Math.acos(Math.max(-1, Math.min(1, dot(a, b) / (Math.hypot(a[0], a[1]) * Math.hypot(b[0], b[1]))))) * 180 / Math.PI; }
+  function par(p1, p2, q1, q2) { var u = sub(p2, p1), v = sub(q2, q1); return Math.abs(cross(u, v)) / (Math.hypot(u[0], u[1]) * Math.hypot(v[0], v[1])) < 0.008; }
+  function near(a, b, tol) { return Math.abs(a - b) <= (tol || 0.02) * Math.max(a, b); }
+  function poly(pts, fill, stroke, w, extra) { return '<polygon points="' + pts.map(function (p) { return p[0].toFixed(1) + ',' + p[1].toFixed(1); }).join(' ') + '" fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + (w || 2) + '" stroke-linejoin="round"' + (extra || '') + '/>'; }
+  function line(p, q, c, w, d) { return '<line x1="' + p[0].toFixed(1) + '" y1="' + p[1].toFixed(1) + '" x2="' + q[0].toFixed(1) + '" y2="' + q[1].toFixed(1) + '" stroke="' + c + '" stroke-width="' + (w || 2) + '"' + (d ? ' stroke-dasharray="' + d + '"' : '') + '/>'; }
+  function txt(x, y, s, c, sz, b) { return '<text x="' + x.toFixed(1) + '" y="' + y.toFixed(1) + '" font-size="' + (sz || 15) + '" font-weight="' + (b === false ? 500 : 700) + '" fill="' + (c || NAVY) + '" text-anchor="middle">' + s + '</text>'; }
+  function dotp(p, c, r) { return '<circle cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="' + (r || 3.5) + '" fill="' + (c || NAVY) + '"/>'; }
+  function handle(p, i, c) { return '<circle class="hd" data-i="' + i + '" cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="11" fill="' + c + '" fill-opacity=".25" stroke="' + c + '" stroke-width="2.5" style="cursor:grab;touch-action:none"/>' + dotp(p, c, 4).replace('/>', ' pointer-events="none"/>'); }
+  function svgOpen(W, H, aria) { return '<svg viewBox="0 0 ' + W + ' ' + H + '" style="max-width:100%;height:auto;touch-action:none;user-select:none" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif" role="img" aria-label="' + aria + '">'; }
+  function labelOut(p, cen, s, c) { var d = sub(p, cen), l = Math.hypot(d[0], d[1]) || 1; return txt(p[0] + d[0] / l * 20, p[1] + d[1] / l * 20 + 5, s, c, 16); }
+  // drag support: box = container element, pts = array, redraw = fn, W/H = viewBox
+  function draggable(box, pts, W, H, redraw) {
+    var cur = -1;
+    function pos(e) { var svg = box.querySelector('svg'), r = svg.getBoundingClientRect(); return [Math.max(8, Math.min(W - 8, (e.clientX - r.left) * W / r.width)), Math.max(8, Math.min(H - 8, (e.clientY - r.top) * H / r.height))]; }
+    box.addEventListener('pointerdown', function (e) { var t = e.target.closest('.hd'); if (!t) return; cur = +t.dataset.i; e.preventDefault(); try { box.setPointerCapture(e.pointerId); } catch (er) { } });
+    box.addEventListener('pointermove', function (e) { if (cur < 0) return; pts[cur] = pos(e); redraw(); });
+    ['pointerup', 'pointercancel', 'pointerleave'].forEach(function (ev) { box.addEventListener(ev, function () { cur = -1; }); });
+  }
+  function classify(Q) {
+    var A = Q[0], B = Q[1], C = Q[2], D = Q[3], i, j, k;
+    for (i = 0; i < 4; i++) for (j = i + 1; j < 4; j++) for (k = j + 1; k < 4; k++) {
+      var s = Math.abs(area2(Q[i], Q[j], Q[k])), m = Math.max(len(Q[i], Q[j]), len(Q[j], Q[k]), len(Q[i], Q[k]));
+      if (s < 0.012 * m * m) return { kind: 'deg', name: 'Three vertices are (almost) collinear: not a quadrilateral', col: RED };
+    }
+    if (segX(A, B, C, D) || segX(B, C, D, A)) return { kind: 'self', name: 'Self-intersecting 4-gon (like CUTS): not a quadrilateral in the usual sense', col: RED };
+    var conv = segX(A, C, B, D);
+    var sh = 0; for (i = 0; i < 4; i++) sh += cross(Q[i], Q[(i + 1) % 4]);
+    var angs = [];
+    for (i = 0; i < 4; i++) { var U = Q[(i + 3) % 4], V = Q[i], W = Q[(i + 1) % 4], a = angAt(U, V, W), turn = cross(sub(V, U), sub(W, V)); angs.push(turn * sh > 0 ? a : 360 - a); }
+    var AB = len(A, B), BC = len(B, C), CD = len(C, D), DA = len(D, A), p1 = par(A, B, D, C), p2 = par(B, C, A, D), right = angs.every(function (x) { return Math.abs(x - 90) < 2.5; }), eqs = near(AB, BC, .03) && near(BC, CD, .03) && near(CD, DA, .03);
+    var sp = '';
+    if (conv) {
+      if (p1 && p2) sp = right && eqs ? 'Square' : right ? 'Rectangle' : eqs ? 'Rhombus' : 'Parallelogram';
+      else if (p1 || p2) sp = 'Trapezium (one pair of parallel sides)';
+      else if ((near(AB, BC, .03) && near(CD, DA, .03)) || (near(BC, CD, .03) && near(DA, AB, .03))) sp = 'Kite';
+    } else if ((near(AB, BC, .03) && near(CD, DA, .03)) || (near(BC, CD, .03) && near(DA, AB, .03))) sp = 'Dart (arrowhead kite)';
+    return { kind: conv ? 'convex' : 'nonconvex', name: conv ? 'Convex quadrilateral' : 'Non-convex quadrilateral (has a dent)', col: conv ? GREEN : ORANGE, angs: angs, sp: sp, sides: [AB, BC, CD, DA] };
+  }
+
+  // ---------- Lab 1: Quadrilateral Explorer ----------
+  (function () {
+    var box = $('qx-pic'); if (!box) return;
+    var W = 480, H = 330, Q = [[90, 260], [370, 285], [410, 95], [150, 55]], N = ['A', 'B', 'C', 'D'];
+    var PRE = { sq: [[150, 260], [330, 260], [330, 80], [150, 80]], pg: [[70, 250], [330, 250], [410, 90], [150, 90]], rh: [[240, 300], [380, 165], [240, 30], [100, 165]], tr: [[60, 260], [420, 260], [320, 90], [160, 90]], kt: [[240, 300], [360, 120], [240, 40], [120, 120]], dart: [[120, 280], [240, 40], [360, 280], [240, 190]], cuts: [[90, 260], [380, 80], [380, 260], [90, 80]], line: [[60, 280], [240, 165], [420, 50], [120, 60]] };
+    function draw() {
+      var c = classify(Q), cen = [(Q[0][0] + Q[1][0] + Q[2][0] + Q[3][0]) / 4, (Q[0][1] + Q[1][1] + Q[2][1] + Q[3][1]) / 4];
+      var o = svgOpen(W, H, 'Draggable quadrilateral ABCD');
+      o += poly(Q, c.kind === 'convex' ? 'rgba(46,125,79,.14)' : c.kind === 'nonconvex' ? 'rgba(199,106,18,.16)' : 'rgba(217,83,79,.10)', c.col, 3);
+      if ($('qx-diag').checked) o += line(Q[0], Q[2], BLUE, 2, '7 5') + line(Q[1], Q[3], BLUE, 2, '7 5');
+      if ($('qx-var').checked) { var m = [mid(Q[0], Q[1]), mid(Q[1], Q[2]), mid(Q[2], Q[3]), mid(Q[3], Q[0])]; o += poly(m, 'rgba(107,79,200,.18)', VIO, 2.5) + m.map(function (p, i) { return dotp(p, VIO, 4) + txt(p[0], p[1] - 9, 'PQRS'[i], VIO, 14); }).join(''); }
+      o += Q.map(function (p, i) { return handle(p, i, c.col) + labelOut(p, cen, N[i], NAVY); }).join('');
+      box.innerHTML = o + '</svg>';
+      var r = '<b style="color:' + c.col + '">' + c.name + '</b>';
+      if (c.angs) {
+        r += (c.sp ? ' · Special type: <b>' + c.sp + '</b>' : '') + '<br>∠A = ' + c.angs[0].toFixed(0) + '°, ∠B = ' + c.angs[1].toFixed(0) + '°, ∠C = ' + c.angs[2].toFixed(0) + '°, ∠D = ' + c.angs[3].toFixed(0) + '° · <b>sum = ' + (c.angs[0] + c.angs[1] + c.angs[2] + c.angs[3]).toFixed(0) + '°</b>';
+        r += '<br>Sides (px/10): AB = ' + (c.sides[0] / 10).toFixed(1) + ', BC = ' + (c.sides[1] / 10).toFixed(1) + ', CD = ' + (c.sides[2] / 10).toFixed(1) + ', DA = ' + (c.sides[3] / 10).toFixed(1) + ' · Diagonals ' + (c.kind === 'convex' ? '<b>cross</b>' : '<b>do not cross</b>');
+      }
+      if ($('qx-var').checked && c.kind !== 'deg') { var mm = [mid(Q[0], Q[1]), mid(Q[1], Q[2]), mid(Q[2], Q[3]), mid(Q[3], Q[0])]; r += '<br><span style="color:' + VIO + '">Varignon PQRS: PQ = ' + (len(mm[0], mm[1]) / 10).toFixed(1) + ' = SR = ' + (len(mm[3], mm[2]) / 10).toFixed(1) + ', QR = ' + (len(mm[1], mm[2]) / 10).toFixed(1) + ' = PS = ' + (len(mm[0], mm[3]) / 10).toFixed(1) + ' → always a parallelogram ✔</span>'; }
+      $('qx-out').innerHTML = r;
+    }
+    draggable(box, Q, W, H, draw);
+    ['qx-diag', 'qx-var'].forEach(function (id) { $(id).addEventListener('change', draw); });
+    document.querySelectorAll('#lab-qx [data-pre]').forEach(function (b) { b.addEventListener('click', function () { var p = PRE[b.dataset.pre]; for (var i = 0; i < 4; i++) Q[i] = p[i].slice(); draw(); }); });
+    draw();
+  })();
+
+  // ---------- Lab 2: Parallelogram Test Bench ----------
+  (function () {
+    if (!$('lab-pt')) return;
+    var W = 460, H = 280;
+    function rnd(a, b) { return a + Math.random() * (b - a); }
+    function pgram() { var A = [rnd(40, 110), rnd(210, 250)], u = [rnd(170, 250), rnd(-20, 20)], v = [rnd(-40, 110), -rnd(120, 170)]; return [A, add(A, u), add(add(A, u), v), add(A, v)]; }
+    var CONDS = [
+      { t: 'Both pairs of opposite sides are equal', ok: 1, th: 'Theorem 2 (SSS: △ACD ≅ △CAB)', g: pgram, mark: 'sides' },
+      { t: 'Both pairs of opposite angles are equal', ok: 1, th: 'Theorem 3 (2(∠A + ∠B) = 360°)', g: pgram, mark: 'angles' },
+      { t: 'The diagonals bisect each other', ok: 1, th: 'Theorem 4 (SAS: △AED ≅ △CEB)', g: pgram, mark: 'diag' },
+      { t: 'One pair of opposite sides is equal and parallel', ok: 1, th: 'Theorem 5 (equal parallel sides test)', g: pgram, mark: 'ep' },
+      { t: 'Each pair of adjacent angles adds to 180°', ok: 1, th: 'Theorem 3 restated (co-interior angles)', g: pgram, mark: 'angles' },
+      { t: 'Only one pair of opposite sides is parallel', ok: 0, why: 'A trapezium has one pair parallel but is not a parallelogram.', g: function () { var y1 = rnd(225, 250), y2 = rnd(60, 100), a = rnd(30, 80), b = rnd(360, 420), c = rnd(260, 330), d = rnd(120, 200); return [[a, y1], [b, y1], [c, y2], [d, y2]]; }, mark: 'par1' },
+      { t: 'One pair parallel and the other pair equal', ok: 0, why: 'An isosceles trapezium: AB ∥ DC and AD = BC, yet AD ∦ BC.', g: function () { var cx = 230, w1 = rnd(150, 200), w2 = rnd(60, 110), y1 = 240, y2 = rnd(60, 100); return [[cx - w1, y1], [cx + w1, y1], [cx + w2, y2], [cx - w2, y2]]; }, mark: 'iso' },
+      { t: 'The diagonals are equal', ok: 0, why: 'Equal diagonals that do not bisect each other give a non-parallelogram.', g: function () { var E = [rnd(200, 260), rnd(130, 160)], d = rnd(200, 240), a1 = rnd(-0.5, 0.2), a2 = a1 + rnd(1.1, 1.8), t1 = rnd(.25, .4), t2 = rnd(.55, .75); var u = [Math.cos(a1), Math.sin(a1)], v = [Math.cos(a2), Math.sin(a2)]; return [[E[0] - u[0] * d * t1, E[1] - u[1] * d * t1], [E[0] - v[0] * d * t2, E[1] - v[1] * d * t2], [E[0] + u[0] * d * (1 - t1), E[1] + u[1] * d * (1 - t1)], [E[0] + v[0] * d * (1 - t2), E[1] + v[1] * d * (1 - t2)]]; }, mark: 'deq' },
+      { t: 'The diagonals are perpendicular', ok: 0, why: 'A kite has perpendicular diagonals but is not a parallelogram.', g: function () { var cx = 230, top = rnd(30, 60), mY = rnd(100, 140), bot = rnd(240, 265), w = rnd(90, 150); return [[cx, bot], [cx + w, mY], [cx, top], [cx - w, mY]]; }, mark: 'perp' },
+      { t: 'Two pairs of adjacent sides are equal', ok: 0, why: 'A kite: AB = AD and CB = CD, but opposite sides are not equal.', g: function () { var cx = 230, top = rnd(30, 60), mY = rnd(90, 130), bot = rnd(240, 265), w = rnd(90, 140); return [[cx, bot], [cx + w, mY], [cx, top], [cx - w, mY]]; }, mark: 'kite' }
+    ];
+    $('pt-sel').innerHTML = CONDS.map(function (c, i) { return '<option value="' + i + '">' + c.t + '</option>'; }).join('');
+    function tk(p, q, n) { var m = mid(p, q), d = sub(q, p), l = Math.hypot(d[0], d[1]), u = [-d[1] / l * 7, d[0] / l * 7], t = [d[0] / l * 4, d[1] / l * 4], o = ''; for (var k = 0; k < n; k++) { var s = k - (n - 1) / 2; o += line([m[0] - u[0] + t[0] * s, m[1] - u[1] + t[1] * s], [m[0] + u[0] + t[0] * s, m[1] + u[1] + t[1] * s], RED, 2.2); } return o; }
+    function make() {
+      var c = CONDS[+$('pt-sel').value], Q = c.g(), A = Q[0], B = Q[1], C = Q[2], D = Q[3], E = mid(A, C);
+      var o = svgOpen(W, H, 'Quadrilateral generated for the chosen condition') + poly(Q, c.ok ? 'rgba(46,125,79,.14)' : 'rgba(217,83,79,.12)', c.ok ? GREEN : RED, 3);
+      if (c.mark === 'sides') o += tk(A, B, 1) + tk(D, C, 1) + tk(B, C, 2) + tk(A, D, 2);
+      if (c.mark === 'diag' || c.mark === 'deq' || c.mark === 'perp') o += line(A, C, BLUE, 2, '7 5') + line(B, D, BLUE, 2, '7 5');
+      if (c.mark === 'diag') o += dotp(E, RED, 5);
+      if (c.mark === 'ep') o += line(A, B, RED, 5) + line(D, C, RED, 5);
+      if (c.mark === 'iso') o += tk(A, D, 2) + tk(B, C, 2) + line(A, B, RED, 4) + line(D, C, RED, 4);
+      if (c.mark === 'par1') o += line(A, B, RED, 4) + line(D, C, RED, 4);
+      if (c.mark === 'kite') o += tk(A, B, 1) + tk(A, D, 1) + tk(C, B, 2) + tk(C, D, 2);
+      var cen = mid(E, mid(B, D));
+      o += Q.map(function (p, i) { return dotp(p) + labelOut(p, cen, 'ABCD'[i]); }).join('');
+      $('pt-pic').innerHTML = o + '</svg>';
+      var s = [len(A, B), len(B, C), len(C, D), len(D, A)].map(function (x) { return (x / 10).toFixed(1); });
+      $('pt-out').innerHTML = 'AB = ' + s[0] + ', BC = ' + s[1] + ', CD = ' + s[2] + ', DA = ' + s[3] + ' · AC = ' + (len(A, C) / 10).toFixed(1) + ', BD = ' + (len(B, D) / 10).toFixed(1) + '<br>' +
+        (c.ok ? '✅ <b>Always a parallelogram.</b> Press again: every shape you get is a parallelogram. Reason: ' + c.th + '.' : '❌ <b>Not always a parallelogram.</b> This shape is a counterexample. ' + c.why);
+    }
+    $('pt-go').addEventListener('click', make); $('pt-sel').addEventListener('change', make); make();
+  })();
+
+  // ---------- Lab 3: Midpoint and Centroid Lab ----------
+  (function () {
+    var box = $('mc-pic'); if (!box) return;
+    var W = 480, H = 330, T3 = [[200, 40], [50, 290], [430, 290]], mode = 'mid';
+    function draw() {
+      var A = T3[0], B = T3[1], C = T3[2], P = mid(A, B), Q = mid(A, C), R = mid(B, C), G = [(A[0] + B[0] + C[0]) / 3, (A[1] + B[1] + C[1]) / 3];
+      var cen = G, o = svgOpen(W, H, 'Draggable triangle ABC') + poly(T3, 'rgba(30,78,140,.08)', BLUE, 2.5), r = '';
+      if (mode === 'mid') {
+        o += line(P, Q, RED, 4) + line(B, C, RED, 2) + dotp(P, RED, 5) + dotp(Q, RED, 5) + txt(P[0] - 16, P[1], 'P', RED) + txt(Q[0] + 16, Q[1], 'Q', RED);
+        r = 'PQ = <b>' + (len(P, Q) / 10).toFixed(2) + '</b>, BC = <b>' + (len(B, C) / 10).toFixed(2) + '</b> → PQ ÷ BC = <b>' + (len(P, Q) / len(B, C)).toFixed(3) + '</b> · PQ ∥ BC: <b>' + (par(P, Q, B, C) ? 'yes ✔' : 'no') + '</b><br>Midpoint Theorem: PQ ∥ BC and PQ = ½ BC, for <b>every</b> triangle. Drag the corners to test!';
+      } else if (mode === 'four') {
+        o += poly([A, P, Q], '#FFE3A8', ORANGE, 2) + poly([P, B, R], '#CFEFD9', GREEN, 2) + poly([Q, R, C], '#D7E5FF', BLUE, 2) + poly([P, R, Q], '#F7D3EA', '#B0407E', 2);
+        var s = function (x, y, z) { return [len(x, y), len(y, z), len(z, x)].map(function (v) { return (v / 10).toFixed(1); }).sort().join(', '); };
+        r = 'Side lengths of the 4 small triangles: APQ {' + s(A, P, Q) + '}, PBR {' + s(P, B, R) + '}, QRC {' + s(Q, R, C) + '}, RQP {' + s(R, Q, P) + '}<br>All four match (SSS), each is half of ABC: sides ' + s(A, B, C) + ' halved.';
+      } else {
+        o += line(A, R, BLUE, 2) + line(B, Q, GREEN, 2) + line(C, P, RED, 2) + dotp(P) + dotp(Q) + dotp(R) + txt(P[0] - 16, P[1], 'P') + txt(Q[0] + 16, Q[1], 'Q') + txt(R[0], R[1] + 20, 'R') + dotp(G, VIO, 6) + txt(G[0] + 16, G[1] - 8, 'M', VIO);
+        r = 'AM : MR = <b>' + (len(A, G) / len(G, R)).toFixed(2) + ' : 1</b>, BM : MQ = <b>' + (len(B, G) / len(G, Q)).toFixed(2) + ' : 1</b>, CM : MP = <b>' + (len(C, G) / len(G, P)).toFixed(2) + ' : 1</b><br>Centroid Theorem: the three medians always meet at one point M that cuts each median 2 : 1 (longer part at the vertex).';
+      }
+      o += T3.map(function (p, i) { return handle(p, i, NAVY) + labelOut(p, cen, 'ABC'[i]); }).join('');
+      box.innerHTML = o + '</svg>'; $('mc-out').innerHTML = r;
+    }
+    draggable(box, T3, W, H, draw);
+    MTC.segPick($('mc-seg'), function (b) { mode = b.dataset.m; draw(); });
+    draw();
+  })();
+
+  // ---------- Lab 4: Tile with ANY quadrilateral ----------
+  (function () {
+    var box = $('tl-pic'); if (!box) return;
+    var W = 500, H = 380, Q = [[210, 160], [290, 172], [300, 230], [200, 218]];
+    var PRE = { any: [[210, 160], [290, 172], [300, 230], [200, 218]], dart: [[205, 150], [290, 195], [205, 240], [235, 195]], tr: [[200, 225], [300, 225], [275, 170], [225, 170]], wild: [[200, 170], [300, 150], [270, 240], [238, 200]] };
+    function draw() {
+      var c = classify(Q), A = Q[0], B = Q[1], C = Q[2], D = Q[3], u = sub(C, A), v = sub(D, B), tiles = [];
+      var o = svgOpen(W, H, 'Tiling of the plane by copies of quadrilateral ABCD');
+      o = o.replace('<svg ', '<svg overflow="hidden" ') + '<rect width="' + W + '" height="' + H + '" fill="#FBFCFF"/>';
+      if (c.kind === 'convex' || c.kind === 'nonconvex') {
+        for (var i = -9; i <= 9; i++) for (var j = -9; j <= 9; j++) {
+          var t = [i * u[0] + j * v[0], i * u[1] + j * v[1]];
+          var q1 = Q.map(function (p) { return add(p, t); }), q2 = Q.map(function (p) { return add(sub(add(A, B), p), t); });
+          [q1, q2].forEach(function (q, k) { var cx = (q[0][0] + q[1][0] + q[2][0] + q[3][0]) / 4, cy = (q[0][1] + q[1][1] + q[2][1] + q[3][1]) / 4; if (cx > -80 && cx < W + 80 && cy > -80 && cy < H + 80) tiles.push({ q: q, k: k, d: Math.hypot(cx - 250, cy - 195), base: k === 0 && i === 0 && j === 0 }); });
+        }
+        tiles.sort(function (a, b) { return a.d - b.d; });
+        var n = Math.round(tiles.length * (+$('tl-n').value) / 100); if (n < 1) n = 1;
+        tiles.slice(0, n).forEach(function (t) { o += poly(t.q, t.base ? '#7FC8A9' : t.k ? '#F2B66D' : '#9DC9F5', NAVY, 1.4); });
+        if ($('tl-var').checked) tiles.slice(0, n).forEach(function (t) { var q = t.q; o += poly([mid(q[0], q[1]), mid(q[1], q[2]), mid(q[2], q[3]), mid(q[3], q[0])], 'none', '#fff', 1.6, ' stroke-dasharray="5 4"'); });
+        $('tl-out').innerHTML = '<b style="color:' + c.col + '">' + c.name + '</b> · angle sum ' + (c.angs[0] + c.angs[1] + c.angs[2] + c.angs[3]).toFixed(0) + '°. Green = your tile, blue = slid copies, orange = copies turned 180° about a side\'s midpoint. Showing ' + n + ' tiles: no gaps, no overlaps! At every corner the four angles 1 + 2 + 3 + 4 = 360° meet.' + ($('tl-var').checked ? ' White dashes: the Varignon parallelograms form a grid.' : '');
+      } else {
+        o += txt(W / 2, H / 2 - 60, 'Not a proper quadrilateral', RED, 18);
+        $('tl-out').innerHTML = '<b style="color:' + RED + '">' + c.name + '.</b> Drag a corner to make a proper 4-gon again.';
+      }
+      var cen = [(A[0] + B[0] + C[0] + D[0]) / 4, (A[1] + B[1] + C[1] + D[1]) / 4];
+      o += poly(Q, 'none', '#0B5D3B', 3.5) + Q.map(function (p, i) { return handle(p, i, '#0B5D3B') + labelOut(p, cen, 'SOME'[i], '#0B5D3B'); }).join('');
+      box.innerHTML = o + '</svg>';
+    }
+    draggable(box, Q, W, H, draw);
+    $('tl-n').addEventListener('input', draw); $('tl-var').addEventListener('change', draw);
+    document.querySelectorAll('#lab-tl [data-pre]').forEach(function (b) { b.addEventListener('click', function () { var p = PRE[b.dataset.pre]; for (var i = 0; i < 4; i++) Q[i] = p[i].slice(); draw(); }); });
+    draw();
+  })();
+
+  // ---------- Games ----------
+  var ST = MTC.stars('mt-quad9-stars', { nm: 5, pg: 5, mc: 5 }, 'ga-total', 'Quadrilateral Master');
+  var NM = [
+    ['Both pairs of opposite sides parallel, all angles 90°, adjacent sides unequal.', 'Rectangle', ['Square', 'Rhombus', 'Kite']],
+    ['All sides equal, angles are not 90°.', 'Rhombus', ['Square', 'Rectangle', 'Kite']],
+    ['All sides equal and all angles 90°.', 'Square', ['Rhombus', 'Rectangle', 'Parallelogram']],
+    ['Exactly one pair of opposite sides parallel.', 'Trapezium', ['Parallelogram', 'Kite', 'Rhombus']],
+    ['Two pairs of equal adjacent sides, convex, opposite sides unequal.', 'Kite', ['Rhombus', 'Trapezium', 'Rectangle']],
+    ['Diagonals bisect each other, but are neither equal nor perpendicular.', 'Parallelogram', ['Rhombus', 'Rectangle', 'Kite']],
+    ['Diagonals bisect each other at right angles and are unequal.', 'Rhombus', ['Rectangle', 'Kite', 'Trapezium']],
+    ['Diagonals are equal and bisect each other, not perpendicular.', 'Rectangle', ['Rhombus', 'Square', 'Kite']],
+    ['Diagonals are equal, perpendicular and bisect each other.', 'Square', ['Rhombus', 'Rectangle', 'Kite']],
+    ['One internal angle is more than 180°.', 'Non-convex 4-gon', ['Convex 4-gon', 'Parallelogram', 'Trapezium']],
+    ['Two sides cross each other at a point that is not a vertex.', 'Self-intersecting 4-gon', ['Non-convex 4-gon', 'Kite', 'Trapezium']],
+    ['Four vertices that do not lie in one plane.', 'Non-planar (skew) 4-gon', ['Self-intersecting 4-gon', 'Convex 4-gon', 'Kite']],
+    ['All four internal angles are less than 180°.', 'Convex 4-gon', ['Non-convex 4-gon', 'Self-intersecting 4-gon', 'Non-planar 4-gon']],
+    ['A parallelogram with one right angle.', 'Rectangle', ['Rhombus', 'Kite', 'Trapezium']],
+    ['A rhombus with equal diagonals.', 'Square', ['Rectangle', 'Kite', 'Parallelogram']],
+    ['A parallelogram whose diagonal bisects an angle.', 'Rhombus', ['Rectangle', 'Trapezium', 'Kite']],
+    ['Its diagonals do not intersect each other.', 'Non-convex 4-gon', ['Convex 4-gon', 'Rectangle', 'Rhombus']],
+    ['The figure joining midpoints of the sides of ANY quadrilateral.', 'Parallelogram', ['Rhombus', 'Square', 'Trapezium']]
+  ];
+  MTC.mcqGame({ id: 'nm', q: 'gn-q', opts: 'gn-opts', out: 'gn-out', start: 'gn-start', timer: 'gn-t', time: 100, n: 10, stars: ST, bank: function () {
+    return NM.map(function (t) { return { q: t[0], opts: [t[1]].concat(t[2]), a: 0, why: 'It is a ' + t[1].toLowerCase() + '.' }; });
+  } });
+  var PG = [
+    ['Both pairs of opposite sides are equal.', 1, 'Theorem 2.'], ['Both pairs of opposite angles are equal.', 1, 'Theorem 3.'], ['Diagonals bisect each other.', 1, 'Theorem 4.'],
+    ['One pair of opposite sides is equal and parallel.', 1, 'Theorem 5.'], ['Every pair of adjacent angles adds to 180°.', 1, 'Co-interior angles give both pairs parallel.'],
+    ['Diagonals are equal.', 0, 'An isosceles trapezium has equal diagonals.'], ['Diagonals are perpendicular.', 0, 'A kite has perpendicular diagonals.'],
+    ['One pair of opposite sides is parallel.', 0, 'A trapezium.'], ['One pair parallel and the other pair equal.', 0, 'An isosceles trapezium.'],
+    ['Two pairs of adjacent sides are equal.', 0, 'A kite.'], ['All four sides are equal.', 1, 'Then opposite sides are equal (Theorem 2): it is a rhombus.'],
+    ['All four angles are equal.', 1, 'Each is 90°, so opposite angles are equal (Theorem 3).'], ['One pair of opposite angles is equal.', 0, 'A kite has one pair of equal opposite angles.'],
+    ['One pair of opposite sides is equal.', 0, 'An isosceles trapezium.'], ['The diagonals cut each other into four equal parts.', 1, 'They bisect each other (Theorem 4); in fact it is a rectangle.'],
+    ['It is formed by joining the midpoints of the sides of a quadrilateral.', 1, 'Varignon\'s theorem (Theorem 9).'], ['One diagonal bisects the other.', 0, 'A kite: the long diagonal bisects the short one only.']
+  ];
+  MTC.mcqGame({ id: 'pg', q: 'gp-q', opts: 'gp-opts', out: 'gp-out', start: 'gp-start', timer: 'gp-t', time: 90, n: 10, stars: ST, bank: function () {
+    return PG.map(function (t) { return { q: 'A quadrilateral in which: ' + t[0] + ' Must it be a parallelogram?', opts: ['Yes, always ✔', 'Not necessarily ✘'], a: t[1] ? 0 : 1, why: (t[1] ? 'Yes: ' : 'No: ') + t[2] }; });
+  } });
+  function nums(ans, list) { var o = [ans], k = 0; while (o.length < 4 && k < list.length) { if (o.indexOf(list[k]) < 0 && list[k] > 0) o.push(list[k]); k++; } while (o.length < 4) { var x = ans + o.length * 3; if (o.indexOf(x) < 0) o.push(x); } return o.map(String); }
+  MTC.mcqGame({ id: 'mc', q: 'gm-q', opts: 'gm-opts', out: 'gm-out', start: 'gm-start', timer: 'gm-t', time: 120, n: 10, stars: ST, bank: function () {
+    var b = [], k;
+    for (k = 0; k < 3; k++) { var bc = 2 * rint(4, 20); b.push({ q: 'P, Q are midpoints of AB and AC of △ABC. BC = ' + bc + ' cm. PQ = ?', opts: nums(bc / 2, [bc, bc * 2, bc / 2 + 2, bc / 2 - 1]), a: 0, why: 'Midpoint Theorem: PQ = BC ÷ 2 = ' + bc / 2 + ' cm.' }); }
+    for (k = 0; k < 2; k++) { var m = 3 * rint(3, 12); b.push({ q: 'Median AD of △ABC is ' + m + ' cm, M is the centroid. AM = ?', opts: nums(2 * m / 3, [m / 3, m / 2, m, m - 2]), a: 0, why: 'AM : MD = 2 : 1, so AM = ⅔ × ' + m + ' = ' + 2 * m / 3 + ' cm.' }); }
+    for (k = 0; k < 2; k++) { var g = rint(2, 9); b.push({ q: 'M is the centroid of △ABC and MD = ' + g + ' cm on median AD. AD = ?', opts: nums(3 * g, [2 * g, 4 * g, g + 3, 3 * g + 1]), a: 0, why: 'AM = 2 × MD = ' + 2 * g + ', so AD = ' + 3 * g + ' cm.' }); }
+    for (k = 0; k < 2; k++) { var p = 2 * rint(2, 8), q = p + 2 * rint(1, 6); b.push({ q: 'Trapezium with parallel sides ' + p + ' cm and ' + q + ' cm. The segment joining the midpoints of the other two sides = ?', opts: nums((p + q) / 2, [q - p, p + q, q, (q - p) / 2]), a: 0, why: 'EF = (AB + CD) ÷ 2 = ' + (p + q) / 2 + ' cm (End Q7).' }); }
+    for (k = 0; k < 2; k++) { var d1 = rint(6, 20), d2 = rint(6, 20); b.push({ q: 'Quadrilateral with diagonals ' + d1 + ' cm and ' + d2 + ' cm. Perimeter of its Varignon parallelogram = ?', opts: nums(d1 + d2, [(d1 + d2) / 2, 2 * (d1 + d2), d1 * d2 / 2, Math.abs(d1 - d2) + 1]), a: 0, why: 'Each Varignon side is half a diagonal; two sides of each, so perimeter = AC + BD = ' + (d1 + d2) + ' cm.' }); }
+    for (k = 0; k < 2; k++) { var n = rint(5, 10); b.push({ q: 'Sum of the angles of a (simple) ' + n + '-gon = ?', opts: nums((n - 2) * 180, [n * 180, (n - 1) * 180, (n - 3) * 180, 360]).map(function (x) { return x + '°'; }), a: 0, why: '(n − 2) × 180° = ' + (n - 2) * 180 + '°.' }); }
+    for (k = 0; k < 2; k++) { var n2 = rint(5, 10); b.push({ q: 'How many diagonals does a ' + n2 + '-gon have?', opts: nums(n2 * (n2 - 3) / 2, [n2 * (n2 - 1) / 2, n2 * (n2 - 3), n2, n2 - 3]), a: 0, why: 'n(n − 3) ÷ 2 = ' + n2 * (n2 - 3) / 2 + '.' }); }
+    b.push({ q: 'In parallelogram ABCD, ∠A = 70°. ∠B = ?', opts: ['110°', '70°', '90°', '140°'], a: 0, why: 'Adjacent angles add to 180°.' });
+    b.push({ q: 'In parallelogram ABCD, ∠A = 65°. ∠C = ?', opts: ['65°', '115°', '25°', '130°'], a: 0, why: 'Opposite angles are equal.' });
+    return b;
+  } });
+})();
+
+</script>
+<script src="/assets/js/notes-kit.js" defer></script>
+</body>
+</html>
