@@ -41,7 +41,7 @@
   // ---------- in-page player ----------
   const pl = document.createElement("div");
   pl.className = "player hide"; pl.setAttribute("role", "dialog"); pl.setAttribute("aria-modal", "true"); pl.setAttribute("aria-label", "Video player");
-  pl.innerHTML = `<div class="pbox"><div class="pbar"><div class="ptitle"></div><button class="icon-btn pclose" data-x aria-label="Close video">✕</button></div>
+  pl.innerHTML = `<div class="pbox"><div class="pbar"><button class="btn ghost sm pback" data-x aria-label="Back to videos">← Back</button><div class="ptitle"></div><button class="icon-btn pclose" data-x aria-label="Close video">✕</button></div>
     <div class="pframe"></div>
     <div class="pfoot"><button class="btn ghost sm" data-prev>← Previous</button><span class="muted small pidx"></span><button class="btn sm" data-next>Next →</button></div></div>`;
   document.body.appendChild(pl);
