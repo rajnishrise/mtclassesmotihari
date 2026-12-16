@@ -97,12 +97,15 @@
     "body.kit-on{padding-bottom:78px}",
     /* safety fixes for narrow phones */
     ".opts>*{min-width:0}.opt{overflow-wrap:anywhere}",
+    /* small back button, top-left corner */
+    ".kit-back{position:fixed;left:calc(10px + env(safe-area-inset-left,0px));top:calc(10px + env(safe-area-inset-top,0px));z-index:93;display:flex;align-items:center;gap:4px;height:38px;padding:0 13px 0 10px;border-radius:999px;background:rgba(14,33,72,.9);color:#fff;text-decoration:none;font:700 14px/1 'Mukta',system-ui,sans-serif;box-shadow:0 6px 18px -6px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.1) inset;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}",
+    ".kit-back:hover,.kit-back:focus-visible{background:#0E2148}.kit-back svg{flex:none}",
     /* night mode: invert the page, then flip pictures back so they keep true colours */
     "html.kit-dark{filter:invert(.9) hue-rotate(180deg);background:#fff}",
     "html.kit-dark img,html.kit-dark video,html.kit-dark picture,html.kit-dark iframe,html.kit-dark .kit-keep{filter:invert(1) hue-rotate(180deg)}",
-    "html.kit-dark .kit-dock,html.kit-dark .kit-toast,html.kit-dark .kit-next-in,html.kit-dark .hero{filter:invert(1) hue-rotate(180deg)}",
+    "html.kit-dark .kit-dock,html.kit-dark .kit-back,html.kit-dark .kit-toast,html.kit-dark .kit-next-in,html.kit-dark .hero{filter:invert(1) hue-rotate(180deg)}",
     "html.kit-dark .hero img,html.kit-dark .hero video{filter:none}",
-    "@media print{.kit-dock,.kit-sheet,.kit-sheet-bg,.kit-search,.kit-toast,.kit-next{display:none!important}body.kit-on{padding-bottom:0!important}html.kit-dark{filter:none!important}html.kit-dark img,html.kit-dark video{filter:none!important}mark.kit-hit{background:none!important}}",
+    "@media print{.kit-back,.kit-dock,.kit-sheet,.kit-sheet-bg,.kit-search,.kit-toast,.kit-next{display:none!important}body.kit-on{padding-bottom:0!important}html.kit-dark{filter:none!important}html.kit-dark img,html.kit-dark video{filter:none!important}mark.kit-hit{background:none!important}}",
     "@media (prefers-reduced-motion:reduce){.kit-dock,.kit-sheet,.kit-sheet-bg,.kit-search,.kit-toast,.kit-bar i{transition:none!important}}",
     "@media (max-width:360px){.kit-dock button{min-width:54px;padding:0 5px}}"
   ].join("\n");
@@ -112,6 +115,15 @@
   /* ---------- night mode (shares the site's mt_theme setting) ---------- */
   function applyTheme(t) { html.classList.toggle("kit-dark", t === "dark"); if (nightBtn) nightBtn.querySelector(".kit-lb").textContent = t === "dark" ? "Day" : "Night"; if (nightBtn) nightBtn.querySelector(".kit-ic").textContent = t === "dark" ? "☀️" : "🌙"; }
   var nightBtn = null;
+
+  /* ---------- back button (top-left) ---------- */
+  var back = el("a", "kit-back", '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Back');
+  back.href = "/notes.html"; back.setAttribute("aria-label", "Go back");
+  back.addEventListener("click", function (e) {
+    var ref = d.referrer;
+    if (ref && ref.indexOf(location.origin) === 0 && history.length > 1) { e.preventDefault(); history.back(); }
+  });
+  body.appendChild(back);
 
   /* ---------- study bar ---------- */
   var dock = el("nav", "kit-dock"); dock.setAttribute("aria-label", "Study tools");
