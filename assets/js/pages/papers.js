@@ -17,4 +17,8 @@
   }
   document.addEventListener("click", (e) => { const s = e.target.closest("[data-s]"); if (s) { sub = s.dataset.s; draw(); } });
   draw();
+  const SP = window.MT_SAMPLE_PAPERS || [], sr = $("#sample-root");
+  if (sr) sr.innerHTML = SP.map((p, i) => `<div class="note"><span class="n">${i + 1}</span><span class="t"><span class="tag s">${esc(p.subject)}</span> ${esc(p.title)}<small>${p.marks} marks · ${esc(p.time)} · Biology, Chemistry, Physics sections</small></span><span class="act">
+      <a class="btn sm gold" href="sample-paper.html?p=${encodeURIComponent(p.id)}">📝 Question Paper</a>
+      <a class="btn sm" href="sample-paper.html?p=${encodeURIComponent(p.id)}&v=ans">✅ Answers</a></span></div>`).join("") + (SP.length < 4 ? `<p class="muted" style="font-size:.9rem">More sample papers coming soon (${SP.length} of 4 ready).</p>` : "");
 })();
