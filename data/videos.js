@@ -14,6 +14,16 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 9 · Quadrilaterals · DETAILED lesson Part 5, hosted on this site
+  { src: "videos/class9-maths-quadrilaterals-part5-detailed.mp4", poster: "videos/class9-maths-quadrilaterals-part5-detailed.jpg", id: "class9-maths-quadrilaterals-part5-detailed", cls: 9, subject: "Maths", chapter: "Quadrilaterals", part: 5, title: "Quadrilaterals, detailed Part 5: end exercises 10 to 24 and quiz (15 min)" },
+  // Class 9 · Quadrilaterals · DETAILED lesson Part 4, hosted on this site
+  { src: "videos/class9-maths-quadrilaterals-part4-detailed.mp4", poster: "videos/class9-maths-quadrilaterals-part4-detailed.jpg", id: "class9-maths-quadrilaterals-part4-detailed", cls: 9, subject: "Maths", chapter: "Quadrilaterals", part: 4, title: "Quadrilaterals, detailed Part 4: tiling, Exercise 12.4, end exercises 1 to 9 (14 min)" },
+  // Class 9 · Quadrilaterals · DETAILED lesson Part 3, hosted on this site
+  { src: "videos/class9-maths-quadrilaterals-part3-detailed.mp4", poster: "videos/class9-maths-quadrilaterals-part3-detailed.jpg", id: "class9-maths-quadrilaterals-part3-detailed", cls: 9, subject: "Maths", chapter: "Quadrilaterals", part: 3, title: "Quadrilaterals, detailed Part 3: Midpoint Theorem, centroid, Varignon, Exercise 12.3 (14 min)" },
+  // Class 9 · Quadrilaterals · DETAILED lesson Part 2, hosted on this site
+  { src: "videos/class9-maths-quadrilaterals-part2-detailed.mp4", poster: "videos/class9-maths-quadrilaterals-part2-detailed.jpg", id: "class9-maths-quadrilaterals-part2-detailed", cls: 9, subject: "Maths", chapter: "Quadrilaterals", part: 2, title: "Quadrilaterals, detailed Part 2: parallelogram theorems, Exercise 12.2 (14 min)" },
+  // Class 9 · Quadrilaterals · DETAILED lesson Part 1, hosted on this site
+  { src: "videos/class9-maths-quadrilaterals-part1-detailed.mp4", poster: "videos/class9-maths-quadrilaterals-part1-detailed.jpg", id: "class9-maths-quadrilaterals-part1-detailed", cls: 9, subject: "Maths", chapter: "Quadrilaterals", part: 1, title: "Quadrilaterals, detailed Part 1: definition, convex and non-convex, Exercise 12.1 (11 min)" },
   // Class 9 · The World of Algorithms · DETAILED lesson Part 3, hosted on this site
   { src: "videos/class9-maths-world-of-algorithms-part3-detailed.mp4", poster: "videos/class9-maths-world-of-algorithms-part3-detailed.jpg", id: "class9-maths-world-of-algorithms-part3-detailed", cls: 9, subject: "Maths", chapter: "The World of Algorithms", part: 3, title: "The World of Algorithms, detailed Part 3: Euclid, Aryabhata and end exercises (18 min)" },
   // Class 9 · The World of Algorithms · DETAILED lesson Part 2, hosted on this site
