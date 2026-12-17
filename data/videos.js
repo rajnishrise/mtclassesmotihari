@@ -14,6 +14,16 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 9 · Two Variables, One Line · DETAILED lesson Part 5, hosted on this site
+  { src: "videos/class9-maths-two-variables-one-line-part5-detailed.mp4", poster: "videos/class9-maths-two-variables-one-line-part5-detailed.jpg", id: "class9-maths-two-variables-one-line-part5-detailed", cls: 9, subject: "Maths", chapter: "Two Variables, One Line", part: 5, title: "Two Variables, One Line, detailed Part 5: end exercises 1 to 16 and quiz (15 min)" },
+  // Class 9 · Two Variables, One Line · DETAILED lesson Part 4, hosted on this site
+  { src: "videos/class9-maths-two-variables-one-line-part4-detailed.mp4", poster: "videos/class9-maths-two-variables-one-line-part4-detailed.jpg", id: "class9-maths-two-variables-one-line-part4-detailed", cls: 9, subject: "Maths", chapter: "Two Variables, One Line", part: 4, title: "Two Variables, One Line, detailed Part 4: Exercise Set 13.5 (12 min)" },
+  // Class 9 · Two Variables, One Line · DETAILED lesson Part 3, hosted on this site
+  { src: "videos/class9-maths-two-variables-one-line-part3-detailed.mp4", poster: "videos/class9-maths-two-variables-one-line-part3-detailed.jpg", id: "class9-maths-two-variables-one-line-part3-detailed", cls: 9, subject: "Maths", chapter: "Two Variables, One Line", part: 3, title: "Two Variables, One Line, detailed Part 3: substitution, elimination, ratio test, graphs (12 min)" },
+  // Class 9 · Two Variables, One Line · DETAILED lesson Part 2, hosted on this site
+  { src: "videos/class9-maths-two-variables-one-line-part2-detailed.mp4", poster: "videos/class9-maths-two-variables-one-line-part2-detailed.jpg", id: "class9-maths-two-variables-one-line-part2-detailed", cls: 9, subject: "Maths", chapter: "Two Variables, One Line", part: 2, title: "Two Variables, One Line, detailed Part 2: slope, y = mx + d, pairs of equations, Exercises 13.3 and 13.4 (13 min)" },
+  // Class 9 · Two Variables, One Line · DETAILED lesson Part 1, hosted on this site
+  { src: "videos/class9-maths-two-variables-one-line-part1-detailed.mp4", poster: "videos/class9-maths-two-variables-one-line-part1-detailed.jpg", id: "class9-maths-two-variables-one-line-part1-detailed", cls: 9, subject: "Maths", chapter: "Two Variables, One Line", part: 1, title: "Two Variables, One Line, detailed Part 1: standard form, solutions and graphs, Exercises 13.1 and 13.2 (16 min)" },
   // Class 9 · Quadrilaterals · DETAILED lesson Part 5, hosted on this site
   { src: "videos/class9-maths-quadrilaterals-part5-detailed.mp4", poster: "videos/class9-maths-quadrilaterals-part5-detailed.jpg", id: "class9-maths-quadrilaterals-part5-detailed", cls: 9, subject: "Maths", chapter: "Quadrilaterals", part: 5, title: "Quadrilaterals, detailed Part 5: end exercises 10 to 24 and quiz (15 min)" },
   // Class 9 · Quadrilaterals · DETAILED lesson Part 4, hosted on this site
