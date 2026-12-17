@@ -14,6 +14,18 @@
      { src: "videos/file.mp4", poster: "videos/file.jpg", id: "short-name", cls: 9, ... }
    Newest videos go at the top. */
 window.MT_VIDEOS = [
+  // Class 9 · Math of Space: Surface Area and Volume · DETAILED lesson Part 6, hosted on this site
+  { src: "videos/class9-maths-surface-area-and-volume-part6-detailed.mp4", poster: "videos/class9-maths-surface-area-and-volume-part6-detailed.jpg", id: "class9-maths-surface-area-and-volume-part6-detailed", cls: 9, subject: "Maths", chapter: "Math of Space: Surface Area and Volume", part: 6, title: "Surface Area and Volume, detailed Part 6: end exercises 12 to 22 and quiz (10 min)" },
+  // Class 9 · Math of Space: Surface Area and Volume · DETAILED lesson Part 5, hosted on this site
+  { src: "videos/class9-maths-surface-area-and-volume-part5-detailed.mp4", poster: "videos/class9-maths-surface-area-and-volume-part5-detailed.jpg", id: "class9-maths-surface-area-and-volume-part5-detailed", cls: 9, subject: "Maths", chapter: "Math of Space: Surface Area and Volume", part: 5, title: "Surface Area and Volume, detailed Part 5: end exercises 1 to 11 (9 min)" },
+  // Class 9 · Math of Space: Surface Area and Volume · DETAILED lesson Part 4, hosted on this site
+  { src: "videos/class9-maths-surface-area-and-volume-part4-detailed.mp4", poster: "videos/class9-maths-surface-area-and-volume-part4-detailed.jpg", id: "class9-maths-surface-area-and-volume-part4-detailed", cls: 9, subject: "Maths", chapter: "Math of Space: Surface Area and Volume", part: 4, title: "Surface Area and Volume, detailed Part 4: Exercise 14.4, scaling, guesstimates (9 min)" },
+  // Class 9 · Math of Space: Surface Area and Volume · DETAILED lesson Part 3, hosted on this site
+  { src: "videos/class9-maths-surface-area-and-volume-part3-detailed.mp4", poster: "videos/class9-maths-surface-area-and-volume-part3-detailed.jpg", id: "class9-maths-surface-area-and-volume-part3-detailed", cls: 9, subject: "Maths", chapter: "Math of Space: Surface Area and Volume", part: 3, title: "Surface Area and Volume, detailed Part 3: Exercise 14.3, pyramids, spheres, hemispheres (10 min)" },
+  // Class 9 · Math of Space: Surface Area and Volume · DETAILED lesson Part 2, hosted on this site
+  { src: "videos/class9-maths-surface-area-and-volume-part2-detailed.mp4", poster: "videos/class9-maths-surface-area-and-volume-part2-detailed.jpg", id: "class9-maths-surface-area-and-volume-part2-detailed", cls: 9, subject: "Maths", chapter: "Math of Space: Surface Area and Volume", part: 2, title: "Surface Area and Volume, detailed Part 2: cylinders, Exercise 14.2, cones (9 min)" },
+  // Class 9 · Math of Space: Surface Area and Volume · DETAILED lesson Part 1, hosted on this site
+  { src: "videos/class9-maths-surface-area-and-volume-part1-detailed.mp4", poster: "videos/class9-maths-surface-area-and-volume-part1-detailed.jpg", id: "class9-maths-surface-area-and-volume-part1-detailed", cls: 9, subject: "Maths", chapter: "Math of Space: Surface Area and Volume", part: 1, title: "Surface Area and Volume, detailed Part 1: cuboids and cubes, Exercise 14.1 (11 min)" },
   // Class 9 · Two Variables, One Line · DETAILED lesson Part 5, hosted on this site
   { src: "videos/class9-maths-two-variables-one-line-part5-detailed.mp4", poster: "videos/class9-maths-two-variables-one-line-part5-detailed.jpg", id: "class9-maths-two-variables-one-line-part5-detailed", cls: 9, subject: "Maths", chapter: "Two Variables, One Line", part: 5, title: "Two Variables, One Line, detailed Part 5: end exercises 1 to 16 and quiz (15 min)" },
   // Class 9 · Two Variables, One Line · DETAILED lesson Part 4, hosted on this site
