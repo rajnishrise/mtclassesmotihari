@@ -16,6 +16,19 @@ window.MT_BLOG = {
   ],
   posts: [
     {
+      slug: "free-class-10-sample-papers-mcq-tests-board-papers",
+      title: "New on MT Classes: Free Class 10 Science Sample Papers, Chapter Tests and 2026 Board Papers",
+      excerpt: "Four full 80-mark Science sample papers with step marks, 27 chapter-wise MCQ tests for Maths and Science, and the official CBSE 2026 papers, plus a simple plan to use them before February.",
+      cat: "mt-classes",
+      classes: [10],
+      date: "2026-12-18",
+      mins: 5,
+      kicker: "Free practice papers",
+      icon: "📝",
+      coverTitle: "Free Class 10 Sample Papers and MCQ Tests",
+      tags: ["sample papers", "Class 10 Science", "MCQ test", "CBSE 2026 papers", "board exam 2027", "practice"]
+    },
+    {
       slug: "class-9-maths-world-of-numbers-rational-irrational",
       title: "Class 9 Maths The World of Numbers: Rational, Irrational and Recurring Decimals Made Easy",
       excerpt: "The new NCERT Ganita Manjari Chapter 3 in one page: the 2-and-5 test for terminating decimals, recurring decimals to p/q, the √2 proof, five solved questions and common mistakes.",
