@@ -16,6 +16,19 @@ window.MT_BLOG = {
   ],
   posts: [
     {
+      slug: "class-10-coordinate-geometry-distance-section-formula",
+      title: "Class 10 Coordinate Geometry: Distance and Section Formula with Board Questions",
+      excerpt: "The distance and section formulas on one card, the six question types that come in the board exam, five fully solved examples and the mistakes that cost marks.",
+      cat: "maths",
+      classes: [10],
+      date: "2026-12-21",
+      mins: 5,
+      kicker: "distance + section",
+      icon: "📍",
+      coverTitle: "Class 10 Coordinate Geometry: Distance and Section Formula",
+      tags: ["Coordinate Geometry", "distance formula", "section formula", "mid-point", "Class 10 Maths", "board questions"]
+    },
+    {
       slug: "free-class-10-sample-papers-mcq-tests-board-papers",
       title: "New on MT Classes: Free Class 10 Science Sample Papers, Chapter Tests and 2026 Board Papers",
       excerpt: "Four full 80-mark Science sample papers with step marks, 27 chapter-wise MCQ tests for Maths and Science, and the official CBSE 2026 papers, plus a simple plan to use them before February.",

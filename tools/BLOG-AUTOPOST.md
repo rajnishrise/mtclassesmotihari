@@ -115,7 +115,6 @@ Delete a line when you use it. Add good ideas you notice.
 * Class 10 Our Environment: food chains, the 10% law and ozone, in one page
 * Class 10 Real Numbers and Polynomials: quick-scoring questions
 * Class 10 Quadratic Equations: word problems step by step
-* Class 10 Coordinate Geometry: distance and section formula with board questions
 * Class 10 Triangles: similarity theorems and the BPT proof
 * Class 10 Circles: tangent theorems and proofs
 * Class 10 Areas Related to Circles: sector and segment questions
