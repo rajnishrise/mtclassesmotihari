@@ -21,6 +21,7 @@
 
 ## Blog posts
 
+- [Class 10 Coordinate Geometry: Distance and Section Formula with Board Questions](https://www.mtclassesmotihari.com/blog/class-10-coordinate-geometry-distance-section-formula.html): The distance and section formulas on one card, the six question types that come in the board exam, five fully solved examples and the mistakes that cost marks.
 - [New on MT Classes: Free Class 10 Science Sample Papers, Chapter Tests and 2026 Board Papers](https://www.mtclassesmotihari.com/blog/free-class-10-sample-papers-mcq-tests-board-papers.html): Four full 80-mark Science sample papers with step marks, 27 chapter-wise MCQ tests for Maths and Science, and the official CBSE 2026 papers, plus a simple plan to use them before February.
 - [Class 9 Maths The World of Numbers: Rational, Irrational and Recurring Decimals Made Easy](https://www.mtclassesmotihari.com/blog/class-9-maths-world-of-numbers-rational-irrational.html): The new NCERT Ganita Manjari Chapter 3 in one page: the 2-and-5 test for terminating decimals, recurring decimals to p/q, the √2 proof, five solved questions and common mistakes.
 - [Class 10 Light: Ray Diagrams and Sign Convention for Mirrors and Lenses](https://www.mtclassesmotihari.com/blog/class-10-light-ray-diagrams-sign-convention.html): The New Cartesian sign convention in one picture, the ray rules, where the image forms for every object position, all the formulas and four fully solved mirror and lens numericals.
