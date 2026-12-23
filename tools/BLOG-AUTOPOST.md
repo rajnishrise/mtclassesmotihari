@@ -124,7 +124,6 @@ Delete a line when you use it. Add good ideas you notice.
 * Competency-based (case study and assertion-reason) questions: how to answer them
 * How to draw neat diagrams in the Science paper
 * Step marking in Maths: how to write steps that get full marks
-* Pre-board exam: how to learn from your mistakes
 * Daily study timetable for Class 10 with school and coaching
 * Mobile phone and study: a practical plan
 * Sleep, food and exam stress: what actually helps
