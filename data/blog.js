@@ -16,6 +16,19 @@ window.MT_BLOG = {
   ],
   posts: [
     {
+      slug: "pre-board-exam-learn-from-mistakes-class-10",
+      title: "Pre-Board Exam: How to Learn from Your Mistakes Before the Class 10 Boards",
+      excerpt: "Your checked pre-board copy is the best study material before February. A marks-lost audit, four kinds of mistakes and how to fix each, and a 10-day plan after the result.",
+      cat: "exam-tips",
+      classes: [10],
+      date: "2026-12-23",
+      mins: 6,
+      kicker: "Learn from pre-boards",
+      icon: "🔍",
+      coverTitle: "Pre-Board Exam: Learn from Your Mistakes",
+      tags: ["pre-board exam", "Class 10", "mistake analysis", "board exam 2027", "revision", "exam tips"]
+    },
+    {
       slug: "class-10-coordinate-geometry-distance-section-formula",
       title: "Class 10 Coordinate Geometry: Distance and Section Formula with Board Questions",
       excerpt: "The distance and section formulas on one card, the six question types that come in the board exam, five fully solved examples and the mistakes that cost marks.",
