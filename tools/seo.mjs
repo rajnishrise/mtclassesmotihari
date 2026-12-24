@@ -278,7 +278,7 @@ prerender("notes.html", "notes-root", NOTES.books.map((b) => `<h2 style="margin-
     return `<div class="note"><span class="n">${i + 1}</span><span class="t">${link ? `<a href="${esc(link)}">${esc(t)}</a>` : esc(t)}${ch.label ? `<small>${esc(ch.label)}</small>` : ""}</span><span class="act">${pdf}</span></div>`;
   }).join("")).join(""));
 prerender("papers.html", "papers-root", [...new Set(PAPERS.papers.map((p) => p.year))].sort((a, b) => b - a).map((y) => `<h3 style="margin-top:22px">CBSE Board ${y}</h3>` +
-  PAPERS.papers.filter((p) => p.year === y).map((p) => `<div class="note"><span class="t">${esc(p.subject)}: ${esc(p.name)}<small>Set code ${esc(p.code)}</small></span><span class="act"><a class="btn sm ghost" href="${esc(p.qp)}">Question Paper PDF</a>${p.ans ? ` <a class="btn sm ghost" href="${esc(p.ans)}">Answers PDF</a>` : ""}</span></div>`).join("")).join(""));
+  PAPERS.papers.filter((p) => p.year === y).map((p) => `<div class="note"><span class="t">${esc(p.subject)}: ${esc(p.name)}<small>Set code ${esc(p.code)}</small></span><span class="act"><a class="btn sm ghost" href="${esc(p.qp)}">Question Paper PDF</a>${p.ans ? ` <a class="btn sm ghost" href="${esc(p.ans)}">${/\.pdf$/i.test(p.ans) ? "Answers PDF" : "Solutions"}</a>` : ""}</span></div>`).join("")).join(""));
 prerender("videos.html", "videos", VIDEOS.map((v) => {
   const href = v.src ? `videos.html#watch=${v.id}` : `https://www.youtube.com/watch?v=${String(v.id).replace(/^.*(?:v=|youtu\.be\/)/, "").slice(0, 11)}`;
   return `<a class="card" href="${esc(href)}"><h3>Class ${v.cls} ${esc(v.subject)}: ${esc(v.chapter)}${v.part ? ` (Part ${v.part})` : ""}</h3><p class="muted">${esc(v.title)}</p></a>`;
