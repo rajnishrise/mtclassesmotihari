@@ -107,6 +107,7 @@ console errors, the post shows on `blog.html`, and every link in the post opens.
 
 Delete a line when you use it. Add good ideas you notice.
 
+* Class 10 Science 2026 board paper: real questions solved with the traps in them (papers.html has solutions)
 * Class 10 Human Eye: defects of vision and refraction through a prism, diagram practice
 * Class 10 Magnetic Effects of Electric Current: right-hand rules and diagrams
 * Class 10 Carbon and its Compounds: naming, functional groups and the reactions to learn

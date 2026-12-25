@@ -16,6 +16,19 @@ window.MT_BLOG = {
   ],
   posts: [
     {
+      slug: "cbse-class-10-maths-2026-board-paper-solved-questions",
+      title: "CBSE Class 10 Maths 2026 Board Paper: 7 Real Questions Solved, with the Traps in Them",
+      excerpt: "Seven questions from the real CBSE 2026 Class 10 Maths (Standard) paper, set 30/4/1, solved step by step, the trap hidden in each, and how to use the full paper as a 3-hour mock test.",
+      cat: "board-exam",
+      classes: [10],
+      date: "2026-12-25",
+      mins: 6,
+      kicker: "2026 paper solved",
+      icon: "📝",
+      coverTitle: "Class 10 Maths 2026 Board Paper: 7 Questions Solved",
+      tags: ["CBSE 2026 board paper", "Class 10 Maths", "previous year questions", "PYQ", "board exam 2027", "solved questions"]
+    },
+    {
       slug: "pre-board-exam-learn-from-mistakes-class-10",
       title: "Pre-Board Exam: How to Learn from Your Mistakes Before the Class 10 Boards",
       excerpt: "Your checked pre-board copy is the best study material before February. A marks-lost audit, four kinds of mistakes and how to fix each, and a 10-day plan after the result.",
