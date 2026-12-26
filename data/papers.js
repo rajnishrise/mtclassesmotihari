@@ -24,7 +24,7 @@ window.MT_PAPERS = {
     { year: 2026, subject: "Maths", name: "Mathematics (Standard)", code: "30(B)", note: "For visually impaired candidates", qp: "papers/class10-maths-standard-2026-30-b-question-paper.pdf" },
     { year: 2026, subject: "Maths", name: "Mathematics (Basic)", code: "430/4/1", note: "Hindi + English", qp: "papers/class10-maths-basic-2026-430-4-1-question-paper.pdf", ans: "paper-answers.html?s=maths-basic-2026-430-4-1" },
     { year: 2026, subject: "Maths", name: "Mathematics (Basic)", code: "430/4/2", note: "Hindi + English", qp: "papers/class10-maths-basic-2026-430-4-2-question-paper.pdf", ans: "paper-answers.html?s=maths-basic-2026-430-4-2" },
-    { year: 2026, subject: "Maths", name: "Mathematics (Basic)", code: "430/4/3", note: "Hindi + English", qp: "papers/class10-maths-basic-2026-430-4-3-question-paper.pdf" },
+    { year: 2026, subject: "Maths", name: "Mathematics (Basic)", code: "430/4/3", note: "Hindi + English", qp: "papers/class10-maths-basic-2026-430-4-3-question-paper.pdf", ans: "paper-answers.html?s=maths-basic-2026-430-4-3" },
     { year: 2026, subject: "Maths", name: "Mathematics (Basic)", code: "430/5/1", note: "Hindi + English", qp: "papers/class10-maths-basic-2026-430-5-1-question-paper.pdf" },
     { year: 2026, subject: "Maths", name: "Mathematics (Basic)", code: "430/5/2", note: "Hindi + English", qp: "papers/class10-maths-basic-2026-430-5-2-question-paper.pdf" },
     { year: 2026, subject: "Maths", name: "Mathematics (Basic)", code: "430/5/3", note: "Hindi + English", qp: "papers/class10-maths-basic-2026-430-5-3-question-paper.pdf" },
@@ -43,7 +43,7 @@ window.MT_PAPERS = {
     { year: 2026, subject: "Science", name: "Science", code: "31/4/3", note: "Hindi + English", qp: "papers/class10-science-2026-31-4-3-question-paper.pdf", ans: "paper-answers.html?s=science-2026-31-4-3" },
     { year: 2026, subject: "Science", name: "Science", code: "31/5/1", note: "Hindi + English", qp: "papers/class10-science-2026-31-5-1-question-paper.pdf", ans: "paper-answers.html?s=science-2026-31-5-1" },
     { year: 2026, subject: "Science", name: "Science", code: "31/5/2", note: "Hindi + English", qp: "papers/class10-science-2026-31-5-2-question-paper.pdf", ans: "paper-answers.html?s=science-2026-31-5-2" },
-    { year: 2026, subject: "Science", name: "Science", code: "31/5/3", note: "Hindi + English", qp: "papers/class10-science-2026-31-5-3-question-paper.pdf" },
+    { year: 2026, subject: "Science", name: "Science", code: "31/5/3", note: "Hindi + English", qp: "papers/class10-science-2026-31-5-3-question-paper.pdf", ans: "paper-answers.html?s=science-2026-31-5-3" },
     { year: 2026, subject: "Science", name: "Science", code: "31(B)", note: "For visually impaired candidates", qp: "papers/class10-science-2026-31-b-question-paper.pdf" }
   ]
 };
