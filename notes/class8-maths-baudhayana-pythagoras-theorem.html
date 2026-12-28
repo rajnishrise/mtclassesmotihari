@@ -1,0 +1,1521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Baudhayana-Pythagoras Theorem | Class 8 Maths Part 2 Chapter 2 Notes (NCERT Ganita Prakash), Doubling a Square, Root 2, a2 + b2 = c2, Pythagorean Triples, NCERT Solutions | MT Classes Motihari</title>
+<meta name="description" content="Class 8 Maths (NCERT Ganita Prakash Part 2, 2026-27) Chapter 2, The Baudhayana-Pythagoras Theorem: easy notes on doubling and halving a square, the hypotenuse of an isosceles right triangle, why root 2 never ends, the proof of a2 + b2 = c2, Baudhayana (Pythagorean) triples, Fermat's Last Theorem and the Lilavati lotus problem, with 3 labs, 3 games, practice, a quiz and detailed step-by-step NCERT solutions.">
+<meta property="og:title" content="The Baudhayana-Pythagoras Theorem | Class 8 Maths Part 2 Chapter 2 Notes (NCERT Ganita Prakash), Doubling a Square, Root 2, a2 + b2 = c2, Pythagorean Triples, NCERT Solutions | MT Classes Motihari">
+<meta property="og:description" content="Class 8 Maths (NCERT Ganita Prakash Part 2, 2026-27) Chapter 2, The Baudhayana-Pythagoras Theorem: easy notes on doubling and halving a square, the hypotenuse of an isosceles right triangle, why root 2 never ends, the proof of a2 + b2 = c2, Baudhayana (Pythagorean) triples, Fermat's Last Theorem and the Lilavati lotus problem, with 3 labs, 3 games, practice, a quiz and detailed step-by-step NCERT solutions.">
+<meta name="theme-color" content="#0E2148">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0E2148;--navy2:#2A4A86;--gold:#E3B23C;--goldd:#8A6510;--goldt:#FFF5DA;--bluet:#EAF0FA;
+--red:#D9534F;--redd:#9E2F2C;--redt:#FDEDEC;--ink:#1D2433;--muted:#5B6475;--line:#D5DDEB;--page:#F4F7FC;--green:#2E7D4F}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:400 18px/1.65 'Mukta','Noto Sans','Segoe UI',system-ui,sans-serif}
+h1,h2,h3,h4{font-family:'Baloo 2','Mukta',system-ui,sans-serif;color:var(--navy);line-height:1.2;margin:0}
+a{color:var(--navy2)}
+sup,sub{line-height:0}
+.progress{position:fixed;top:0;left:0;height:4px;width:0;background:var(--gold);z-index:50}
+
+/* hero */
+.hero{background:radial-gradient(120% 140% at 85% 20%,#1D3D7A 0,var(--navy) 55%,#081530 100%);color:#fff;overflow:hidden}
+.hero-in{max-width:1080px;margin:0 auto;padding:28px 22px 40px;display:grid;grid-template-columns:1.25fr 1fr;gap:12px;align-items:center}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;color:#E9EEF8;text-decoration:none}
+.brand .mono{width:42px;height:42px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font:800 17px 'Baloo 2',sans-serif;color:var(--gold)}
+.hero h1{color:#fff;font-size:clamp(40px,7vw,72px);font-weight:800;letter-spacing:-.5px;margin:22px 0 6px}
+.hero .sub{color:#CBD6EE;font-size:19px;margin:0 0 16px}
+.hero .pitch{color:#fff;max-width:34ch;font-size:19px;margin:0 0 22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;font:700 16px 'Mukta',sans-serif;text-decoration:none;cursor:pointer;border:2px solid var(--gold)}
+.btn.solid{background:var(--gold);color:var(--navy)}
+.btn.ghost{background:transparent;color:#fff}
+.btn:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #7FB2FF;outline-offset:2px}
+.hero-atom svg{width:100%;max-width:400px;display:block;margin:0 auto}
+
+/* layout */
+main{max-width:820px;margin:0 auto;padding:0 18px 40px}
+.toc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:-26px 0 34px;position:relative;box-shadow:0 10px 30px -18px rgba(14,33,72,.45)}
+.toc h2{font-size:22px;margin-bottom:8px}
+.toc ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:2px 18px}
+.toc a{display:flex;gap:10px;padding:5px 0;text-decoration:none;color:var(--ink);border-bottom:1px dashed var(--line)}
+.toc a span{color:var(--goldd);font-weight:700;min-width:2.4em}
+section{margin:0 0 46px;scroll-margin-top:14px}
+.sec-head{display:flex;align-items:center;gap:14px;margin:0 0 14px}
+.sec-num{flex:none;width:60px;height:60px;border-radius:50%;border:2.5px solid var(--gold);display:grid;place-items:center;font:800 19px 'Baloo 2',sans-serif;color:var(--navy);position:relative;background:#fff}
+.sec-num::after{content:"";position:absolute;width:11px;height:11px;border-radius:50%;background:var(--gold);border:2px solid var(--navy);top:2px;right:2px}
+.sec-head h2{font-size:clamp(26px,4.4vw,34px);font-weight:800}
+h3{font-size:23px;margin:28px 0 8px}
+h4{font-size:19px;margin:18px 0 6px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 14px;padding-left:1.25em}
+li{margin:3px 0}
+b,strong{color:var(--navy);font-weight:700}
+.term{color:var(--navy);font-weight:700;background:linear-gradient(transparent 62%,#FFE6A3 0)}
+.muted{color:var(--muted)}
+.lead{font-size:19.5px}
+
+/* callouts */
+.box{border-radius:14px;padding:14px 18px;margin:16px 0}
+.box>h4:first-child{margin-top:0;font-size:18px}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+.key{background:var(--goldt);border-left:6px solid var(--gold)}
+.think{background:var(--bluet);border:1.5px solid #B9CBEA}
+.alert{background:var(--redt);border-left:6px solid var(--red)}
+.alert h4{color:var(--redd)}
+.trick{background:#fff;border:2px dashed var(--gold)}
+.wow{background:var(--navy);color:#E9EEF8}
+.wow h4,.wow b{color:var(--gold)}
+.formula{display:grid;gap:8px;background:#fff;border:2px solid var(--navy);border-radius:14px;padding:16px 18px;margin:16px 0}
+.formula div{font:700 20px 'Baloo 2',sans-serif;color:var(--navy)}
+.formula small{display:block;font:400 15px 'Mukta',sans-serif;color:var(--muted)}
+
+/* figures */
+.fig{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;margin:18px 0}
+.fig svg.dg{width:100%;height:auto;display:block}
+.dg text{font-family:'Mukta','Noto Sans',system-ui,sans-serif}
+.fig figcaption{font-size:15px;color:var(--muted);margin-top:10px;padding-top:8px;border-top:1px dashed var(--line)}
+.fig figcaption b{color:var(--navy)}
+.zoomable{cursor:zoom-in;position:relative}
+.zoom-hint{display:none}
+.overlay{position:fixed;inset:0;background:#F4F7FC;z-index:100;overflow:auto;-webkit-overflow-scrolling:touch}
+.overlay .ov-in{padding:58px 14px 24px;min-width:min-content}
+.overlay svg{display:block;margin:0 auto;height:auto}
+.overlay button{position:fixed;top:10px;right:12px;z-index:101;border:0;border-radius:999px;background:var(--navy);color:#fff;font:700 16px 'Mukta',sans-serif;padding:8px 16px;cursor:pointer}
+
+/* grids of small diagrams */
+.atom-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.atom-grid.four{grid-template-columns:repeat(4,1fr)}
+.atom-card{margin:0;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:6px 4px 8px;text-align:center}
+.atom-card svg{width:100%;max-width:120px;height:auto;display:block;margin:0 auto}
+.atom-card figcaption{font-size:14px;line-height:1.3;display:flex;flex-direction:column;border:0;margin:2px 0 0;padding:0}
+.atom-card .cfg{font-weight:700;color:var(--goldd)}
+.val-grid,.iso-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.val-card,.iso-card{margin:0;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.val-card h4{margin:0;color:var(--goldd)}
+.val-card svg,.iso-card svg{width:100%;height:auto;display:block}
+.val-card figcaption,.iso-card figcaption{font-size:14.5px;line-height:1.4;color:var(--ink);border:0;margin:4px 0 0;padding:0;display:flex;flex-direction:column}
+.dalton-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.dalton{margin:0;text-align:center}
+.dalton svg{width:62px;height:62px;display:block;margin:0 auto}
+.dalton figcaption{font-size:14px;border:0;margin:2px 0 0;padding:0}
+.tl-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;counter-reset:none}
+.tl-step{position:relative;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;align-items:center;text-align:center;font-size:15px;line-height:1.35;margin:0}
+.tl-step svg{width:96px;height:96px;margin:2px 0 4px}
+.tl-step .tl-yr{color:var(--goldd);font-weight:700;font-size:14px}
+.tl-num{position:absolute;top:8px;left:8px;width:26px;height:26px;border-radius:50%;background:var(--navy);color:var(--gold);font:800 14px/26px 'Baloo 2',sans-serif}
+.iso{display:inline-flex;align-items:center;font-weight:700}
+.iso-n{display:inline-flex;flex-direction:column;align-items:flex-end;font-size:.62em;line-height:1.05;margin-right:1px}
+.iso-n sup,.iso-n sub{line-height:1.05;vertical-align:baseline;position:static}
+
+/* tables */
+.tbl-wrap{overflow-x:auto;margin:14px 0;border-radius:12px;border:1px solid var(--line);background:#fff}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th{background:var(--navy);color:#fff;font-weight:600;text-align:left;padding:9px 10px}
+td{padding:8px 10px;border-top:1px solid var(--line)}
+tr:nth-child(even) td{background:#F7F9FD}
+.tbl-c td,.tbl-c th{text-align:center}
+.compact td,.compact th{padding:6px 7px;font-size:15px}
+
+/* element tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px;margin:14px 0}
+.tile{background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:6px 6px 8px;text-align:center;line-height:1.2}
+.tile b{display:block;font:800 26px 'Baloo 2',sans-serif;color:var(--navy)}
+.tile span{font-size:13.5px;color:var(--ink)}
+.tile i{display:block;font-size:12.5px;color:var(--goldd)}
+.tile.latin{border-color:var(--gold);background:var(--goldt)}
+
+/* scientists */
+.sci-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.sci{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:start}
+.sci .ini{width:48px;height:48px;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;font:800 17px 'Baloo 2',sans-serif}
+.sci h4{margin:0;font-size:18px}
+.sci p{margin:2px 0 0;font-size:15.5px;line-height:1.45}
+.sci .yr{color:var(--goldd);font-weight:700}
+
+/* Q&A */
+details.qa{background:#fff;border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:0 14px}
+details.qa summary{cursor:pointer;padding:11px 0;font-weight:600;list-style:none;display:flex;gap:10px}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::before{content:"+";flex:none;width:24px;height:24px;border-radius:50%;background:var(--goldt);color:var(--goldd);font-weight:800;display:grid;place-items:center;margin-top:2px}
+details.qa[open] summary::before{content:"−"}
+details.qa .ans{padding:0 0 12px 34px}
+.qnum{color:var(--goldd);font-weight:800;flex:none}
+.group-title{font-size:21px;margin:26px 0 6px}
+
+/* quiz */
+.quiz{counter-reset:q}
+.q{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.q p{font-weight:600;margin-bottom:8px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opt{font:500 16px 'Mukta',sans-serif;text-align:left;padding:8px 12px;border-radius:10px;border:1.5px solid var(--line);background:#FBFCFF;color:var(--ink);cursor:pointer}
+.opt.right{background:#E7F6EC;border-color:var(--green);color:#185C34;font-weight:700}
+.opt.wrong{background:var(--redt);border-color:var(--red);color:var(--redd)}
+.why{display:none;margin:8px 0 0;font-size:15.5px;color:var(--muted)}
+.q.done .why{display:block}
+.score{font-weight:700;color:var(--navy)}
+
+footer{background:var(--navy);color:#CBD6EE;padding:28px 18px;text-align:center;font-size:15.5px}
+footer b{color:var(--gold)}
+footer a{color:#fff}
+
+@media (max-width:760px){
+  body{font-size:17px}
+  .hero-in{grid-template-columns:1fr;padding:20px 18px 46px}
+  .hero-atom{order:-1;margin:-4px 0 -18px}
+  .hero-atom svg{max-width:220px}
+  .hero h1{margin-top:8px}
+  .toc ol{grid-template-columns:1fr}
+  .atom-grid{grid-template-columns:repeat(3,1fr)}
+  .atom-grid.four{grid-template-columns:repeat(2,1fr)}
+  .val-grid{grid-template-columns:1fr}
+  .val-card svg{max-width:320px;margin:0 auto}
+  .dalton-grid{grid-template-columns:repeat(4,1fr)}
+  .tl-grid{grid-template-columns:repeat(2,1fr)}
+  .sci-grid{grid-template-columns:1fr}
+  .opts{grid-template-columns:1fr}
+  .fig{padding:10px;margin-left:-8px;margin-right:-8px}
+  .zoomable .zoom-hint{display:block;font-size:13px;color:var(--navy2);font-weight:600;margin-top:6px}
+  table{font-size:15px}
+}
+@media (max-width:420px){.iso-card figcaption{font-size:13px}.iso-grid{gap:6px}.iso-card{padding:6px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+  body{background:#fff;font-size:12pt}
+  .progress,.btns,.toc,.zoom-hint,.overlay,.no-print{display:none!important}
+  .hero{background:#fff;color:var(--navy);border-bottom:3px solid var(--gold)}
+  .hero h1,.hero .pitch,.hero .sub,.brand{color:var(--navy)!important}
+  .hero-atom svg{max-width:180px}
+  section{margin-bottom:18px}
+  .fig,.box,.q,details.qa,.sci,.tl-step,.atom-card,.card,.idea,.formula,tr{break-inside:avoid}
+  h2,h3,h4,.sec-head{break-after:avoid}
+  .hero-in{grid-template-columns:1fr 140px;padding:6px 0 10px}
+  .hero-atom{order:0;margin:0}
+  .hero h1{font-size:34pt;margin:8px 0 4px}
+  .hero .pitch{max-width:none}
+  main{padding:0}
+  .fig{padding:8px;margin:10px 0}
+  .fig svg.dg.narrow,.duo>svg{max-width:300px}
+  .fig svg.dg{max-height:330px}
+  .cards2 svg,.lith-grid svg{max-height:200px}
+  .atom-grid{grid-template-columns:repeat(6,1fr)}
+  .val-grid,.iso-grid{grid-template-columns:repeat(3,1fr)}
+  .tl-grid{grid-template-columns:repeat(6,1fr)}
+  .tl-step svg{width:70px;height:70px}
+  .sci-grid{grid-template-columns:1fr 1fr}
+  .duo{grid-template-columns:1fr 1fr}
+  .cards2.stack-m{grid-template-columns:1fr 1fr}
+  .opts{grid-template-columns:repeat(4,1fr)}
+  .opt[data-c]{background:#E7F6EC;border-color:var(--green);font-weight:700}
+  .why{display:block}
+  footer{background:#fff;color:var(--ink);border-top:2px solid var(--gold)}
+}
+
+/* phone-friendly figure layouts */
+.fig svg.dg.narrow{max-width:470px;margin:0 auto}
+.cards2{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:stretch}
+.card{margin:0;background:#FBFCFF;border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;justify-content:space-between}
+.card svg{width:100%;height:auto;display:block}
+.card figcaption{font-size:15px;line-height:1.4;color:var(--ink);border:0;margin:8px 0 0;padding:0;display:flex;flex-direction:column;text-align:center}
+.card figcaption b{font-size:16px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:center}
+.duo>svg{width:100%;height:auto;max-width:440px;margin:0 auto;display:block}
+.legend{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.legend li{display:flex;gap:10px;align-items:flex-start;margin:0;font-size:16.5px;line-height:1.45}
+.nb{flex:none;width:28px;height:28px;border-radius:50%;background:var(--navy);color:var(--gold);font:800 15px/28px 'Baloo 2',sans-serif;text-align:center;margin-top:1px}
+.pkey{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;font-size:14.5px;margin-top:10px}
+.pkey span{display:inline-flex;align-items:center;gap:6px}
+.pkey i{width:14px;height:14px;border-radius:50%;display:inline-block}
+.pk-p{background:var(--red);border:1.5px solid var(--redd)}.pk-n{background:#8D9AB3;border:1.5px solid #56647F}.pk-e{background:var(--gold);border:1.5px solid var(--navy)}
+.sizes{display:grid;gap:10px}
+.sizes div{display:flex;align-items:baseline;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding-bottom:6px}
+.sizes div span{font-weight:600;color:var(--muted)}
+.sizes div b{font:800 28px 'Baloo 2',sans-serif;color:var(--navy)}
+.sizes div b.red{color:var(--redd)}
+.sizes p{margin:4px 0 0;font-size:16.5px}
+.lith-grid{display:grid;grid-template-columns:1fr 1fr 1.5fr;gap:10px;align-items:stretch}
+.nota{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;padding:6px 4px}
+.nota p{margin:0;display:flex;flex-direction:column;font-size:15.5px;line-height:1.3}
+.nota p b{font-size:17px}
+.nota-l{display:grid;gap:34px;text-align:right}
+.nota-l .z b{color:var(--redd)}
+.nota-sym{display:flex;align-items:center;font-family:'Baloo 2',sans-serif;color:var(--navy)}
+.nota-sym .nn{display:flex;flex-direction:column;align-items:flex-end;font-weight:800;font-size:34px;line-height:1.15;margin-right:4px}
+.nota-sym .zz{color:var(--redd)}
+.nota-sym .ss{font-weight:800;font-size:96px;line-height:1}
+.calc p{font-size:17px}
+.calc .big{font:700 21px 'Baloo 2',sans-serif;color:var(--navy);background:var(--goldt);border:1.5px solid var(--gold);border-radius:12px;padding:10px 14px}
+.gold{color:var(--goldd)!important}
+.ideas{display:grid;gap:10px;margin:14px 0}
+.idea{background:#fff;border:1px solid var(--line);border-left:6px solid var(--navy);border-radius:12px;padding:10px 14px}
+.idea h4{margin:0 0 2px;font-size:18px}
+.idea h4 span{font:600 14.5px 'Mukta',sans-serif;color:var(--goldd);margin-left:6px}
+.idea p{margin:0;font-size:16.5px}
+@media (max-width:760px){
+  .duo{grid-template-columns:1fr;gap:12px}
+  .cards2.stack-m{grid-template-columns:1fr}
+  .cards2.stack-m svg{max-width:360px;margin:0 auto}
+  .lith-grid{grid-template-columns:1fr 1fr}
+  .lith-grid .big{grid-column:1/-1}
+  .lith-grid .big svg{max-width:260px;margin:0 auto}
+  .card figcaption{font-size:14px}
+  .nota{gap:8px}
+  .nota p{font-size:13.5px}.nota p b{font-size:14.5px}
+  .nota-sym .ss{font-size:72px}.nota-sym .nn{font-size:26px}
+  .nota-l{gap:22px}
+  .legend li{font-size:16px}
+}
+.sec-num.word{font-size:14px;letter-spacing:-.2px}
+th small{font-weight:400;opacity:.85;font-size:12px}
+@media (max-width:760px){
+  .opts{grid-template-columns:1fr 1fr}
+  .formula div{font-size:17px}
+  .nota{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .nota-sym{order:-1}
+  .nota-l{display:flex;gap:18px;text-align:center}
+  .nota p{font-size:14.5px}.nota p b{font-size:15.5px}
+}
+
+
+/* photo/raster diagrams */
+.fig img{width:100%;height:auto;display:block;border-radius:8px}
+.fig.narrow img{max-width:min(520px,100%);margin:0 auto}
+.fig.small img{max-width:380px;margin:0 auto}
+.fig.tiny img{max-width:260px;margin:0 auto}
+.overlay img{display:block;margin:0 auto;height:auto;max-width:none;background:#fff;border-radius:8px}
+.figrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0;align-items:stretch}
+.figrow .fig{margin:0;display:flex;flex-direction:column;justify-content:space-between}
+.figrow .fig figcaption{font-size:14px;text-align:center}
+.inl{display:inline-block;vertical-align:middle;max-height:1.9em;width:auto}
+.steps{counter-reset:st;list-style:none;padding:0}
+.steps>li{counter-increment:st;position:relative;padding-left:40px;margin:10px 0}
+.steps>li::before{content:counter(st);position:absolute;left:0;top:1px;width:28px;height:28px;border-radius:50%;background:var(--navy);color:var(--gold);font:800 15px/28px 'Baloo 2',sans-serif;text-align:center}
+.proof{background:#fff;border:1px solid var(--line);border-left:6px solid var(--navy2);border-radius:12px;padding:12px 16px;margin:14px 0}
+.proof h4{margin-top:0}
+.proof .tbl-wrap{margin:8px 0}
+.chem{font-family:'Baloo 2',sans-serif;font-weight:700;color:var(--navy);background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:8px 12px;margin:8px 0;overflow-x:auto;white-space:nowrap}
+.chem small{font:400 14px 'Mukta',sans-serif;color:var(--muted);white-space:normal;display:block}
+.back{display:inline-block;margin:14px 0 0;color:#CBD6EE;font-size:15px}
+.hero .back{color:#CBD6EE;text-decoration:none}
+@media (max-width:760px){.figrow{grid-template-columns:repeat(2,minmax(0,1fr))}.chem{font-size:15px}}
+@media print{.overlay{display:none}.fig img{max-height:330px;width:auto;max-width:100%;margin:0 auto}}
+.flow{list-style:none;padding:0;margin:16px auto;display:grid;justify-items:center;max-width:540px}
+.flow li{background:#fff;border:1.5px solid var(--navy2);border-radius:12px;padding:8px 14px;text-align:center;width:100%;margin:0;font-weight:600;line-height:1.4}
+.flow li:first-child{background:var(--goldt);border-color:var(--gold)}
+.flow li:last-child{background:var(--navy);border-color:var(--navy);color:#fff}
+.flow li+li{margin-top:28px;position:relative}
+.flow li+li::before{content:"↓";position:absolute;top:-27px;left:50%;transform:translateX(-50%);color:var(--goldd);font:800 22px/26px 'Baloo 2',sans-serif}
+.snap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:14px 0}
+.box.calc{background:#fff;border:1.5px solid var(--line);border-left:6px solid var(--gold)}
+.box.calc .fig{margin:10px 0}
+.cards2>.fig{margin:0}
+
+
+/* chapter 9 extras */
+.snap .tbl-wrap table{font-size:15.5px}
+.snap .box.calc{margin:0}
+.box.calc .big{margin:6px 0 0}
+.ans .fig{margin:6px 0 10px}
+.chem{white-space:normal}
+
+/* chapter 3 extras: hero picture, tools, flowcharts */
+.hero-pic img{width:100%;height:auto;max-width:440px;display:block;margin:0 auto;border-radius:18px;border:3px solid var(--gold);box-shadow:0 18px 40px -20px rgba(0,0,0,.7)}
+.tool{background:#fff;border:2px solid var(--navy);border-radius:16px;padding:14px 16px;margin:18px 0}
+.tool>h4:first-child{margin:0 0 4px;font-size:19px}
+.tool .hint{font-size:15px;color:var(--muted);margin:0 0 10px}
+.tool input[type=range]{display:block;width:100%;accent-color:#0E2148;margin:6px 0 2px}
+.tool label{font-weight:600;font-size:16px}
+.tool svg{width:100%;height:auto;display:block}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.seg button,.tbtn{font:600 15.5px 'Mukta',sans-serif;padding:6px 14px;border-radius:999px;border:1.5px solid var(--line);background:#FBFCFF;color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.tbtn.solid{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.readout{background:var(--goldt);border:1.5px solid var(--gold);border-radius:12px;padding:8px 12px;font-weight:600;margin-top:10px}
+.readout b{font:800 19px 'Baloo 2',sans-serif}
+.tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center}
+.row-in{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:6px 0}
+.row-in input[type=number]{width:110px;font:600 17px 'Mukta',sans-serif;padding:5px 8px;border:1.5px solid var(--line);border-radius:10px}
+.bar{height:22px;border-radius:8px;background:#EEF2F9;overflow:hidden;margin:4px 0 8px}
+.bar i{display:block;height:100%;border-radius:8px}
+.tree{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.tree>div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}
+.tree h4{margin:0 0 8px;text-align:center;background:var(--navy);color:#fff;border-radius:10px;padding:6px}
+.tree .lvl{border-left:3px solid var(--gold);padding-left:10px;margin:8px 0}
+.tree .lvl b{display:block}
+.tree .lvl span{font-size:15px;color:var(--muted)}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.cards3 .fig{margin:0;display:flex;flex-direction:column}
+.cards3 .fig figcaption{font-size:14.5px}
+.cards3 .fig p{font-size:15px;margin:6px 0 0;line-height:1.45}
+.who{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px;margin:0}
+.who .clue{font:700 19px 'Baloo 2',sans-serif;color:var(--navy);min-height:3em;margin:4px 0 10px}
+.who .opts{margin-bottom:8px}
+.yes{color:var(--green);font-weight:700}.no{color:var(--redd);font-weight:700}
+@media (max-width:760px){
+  .tool-grid,.tree{grid-template-columns:1fr}
+  .cards3{grid-template-columns:1fr 1fr}
+  .hero-pic{order:-1;margin:0 0 -8px}
+  .hero-pic img{max-width:340px}
+}
+@media print{.hero-pic{order:0!important;margin:0!important}.hero-pic img{max-width:200px}.fig img{max-height:240px!important}.cards3 .fig img,.cards2 .fig img{max-height:200px!important}.duo{grid-template-columns:1fr 1fr!important}.ideas{gap:6px}.cards3{grid-template-columns:repeat(3,1fr)}.tree{grid-template-columns:1fr 1fr}.hero-in{grid-template-columns:1fr 200px}}
+
+/* chapter 11 extras */
+.hero h1{font-size:clamp(36px,6vw,60px)}
+hr.soft{border:0;border-top:1px dashed var(--line);margin:14px 0}
+.bead-found{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.bead-found span{display:inline-flex;gap:3px;padding:4px 7px;border:1.5px solid var(--line);border-radius:999px;background:#FBFCFF}
+.bead-found i{width:14px;height:14px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,.25)}
+.sci-photo{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:start}
+.sci-photo img{width:110px;height:auto;border-radius:12px;border:2px solid var(--gold);background:#fff}
+.sci-photo p{margin:0}
+.ans .fig{background:#fff}
+.cards2>.idea,.cards3>.idea{margin:0}
+.tool input[type=date]{font:600 16px 'Mukta',sans-serif;padding:5px 8px;border:1.5px solid var(--line);border-radius:10px}
+@media (max-width:760px){.sci-photo{grid-template-columns:84px 1fr}.sci-photo img{width:84px}.cards3{grid-template-columns:1fr}}
+@media print{.sci-photo img{width:80px}}
+.sec-num.long{font-size:15px;letter-spacing:-.3px}
+@media print{.cards3{grid-template-columns:repeat(3,1fr)!important}.cards3 .fig img,.cards2 .fig img{max-height:160px!important}}
+.vl{background:linear-gradient(135deg,#0E2148,#3730A3 60%,#7C3AED);border-radius:22px;padding:18px;color:#fff;box-shadow:0 14px 34px -18px rgba(14,33,72,.6)}
+.vl-head{display:flex;align-items:center;gap:12px;margin:2px 4px 12px}
+.vl-head .play{flex:none;width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:20px}
+.vl-head h2{color:#fff;font-size:clamp(22px,4vw,28px)}
+.vl-head p{margin:0;color:#CBD6EE;font-size:16px;line-height:1.3}
+.vl video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#000}
+.vl-ch{display:flex;flex-wrap:wrap;gap:8px;margin:12px 2px 2px}
+.vl-ch button{border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:5px 12px;font:600 15px 'Mukta',sans-serif;cursor:pointer}
+.vl-ch button b{color:var(--gold);font-weight:700;margin-right:4px}
+.vl-ch button.on,.vl-ch button:hover{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.vl-ch button.on b,.vl-ch button:hover b{color:var(--navy)}
+.vl-foot{margin:10px 4px 0;font-size:15px;color:#CBD6EE}
+@media(max-width:600px){.vl{padding:12px;border-radius:18px}.vl-ch{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}.vl-ch button{flex:none}}
+.vl-foot a{color:var(--gold)}
+.vl{background:linear-gradient(135deg,#0E2148,#3730A3 60%,#7C3AED);border-radius:22px;padding:18px;color:#fff;box-shadow:0 14px 34px -18px rgba(14,33,72,.6)}
+.vl-head{display:flex;align-items:center;gap:12px;margin:2px 4px 12px}
+.vl-head .play{flex:none;width:46px;height:46px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:20px}
+.vl-head h2{color:#fff;font-size:clamp(22px,4vw,28px)}
+.vl-head p{margin:0;color:#CBD6EE;font-size:16px;line-height:1.3}
+.vl video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#000}
+.vl-ch{display:flex;flex-wrap:wrap;gap:8px;margin:12px 2px 2px}
+.vl-ch button{border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:5px 12px;font:600 15px 'Mukta',sans-serif;cursor:pointer}
+.vl-ch button b{color:var(--gold);font-weight:700;margin-right:4px}
+.vl-ch button.on,.vl-ch button:hover{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.vl-ch button.on b,.vl-ch button:hover b{color:var(--navy)}
+.vl-foot{margin:10px 4px 0;font-size:15px;color:#CBD6EE}
+@media(max-width:600px){.vl{padding:12px;border-radius:18px}.vl-ch{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}.vl-ch button{flex:none}}
+.vl-foot a{color:var(--gold)}
+</style>
+<style>
+.pyq .qnum{flex:none}
+.yr{display:inline-block;background:var(--navy);color:var(--gold);font:700 13px/1.2 'Mukta',sans-serif;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.pyq details.qa summary{flex-wrap:wrap;row-gap:4px}
+.pyq{margin:6px 0}
+.score2{font-weight:700;color:var(--navy)}
+.stepper{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.stepper .st{border:1.5px solid var(--line);border-radius:12px;padding:6px;text-align:center;background:#FBFCFF;opacity:.55}
+.stepper .st.past{opacity:.85}
+.stepper .st.now{opacity:1;border-color:var(--gold);background:var(--goldt);box-shadow:0 0 0 2px var(--gold)}
+.stepper .em{display:block;font-size:24px;line-height:1.2}
+.stepper .nm{font-size:13.5px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:600 15.5px 'Mukta',sans-serif;padding:7px 14px;border-radius:12px;border:1.5px solid var(--navy2);background:#fff;color:var(--navy);cursor:pointer}
+.chip.ok{background:#E3F4EA;border-color:var(--green);color:#1F5A38}
+.chip.shake{animation:shk .35s}
+@keyframes shk{0%,100%{transform:none}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+#who .opts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fig.wide img{max-width:760px;margin:0 auto}
+@media (max-width:760px){.stepper{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.pyq{display:block!important}.yr{background:none;color:var(--navy);border:1px solid var(--navy)}}
+</style>
+<style>
+/* chapter 14 probability */
+#bag-svg{max-width:300px;margin:0 auto}
+#spin-svg{max-width:300px;margin:0 auto}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.12;font-size:.86em;margin:0 2px}
+.fr>span{display:block;padding:0 3px}
+.fr>span:first-child{border-bottom:1.6px solid currentColor}
+.formula .fr{font-size:.92em}
+.big .fr{font-size:.82em}
+.ebar{text-decoration:overline;text-decoration-thickness:2px}
+.quote{margin:0 0 16px;padding:12px 18px;border-left:5px solid var(--gold);background:#fff;border-radius:0 12px 12px 0;font-style:italic;color:var(--navy2)}
+.quote span{display:block;font-style:normal;color:var(--muted);font-size:15px;text-align:right}
+.sci-photo .fig img{width:110px}
+.snap{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.snap .big{font-size:18px}
+.tool select.sel{font:600 16px 'Mukta',sans-serif;padding:5px 8px;border:1.5px solid var(--line);border-radius:10px;background:#fff;max-width:100%}
+.deck{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:4px;margin:6px 0 4px}
+.pc{background:#fff;border:1.5px solid #9AA6BD;border-radius:6px;aspect-ratio:5/7;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;color:#1D2433;transition:opacity .2s,transform .2s}
+.pc b{font:800 15px 'Baloo 2',sans-serif;color:inherit}
+.pc i{font-style:normal;font-size:17px}
+.pc.red{color:#C0392B}
+.pc.off{opacity:.18}
+.pc:not(.off){border-color:var(--gold);background:#FFFBEF}
+.pc.pick{transform:scale(1.18);box-shadow:0 0 0 3px #2A4A86;opacity:1;z-index:1;position:relative}
+.bag-ctl{display:flex;flex-wrap:wrap;gap:8px 16px;margin:4px 0 8px}
+.bag-c{display:flex;align-items:center;gap:6px}
+.bag-c i{width:16px;height:16px;border-radius:50%;display:inline-block}
+.bag-c span{min-width:3.4em;font-weight:600}
+.bag-c b{min-width:1.4em;text-align:center;font:800 18px 'Baloo 2',sans-serif}
+.bag-c .tbtn{padding:2px 12px;font-size:18px;line-height:1.2}
+.bag-row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:600}
+.bag-row i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.dgrid{font-size:14.5px}
+.dgrid th,.dgrid td{text-align:center;padding:6px 4px}
+.dgrid th.g{background:#6B7280}
+.dgrid th.b{background:#2A4A86;width:44px}
+.dgrid th.corner{font-size:12px;font-weight:600;background:var(--navy);white-space:nowrap}
+.dgrid td{transition:background .2s;white-space:nowrap;border-left:1px solid var(--line)}
+.dgrid tr:nth-child(even) td{background:#fff}
+.dgrid td.on,.dgrid tr:nth-child(even) td.on{background:#FFE6A3;color:#6B4A00;font-weight:700}
+.numgrid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin:8px 0}
+.numgrid span{text-align:center;font-size:13.5px;padding:3px 0;border-radius:6px;background:#F4F7FC;color:#5B6475}
+.numgrid span.on{background:var(--gold);color:var(--navy);font-weight:700}
+.row-in input[type=number]{width:80px}
+.coin3d{width:96px;height:96px;border-radius:50%;margin:0 auto;display:grid;place-items:center;font:800 42px 'Baloo 2',sans-serif;color:var(--navy);background:radial-gradient(circle at 35% 35%,#FFE7A6,#E3B23C 60%,#8A6510);border:3px solid #8A6510;box-shadow:0 6px 14px -6px rgba(0,0,0,.5)}
+.coin3d.tail{background:radial-gradient(circle at 35% 35%,#E9EEF8,#9AA6BD 60%,#56647F);border-color:#56647F}
+.coin3d.flip{animation:flip .6s}
+@keyframes flip{0%{transform:rotateY(0) translateY(0)}50%{transform:rotateY(540deg) translateY(-26px)}100%{transform:rotateY(1080deg) translateY(0)}}
+.big-formula div{font-size:22px}
+@media (max-width:760px){
+  .deck{gap:2px}
+  .pc{border-radius:4px;border-width:1px}
+  .pc b{font-size:11px}.pc i{font-size:12px}
+  .dgrid{font-size:12px}
+  .dgrid th,.dgrid td{padding:5px 2px}
+  .dgrid th.corner{font-size:10px;white-space:normal}
+  .numgrid span{font-size:12px}
+  .big-formula div{font-size:17px}
+  .sci-photo .fig img{width:84px}
+}
+@media (prefers-reduced-motion:reduce){.coin3d.flip{animation:none}}
+@media print{.dgrid td{font-size:10pt}}
+</style>
+<style>
+/* chapter 13 statistics */
+.hero .pitch b,.hero .pitch i{color:var(--gold)}
+p.calc.big{font:700 20px 'Baloo 2',sans-serif;color:var(--navy);background:var(--goldt);border:1.5px solid var(--gold);border-radius:12px;padding:10px 14px}
+.starbar .gmenu{display:none}
+.gmenu.out{display:flex;margin:0 0 14px}
+.gmenu.out a{color:var(--navy);border-color:var(--line);background:#fff}
+.tcap{font:700 15px 'Mukta',sans-serif;color:var(--goldd);margin:14px 0 -8px}
+details.qa summary>span:last-child{min-width:0;flex:1}
+.pyq details.qa summary>span:last-child{flex:1 1 100%}
+details.qa summary .tbl-wrap{margin:8px 0 2px;font-weight:400}
+tr.tot td{background:var(--goldt)!important;font-weight:700;color:var(--navy);border-top:2px solid var(--gold)}
+table.horiz th:first-child,table.horiz td:first-child{text-align:left;white-space:nowrap}
+table.horiz td,table.horiz th{white-space:nowrap}
+.cards3 .idea p{font-size:16px}
+.proof .formula{margin:8px 0 0}
+.stp{display:inline-flex;align-items:center;gap:6px}
+.stp b{min-width:1.8em;text-align:center}
+.tbtn.mini{padding:0 9px;font-size:16px;line-height:1.5}
+.mini-lab{font-size:13.5px;color:var(--muted);margin-left:6px}
+#mo-btns{gap:4px 8px}
+.row-in label{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}
+.row-in input[type=number]{width:96px}
+/* arcade */
+.starbar{position:sticky;top:6px;z-index:5;background:var(--navy);color:#fff;border-radius:16px;padding:10px 14px;margin:0 0 16px;box-shadow:0 10px 24px -14px rgba(14,33,72,.7)}
+.starbar>div:first-child{font:700 18px 'Baloo 2',sans-serif}
+.starbar b{color:var(--gold);font-size:24px;display:inline-block}
+.starbar b.pop{animation:pop .5s}
+@keyframes pop{50%{transform:scale(1.6)}}
+.starbar .bar{background:#24407A;height:10px;margin:6px 0 8px}
+.badge{display:inline-block;margin-left:8px;background:var(--gold);color:var(--navy);border-radius:999px;padding:1px 10px;font:700 14px 'Mukta',sans-serif}
+.gmenu{display:flex;flex-wrap:wrap;gap:6px}
+.gmenu a{color:#fff;text-decoration:none;font-size:14px;border:1px solid #4D6BA8;border-radius:999px;padding:2px 10px}
+.game{background:#fff;border:2px solid var(--navy);border-radius:18px;padding:14px 16px;margin:18px 0;scroll-margin-top:110px;box-shadow:0 8px 0 -2px var(--gold)}
+.game>h3{margin:0 0 4px}
+.game .hint{font-size:15.5px;color:var(--muted);margin:0 0 8px}
+.game svg{width:100%;height:auto;display:block}
+.game .clue{font:700 18px 'Baloo 2',sans-serif;color:var(--navy);margin:4px 0 8px}
+.bignum{font:800 26px 'Baloo 2',sans-serif;min-width:1.6em;text-align:center;color:var(--redd)}
+#ss-svg.level{background:#E7F6EC;border-radius:12px}
+.game input[type=range]{width:100%;accent-color:#E3B23C}
+.opts.three{grid-template-columns:repeat(3,1fr)}
+.mem{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:6px 0 10px}
+.mcard{position:relative;min-height:86px;border-radius:12px;border:2px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer;padding:6px;font:600 14px/1.25 'Mukta',sans-serif;transition:transform .25s}
+.mcard .face{display:none}
+.mcard .back{font:800 30px 'Baloo 2',sans-serif;color:var(--gold)}
+.mcard.up,.mcard.done{background:#fff;color:var(--ink);transform:rotateY(180deg) scaleX(-1)}
+.mcard.up .face,.mcard.done .face{display:block}
+.mcard.up .back,.mcard.done .back{display:none}
+.mcard .face.sym{font:800 22px 'Baloo 2',sans-serif;color:var(--navy)}
+.mcard.done{border-color:var(--green);background:#E7F6EC}
+.case{background:#FBF7EC;border:1.5px dashed var(--goldd);border-radius:12px;padding:10px 12px}
+.case-tag{display:inline-block;background:var(--navy);color:var(--gold);font:700 13px 'Mukta',sans-serif;border-radius:6px;padding:2px 8px;margin-bottom:6px}
+.speed-top{display:flex;gap:16px;align-items:center}
+.timer{width:58px;height:58px;border-radius:50%;border:4px solid var(--gold);display:grid;place-items:center;font:800 22px 'Baloo 2',sans-serif;color:var(--navy)}
+.timer.low{border-color:var(--red);color:var(--redd);animation:pop 1s infinite}
+.game.flash-ok{box-shadow:0 0 0 4px var(--green)}
+.game.flash-bad{box-shadow:0 0 0 4px var(--red)}
+.slots{display:flex;flex-wrap:wrap;gap:6px;min-height:46px;background:#F4F7FC;border-radius:12px;padding:8px;margin:6px 0 10px}
+.slot{min-width:34px;height:32px;border-bottom:3px solid #B9CBEA;display:grid;place-items:center;font:700 17px 'Baloo 2',sans-serif;color:var(--navy);padding:0 4px}
+.slot.ok{border-color:var(--green)}
+.chip:disabled{opacity:.35;cursor:default}
+input.rung{width:84px;font:600 16px 'Mukta',sans-serif;padding:3px 6px;border:1.5px solid var(--line);border-radius:8px;text-align:center}
+input.rung.good{border-color:var(--green);background:#E7F6EC}
+input.rung.bad{border-color:var(--red);background:var(--redt)}
+@media (max-width:760px){.mem{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.mcard{min-height:78px;font-size:12px;padding:4px}.mcard .face.sym{font-size:18px}.opts.three{grid-template-columns:repeat(3,1fr)}.starbar>div:first-child{font-size:16px}.game{padding:12px}}
+@media (max-width:420px){.mcard{font-size:11px}}
+@media print{.tcap{margin-top:8px}tr.tot td{background:#fff!important}}
+</style>
+<style>
+/* chapter 12 surface areas and volumes */
+.kit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.kcard{background:#fff;border:1px solid var(--line);border-top:5px solid var(--gold);border-radius:14px;padding:10px 12px;text-align:center}
+.kcard svg{width:100%;max-width:130px;height:auto;display:block;margin:0 auto}
+.kcard svg text{font-family:'Mukta',sans-serif;fill:#0E2148;font-weight:700}
+.kcard h4{margin:4px 0 2px}
+.kcard p{margin:0;font:600 16px/1.55 'Mukta',sans-serif;color:var(--navy)}
+.kcard small{font-weight:400;color:var(--muted);font-size:13.5px}
+.fig.tiny img{max-width:200px}
+.proof .duo{align-items:start}
+.proof .duo .fig{margin:0}
+#sb-svg,#hu-svg{max-width:360px;margin:0 auto;background:linear-gradient(#F4F8FD,#fff);border-radius:12px}
+#sb-svg .vis,#hu-svg .vis{fill:#FFD978;stroke:#0E2148;stroke-width:2;stroke-linejoin:round}
+#sb-svg .vis2,#hu-svg .vis2{fill:#E8A93A;stroke:#0E2148;stroke-width:1.6;stroke-dasharray:5 3}
+#sb-svg .hid,#hu-svg .hid{fill:rgba(217,83,79,.14);stroke:#D9534F;stroke-width:2.4;stroke-dasharray:7 5}
+#sb-svg .wat{fill:#5DB7F0;stroke:#0E2148;stroke-width:2;stroke-linejoin:round}
+#sb-svg .air{fill:#fff;stroke:#0E2148;stroke-width:2}
+#sb-svg .ol{fill:#F2F6FB;stroke:#0E2148;stroke-width:2;stroke-linejoin:round}
+#sb-svg .ol2{fill:none;stroke:#0E2148;stroke-width:2;stroke-linejoin:round}
+#sb-svg .olh{fill:none;stroke:#7C8AA5;stroke-width:1.5;stroke-dasharray:4 4}
+.dg .lab,svg .lab{font:600 13px 'Mukta',sans-serif;fill:#0E2148}
+.sb-grid{align-items:start}
+.sb-title{font-size:16px;margin:0 0 8px}
+.sb-mode{margin:10px 0 0;justify-content:center}
+.sb-out ul{margin:2px 0 8px}
+.sb-out p{margin:4px 0}
+.sb-out .sb-hid{color:var(--redd);font-weight:500;font-size:15.5px}
+.sb-out .sb-total{font:700 19px 'Baloo 2',sans-serif;color:var(--navy)}
+.sb-out .sb-total b{color:var(--goldd)}
+#sh-svg{max-width:320px;margin:0 auto}
+.melt-row{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:start}
+.melt-row>div>b{display:block;margin-bottom:4px}
+.melt-arrow{font:800 30px 'Baloo 2',sans-serif;color:var(--goldd);align-self:center}
+.mt-in{display:flex!important;align-items:center;gap:6px;margin:6px 0;font-size:15.5px}
+.mt-in input{width:90px;font:600 16px 'Mukta',sans-serif;padding:4px 8px;border:1.5px solid var(--line);border-radius:10px}
+.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip.ok{background:#E3F4EA!important;border-color:var(--green)!important;color:#1F5A38!important}
+.de-lines{flex-direction:column;align-items:stretch}
+.de-lines .chip{text-align:left}
+.mcard .face{font-size:13.5px}
+.cards3 .idea h4{font-size:17px}
+@media (max-width:760px){
+  .kit{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kcard p{font-size:15px}
+  .melt-row{grid-template-columns:1fr}
+  .proof .duo .fig img{max-height:240px;width:auto;max-width:100%;margin:0 auto}
+  .melt-arrow{transform:rotate(90deg);justify-self:center}
+}
+@media print{.kit{grid-template-columns:repeat(3,1fr)}.kcard,.proof{break-inside:avoid}.fig.tiny img{max-height:180px!important}}
+.flow li:last-child b{color:var(--gold)}
+
+/* chapter 11 areas related to circles */
+#ex-svg,#ck-svg,#gz-svg,#sl-svg,#dz-svg,#nm-svg,#gs-svg{max-width:320px;margin:0 auto}
+.kcard p .fr{font-size:.8em}
+.tbl-c .fr{font-size:.85em}
+.cards2 .flow{width:100%}
+.tool .mini-lab input{vertical-align:middle;margin-right:4px}
+#ex-mode,#gz-mode{justify-content:center}
+.sb-out ul{padding-left:1.1em}
+.yr{white-space:normal}
+.pyq .qnum{flex:0 1 auto;min-width:0}
+@media (max-width:760px){#nm-opts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<style>
+/* chapter 10 circles */
+#tx-svg{max-width:360px;margin:0 auto}
+#qd-svg,#ic-svg,#an-svg,#pa-svg,#ls-svg,#tc-svg{max-width:330px;margin:0 auto}
+#tx-mode{justify-content:center}
+#pb-done{margin:6px 0 10px}
+#pb-done li{font-size:16px}
+.chip:disabled{opacity:.55;cursor:default}
+.figrow .fig img{max-height:220px;width:auto;max-width:100%;margin:0 auto}
+@media (max-width:760px){#ls-opts{grid-template-columns:1fr}}
+@media print{.figrow{grid-template-columns:repeat(3,1fr)}}
+</style>
+<style>
+/* class 8 chapter 8 matter */
+.hero-pic img{border-radius:18px}
+.mk{display:inline-block;background:#E7F6EC;color:#185C34;border:1px solid #2E7D4F;border-radius:6px;font:700 12.5px/1.4 'Mukta',sans-serif;padding:0 6px;margin-left:4px;vertical-align:middle}
+#pv-svg,#el-svg,#fs-svg{max-width:360px;margin:0 auto}
+#mx-svg{max-width:260px;margin:0 auto}
+#mo-svg{max-width:420px;margin:0 auto 8px}
+#pv-svg text,#mo-svg text,#el-svg text,#fs-svg text,#mx-svg text{font-family:'Mukta',sans-serif}
+.jig{animation:jig 2.4s ease-in-out infinite}
+@keyframes jig{0%,100%{transform:translate(0,0)}25%{transform:translate(1.5px,-1px)}50%{transform:translate(-1px,1.5px)}75%{transform:translate(1px,1px)}}
+.bub{animation:bub 1.8s linear infinite}
+@keyframes bub{0%{transform:translateY(0);opacity:1}100%{transform:translateY(-34px);opacity:0}}
+#pv-seg button,#mx-seg button{font-size:14.5px;padding:5px 11px}
+.fig.plain{margin:0}
+.duo>.fig{margin:0}
+.cards2>.fig{display:flex;flex-direction:column;justify-content:space-between}
+.mcard .face{font-size:13px}
+.qa .ans .fig{max-width:260px}
+.bank-intro{background:var(--bluet);border-radius:10px;padding:8px 12px;font-size:16px}
+.chip span{vertical-align:middle}
+@media (prefers-reduced-motion:reduce){.jig,.bub{animation:none}}
+@media (max-width:760px){.mem{grid-template-columns:repeat(4,minmax(0,1fr))}.mcard .face{font-size:11.5px}}
+@media print{.mk{border-color:#2E7D4F}#water .cards2 .fig img,#ironsulfur .cards2 .fig img{max-height:300px!important}}
+</style>
+<style>
+/* class 8 chapter 3 health: colourful section themes */
+.t-sun{--c:#F59E0B;--cg:#F97316;--cd:#9A4A05;--ct:#FFF4DC;--cl:#FBD38D}
+.t-violet{--c:#7C5CD6;--cg:#C054D6;--cd:#4B2E99;--ct:#F3EEFF;--cl:#D6C8F7}
+.t-leaf{--c:#2E9E5B;--cg:#8BC34A;--cd:#1D6B3C;--ct:#EAF8EE;--cl:#B7E2C4}
+.t-sky{--c:#1E88E5;--cg:#26C6DA;--cd:#0D4F8B;--ct:#E7F3FD;--cl:#B5D8F7}
+.t-coral{--c:#E8574A;--cg:#F59E42;--cd:#9C2A20;--ct:#FFEEEA;--cl:#F8C3BB}
+.t-rose{--c:#D6407A;--cg:#F27BA8;--cd:#8E1F4D;--ct:#FDEBF2;--cl:#F4BCD2}
+.t-teal{--c:#0F9D8F;--cg:#3CC3D0;--cd:#0A5F57;--ct:#E3F7F5;--cl:#A8E3DC}
+.t-indigo{--c:#3949AB;--cg:#8E24AA;--cd:#222D7A;--ct:#ECEEFB;--cl:#C3C9EF}
+.t-navy{--c:#0E2148;--cg:#2A4A86;--cd:#0E2148;--ct:#EEF3FB;--cl:#C9D6EC}
+
+/* hero */
+.hero{background:radial-gradient(90% 120% at 90% 10%,#20B39A 0,transparent 60%),radial-gradient(80% 110% at 0% 100%,#7C5CD6 0,transparent 55%),linear-gradient(135deg,#0B5E6B,#0E2148)}
+.hero h1{font-size:clamp(34px,5.6vw,58px)}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#FFD25E,#FF8A5B);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ecg-hero{display:block;width:100%;max-width:440px;height:44px;margin:0 0 8px}
+.ecg-hero path{stroke-dasharray:900;stroke-dashoffset:900;animation:ecg 3.2s ease-in-out infinite}
+@keyframes ecg{0%{stroke-dashoffset:900}45%{stroke-dashoffset:0}100%{stroke-dashoffset:0}}
+
+/* colourful contents */
+.toc ol{gap:6px 14px}
+.toc a{border:0;border-radius:12px;padding:6px 8px;background:var(--ct);align-items:center}
+.toc a span{background:linear-gradient(120deg,var(--c),var(--cg));color:#fff;border-radius:8px;padding:0 6px;font-size:14px;min-width:3.2em;text-align:center}
+.toc a:hover{outline:2px solid var(--cl)}
+
+/* themed section cards */
+main>section.th{position:relative;background:linear-gradient(180deg,var(--ct) 0,#fff 300px);border:2px solid var(--cl);border-radius:24px;padding:20px 16px 12px;box-shadow:0 14px 30px -24px var(--cd)}
+main>section.th::before{content:attr(data-emoji);position:absolute;right:10px;top:78px;font-size:96px;line-height:1;opacity:.09;pointer-events:none}
+.th>.sec-head{background:linear-gradient(115deg,var(--c),var(--cg));margin:-20px -16px 18px;padding:14px 16px;border-radius:22px 22px 0 0;position:relative;overflow:hidden}
+.th>.sec-head::after{content:"";position:absolute;right:-10px;top:-10px;bottom:-10px;width:45%;background-image:radial-gradient(rgba(255,255,255,.28) 2px,transparent 2.6px);background-size:14px 14px;pointer-events:none}
+.th.pat-wave>.sec-head::after{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.16) 0 8px,transparent 8px 18px)}
+.th.pat-ring>.sec-head::after{background-image:radial-gradient(circle at 80% 50%,rgba(255,255,255,.22) 0 22px,transparent 23px 34px,rgba(255,255,255,.14) 35px 44px,transparent 45px)}
+.th>.sec-head h2{color:#fff;text-shadow:0 1px 0 rgba(0,0,0,.12);position:relative;z-index:1}
+.th .sec-num{border-color:#fff;color:var(--cd);background:#fff;box-shadow:0 4px 0 rgba(0,0,0,.12);position:relative;z-index:1}
+.th .sec-num::after{background:var(--cg);border-color:#fff}
+.th h3{color:var(--cd);display:flex;gap:10px;align-items:stretch}
+.th h3::before{content:"";flex:none;width:6px;border-radius:3px;background:linear-gradient(var(--c),var(--cg))}
+.th h4{color:var(--cd)}
+.th b,.th strong{color:var(--cd)}
+.th .term{color:var(--cd);background:linear-gradient(transparent 60%,var(--cl) 0)}
+.th .box.key{background:#fff;border-left:6px solid var(--c);box-shadow:0 6px 18px -14px var(--cd)}
+.th .box.think{background:var(--ct);border:1.5px dashed var(--c)}
+.th .box.wow{background:linear-gradient(135deg,var(--cd),#0E2148);color:#F3F6FC}
+.th .box.wow b,.th .box.wow h4{color:#FFD25E}
+.th .tool{border:2px solid var(--c);border-top-width:7px;box-shadow:0 8px 0 -3px var(--cl)}
+.th .tool>h4{color:var(--cd)}
+.th .seg button.on{background:var(--cd);border-color:var(--cd)}
+.th .tbtn.solid{background:var(--c);border-color:var(--c);color:#fff}
+.th .readout{background:var(--ct);border-color:var(--c)}
+.th th{background:var(--cd)}
+.th .tbl-wrap{border-color:var(--cl)}
+.th tr:nth-child(even) td{background:var(--ct)}
+.th .fig{border-color:var(--cl)}
+.th .idea{border-left-color:var(--c)}
+.th input[type=range]{accent-color:var(--c)}
+
+/* themed bottom sections */
+#bank>.sec-head,#quiz>.sec-head,#answers>.sec-head,#exam>.sec-head,#map>.sec-head,#arcade>.sec-head{border-radius:18px;padding:10px 14px;background:var(--ct)}
+#bank .qa summary::before,#answers .qa summary::before{background:var(--cl);color:var(--cd)}
+
+/* ECG divider */
+.ecg{height:34px;margin:-18px 0 22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 34'%3E%3Cpath d='M0 17h60l6-10 6 22 8-30 7 26 5-8h108' fill='none' stroke='%23E8574A' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' opacity='.55'/%3E%3C/svg%3E") center/200px 34px repeat-x}
+
+/* aspects of health cards */
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.tri>div{border-radius:16px;padding:12px;color:#fff;box-shadow:0 10px 20px -16px #000}
+.tri>div h4{color:#fff;margin:0 0 4px;font-size:19px}
+.tri>div p{margin:0;font-size:15.5px}
+.tri .ph{background:linear-gradient(135deg,#F59E0B,#F97316)}
+.tri .me{background:linear-gradient(135deg,#7C5CD6,#C054D6)}
+.tri .so{background:linear-gradient(135deg,#0F9D8F,#3CC3D0)}
+
+/* habits picture grid */
+.habits{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:12px 0}
+.habits figure{margin:0;background:#fff;border-radius:14px;padding:6px;text-align:center;border:2px solid var(--cl)}
+.habits img{width:100%;height:96px;object-fit:contain}
+.habits figcaption{font:700 14px/1.2 'Mukta',sans-serif;color:var(--cd);margin-top:4px}
+.dolist{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.dolist>div{border-radius:14px;padding:10px 14px}
+.dolist .do{background:#E7F6EC;border:2px solid #7CCB98}
+.dolist .dont{background:#FFEDEA;border:2px solid #F3A79D}
+.dolist h4{margin:0 0 4px}
+.dolist .do h4{color:#1D6B3C}.dolist .dont h4{color:#9C2A20}
+.dolist ul{margin:0}
+
+/* disease cards */
+.dgroup{display:flex;align-items:center;gap:8px;margin:18px 0 8px;font:800 18px 'Baloo 2',sans-serif;color:#fff;padding:6px 14px;border-radius:999px;width:fit-content}
+.dgroup.air{background:linear-gradient(90deg,#1E88E5,#26C6DA)}
+.dgroup.water{background:linear-gradient(90deg,#0F9D8F,#3CC3D0)}
+.dgroup.insect{background:linear-gradient(90deg,#E8574A,#F59E42)}
+.dcards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.dcard{display:grid;grid-template-columns:84px 1fr;gap:10px;background:#fff;border:2px solid #E3E8F2;border-radius:16px;padding:10px;break-inside:avoid}
+.dcard.air{border-color:#B5D8F7}.dcard.water{border-color:#A8E3DC}.dcard.insect{border-color:#F8C3BB}
+.dcard img{width:84px;height:96px;object-fit:contain;background:#F7FAF4;border-radius:10px}
+.dcard h4{margin:0 0 2px;font-size:18px}
+.dcard .chips{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 4px}
+.chip{display:inline-block;border-radius:999px;padding:0 8px;font:700 13px/1.6 'Mukta',sans-serif}
+.chip.v{background:#EDE7FF;color:#4B2E99}.chip.b{background:#E3F2FD;color:#0D4F8B}.chip.p{background:#FFF1D6;color:#8A5300}.chip.w{background:#FDE7EF;color:#8E1F4D}.chip.o{background:#EEF2F7;color:#3B4A63}
+.dcard p{margin:0;font-size:14.5px;line-height:1.45}
+.dcard p+p{margin-top:3px}
+
+/* people grid for spread lab */
+.ppl{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;max-width:380px;margin:8px auto}
+.ppl span{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-size:15px;background:#E8F5E9;transition:background .25s}
+.ppl span.i{background:#FFCDD2}.ppl span.r{background:#E3F2FD}.ppl span.v{background:#EDE7FF}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;justify-content:center;font-size:14px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+.sw{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}
+.sw label{display:flex;align-items:center;gap:6px;background:#fff;border:1.5px solid var(--cl);border-radius:999px;padding:3px 12px;font:600 15px 'Mukta',sans-serif;cursor:pointer}
+.sw input{accent-color:var(--c);width:18px;height:18px}
+.meter{height:16px;border-radius:999px;background:#EEF2F7;overflow:hidden}
+.meter i{display:block;height:100%;border-radius:999px;transition:width .35s,background .35s}
+.mrow{display:grid;grid-template-columns:90px 1fr 44px;gap:8px;align-items:center;margin:6px 0;font-weight:700;font-size:15px}
+.slid{display:grid;gap:4px;margin:6px 0}
+.slid label{display:flex;justify-content:space-between;font-weight:600;font-size:15.5px}
+#im-svg,#dg-svg{width:100%;max-width:440px;margin:0 auto;display:block}
+#aq-svg{width:100%;max-width:360px;margin:0 auto;display:block}
+.aqi-scale{display:grid;grid-template-columns:repeat(6,1fr);gap:2px;font-size:12px;text-align:center;margin-top:6px}
+.aqi-scale div{padding:3px 0;border-radius:6px;color:#fff;font-weight:700}
+.wash{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:8px 0}
+.wash div{border:2px solid var(--cl);border-radius:12px;padding:6px 4px;text-align:center;font-size:13.5px;line-height:1.25;background:#fff;color:#8A93A6;transition:all .25s}
+.wash div span{display:block;font-size:24px}
+.wash div.on{border-color:var(--c);background:var(--ct);color:var(--cd);font-weight:700;transform:scale(1.04)}
+.wash div.done{border-color:#7CCB98;color:#1D6B3C}
+.bigtime{font:800 44px 'Baloo 2',sans-serif;color:var(--cd);text-align:center;line-height:1}
+.sci-row{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:center;background:#fff;border:2px solid var(--cl);border-radius:16px;padding:12px;margin:14px 0}
+.sci-row img{width:110px;height:auto;border-radius:12px}
+.sci-row h4{margin:0 0 4px}
+.sci-row p{margin:0}
+.steps4{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:12px 0}
+.steps4>div{background:#fff;border-radius:14px;padding:10px 12px;border-top:5px solid var(--c)}
+.steps4>div:nth-child(2){border-top-color:var(--cg)}
+.steps4>div:nth-child(3){border-top-color:#F59E0B}
+.steps4>div:nth-child(4){border-top-color:#2E9E5B}
+.steps4 h4{margin:0 0 2px}
+.steps4 p{margin:0;font-size:15.5px}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.vs>div{border-radius:16px;padding:12px 14px;color:#fff}
+.vs>div h4{color:#fff;margin:0 0 4px}
+.vs>div b{color:#fff}
+.vs ul{margin:0}
+.vs .a{background:linear-gradient(135deg,#E8574A,#F59E42)}
+.vs .b2{background:linear-gradient(135deg,#7C5CD6,#3949AB)}
+.vs .s1{background:linear-gradient(135deg,#1E88E5,#26C6DA)}
+.vs .s2{background:linear-gradient(135deg,#D6407A,#F27BA8)}
+.pic-mid{display:flex;justify-content:center;margin-bottom:8px}
+.pic-mid img{width:120px;height:120px;object-fit:contain;background:#fff;border-radius:50%;border:5px solid var(--c);padding:6px}
+.tool svg text,.game svg text{font-family:'Mukta',sans-serif}
+.game{box-shadow:0 8px 0 -2px var(--gc,#E3B23C)}
+#arcade .game:nth-of-type(8n+1){--gc:#F59E0B;border-color:#9A4A05}
+#arcade .game:nth-of-type(8n+2){--gc:#7C5CD6;border-color:#4B2E99}
+#arcade .game:nth-of-type(8n+3){--gc:#2E9E5B;border-color:#1D6B3C}
+#arcade .game:nth-of-type(8n+4){--gc:#1E88E5;border-color:#0D4F8B}
+#arcade .game:nth-of-type(8n+5){--gc:#E8574A;border-color:#9C2A20}
+#arcade .game:nth-of-type(8n+6){--gc:#D6407A;border-color:#8E1F4D}
+#arcade .game:nth-of-type(8n+7){--gc:#0F9D8F;border-color:#0A5F57}
+#arcade .game:nth-of-type(8n+8){--gc:#3949AB;border-color:#222D7A}
+.labs-menu a{background:#fff!important}
+@media (max-width:760px){
+  main>section.th{padding:18px 12px 10px;border-radius:20px}
+  .th>.sec-head{margin:-18px -12px 16px;padding:12px;border-radius:18px 18px 0 0}
+  main>section.th::before{font-size:72px}
+  .tri,.dolist,.vs,.dcards{grid-template-columns:1fr}
+  .habits{grid-template-columns:repeat(3,1fr)}
+  .habits img{height:80px}
+  .wash{grid-template-columns:repeat(2,1fr)}
+  .steps4{grid-template-columns:1fr}
+  .sci-row{grid-template-columns:84px 1fr}
+  .sci-row img{width:84px}
+  .toc a span{font-size:13px}
+}
+@media print{
+  main>section.th{box-shadow:none;break-inside:auto}
+  main>section.th::before{display:none}
+  .ecg-hero path{animation:none;stroke-dashoffset:0}
+  .habits{grid-template-columns:repeat(5,1fr)!important}
+  .dcards,.tri,.dolist,.vs{grid-template-columns:repeat(2,1fr)!important}
+  .tri{grid-template-columns:repeat(3,1fr)!important}
+}
+@media (prefers-reduced-motion:reduce){.ecg-hero path{animation:none;stroke-dashoffset:0}}
+
+.ab-row{display:grid;grid-template-columns:minmax(0,220px) 1fr;gap:12px;align-items:center;margin:8px 0}
+#ab-svg{width:100%;display:block}
+.ab-info{background:#fff;border:1.5px solid var(--cl);border-radius:12px;padding:8px 12px;font-size:16px;line-height:1.6}
+@media (max-width:480px){.ab-row{grid-template-columns:1fr}#ab-svg{max-width:220px;margin:0 auto}}
+.wb-row{display:grid;grid-template-columns:minmax(0,210px) 1fr;gap:12px;align-items:center;margin:8px 0}
+#wb-svg{width:100%;display:block}
+@media (max-width:480px){.wb-row{grid-template-columns:1fr}#wb-svg{max-width:230px;margin:0 auto}}
+@media print{.hero{background:#fff!important}.ecg-hero path{stroke:#E8574A}.hero h1 em{background:none;color:#E8574A}}
+</style>
+<style>
+/* class 10 chapter 9 light */
+.hero{background:radial-gradient(70% 90% at 92% 20%,rgba(255,210,94,.38) 0,transparent 60%),radial-gradient(80% 110% at 0% 100%,#1E88E5 0,transparent 55%),linear-gradient(135deg,#0B3C6B,#0E2148 60%,#2A1460)}
+.hero h1{font-size:clamp(34px,5.6vw,58px)}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#FFD25E,#FF8A5B);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-art svg{width:100%;max-width:430px;display:block;margin:0 auto}
+.hray path{stroke-dasharray:14 8;animation:hflow 1.4s linear infinite}
+@keyframes hflow{to{stroke-dashoffset:-44}}
+@media (prefers-reduced-motion:reduce){.hray path{animation:none}}
+.cards3 .mini{background:#fff;border:2px solid var(--cl,#D5DDEB);border-radius:16px;padding:10px 12px}
+.mini .em{font-size:28px;line-height:1}
+.mini h4{margin:4px 0 2px;font-size:18px}
+.mini p{margin:0;font-size:15.5px;line-height:1.45}
+.act{position:relative;background:linear-gradient(135deg,#FFFDF5,#FFF6E0);border:2px dashed #F59E0B;border-radius:18px;padding:14px 16px 12px;margin:18px 0}
+.act h4{margin:0 0 6px;font-size:19px;color:#7A3E00!important;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.act h4 span{background:linear-gradient(90deg,#F59E0B,#F97316);color:#fff;font:700 13.5px/1.6 'Mukta',sans-serif;border-radius:999px;padding:0 10px}
+.act ol,.act ul{margin-bottom:6px}
+.act p:last-child{margin-bottom:0}
+.warn{background:#FFEDEA;border-radius:10px;padding:6px 10px;color:#9C2A20;font-weight:600;font-size:15.5px}
+.legend2{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.legend2 li{background:#fff;border:1.5px solid var(--cl,#D5DDEB);border-radius:12px;padding:8px 12px;margin:0;font-size:16px;line-height:1.45}
+.rules{display:grid;gap:12px;margin:14px 0}
+.rule{margin:0;position:relative;background:#fff;border:2px solid var(--cl,#D5DDEB);border-radius:16px;padding:10px 10px 10px 46px;display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:center}
+.rule svg{width:100%;height:auto;display:block;background:#FBFCFF;border-radius:10px}
+.rule figcaption{grid-column:1/-1;font-size:16px;line-height:1.45}
+.rn{position:absolute;left:10px;top:10px;width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--c,#0E2148),var(--cg,#2A4A86));color:#fff;font:800 15px/28px 'Baloo 2',sans-serif;text-align:center}
+.rdgrid{display:grid;grid-template-columns:1fr;gap:12px;margin:14px 0}
+.rdgrid .fig svg.rd,.cards2 .fig svg.rd{max-width:600px;margin:0 auto}
+.rdgrid .fig,.cards2 .fig{margin:0;position:relative}
+.fig .ctag{position:absolute;top:8px;left:8px;background:linear-gradient(90deg,var(--c,#0E2148),var(--cg,#2A4A86));color:#fff;font:700 13px/1.6 'Mukta',sans-serif;border-radius:999px;padding:0 9px;z-index:1}
+svg.rd{background:#FFFEFB;border-radius:10px}
+.uses{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:14px 0}
+.uses>div{background:#fff;border:2px solid var(--cl,#D5DDEB);border-radius:16px;padding:10px 12px;line-height:1.35}
+.uses span{font-size:30px;display:block;line-height:1.1}
+.uses>div>b{display:block;font-size:16.5px;margin:2px 0}
+.uses p{margin:0;font-size:15px;color:var(--ink)}
+.solve-row{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:6px 0}
+.solve-row label{display:flex;align-items:center;gap:6px;font-weight:700}
+.solve-row input{width:92px;font:600 16px 'Mukta',sans-serif;padding:5px 8px;border:1.5px solid var(--line);border-radius:10px}
+.small{font-size:14.5px}
+.readout p{margin:0 0 4px}
+.readout .ok{color:#1D6B3C}.readout .bad{color:#9C2A20}
+.speedbars{display:grid;gap:6px;background:#fff;border:2px solid var(--cl,#D5DDEB);border-radius:14px;padding:10px 12px}
+.speedbars h4{margin:0 0 2px;font-size:16px}
+.sp-row{display:grid;grid-template-columns:86px 1fr 70px;gap:8px;align-items:center;font-size:14.5px;font-weight:600}
+.sp-row .meter i{background:linear-gradient(90deg,#D6407A,#F27BA8)}
+.mindmap{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0;position:relative}
+.mm-core{grid-column:1/-1;justify-self:center;background:linear-gradient(135deg,#FFD25E,#FF8A5B);color:#0E2148;font:800 24px 'Baloo 2',sans-serif;border-radius:999px;padding:6px 28px;box-shadow:0 8px 20px -12px #9A4A05}
+.mm-b{border-radius:16px;padding:12px 14px;color:#fff}
+.mm-b h4{color:#fff!important;margin:0 0 4px}
+.mm-b ul{margin:0;padding-left:1.1em;font-size:15.5px}
+.mm-b.refl{background:linear-gradient(135deg,#1E88E5,#26C6DA)}
+.mm-b.refr{background:linear-gradient(135deg,#7C5CD6,#C054D6)}
+.mm-b.lens{background:linear-gradient(135deg,#E8574A,#F59E42)}
+.gq{font:700 18px 'Baloo 2',sans-serif;color:var(--navy);min-height:1.4em;margin:6px 0 8px}
+.opts.two{grid-template-columns:1fr 1fr}
+.game .opts{margin-bottom:6px}
+.stars-total{display:inline-block;background:var(--goldt);border:1.5px solid var(--gold);border-radius:999px;padding:0 10px;font-weight:700}
+#arcade .tool{border-color:#F59E0B}
+#pyq>.sec-head,#practice>.sec-head,#cbse>.sec-head,#quiz>.sec-head,#answers>.sec-head,#map>.sec-head{border-radius:18px;padding:10px 14px;background:var(--ct)}
+#arcade>.sec-head{border-radius:18px;padding:10px 14px;background:var(--ct)}
+#practice .qa summary::before,#answers .qa summary::before,#pyq .qa summary::before{background:var(--cl);color:var(--cd)}
+.pyq details.qa summary>span:last-child{flex:1 1 100%}
+.yr{white-space:normal}
+.pyq .qnum{flex:0 1 auto;min-width:0}
+.ans .fig{max-width:none}
+.ans .cards2 .fig{margin:0}
+#rf-svg svg,#sn-svg svg{max-width:480px;margin:0 auto;display:block}
+@media (max-width:760px){
+  .rdgrid{grid-template-columns:1fr}
+  .rule{padding:40px 8px 8px;grid-template-columns:1fr 1fr}
+  .mindmap{grid-template-columns:1fr}
+  .cards3{grid-template-columns:1fr}
+  .sp-row{grid-template-columns:70px 1fr 62px;font-size:13.5px}
+}
+@media print{
+  .rdgrid{grid-template-columns:1fr 1fr}
+  .rule{grid-template-columns:1fr 1fr}
+  .act{break-inside:avoid}
+  .rule,.uses>div,.mm-b{break-inside:avoid}
+  .fig svg.dg.rd{max-height:250px}
+  .hero{background:#fff!important}
+  .hero h1 em{-webkit-text-fill-color:#0E2148;color:#0E2148;background:none}
+  .hero-art svg{max-width:200px}
+  .hero-art svg rect,.hero-art{background:#0E2148;border-radius:14px}
+}
+.fig.narrow>svg.dg{max-width:500px;margin:0 auto}
+.cards2:has(svg.rd){grid-template-columns:1fr}
+.readout:empty{display:none}
+
+</style>
+<!-- Vercel Web Analytics: counts visitors (see Vercel dashboard > Analytics) -->
+<style>
+.blindspot{display:flex;justify-content:space-between;align-items:center;max-width:340px;margin:10px auto;padding:22px 26px;background:#fff;border:2px solid #E2E8F0;border-radius:12px;font:800 30px/1 'Mukta',sans-serif;color:#0E2148}
+.bs-dot{width:22px;height:22px;border-radius:50%;background:#E53935;display:inline-block}
+.see-row{display:grid;grid-template-columns:180px 1fr;gap:14px;align-items:start;margin-top:10px}
+.see-card{background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px;text-align:center}
+.see-card>span{display:block;font-size:13px;color:var(--muted);margin-top:6px}
+.see-txt{font:800 22px/1.25 'Baloo 2',sans-serif;color:#0E2148;transition:filter .25s;min-height:84px;display:grid;place-items:center}
+.see-txt small{font:600 13px 'Mukta',sans-serif}
+.see-txt.chart{font:800 20px/1.25 'Mukta',monospace;letter-spacing:4px}
+@media (max-width:600px){.see-row{grid-template-columns:1fr}}
+.spectrum-bar{display:grid;grid-template-columns:repeat(7,1fr);border-radius:12px;overflow:hidden;margin:10px 0 4px;box-shadow:0 6px 18px -10px rgba(0,0,0,.5)}
+.spectrum-bar span{color:#fff;text-align:center;font:800 18px/2.2 'Baloo 2',sans-serif}
+.center-txt{text-align:center;font-size:15px}
+#tw-c{width:100%;height:auto;display:block;border-radius:12px}
+.fig.narrow .dg{max-width:560px;margin:0 auto}
+.duo .fig{margin:8px 0}
+</style>
+
+<style>
+/* class 10 shared extras */
+.center-txt{text-align:center;font-size:15.5px}
+.fig.narrow .dg{max-width:560px;margin:0 auto}
+.duo .fig{margin:8px 0}
+.gnum{display:inline-block;background:#0E2148;color:#fff;border-radius:999px;padding:0 10px;font:700 13px/1.7 'Mukta',sans-serif;margin-right:6px;vertical-align:middle}
+.bignum{display:inline-block;font:800 34px/1.2 'Baloo 2',sans-serif;color:#0E2148;margin:4px 0}
+.gq{font-size:17px;text-align:center;min-height:30px}
+.gtime{font-weight:800;color:#9C2A20}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chips .chip{text-align:left;font:600 14.5px/1.4 'Mukta',sans-serif;cursor:pointer}
+.row-in{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0}
+.row-in label{display:flex;gap:6px;align-items:center;font-weight:700}
+.row-in input[type=number]{width:120px;font:700 16px 'Mukta',sans-serif;padding:6px 8px;border:2px solid #C9D6EC;border-radius:10px}
+.tool .seg{flex-wrap:wrap}
+.steps>li{margin-bottom:6px}
+.mk{white-space:nowrap}
+.formula + .formula{margin-top:8px}
+</style>
+<style>
+#ft-svg .dg,#vn-svg .dg{max-width:560px;margin:0 auto;display:block}
+#mt-svg .dg{max-width:340px;margin:0 auto;display:block}
+.opts .opt[data-p]{text-align:center}
+
+.eq-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-weight:700}
+.eq-row input[type=number]{width:80px}
+.gs-viz{overflow-x:auto;margin:10px 0;padding-bottom:4px}
+.gs-row{display:flex;gap:4px;margin:4px 0}
+.gs-cell{min-width:46px;flex:0 0 auto;text-align:center;padding:5px 6px;border-radius:8px;font:700 14px 'Mukta',sans-serif}
+.gs-cell.f{background:#DCEBFF;color:#1E4E8C}.gs-cell.b{background:#FFE6C7;color:#9A4F00}.gs-cell.s{background:#DFF5E6;color:#1F6B3A}
+.row-in input[type=text]{width:120px;font:700 16px 'Mukta',sans-serif;padding:6px 8px;border:2px solid #C9D6EC;border-radius:10px}
+.row-in select.sel{max-width:calc(100vw - 110px)}
+</style>
+
+<style>
+.ans ol.stp{display:block!important;margin:4px 0 8px;padding-left:22px;list-style:decimal}.ans ol.stp li{display:list-item!important;margin:4px 0;width:auto}.ans .sj{background:#FFF7E0;border-left:4px solid #E3B23C;border-radius:8px;padding:8px 10px;margin:8px 0}.ans figure.svg{margin:10px 0;text-align:center}.ans figure.svg svg{max-width:100%;height:auto}.ans figure.svg figcaption{font-size:.85em;color:#5B6475;margin-top:4px}.ans .fin{background:#E7F5EC;border-radius:8px;padding:6px 10px;margin:8px 0}.ans .warn{color:#7A1F1F;font-weight:500;background:#FDECEC;border-left:4px solid #D9534F;border-radius:8px;padding:6px 10px;margin:8px 0}
+ol.stp{display:block!important;margin:4px 0 8px;padding-left:22px;list-style:decimal}ol.stp li{display:list-item!important;margin:4px 0;width:auto}.fig img{max-height:420px;width:auto;max-width:100%;height:auto;margin:0 auto;display:block}.gq svg.dg{display:block;margin:.4rem auto;max-width:100%;height:auto}figure.fig svg.dg{max-width:100%;height:auto}.fig-row{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;align-items:flex-end}.fig-row .fig{flex:1 1 200px;margin:.4rem 0}
+</style>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<!-- SEO:START (made by tools/seo.mjs, do not edit by hand) -->
+<link rel="canonical" href="https://www.mtclassesmotihari.com/notes/class8-maths-baudhayana-pythagoras-theorem.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta property="og:url" content="https://www.mtclassesmotihari.com/notes/class8-maths-baudhayana-pythagoras-theorem.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MT Classes Motihari">
+<meta property="og:locale" content="en_IN">
+<meta property="og:image" content="https://www.mtclassesmotihari.com/assets/img/logo-512.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="The Baudhayana-Pythagoras Theorem | Class 8 Maths Part 2 Chapter 2 Notes (NCERT Ganita Prakash), Doubling a Square, Root 2, a2 + b2 = c2, Pythagorean Triples, NCERT Solutions | MT Classes Motihari">
+<meta name="twitter:description" content="Class 8 Maths (NCERT Ganita Prakash Part 2, 2026-27) Chapter 2, The Baudhayana-Pythagoras Theorem: easy notes on doubling and halving a square, the hypotenuse of an isosceles right triangle, why root 2 never ends, the proof of a2 + b2 = c2, Baudhayana (Pythagorean) triples, Fermat's Last Theorem and the Lilavati lotus problem, with 3 labs, 3 games, practice, a quiz and detailed step-by-step NCERT solutions.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","@id":"https://www.mtclassesmotihari.com/notes/class8-maths-baudhayana-pythagoras-theorem.html#notes","name":"The Baudhayana–Pythagoras Theorem: Class 8 Maths notes","headline":"The Baudhayana-Pythagoras Theorem | Class 8 Maths Part 2 Chapter 2 Notes (NCERT Ganita Prakash), Doubling a Square, Root 2, a2 + b2 = c2, Pythagorean Triples, NCERT Solutions | MT Classes Motihari","description":"Class 8 Maths (NCERT Ganita Prakash Part 2, 2026-27) Chapter 2, The Baudhayana-Pythagoras Theorem: easy notes on doubling and halving a square, the hypotenuse of an isosceles right triangle, why root 2 never ends, the proof of a2 + b2 = c2, Baudhayana (Pythagorean) triples, Fermat's Last Theorem and the Lilavati lotus problem, with 3 labs, 3 games, practice, a quiz and detailed step-by-step NCERT solutions.","url":"https://www.mtclassesmotihari.com/notes/class8-maths-baudhayana-pythagoras-theorem.html","learningResourceType":["Notes","Interactive resource","Practice questions"],"educationalLevel":"Class 8","educationalAlignment":{"@type":"AlignmentObject","alignmentType":"educationalSubject","educationalFramework":"CBSE / NCERT","targetName":"Maths, NCERT Ganita Prakash (Part 1 & 2)"},"about":{"@type":"Thing","name":"The Baudhayana–Pythagoras Theorem"},"teaches":"The Baudhayana–Pythagoras Theorem","isBasedOn":{"@type":"Book","name":"NCERT Ganita Prakash (Part 1 & 2)","publisher":{"@type":"Organization","name":"NCERT"}},"inLanguage":"en","isAccessibleForFree":true,"audience":{"@type":"EducationalAudience","educationalRole":"student"},"provider":{"@id":"https://www.mtclassesmotihari.com/#organization"},"publisher":{"@id":"https://www.mtclassesmotihari.com/#organization"},"encoding":{"@type":"MediaObject","contentUrl":"https://www.mtclassesmotihari.com/notes/class8-maths-baudhayana-pythagoras-theorem.pdf","encodingFormat":"application/pdf"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.mtclassesmotihari.com/"},{"@type":"ListItem","position":2,"name":"Notes","item":"https://www.mtclassesmotihari.com/notes.html"},{"@type":"ListItem","position":3,"name":"Class 8 Maths: The Baudhayana–Pythagoras Theorem","item":"https://www.mtclassesmotihari.com/notes/class8-maths-baudhayana-pythagoras-theorem.html"}]}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<header class="hero"><div class="hero-in"><div>
+<a class="brand" href="/"><span class="mono">MT</span>MT Classes, Motihari</a>
+<h1>The Baudhāyana-<em>Pythagoras</em> Theorem</h1>
+<p class="sub">Class 8 Maths (Ganita Prakash Part 2), Chapter 2 · NCERT 2026-27 · complete chapter notes</p>
+<p class="pitch">How do you make a square with <b>double</b> the area? Baudhāyana answered this in his <b>Śulba-Sūtra (c. 800 BCE)</b> and went on to discover the most famous rule in geometry: <b>a² + b² = c²</b>. Learn doubling and halving squares, the hypotenuse of an isosceles right triangle, why <b>√2</b> never ends, the proof of the theorem by cutting and rearranging squares, <b>Baudhāyana triples</b>, Fermat's Last Theorem and Bhāskarāchārya's lotus problem. Included: a <b>squares-on-the-sides lab</b>, a <b>square root squeezer</b>, a <b>triple factory</b>, 3 games, practice, a quiz and <b>detailed step-by-step NCERT solutions</b>.</p>
+<div class="btns"><a class="btn solid" href="#start">Start reading</a><a class="btn ghost" href="#lab-sq">📐 a² + b² lab</a><a class="btn ghost" href="#lab-root">√ Squeezer</a><a class="btn ghost" href="#lab-trip">🏭 Triple factory</a><a class="btn ghost" href="#arcade">🎮 Games</a><a class="btn ghost" href="#answers">NCERT solutions</a><button class="btn ghost" type="button" data-print>Print or save as PDF</button></div>
+<a class="back no-print" href="/notes.html">← All notes</a>
+</div><div class="hero-art">
+<svg class="anim" viewBox="0 0 420 300" role="img" aria-label="Right triangle 3, 4, 5 with squares of area 9, 16 and 25 on its sides" font-family="Mukta,sans-serif">
+<path d="M48 108h72v72h-72Z" fill="#FF9C8A"/><path d="M120 180h96v96h-96Z" fill="#7FD1FF"/>
+<path d="M120 108L216 180L288 84L192 12Z" fill="#FFD25E"><animate attributeName="fill-opacity" values=".5;1;.5" dur="3s" repeatCount="indefinite"/></path>
+<path d="M120 108L216 180H120Z" fill="#1B2B5A" stroke="#fff" stroke-width="3"/>
+<g font-weight="800" text-anchor="middle" fill="#0E2148" font-size="22"><text x="84" y="152">9</text><text x="168" y="236">16</text><text x="204" y="104">25</text></g>
+<g font-weight="800" fill="#fff" font-size="14" text-anchor="middle"><text x="132" y="150">3</text><text x="160" y="174">4</text></g>
+<text x="330" y="250" font-size="26" font-weight="800" fill="#FFD25E" text-anchor="middle">a² + b² = c²</text>
+</svg></div></div></header>
+<main>
+<nav class="toc" aria-label="Chapter contents">
+<h2>In this chapter</h2>
+<ol>
+<li><a class="t-sun" href="#start"><span>2.1</span>Doubling a square</a></li>
+<li><a class="t-leaf" href="#half"><span>2.2</span>Halving a square</a></li>
+<li><a class="t-sky" href="#iso"><span>2.3</span>Isosceles right triangle and √2</a></li>
+<li><a class="t-indigo no-print" href="#lab-root"><span>√</span>Square Root Squeezer</a></li>
+<li><a class="t-coral" href="#combine"><span>2.4</span>Combining two different squares (the proof)</a></li>
+<li><a class="t-indigo no-print" href="#lab-sq"><span>📐</span>Squares-on-the-Sides Lab</a></li>
+<li><a class="t-violet" href="#triples"><span>2.5</span>Baudhāyana triples</a></li>
+<li><a class="t-coral no-print" href="#lab-trip"><span>🏭</span>Triple Factory</a></li>
+<li><a class="t-teal" href="#fermat"><span>2.6</span>Fermat's Last Theorem</a></li>
+<li><a class="t-rose" href="#apply"><span>2.7</span>Applications: Līlāvatī's lotus</a></li>
+<li><a class="t-navy" href="#map"><span>Map</span>Summary and common mistakes</a></li>
+<li><a class="t-sun no-print" href="#arcade"><span>🎮</span>Baudhāyana Arcade: 3 games</a></li>
+<li><a class="t-teal" href="#practice"><span>A–E</span>Practice questions</a></li>
+<li><a class="t-rose" href="#quiz"><span>Quiz</span>Test yourself (15 questions)</a></li>
+<li><a class="t-violet" href="#answers"><span>NCERT</span>Detailed NCERT solutions</a></li>
+</ol>
+</nav>
+
+<div class="box key"><h4>📌 Chapter snapshot</h4><ul>
+<li>The square on the <b>diagonal</b> of a square has <b>double</b> its area.</li>
+<li>Isosceles right triangle with equal sides a: <b>c² = 2a²</b>, so c = a√2. For a = 1, c = <b>√2 ≈ 1.41421356…</b></li>
+<li>√2 is not a terminating decimal and not a fraction m/n.</li>
+<li><b>Baudhāyana's theorem:</b> in a right triangle with legs a, b and hypotenuse c, <b>a² + b² = c²</b>.</li>
+<li>Whole-number solutions like (3, 4, 5), (5, 12, 13), (8, 15, 17) are <b>Baudhāyana (Pythagorean) triples</b>; (ka, kb, kc) is again a triple.</li>
+<li>xⁿ + yⁿ = zⁿ has no whole-number solution for n &gt; 2: <b>Fermat's Last Theorem</b>, proved by Andrew Wiles in 1994.</li></ul></div>
+
+<section id="start" class="th t-sun pat-ring" data-emoji="⬛">
+<div class="sec-head"><span class="sec-num">2.1</span><h2>Doubling a square</h2></div>
+<p class="lead">Baudhāyana asked: <b>how can we construct a square with double the area of a given square?</b></p>
+<div class="box alert"><h4>⚠️ First guess: double the side?</h4><p>No! Doubling the side gives 2 × 2 = <b>4 times</b> the area. A square of side 3 has area 9; side 6 has area 36.</p></div>
+<div class="box key"><h4>📜 Śulba-Sūtra, Verse 1.9</h4><p>"The diagonal of a square produces a square of double the area of the original square."</p></div>
+<div class="fig-row"><figure class="fig"><img src="img/pythagoras-8/dbl.webp" alt="A square with a dotted square drawn on its diagonal" width="270" height="225" loading="lazy" decoding="async"><figcaption>Draw a square on the diagonal.</figcaption></figure><figure class="fig"><img src="img/pythagoras-8/dbllines.webp" alt="Dotted square on the diagonal with horizontal and vertical lines showing four congruent small triangles" width="210" height="206" loading="lazy" decoding="async"><figcaption>East-west and north-south lines show 4 equal triangles.</figcaption></figure></div>
+<h3>Why does it work?</h3>
+<ol class="stp"><li>The diagonal cuts the original square into <b>2</b> congruent right isosceles triangles.</li><li>Extend the sides of the original square (the east-west and north-south lines). They pass through the corners of the dotted square because a side of the original square bisects the 90° angle of the dotted square: each angle of the small triangles at the dotted corners is 45°.</li><li>The dotted square is now cut into <b>4</b> such triangles.</li><li>All small triangles are congruent (each is half of a square with the same side, two equal legs with a 90° angle between them: SAS).</li><li>So the new area = 4 triangles = 2 × (2 triangles) = <b>double</b>.</li></ol>
+<figure class="fig zoomable"><img src="img/pythagoras-8/seq.webp" alt="Sequence of squares made of 2, 4 and 8 small triangles, each double the area of the previous one" width="585" height="392" loading="lazy" decoding="async"><figcaption>2, 4, 8 triangles: each square doubles the previous one.</figcaption></figure>
+<div class="box wow"><h4>✂️ Activity: doubling with paper</h4><figure class="fig zoomable narrow"><img src="img/pythagoras-8/paper2.webp" alt="Two identical paper squares: square 1 marked into triangles 1 to 4, square 2 cut into triangles 5 to 8" width="540" height="240" loading="lazy" decoding="async"></figure><p>Cut square 2 along both diagonals into 4 triangles (5, 6, 7, 8). Place one on each side of square 1 (hypotenuse on the side). The result is a tilted square with double the area.</p></div>
+</section>
+
+<section id="half" class="th t-leaf pat-wave" data-emoji="✂️">
+<div class="sec-head"><span class="sec-num">2.2</span><h2>Halving a square</h2></div>
+<p class="lead">Reverse the idea: join the <b>midpoints</b> of the sides. The tilted inner square has <b>half</b> the area.</p>
+<ol class="stp"><li>Draw both midlines (east-west and north-south). The big square splits into 4 small squares.</li><li>Each small square is cut by a side of the tilted square into 2 equal triangles: 1 inside, 1 outside.</li><li>So inside = 4 triangles, outside = 4 triangles: the inside is <b>half</b>.</li></ol>
+<div class="box alert"><h4>⚠️ Half the side ≠ half the area</h4><p>A square with half the side has <b>one quarter</b> of the area; 4 such squares fill the original.</p></div>
+<figure class="fig zoomable"><img src="img/pythagoras-8/fold.webp" alt="A square paper and the same paper with its corners folded to the centre forming square PQRS" width="540" height="240" loading="lazy" decoding="async"><figcaption>Fold the four corners to the centre: PQRS has half the area.</figcaption></figure>
+<div class="box think"><h4>🤔 Why is PQRS a square with half the area?</h4><p>Join PR and QS (the creases). They are equal, bisect each other and cross at 90° at the centre O. The 4 triangles POQ, QOR, ROS, SOP are congruent (SAS: legs equal to half the side, 90° between them), so PQ = QR = RS = SP, and each angle of PQRS is 45° + 45° = 90°. Each folded corner flap covers exactly one of these triangles, so the flaps (outside part) equal PQRS: <b>half</b>.</p></div>
+</section>
+
+<section id="iso" class="th t-sky pat-ring" data-emoji="📏">
+<div class="sec-head"><span class="sec-num">2.3</span><h2>Hypotenuse of an isosceles right triangle</h2></div>
+<p class="lead">In a right triangle, the side opposite the right angle is the <b>hypotenuse</b> (the longest side).</p>
+<figure class="fig narrow"><img src="img/pythagoras-8/rest.webp" alt="Unit square PEAR with diagonal RE and square REST on the diagonal" width="270" height="263" loading="lazy" decoding="async"><figcaption>Square REST on the diagonal of the unit square PEAR.</figcaption></figure>
+<ol class="stp"><li>Unit square PEAR has area 1. Its diagonal ER is the hypotenuse c of triangle PER (legs 1, 1).</li><li>Area of REST = 2 × area of PEAR = 2.</li><li>Area of a square = side × side, so c² = 2 and <b>c = √2</b>.</li></ol>
+<div class="box key"><h4>📌 General rule: c² = 2a², c = a√2</h4><p>Example 1: a = 12 → c = √(2 × 144) = √288. 16² = 256, 17² = 289 → <b>16 &lt; c &lt; 17</b>.<br>Example 2: c = √72 → 2a² = 72 → a² = 36 → <b>a = 6</b>.</p></div>
+<h3>How big is √2?</h3>
+<div class="tbl-wrap"><table class="compact"><thead><tr><th>Try</th><th>Square</th><th>So</th></tr></thead><tbody>
+<tr><td>1, 2</td><td>1, 4</td><td>1 &lt; √2 &lt; 2</td></tr>
+<tr><td>1.4, 1.5</td><td>1.96, 2.25</td><td>1.4 &lt; √2 &lt; 1.5</td></tr>
+<tr><td>1.41, 1.42</td><td>1.9881, 2.0164</td><td>1.41 &lt; √2 &lt; 1.42</td></tr>
+<tr><td>1.414, 1.415</td><td>1.999396, 2.002225</td><td>1.414 &lt; √2 &lt; 1.415</td></tr></tbody></table></div>
+<div class="box think"><h4>🤔 Does √2 ever stop?</h4><p><b>Not a terminating decimal:</b> a terminating decimal ends in a non-zero digit, and its square ends in that digit squared (also non-zero, e.g. …4² ends in 6). But 2 = 2.000… has only zeros after the point. Impossible.<br><b>Not a fraction:</b> if √2 = m/n then 2n² = m². In m² every prime appears an even number of times, but in 2n² the prime 2 appears an odd number of times. Impossible! (Euclid, <i>Elements</i>, c. 300 BCE.)<br>So √2 = 1.41421356… goes on forever.</p></div>
+</section>
+
+<section id="lab-root" class="no-print th t-indigo pat-wave" data-emoji="√">
+<div class="sec-head"><span class="sec-num word">Lab 1</span><h2>Square Root Squeezer</h2></div>
+<div class="tool" id="lab-r"><h4>√ Squeeze any square root between closer and closer bounds</h4>
+<label for="r-n">Number N</label><input type="number" id="r-n" value="2" min="1">
+<div class="seg" id="r-quick"><button type="button" data-v="2">2</button><button type="button" data-v="18">18</button><button type="button" data-v="50">50</button><button type="button" data-v="288">288</button><button type="button" data-v="130">130</button><button type="button" data-v="24">24</button></div>
+<div class="readout" id="r-out"></div></div>
+</section>
+
+<section id="combine" class="th t-coral pat-ring" data-emoji="🧩">
+<div class="sec-head"><span class="sec-num">2.4</span><h2>Combining two different squares: the proof</h2></div>
+<p class="lead">Two equal squares combine into the square on the diagonal. What about two squares of <b>different</b> sizes?</p>
+<div class="box key"><h4>📜 Śulba-Sūtra, Verse 1.12</h4><p>"The area of the square produced by the diagonal is the sum of the areas of the squares produced by the two sides."</p></div>
+<figure class="fig zoomable"><img src="img/pythagoras-8/areaab.webp" alt="Two squares of areas A and B combined into a square of area A + B on the hypotenuse of a right triangle" width="623" height="344" loading="lazy" decoding="async"><figcaption>Make a right triangle with the two sides; the square on its hypotenuse has area A + B.</figcaption></figure>
+<p>When the two squares are equal (a = b), the right triangle is half of the square and its hypotenuse is the diagonal: the same as the doubling method of 2.1.</p>
+<h3>Why it works (Verse 2.1)</h3>
+<ol class="stp"><li>Put the squares (sides a &lt; b) side by side.</li><li>Inside the larger square mark a rectangle of width a; its diagonal makes a right triangle with legs a and b.</li><li>Draw three more copies of this right triangle around: T, U (and W, X below).</li><li>T, U, X, W are all congruent (legs a and b with 90° between them: SAS), so all four sides of the new figure equal the hypotenuse c.</li><li>At each corner the angles are x and 90° − x, which add up to 90°; so each corner is 90° and the figure is a <b>square</b>.</li><li>Area of the new square = T + U + V = V + W + X = the two given squares. So <b>c² = a² + b²</b>.</li></ol>
+<div class="fig-row"><figure class="fig zoomable"><img src="img/pythagoras-8/tuv.webp" alt="Baudhayana construction: the two squares joined, right triangles T, U, V, W, X marked" width="593" height="279" loading="lazy" decoding="async"></figure><figure class="fig zoomable"><img src="img/pythagoras-8/angles.webp" alt="Angles x and 90 minus x at the corners of the new four-sided figure" width="285" height="266" loading="lazy" decoding="async"></figure></div>
+<figure class="fig zoomable narrow"><img src="img/pythagoras-8/tuvx.webp" alt="Pieces T, U, V rearranged as V, W, X" width="383" height="141" loading="lazy" decoding="async"><figcaption>T and U move to W and X: same area.</figcaption></figure>
+<div class="box wow"><h4>✂️ Activity: combining two squares with paper</h4><div class="fig-row"><figure class="fig"><img src="img/pythagoras-8/join.webp" alt="Red square of side a joined to a yellow square of side b" width="263" height="162" loading="lazy" decoding="async"><figcaption>1. Join the squares.</figcaption></figure><figure class="fig"><img src="img/pythagoras-8/cuts.webp" alt="Two cuts of length c make three pieces" width="263" height="171" loading="lazy" decoding="async"><figcaption>2. Two cuts of length c.</figcaption></figure><figure class="fig"><img src="img/pythagoras-8/final.webp" alt="Three pieces rearranged into a square of side c" width="263" height="216" loading="lazy" decoding="async"><figcaption>3. Rearrange into a square of side c.</figcaption></figure></div><figure class="fig narrow"><img src="img/pythagoras-8/cover.webp" alt="Pieces covering the square on the hypotenuse of a right triangle with sides a, b, c" width="330" height="345" loading="lazy" decoding="async"><figcaption>The pieces exactly cover the square on the hypotenuse.</figcaption></figure></div>
+<div class="box key"><h4>📌 Baudhāyana's Theorem on right-angled triangles</h4><p>If a right-angled triangle has sides a, b and hypotenuse c, then <b>a² + b² = c²</b>.</p><p>Baudhāyana was the first to state it in this general form. It is also called the <b>Pythagorean theorem</b> after Pythagoras (c. 500 BCE), who lived a couple of hundred years later.</p></div>
+<div class="box calc"><h4>Example: legs 3 cm and 4 cm</h4><ol class="stp"><li>c² = 3² + 4² = 9 + 16 = 25</li><li>c = √25 = <b>5 cm</b> (measure your drawing: about 5 cm ✔)</li></ol></div>
+<div class="box calc"><h4>Example: hypotenuse 13, one leg 5</h4><ol class="stp"><li>b² = c² − a² = 169 − 25 = 144</li><li>b = <b>12</b></li></ol></div>
+<div class="box alert"><h4>⚠️ Which side is c?</h4><p>c is always the side <b>opposite the right angle</b> (the longest). To find a leg, <b>subtract</b>: b² = c² − a².</p></div>
+</section>
+
+<section id="lab-sq" class="no-print th t-indigo pat-wave" data-emoji="📐">
+<div class="sec-head"><span class="sec-num word">Lab 2</span><h2>Squares-on-the-Sides Lab</h2></div>
+<div class="tool" id="lab-p"><h4>📐 Change the legs and watch the areas add up</h4>
+<label for="p-a">Leg a = <b id="p-av">3</b></label><input type="range" id="p-a" min="1" max="24" value="3">
+<label for="p-b">Leg b = <b id="p-bv">4</b></label><input type="range" id="p-b" min="1" max="24" value="4">
+<div class="tool-grid"><div id="p-svg"></div><div class="readout" id="p-out"></div></div><p class="hint">Try 5 &amp; 12, 8 &amp; 15, 6 &amp; 8, 1 &amp; 1.</p></div>
+</section>
+
+<section id="triples" class="th t-violet pat-ring" data-emoji="🔢">
+<div class="sec-head"><span class="sec-num">2.5</span><h2>Right triangles with whole-number sides</h2></div>
+<p class="lead">Baudhāyana (Verse 1.13) listed (3, 4, 5), (5, 12, 13), (8, 15, 17), (7, 24, 25), (12, 35, 37), (15, 36, 39). Whole numbers with <b>a² + b² = c²</b> are called <b>Baudhāyana triples</b> (Pythagorean triples).</p>
+<div class="box calc"><h4>All triples with numbers ≤ 20</h4><p>(3, 4, 5), (6, 8, 10), (5, 12, 13), (9, 12, 15), (8, 15, 17), (12, 16, 20).</p></div>
+<h3>Scaling a triple</h3>
+<ol class="stp"><li>(30, 40, 50): 900 + 1600 = 2500 ✔. (300, 400, 500) ✔ too.</li><li>Claim: (3k, 4k, 5k) is a triple: 9k² + 16k² = 25k² = (5k)² ✔. So there are <b>infinitely many</b> triples.</li><li>In general, if a² + b² = c², then (ka)² + (kb)² = k²(a² + b²) = k²c² = (kc)². So <b>(ka, kb, kc)</b> is a triple: a <b>scaled version</b>.</li><li>Dividing by a common factor f also works: (a/f)² + (b/f)² = c²/f². E.g. (9, 12, 15) ÷ 3 = (3, 4, 5).</li></ol>
+<div class="box key"><h4>📌 Primitive triple</h4><p>A triple with no common factor greater than 1: (3, 4, 5), (5, 12, 13), (8, 15, 17) are primitive (the primitive ones ≤ 20); (9, 12, 15) is not. Every triple is a primitive triple or a scaled version of one.</p></div>
+<h3>Making new triples from odd squares</h3>
+<ol class="stp"><li>1 + 3 + 5 + … + (2n − 1) = n² (sum of the first n odd numbers). So <b>(n − 1)² + (2n − 1) = n²</b>.</li><li>If the n-th odd number 2n − 1 is itself a square, we get a triple.</li><li>9 = 3² is the 5th odd number (n = 5): 4² + 3² = 5² → (3, 4, 5).</li><li>25 = 5² is the 13th odd number (n = 13): 12² + 5² = 13² → (5, 12, 13).</li><li>49 = 7² → n = 25: (7, 24, 25). 81 → n = 41: (9, 40, 41).</li></ol>
+</section>
+
+<section id="lab-trip" class="no-print th t-coral pat-wave" data-emoji="🏭">
+<div class="sec-head"><span class="sec-num word">Lab 3</span><h2>Triple Factory</h2></div>
+<div class="tool" id="lab-t"><h4>🏭 Odd square → primitive triple → scaled triples</h4>
+<label for="t-m">Odd number m = <b id="t-mv">3</b></label><input type="range" id="t-m" min="3" max="25" step="2" value="3">
+<label for="t-k">Scale factor k = <b id="t-kv">1</b></label><input type="range" id="t-k" min="1" max="10" value="1">
+<div class="tool-grid"><div id="t-svg"></div><div class="readout" id="t-out"></div></div></div>
+</section>
+
+<section id="fermat" class="th t-teal pat-ring" data-emoji="🧠">
+<div class="sec-head"><span class="sec-num">2.6</span><h2>A long-standing open problem: Fermat's Last Theorem</h2></div>
+<p>Infinitely many squares are sums of two squares. Fermat (17th century) wondered: can a cube be a sum of two cubes? A 4th power a sum of two 4th powers? He wrote in a book's margin that <b>xⁿ + yⁿ = zⁿ has no solution in natural numbers for n &gt; 2</b>, and "I have found a truly marvellous proof, but the margin is too small to contain it".</p>
+<div class="box wow"><h4>🌟 The 10-year-old who never gave up</h4><p>For over 300 years nobody could prove it. In 1963, 10-year-old <b>Andrew Wiles</b> read about it in a library book and decided to prove it. He finally did, in <b>1994</b>.</p></div>
+</section>
+
+<section id="apply" class="th t-rose pat-wave" data-emoji="🪷">
+<div class="sec-head"><span class="sec-num">2.7</span><h2>Applications: Bhāskarāchārya's lotus</h2></div>
+<figure class="fig narrow"><img src="img/pythagoras-8/lotus.webp" alt="Lotus in a lake: stem x under water and 1 unit above; the tip touches the water 3 units away" width="345" height="240" loading="lazy" decoding="async"><figcaption>From Līlāvatī by Bhāskarāchārya (Bhāskara II).</figcaption></figure>
+<p class="lead">A lotus tip is 1 unit above the water. Swayed by the breeze, it touches the water 3 units away. How deep is the lake?</p>
+<ol class="stp"><li>Let the depth (stem under water) be x. The whole stem is x + 1.</li><li>The upright stem (x), the water line (3) and the bent stem (x + 1) form a right triangle with hypotenuse x + 1.</li><li>3² + x² = (x + 1)² → 9 + x² = x² + 2x + 1.</li><li>9 = 2x + 1 → <b>x = 4</b>. The lake is 4 units deep.</li></ol>
+<figure class="fig"><svg class="dg" viewBox="0 0 300 230" width="300" role="img" aria-label="Lotus stem x under water and 1 above; bent stem x + 1 reaches 3 units away; 9 + x squared = (x + 1) squared gives x = 4" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><rect x="10" y="60" width="280" height="160" fill="#DDEFF2"/><path d="M10 60h280" stroke="#2C7DA0" stroke-width="2"/><path d="M80 220V30" stroke="#2E7D4F" stroke-width="3"/><path d="M80 220L230 60" stroke="#2E7D4F" stroke-width="3" stroke-dasharray="6 4"/><path d="M92 220v-12h-12" fill="none" stroke="#0E2148"/><text x="70" y="145" font-size="14" text-anchor="end" fill="#0E2148" font-weight="700" font-style="italic">x</text><text x="70" y="48" font-size="14" text-anchor="end" fill="#0E2148" font-weight="700">1</text><text x="155" y="78" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">3</text><text x="165" y="150" font-size="14" text-anchor="middle" fill="#B42318" font-weight="700" font-style="italic">x + 1</text><text x="80" y="22" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">🪷</text><text x="150" y="214" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="700">3² + x² = (x + 1)² → x = 4</text></svg></figure>
+</section>
+
+<section id="map" class="t-navy">
+<div class="sec-head"><span class="sec-num word">Map</span><h2>Summary and common mistakes</h2></div>
+<div class="tbl-wrap"><table class="compact"><thead><tr><th>Idea</th><th>Rule</th><th>Example</th></tr></thead><tbody>
+<tr><td>Doubling a square</td><td>square on the diagonal</td><td>side 1 → side √2</td></tr>
+<tr><td>Halving a square</td><td>join midpoints of sides</td><td>area 16 → 8</td></tr>
+<tr><td>Isosceles right triangle</td><td>c² = 2a², c = a√2</td><td>a = 6 → c = √72 ≈ 8.49</td></tr>
+<tr><td>Hypotenuse</td><td>c = √(a² + b²)</td><td>5, 12 → 13</td></tr>
+<tr><td>A leg</td><td>b = √(c² − a²)</td><td>8, 17 → 15</td></tr>
+<tr><td>Triple test</td><td>a² + b² = c²?</td><td>(20, 21, 29) ✔</td></tr>
+<tr><td>Scaling</td><td>(ka, kb, kc)</td><td>(3, 4, 5) → (6, 8, 10)</td></tr>
+<tr><td>Odd-square method</td><td>(n − 1)² + (2n − 1) = n²</td><td>49 → (7, 24, 25)</td></tr></tbody></table></div>
+<div class="box alert"><h4>⚠️ Top 6 mistakes students make</h4><ol>
+<li>Doubling the side to double the area (it gives 4 times).</li>
+<li>Writing c = a + b (3 + 4 = 7). Squares add, not sides: c = 5.</li>
+<li>Adding squares when the hypotenuse is given: for a leg, subtract (17² − 8²).</li>
+<li>Calling any side c. The hypotenuse is opposite the right angle and is the longest side.</li>
+<li>Forgetting the square root at the end (c² = 25 → c = 5, not 25).</li>
+<li>Thinking √2 = 1.414 exactly. It never ends; 1.414 is only an approximation.</li></ol></div>
+</section>
+
+<section id="arcade" class="no-print t-sun">
+<div class="sec-head"><span class="sec-num word">🎮</span><h2>Baudhāyana Arcade: 3 games</h2></div>
+<p class="lead">Play to revise. Every game gives ⭐ stars, saved on this phone. Collect all 15 to become a <b>Baudhāyana Master</b>. <span class="stars-total" id="ga-total"></span></p>
+<div class="tool game" id="g-hy"><h4>📐 Game 1: Missing Side Sprint</h4><p class="hint">Find the hypotenuse or the missing leg. 10 rounds in 90 seconds. <span id="gh-t" class="gtime"></span></p>
+<p class="gq" id="gh-q"></p><div class="opts" id="gh-opts"></div><p class="readout" id="gh-out"></p><button type="button" class="tbtn solid" id="gh-start">Start</button></div>
+<div class="tool game" id="g-tr"><h4>🔢 Game 2: Triple or Not?</h4><p class="hint">Primitive triple, scaled triple, or not a triple at all? 10 rounds.</p>
+<p class="gq" id="gt-q"></p><div class="opts" id="gt-opts"></div><p class="readout" id="gt-out"></p><button type="button" class="tbtn solid" id="gt-start">Start</button></div>
+<div class="tool game" id="g-sq"><h4>√ Game 3: Root Bounds</h4><p class="hint">Between which two whole numbers does the square root lie? 10 rounds.</p>
+<p class="gq" id="gs-q"></p><div class="opts" id="gs-opts"></div><p class="readout" id="gs-out"></p><button type="button" class="tbtn solid" id="gs-start">Start</button></div>
+</section>
+
+<section id="practice" class="t-teal">
+<div class="sec-head"><span class="sec-num word">A–E</span><h2>Practice questions (school exam style)</h2></div>
+<p>Extra questions in the pattern used in school exams: Section A (1 mark), B (2 marks), C (3 marks), D (5 marks) and E (case study). Step marks are shown as <span class="mk">1</span>.</p>
+<h3 class="group-title">Section A: 1 mark</h3>
+<details class="qa"><summary><span class="qnum">A1</span><span>The hypotenuse of a right triangle with legs 6 and 8 is (a) 10 (b) 14 (c) 12 (d) 48</span></summary><div class="ans">√(36 + 64) = √100 = <b>10 (a)</b></div></details>
+<details class="qa"><summary><span class="qnum">A2</span><span>Which is a Baudhāyana triple? (a) (4, 5, 6) (b) (6, 8, 12) (c) (9, 40, 41) (d) (2, 3, 4)</span></summary><div class="ans">81 + 1600 = 1681 = 41² → <b>(c)</b></div></details>
+<details class="qa"><summary><span class="qnum">A3</span><span>The area of a square on the diagonal of a square of area 18 cm² is ___.</span></summary><div class="ans">Double: <b>36 cm²</b></div></details>
+<details class="qa"><summary><span class="qnum">A4</span><span>Assertion (A): √2 cannot be written as a terminating decimal. Reason (R): The square of a terminating decimal ending in a non-zero digit also ends in a non-zero digit.</span></summary><div class="ans"><b>Both true and R explains A.</b></div></details>
+<details class="qa"><summary><span class="qnum">A5</span><span>√50 lies between ___ and ___.</span></summary><div class="ans">7² = 49 &lt; 50 &lt; 64 = 8²: <b>7 and 8</b></div></details>
+<h3 class="group-title">Section B: 2 marks</h3>
+<details class="qa"><summary><span class="qnum">B1</span><span>A 13 m ladder reaches a window 12 m high. How far is its foot from the wall?</span></summary><div class="ans">d² = 13² − 12² = 169 − 144 = 25 <span class="mk">1</span>; d = <b>5 m</b> <span class="mk">1</span></div></details>
+<details class="qa"><summary><span class="qnum">B2</span><span>Is a triangle with sides 7, 24, 25 right-angled? Which angle is 90°?</span></summary><div class="ans">49 + 576 = 625 = 25² <span class="mk">1</span>. Yes; the angle opposite the side 25 is 90° <span class="mk">1</span></div></details>
+<details class="qa"><summary><span class="qnum">B3</span><span>Find the diagonal of a rectangle 9 cm × 40 cm.</span></summary><div class="ans">d² = 81 + 1600 = 1681 <span class="mk">1</span>; d = <b>41 cm</b> <span class="mk">1</span></div></details>
+<h3 class="group-title">Section C: 3 marks</h3>
+<details class="qa"><summary><span class="qnum">C1</span><span>The equal sides of an isosceles right triangle are 7 cm. Find the hypotenuse and bounds with one decimal place.</span></summary><div class="ans">c² = 2 × 49 = 98 <span class="mk">1</span>; 9.8² = 96.04, 9.9² = 98.01 <span class="mk">1</span> → <b>9.8 &lt; c &lt; 9.9 cm</b> <span class="mk">1</span></div></details>
+<details class="qa"><summary><span class="qnum">C2</span><span>Using the odd-square method, find the triple from the odd square 121. Is it primitive?</span></summary><div class="ans">121 = 2n − 1 → n = 61 <span class="mk">1</span>; 60² + 11² = 3600 + 121 = 3721 = 61² → <b>(11, 60, 61)</b> <span class="mk">1</span>; 60 and 61 have no common factor → primitive <span class="mk">1</span></div></details>
+<details class="qa"><summary><span class="qnum">C3</span><span>A rhombus has diagonals 16 cm and 30 cm. Find its perimeter.</span></summary><div class="ans">Halves 8 and 15 at 90° <span class="mk">1</span>; side = √(64 + 225) = 17 cm <span class="mk">1</span>; perimeter = <b>68 cm</b> <span class="mk">1</span></div></details>
+<h3 class="group-title">Section D: 5 marks</h3>
+<details class="qa"><summary><span class="qnum">D1</span><span>(a) Prove that if (a, b, c) is a Baudhāyana triple, so is (ka, kb, kc). (b) Write all triples with c ≤ 20. (c) Which of them are primitive?</span></summary><div class="ans">(a) (ka)² + (kb)² = k²a² + k²b² = k²(a² + b²) <span class="mk">1</span> = k²c² = (kc)² <span class="mk">1</span><br>(b) (3, 4, 5), (6, 8, 10), (5, 12, 13), (9, 12, 15), (8, 15, 17), (12, 16, 20) <span class="mk">2</span><br>(c) <b>(3, 4, 5), (5, 12, 13), (8, 15, 17)</b> <span class="mk">1</span></div></details>
+<details class="qa"><summary><span class="qnum">D2</span><span>A pole broken by the wind: its top touches the ground 8 m from the foot. The standing part is 6 m. (a) Find the broken part. (b) Original height. (c) If instead the tip touched 12 m away and the pole was 18 m tall, at what height did it break?</span></summary><div class="ans">(a) √(6² + 8²) = √100 = <b>10 m</b> <span class="mk">1</span><span class="mk">1</span><br>(b) 6 + 10 = <b>16 m</b> <span class="mk">1</span><br>(c) Let it break at h: h² + 12² = (18 − h)² → 144 = 324 − 36h <span class="mk">1</span> → h = <b>5 m</b> <span class="mk">1</span></div></details>
+<h3 class="group-title">Section E: case study (1 + 1 + 2)</h3>
+<details class="qa"><summary><span class="qnum">E1</span><span>A mason checks a right angle with a rope having knots at equal spacing: 3 spaces, 4 spaces and 5 spaces. (i) Why does this make a right angle? (ii) With 1 space = 50 cm, what are the side lengths? (iii) He wants a bigger frame with a 2.4 m side and a 3.2 m side at right angles. Find the diagonal and check it with a triple.</span></summary><div class="ans">(i) 3² + 4² = 5², so the triangle is right-angled <span class="mk">1</span><br>(ii) <b>1.5 m, 2 m, 2.5 m</b> <span class="mk">1</span><br>(iii) √(5.76 + 10.24) = √16 = <b>4 m</b> <span class="mk">1</span>; (2.4, 3.2, 4) = 0.8 × (3, 4, 5) <span class="mk">1</span></div></details>
+</section>
+
+<section id="quiz" class="t-rose">
+<div class="sec-head"><span class="sec-num word">Quiz</span><h2>Test yourself</h2></div>
+<p>Tap an answer. <span class="score">Score: 0 / 15</span></p>
+<div class="quiz">
+<div class="q"><p>1. Doubling the side of a square makes its area</p><div class="opts"><button type="button" class="opt" data-c>4 times</button><button type="button" class="opt">8 times</button><button type="button" class="opt">2 times</button><button type="button" class="opt">the same</button></div></div>
+<div class="q"><p>2. The square on the diagonal of a square has</p><div class="opts"><button type="button" class="opt" data-c>double the area</button><button type="button" class="opt">4 times the area</button><button type="button" class="opt">half the area</button><button type="button" class="opt">the same area</button></div></div>
+<div class="q"><p>3. Joining the midpoints of the sides of a square gives a square of</p><div class="opts"><button type="button" class="opt">the same area</button><button type="button" class="opt">a quarter of the area</button><button type="button" class="opt">double the area</button><button type="button" class="opt" data-c>half the area</button></div></div>
+<div class="q"><p>4. The hypotenuse of an isosceles right triangle with sides 1, 1 is</p><div class="opts"><button type="button" class="opt">2</button><button type="button" class="opt">1.5</button><button type="button" class="opt" data-c>√2</button><button type="button" class="opt">√3</button></div></div>
+<div class="q"><p>5. √2 lies between</p><div class="opts"><button type="button" class="opt">1.5 and 1.6</button><button type="button" class="opt">1.3 and 1.4</button><button type="button" class="opt" data-c>1.414 and 1.415</button><button type="button" class="opt">1.42 and 1.43</button></div></div>
+<div class="q"><p>6. In a right triangle, the hypotenuse is</p><div class="opts"><button type="button" class="opt">any side</button><button type="button" class="opt">next to the right angle</button><button type="button" class="opt">the shortest side</button><button type="button" class="opt" data-c>opposite the right angle</button></div></div>
+<div class="q"><p>7. Legs 5 cm and 12 cm. Hypotenuse?</p><div class="opts"><button type="button" class="opt" data-c>13 cm</button><button type="button" class="opt">7 cm</button><button type="button" class="opt">17 cm</button><button type="button" class="opt">√60 cm</button></div></div>
+<div class="q"><p>8. Hypotenuse 17, one leg 8. Other leg?</p><div class="opts"><button type="button" class="opt">9</button><button type="button" class="opt" data-c>15</button><button type="button" class="opt">25</button><button type="button" class="opt">√353</button></div></div>
+<div class="q"><p>9. Which is NOT a Baudhāyana triple?</p><div class="opts"><button type="button" class="opt">(12, 16, 20)</button><button type="button" class="opt">(8, 15, 17)</button><button type="button" class="opt">(7, 24, 25)</button><button type="button" class="opt" data-c>(6, 7, 9)</button></div></div>
+<div class="q"><p>10. (9, 12, 15) is</p><div class="opts"><button type="button" class="opt">not a triple</button><button type="button" class="opt">an isosceles triple</button><button type="button" class="opt" data-c>a scaled version of (3, 4, 5)</button><button type="button" class="opt">primitive</button></div></div>
+<div class="q"><p>11. If √2 = m/n then</p><div class="opts"><button type="button" class="opt">2m² = n²</button><button type="button" class="opt">m = 2n</button><button type="button" class="opt">m² + n² = 2</button><button type="button" class="opt" data-c>2n² = m²</button></div></div>
+<div class="q"><p>12. The odd square 49 gives the triple</p><div class="opts"><button type="button" class="opt">(5, 12, 13)</button><button type="button" class="opt">(7, 49, 50)</button><button type="button" class="opt" data-c>(7, 24, 25)</button><button type="button" class="opt">(7, 21, 28)</button></div></div>
+<div class="q"><p>13. Fermat's Last Theorem was proved by</p><div class="opts"><button type="button" class="opt">Fermat himself</button><button type="button" class="opt">Baudhāyana</button><button type="button" class="opt" data-c>Andrew Wiles (1994)</button><button type="button" class="opt">Euclid</button></div></div>
+<div class="q"><p>14. In the lotus problem (1 above water, tip moves 3), the depth is</p><div class="opts"><button type="button" class="opt">3</button><button type="button" class="opt">5</button><button type="button" class="opt">2</button><button type="button" class="opt" data-c>4</button></div></div>
+<div class="q"><p>15. The diagonal of a square of side 5 cm is</p><div class="opts"><button type="button" class="opt" data-c>5√2 ≈ 7.07 cm</button><button type="button" class="opt">25 cm</button><button type="button" class="opt">10 cm</button><button type="button" class="opt">√5 cm</button></div></div>
+</div>
+</section>
+
+<section id="answers" class="t-violet">
+<div class="sec-head"><span class="sec-num word">NCERT</span><h2>Detailed NCERT solutions</h2></div>
+<p>Every question of the chapter, solved step by step, with a 🤔 <b>Samjho</b> box in simple Hinglish, diagrams, the final answer and common mistakes to avoid.</p>
+
+<h3 class="group-title">In-text questions (pages 33–37): doubling and halving</h3>
+<details class="qa"><summary><span class="qnum">1</span><span>If we double each side of a square, will the new square have double the area?</span></summary><div class="ans"><ol class="stp"><li>Side s → area s². Side 2s → area (2s)² = 4s².</li><li>e.g. side 3: area 9; side 6: area 36 = 4 × 9.</li></ol><p class="fin">✅ <b>Answer:</b> <b>No</b>, it has <b>4 times</b> the area.</p></div></details>
+<details class="qa"><summary><span class="qnum">2</span><span>Why does the dotted square on the diagonal have double the area? Why do the extended sides pass through its vertices? Why are all small triangles congruent?</span></summary><div class="ans"><figure class="fig zoomable narrow"><img src="img/pythagoras-8/dbllines.webp" alt="Dotted square on the diagonal with horizontal and vertical lines showing four congruent small triangles" width="210" height="206" loading="lazy" decoding="async"></figure><ol class="stp"><li>The diagonal of a square makes 45° with each side, so each corner of the dotted square (on the diagonal) is split by the original sides into 45° + 45°: the side of the original square <b>bisects</b> that 90° angle.</li><li>In a square, the line bisecting an angle passes through the opposite vertex (it is a diagonal). So the extended sides pass through the vertices of the dotted square.</li><li>Now the original square has 2 small triangles and the dotted square has 4.</li><li>Each small triangle is a right isosceles triangle whose equal sides are half the dotted square's diagonal = side of the original square (equal legs, 90° between them → SAS). So all are congruent.</li></ol><div class="sj"><b>🤔 Samjho:</b> Chhota square = 2 triangle, bada (diagonal wala) square = 4 wahi triangle. Isliye area double.</div><p class="fin">✅ <b>Answer:</b> 4 congruent triangles vs 2, so the area is double.</p></div></details>
+<details class="qa"><summary><span class="qnum">3</span><span>Doubling with paper: place pieces 5, 6, 7, 8 around square 1.</span></summary><div class="ans"><figure class="fig zoomable narrow"><img src="img/pythagoras-8/paper2.webp" alt="Two identical paper squares: square 1 marked into triangles 1 to 4, square 2 cut into triangles 5 to 8" width="540" height="240" loading="lazy" decoding="async"></figure><ol class="stp"><li>Square 2 is cut along both diagonals into 4 right isosceles triangles; each has the side of the square as its hypotenuse.</li><li>Put one triangle on each side of square 1, hypotenuse to side, pointing outward.</li><li>The outer corners make a tilted square whose side is the diagonal of square 1; its area = square 1 + square 2 = double.</li></ol><p class="fin">✅ <b>Answer:</b> a tilted square of double the area.</p></div></details>
+<details class="qa"><summary><span class="qnum">4</span><span>Why is the tilted inner square half of the larger square? Will a square with half the side have half the area?</span></summary><div class="ans"><ol class="stp"><li>Draw the two midlines: 4 small squares, each cut by a side of the tilted square into 2 equal triangles, one inside and one outside. Inside 4 = outside 4 → half.</li><li>Half the side: (s/2)² = s²/4, a <b>quarter</b> of the area. <b>4</b> such squares fill the original.</li></ol><p class="fin">✅ <b>Answer:</b> inside square = 4 of 8 triangles = half; half side gives a quarter (4 fit).</p></div></details>
+<details class="qa"><summary><span class="qnum">5</span><span>Why is PQRS (corners folded to the centre) a square with half the area? Use QS, PR and congruence.</span></summary><div class="ans"><figure class="fig zoomable"><img src="img/pythagoras-8/fold.webp" alt="A square paper and the same paper with its corners folded to the centre forming square PQRS" width="540" height="240" loading="lazy" decoding="async"></figure><ol class="stp"><li>P, Q, R, S are midpoints of the sides. PR and QS join midpoints of opposite sides, so they are equal (= side), cross at the centre O at 90° and OP = OQ = OR = OS = half the side.</li><li>ΔPOQ ≅ ΔQOR ≅ ΔROS ≅ ΔSOP (SAS: two halves and 90°). So PQ = QR = RS = SP.</li><li>Each of these triangles is right isosceles, so its base angles are 45°. Angle at Q = 45° + 45° = 90°; same at P, R, S. So PQRS is a <b>square</b>.</li><li>Each corner flap (outside PQRS) is congruent to one of these inside triangles (it folds exactly onto it). Outside = inside → PQRS is <b>half</b>.</li></ol><p class="fin">✅ <b>Answer:</b> equal sides and 90° angles; flaps cover PQRS exactly, so half.</p></div></details>
+<details class="qa"><summary><span class="qnum">6</span><span>Find the hypotenuse of the isosceles right triangle with sides 1 and 1. What is the value of √2?</span></summary><div class="ans"><figure class="fig narrow"><img src="img/pythagoras-8/rest.webp" alt="Unit square PEAR with diagonal RE and square REST on the diagonal" width="270" height="263" loading="lazy" decoding="async"></figure><ol class="stp"><li>Square on the hypotenuse = double the unit square = 2. c² = 2 → c = √2.</li><li>1.4² = 1.96 &lt; 2 &lt; 2.25 = 1.5²; 1.41² = 1.9881 &lt; 2 &lt; 2.0164 = 1.42²; 1.414² = 1.999396 &lt; 2 &lt; 2.002225 = 1.415².</li></ol><p class="fin">✅ <b>Answer:</b> <b>√2 ≈ 1.41421356…</b> (1.414 &lt; √2 &lt; 1.415)</p></div></details>
+
+<h3 class="group-title">Figure it Out (pages 39–40): isosceles right triangles</h3>
+<details class="qa"><summary><span class="qnum">1</span><span>Two identical squares are each cut along a diagonal (pieces 1, 2, 3, 4). Arrange them into a square of double the area.</span></summary><div class="ans"><figure class="fig zoomable narrow"><img src="img/pythagoras-8/fio39.webp" alt="Two identical squares each cut along a diagonal into triangles 1, 2 and 3, 4" width="318" height="138" loading="lazy" decoding="async"></figure><ol class="stp"><li>Each piece is a right isosceles triangle; its legs are the sides of the original square and its hypotenuse is the diagonal.</li><li>Place the 4 triangles with their right-angle corners meeting at one point, legs touching legs.</li><li>Around the centre: 4 × 90° = 360° ✔. The outside edges are the 4 hypotenuses, forming a square with side = diagonal.</li></ol><figure class="fig"><svg class="dg" viewBox="0 0 220 220" width="220" role="img" aria-label="The four triangles placed with their right-angle corners at the centre make a square of double the area" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><path d="M110 10L210 110L110 210L10 110Z" fill="#E8D9A8" stroke="#0E2148" stroke-width="2"/><path d="M110 10V210M10 110H210" stroke="#0E2148" stroke-width="2"/><text x="85" y="85" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">1</text><text x="140" y="85" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">2</text><text x="85" y="145" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">3</text><text x="140" y="145" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">4</text><path d="M120 110v-10h-10" fill="none" stroke="#0E2148"/></svg></figure><p class="fin">✅ <b>Answer:</b> right angles at the centre, hypotenuses outside: a square of double area.</p></div></details>
+<details class="qa"><summary><span class="qnum">2</span><span>Equal sides (i) 3 (ii) 4 (iii) 6 (iv) 8 (v) 9: find the hypotenuse and bounds with one decimal place.</span></summary><div class="ans"><ol class="stp"><li>Use c² = 2a².</li><li>(i) c² = 18: 4.2² = 17.64, 4.3² = 18.49 → <b>4.2 &lt; c &lt; 4.3</b> (c = √18 ≈ 4.24)</li><li>(ii) c² = 32: 5.6² = 31.36, 5.7² = 32.49 → <b>5.6 &lt; c &lt; 5.7</b> (≈ 5.66)</li><li>(iii) c² = 72: 8.4² = 70.56, 8.5² = 72.25 → <b>8.4 &lt; c &lt; 8.5</b> (≈ 8.49)</li><li>(iv) c² = 128: 11.3² = 127.69, 11.4² = 129.96 → <b>11.3 &lt; c &lt; 11.4</b> (≈ 11.31)</li><li>(v) c² = 162: 12.7² = 161.29, 12.8² = 163.84 → <b>12.7 &lt; c &lt; 12.8</b> (≈ 12.73)</li></ol><div class="sj"><b>🤔 Samjho:</b> Pehle whole numbers ke beech dhoondo (√18: 4 aur 5 ke beech), phir 4.1, 4.2, 4.3… ka square karke dekho kab 18 cross hota hai.</div><p class="fin">✅ <b>Answer:</b> √18, √32, √72, √128, √162 with the bounds above.</p></div></details>
+<details class="qa"><summary><span class="qnum">3</span><span>The hypotenuse of an isosceles right triangle is 10. Find the other two sides.</span></summary><div class="ans"><ol class="stp"><li>Square on the hypotenuse = 100 = 2 × (square on a side).</li><li>2a² = 100 → a² = 50 → a = √50.</li><li>7² = 49, 8² = 64; 7.07² ≈ 49.98 → a ≈ 7.07.</li></ol><p class="fin">✅ <b>Answer:</b> each side = <b>√50 ≈ 7.07</b></p></div></details>
+
+<h3 class="group-title">In-text questions (pages 42–46): combining squares</h3>
+<details class="qa"><summary><span class="qnum">1</span><span>Does Baudhāyana's method agree with the earlier method when the two squares are the same size?</span></summary><div class="ans"><ol class="stp"><li>With a = b, the right triangle has two equal legs: it is half of the square.</li><li>Its hypotenuse is the diagonal of the square, and the square on it has area a² + a² = 2a²: exactly the doubling method of 2.1.</li></ol><p class="fin">✅ <b>Answer:</b> <b>Yes</b>, it becomes the square on the diagonal.</p></div></details>
+<details class="qa"><summary><span class="qnum">2</span><span>Why is the 4-sided figure T + U + V a square with area equal to the sum of the two squares?</span></summary><div class="ans"><figure class="fig zoomable"><img src="img/pythagoras-8/angles.webp" alt="Angles x and 90 minus x at the corners of the new four-sided figure" width="285" height="266" loading="lazy" decoding="async"></figure><ol class="stp"><li>T, U, X, W are right triangles with legs a and b → congruent (SAS). Their hypotenuses are the 4 sides, so all sides are equal (= c).</li><li>Let the acute angles of each triangle be x and 90° − x (they add to 90° because the third angle is 90°).</li><li>At each corner of the new figure, one triangle gives x and the neighbour gives 90° − x (or the corner is the right angle of the original squares split the same way), so each corner = x + (90° − x) = <b>90°</b>.</li><li>Equal sides + right angles → square of side c.</li><li>Area: T + U + V. Moving T and U to the places of W and X fills the two original squares: V + W + X = a² + b².</li></ol><p class="fin">✅ <b>Answer:</b> c² = a² + b².</p></div></details>
+
+<h3 class="group-title">Figure it Out (page 47): using the theorem</h3>
+<details class="qa"><summary><span class="qnum">1</span><span>Shorter sides 5 cm and 12 cm. Hypotenuse?</span></summary><div class="ans"><figure class="fig"><svg class="dg" viewBox="0 0 220 218" width="220" role="img" aria-label="Right triangle with legs 5 and 12 cm and hypotenuse 13 cm" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><path d="M40 188h70L40 20Z" fill="#E8F1FF" stroke="#0E2148" stroke-width="2"/><path d="M52 188v-12h-12" fill="none" stroke="#0E2148"/><text x="75" y="208" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">5 cm</text><text x="32" y="109" font-size="14" text-anchor="end" fill="#0E2148" font-weight="700">12 cm</text><text x="87" y="98" font-size="14" text-anchor="start" fill="#B42318" font-weight="700">c = 13 cm</text></svg></figure><ol class="stp"><li>c² = 5² + 12² = 25 + 144 = 169.</li><li>c = √169 = 13 (measure your drawing: about 13 cm ✔).</li></ol><p class="fin">✅ <b>Answer:</b> <b>13 cm</b></p></div></details>
+<details class="qa"><summary><span class="qnum">2</span><span>One short side 8 cm, hypotenuse 17 cm. Third side?</span></summary><div class="ans"><figure class="fig"><svg class="dg" viewBox="0 0 330 146" width="330" role="img" aria-label="Right triangle with leg 8 cm, hypotenuse 17 cm and third side 15 cm" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><path d="M40 116h180L40 20Z" fill="#E8F1FF" stroke="#0E2148" stroke-width="2"/><path d="M52 116v-12h-12" fill="none" stroke="#0E2148"/><text x="130" y="136" font-size="14" text-anchor="middle" fill="#B42318" font-weight="700">b = 15 cm</text><text x="32" y="73" font-size="14" text-anchor="end" fill="#0E2148" font-weight="700">8 cm</text><text x="142" y="62" font-size="14" text-anchor="start" fill="#0E2148" font-weight="700">17 cm</text></svg></figure><ol class="stp"><li>8² + b² = 17² → b² = 289 − 64 = 225.</li><li>b = 15.</li></ol><p class="warn">⚠️ <b>Common mistake:</b> 8² + 17² = 353. The hypotenuse is given, so subtract.</p><p class="fin">✅ <b>Answer:</b> <b>15 cm</b></p></div></details>
+<details class="qa"><summary><span class="qnum">3</span><span>Construct a square with triple the area of a given square; five times the area.</span></summary><div class="ans"><figure class="fig"><svg class="dg" viewBox="0 0 420 200" width="420" role="img" aria-label="Constructions: square of side s, its diagonal s root 2; right triangle with legs s and s root 2 has hypotenuse s root 3 (triple area); legs s and 2s give s root 5 (five times area)" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><rect x="30" y="110" width="60" height="60" fill="#E8F1FF" stroke="#0E2148"/><path d="M30 170L90 110" stroke="#2C7DA0" stroke-width="2"/><text x="60" y="188" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">s</text><text x="70" y="140" font-size="12" text-anchor="middle" fill="#2C7DA0" font-weight="700">s√2</text><path d="M150 170h60L150 85.1471862576143Z" fill="#FFF4D6" stroke="#0E2148" stroke-width="2"/><path d="M160 170v-10h-10" fill="none" stroke="#0E2148"/><text x="180" y="188" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">s</text><text x="144" y="127.57359312880715" font-size="12" text-anchor="end" fill="#2C7DA0" font-weight="700">s√2</text><text x="192" y="123.57359312880715" font-size="14" text-anchor="start" fill="#B42318" font-weight="700">s√3</text><path d="M290 170h60L290 50Z" fill="#E9F7EF" stroke="#0E2148" stroke-width="2"/><path d="M300 170v-10h-10" fill="none" stroke="#0E2148"/><text x="320" y="188" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">s</text><text x="284" y="110" font-size="14" text-anchor="end" fill="#0E2148" font-weight="700">2s</text><text x="330" y="106" font-size="14" text-anchor="start" fill="#B42318" font-weight="700">s√5</text><text x="105" y="20" font-size="12" text-anchor="middle" fill="#0E2148" font-weight="700">triple: legs s and s√2</text><text x="330" y="20" font-size="12" text-anchor="middle" fill="#0E2148" font-weight="700">five times: legs s and 2s</text></svg></figure><ol class="stp"><li>Let the side be s. Its diagonal is s√2 (square on it = 2s²).</li><li><b>Triple:</b> make a right triangle with legs s and s√2 (the diagonal). Its hypotenuse² = s² + 2s² = 3s². The square on this hypotenuse is 3 times.</li><li><b>Five times:</b> make a right triangle with legs s and 2s. Hypotenuse² = s² + 4s² = 5s². (Or legs s√2 and s√3 → 2s² + 3s² = 5s².)</li></ol><p class="fin">✅ <b>Answer:</b> square on the hypotenuse of (s, s√2) → 3 times; of (s, 2s) → 5 times.</p></div></details>
+<details class="qa"><summary><span class="qnum">4</span><span>Find the missing side: (i) a = 5, b = 7 (ii) a = 8, b = 12 (iii) a = 9, c = 15 (iv) a = 7, b = 12 (v) a = 1.5, b = 3.5</span></summary><div class="ans"><ol class="stp"><li>(i) c² = 25 + 49 = 74 → c = <b>√74 ≈ 8.60</b></li><li>(ii) c² = 64 + 144 = 208 → c = <b>√208 ≈ 14.42</b></li><li>(iii) b² = 225 − 81 = 144 → b = <b>12</b></li><li>(iv) c² = 49 + 144 = 193 → c = <b>√193 ≈ 13.89</b></li><li>(v) c² = 2.25 + 12.25 = 14.5 → c = <b>√14.5 ≈ 3.81</b></li></ol><p class="fin">✅ <b>Answer:</b> √74, √208, 12, √193, √14.5</p></div></details>
+
+<h3 class="group-title">In-text questions (pages 48–50): Baudhāyana triples</h3>
+<details class="qa"><summary><span class="qnum">1</span><span>List all Baudhāyana triples with numbers ≤ 20. Are (30, 40, 50) and (300, 400, 500) triples?</span></summary><div class="ans"><ol class="stp"><li>Check c = 5 to 20: (3, 4, 5), (6, 8, 10), (5, 12, 13), (9, 12, 15), (8, 15, 17), (12, 16, 20).</li><li>30² + 40² = 900 + 1600 = 2500 = 50² ✔; 90,000 + 1,60,000 = 2,50,000 = 500² ✔.</li></ol><p class="fin">✅ <b>Answer:</b> six triples; both are triples (scaled (3, 4, 5)).</p></div></details>
+<details class="qa"><summary><span class="qnum">2</span><span>Is (5, 12, 13) primitive? Other primitive triples ≤ 20? Give 5 scaled versions of each; are they primitive?</span></summary><div class="ans"><ol class="stp"><li>5, 12, 13 have no common factor &gt; 1: <b>primitive</b>. Others ≤ 20: (3, 4, 5) and (8, 15, 17).</li><li>(3, 4, 5): (6, 8, 10), (9, 12, 15), (12, 16, 20), (15, 20, 25), (18, 24, 30).</li><li>(5, 12, 13): (10, 24, 26), (15, 36, 39), (20, 48, 52), (25, 60, 65), (30, 72, 78).</li><li>(8, 15, 17): (16, 30, 34), (24, 45, 51), (32, 60, 68), (40, 75, 85), (48, 90, 102).</li><li>None of the scaled versions is primitive: k is a common factor.</li></ol><p class="fin">✅ <b>Answer:</b> yes; (3, 4, 5), (5, 12, 13), (8, 15, 17); scaled ones are not primitive.</p></div></details>
+<details class="qa"><summary><span class="qnum">3</span><span>If (a, b, c) has common factor f, is (a/f, b/f, c/f) a triple? Check (9, 12, 15).</span></summary><div class="ans"><ol class="stp"><li>(a/f)² + (b/f)² = (a² + b²)/f² = c²/f² = (c/f)² ✔.</li><li>(9, 12, 15) ÷ 3 = (3, 4, 5): 9 + 16 = 25 ✔.</li></ol><p class="fin">✅ <b>Answer:</b> <b>Yes</b>.</p></div></details>
+<details class="qa"><summary><span class="qnum">4</span><span>What is the sum of the first (n − 1) odd numbers? Could (3, 4, 5) come from (n − 1)² + (2n − 1) = n²?</span></summary><div class="ans"><ol class="stp"><li>Sum of the first (n − 1) odd numbers = (n − 1)².</li><li>Adding the n-th odd number 2n − 1 gives n²: (n − 1)² + (2n − 1) = n².</li><li>n = 5: 4² + 9 = 5², and 9 = 3² → 4² + 3² = 5².</li></ol><p class="fin">✅ <b>Answer:</b> (n − 1)²; yes, with n = 5.</p></div></details>
+
+<h3 class="group-title">Figure it Out (page 50): odd-square method</h3>
+<details class="qa"><summary><span class="qnum">1</span><span>Find 5 more Baudhāyana triples using this idea.</span></summary><div class="ans"><ol class="stp"><li>Odd square m² = 2n − 1 → n = (m² + 1)/2; triple (m, n − 1, n).</li><li>m = 7: 49 → n = 25 → <b>(7, 24, 25)</b>: 49 + 576 = 625 ✔</li><li>m = 9: 81 → n = 41 → <b>(9, 40, 41)</b>: 81 + 1600 = 1681 ✔</li><li>m = 11: 121 → n = 61 → <b>(11, 60, 61)</b></li><li>m = 13: 169 → n = 85 → <b>(13, 84, 85)</b></li><li>m = 15: 225 → n = 113 → <b>(15, 112, 113)</b></li></ol><p class="fin">✅ <b>Answer:</b> (7, 24, 25), (9, 40, 41), (11, 60, 61), (13, 84, 85), (15, 112, 113)</p></div></details>
+<details class="qa"><summary><span class="qnum">2</span><span>Does this method give non-primitive triples?</span></summary><div class="ans"><ol class="stp"><li>In every triple, one leg is n − 1 and the hypotenuse is n: consecutive numbers.</li><li>Any common factor of n − 1 and n also divides their difference 1. So the only common factor is 1.</li></ol><p class="fin">✅ <b>Answer:</b> <b>No</b>, every triple it gives is primitive.</p></div></details>
+<details class="qa"><summary><span class="qnum">3</span><span>Are there primitive triples this method cannot give?</span></summary><div class="ans"><ol class="stp"><li>The method always gives hypotenuse = one leg + 1.</li><li>(8, 15, 17): 17 − 15 = 2. (20, 21, 29), (12, 35, 37), (28, 45, 53) also differ by more than 1, but are primitive.</li></ol><p class="fin">✅ <b>Answer:</b> <b>Yes</b>, e.g. (8, 15, 17) and (20, 21, 29).</p></div></details>
+
+<h3 class="group-title">Figure it Out (pages 52–53): applications</h3>
+<details class="qa"><summary><span class="qnum">1</span><span>Find the diagonal of a square of side 5 cm.</span></summary><div class="ans"><ol class="stp"><li>d² = 5² + 5² = 50.</li><li>d = √50 = 5√2 ≈ 7.07.</li></ol><p class="fin">✅ <b>Answer:</b> <b>5√2 ≈ 7.07 cm</b></p></div></details>
+<details class="qa"><summary><span class="qnum">2</span><span>Find the missing sides of the six right triangles.</span></summary><div class="ans"><figure class="fig zoomable"><img src="img/pythagoras-8/tri6.webp" alt="Six right triangles: 7 and 9; 4 and 10; 40 and 41; 10 and root 200; 10 and root 150; 27 and 45" width="690" height="503" loading="lazy" decoding="async"></figure><ol class="stp"><li>Legs 7, 9: c = √(49 + 81) = <b>√130 ≈ 11.40</b>.</li><li>Legs 4, 10 (both next to the right angle): c = √(16 + 100) = <b>√116 ≈ 10.77</b>.</li><li>Leg 40, hypotenuse 41: √(1681 − 1600) = √81 = <b>9</b>.</li><li>Leg 10, hypotenuse √200: √(200 − 100) = √100 = <b>10</b> (isosceles!).</li><li>Legs 10, √150: c = √(100 + 150) = <b>√250 ≈ 15.81</b>.</li><li>Leg 27, hypotenuse 45: √(2025 − 729) = √1296 = <b>36</b> (9 × (3, 4, 5)).</li></ol><div class="sj"><b>🤔 Samjho:</b> Pehle right angle ka nishaan dekho. Uske saamne wali side hypotenuse. Hypotenuse missing ho to jodo, leg missing ho to ghatao.</div><p class="fin">✅ <b>Answer:</b> √130, √116, 9, 10, √250, 36</p></div></details>
+<details class="qa"><summary><span class="qnum">3</span><span>Side of a rhombus with diagonals 24 and 70.</span></summary><div class="ans"><figure class="fig"><svg class="dg" viewBox="0 0 320 190" width="320" role="img" aria-label="Rhombus with diagonals 24 and 70; half diagonals 12 and 35 meet at right angles; side 37" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><path d="M20 95L160 20L300 95L160 170Z" fill="#E8F1FF" stroke="#0E2148" stroke-width="2"/><path d="M20 95H300M160 20V170" stroke="#5B6475" stroke-dasharray="5 4"/><path d="M170 95v-10h-10" fill="none" stroke="#0E2148"/><text x="90" y="112" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">35</text><text x="172" y="60" font-size="14" text-anchor="start" fill="#0E2148" font-weight="700">12</text><text x="82" y="50" font-size="14" text-anchor="middle" fill="#B42318" font-weight="700">37</text><text x="160" y="186" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="700">side = √(12² + 35²) = √1369 = 37</text></svg></figure><ol class="stp"><li>Diagonals of a rhombus bisect each other at 90°: halves 12 and 35.</li><li>side² = 12² + 35² = 144 + 1225 = 1369 → side = 37.</li></ol><p class="fin">✅ <b>Answer:</b> <b>37 units</b></p></div></details>
+<details class="qa"><summary><span class="qnum">4</span><span>Is the hypotenuse the longest side of a right triangle? Justify.</span></summary><div class="ans"><ol class="stp"><li>c² = a² + b² and b² &gt; 0, so c² &gt; a² → c &gt; a.</li><li>Similarly c² &gt; b² → c &gt; b.</li></ol><p class="fin">✅ <b>Answer:</b> <b>Yes</b>, it is longer than each of the other two sides.</p></div></details>
+<details class="qa"><summary><span class="qnum">5</span><span>True or False: every Baudhāyana triple is primitive or a scaled version of a primitive triple.</span></summary><div class="ans"><ol class="stp"><li>If (a, b, c) is not primitive, let f be the HCF of a, b, c.</li><li>(a/f, b/f, c/f) is a triple (shown above) with no common factor: primitive.</li><li>So (a, b, c) = f × (primitive triple).</li></ol><p class="fin">✅ <b>Answer:</b> <b>True</b></p></div></details>
+<details class="qa"><summary><span class="qnum">6</span><span>Give 5 rectangles with integer sides and integer diagonals.</span></summary><div class="ans"><ol class="stp"><li>The diagonal splits a rectangle into two right triangles, so we need triples.</li><li>3 × 4 (diagonal 5), 6 × 8 (10), 5 × 12 (13), 8 × 15 (17), 7 × 24 (25).</li></ol><p class="fin">✅ <b>Answer:</b> 3×4, 6×8, 5×12, 8×15, 7×24 (any triple works)</p></div></details>
+<details class="qa"><summary><span class="qnum">7</span><span>Construct a square whose area equals the difference of the squares of sides 5 and 7.</span></summary><div class="ans"><figure class="fig"><svg class="dg" viewBox="0 0 360 170" width="360" role="img" aria-label="Right triangle with hypotenuse 7 and leg 5; other leg root 24 is the side of the required square" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><path d="M40 140h110L40 32.221999999999994Z" fill="#E8F1FF" stroke="#0E2148" stroke-width="2"/><path d="M52 140v-12h-12" fill="none" stroke="#0E2148"/><text x="95" y="160" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">5</text><text x="32" y="86.1" font-size="14" text-anchor="end" fill="#B42318" font-weight="700">√24</text><text x="109" y="82.1" font-size="14" text-anchor="start" fill="#0E2148" font-weight="700">7</text><text x="250" y="50" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="700">7² − 5² = 49 − 25 = 24</text><text x="250" y="75" font-size="13" text-anchor="middle" fill="#B42318" font-weight="700">side of the square = √24</text><text x="250" y="100" font-size="13" text-anchor="middle" fill="#0E2148" font-weight="700">≈ 4.9 units</text></svg></figure><ol class="stp"><li>Required area = 49 − 25 = 24, so the side is √24.</li><li>Draw AB = 5 units. Draw a perpendicular at A.</li><li>With centre B and radius 7, cut the perpendicular at C. Then AC² = 7² − 5² = 24.</li><li>Construct the square on AC. Its area is 24 = 7² − 5².</li></ol><p class="fin">✅ <b>Answer:</b> square of side AC = <b>√24 ≈ 4.9</b> units</p></div></details>
+<details class="qa"><summary><span class="qnum">8</span><span>(i) Using grid dots, make squares of area 2, 3, 4, 5. (ii) Which integer areas are possible on an endless grid?</span></summary><div class="ans"><figure class="fig zoomable narrow"><img src="img/pythagoras-8/dots.webp" alt="A 5 by 5 grid of dots" width="146" height="168" loading="lazy" decoding="async"></figure><ol class="stp"><li>A square whose side goes p across and q up has side² = p² + q².</li><li>(a) Area 2 = 1² + 1²: tilted square with side from (0, 0) to (1, 1). ✔</li><li>(b) Area 3: 3 is not a sum of two squares (0 + 3, 1 + 2 are not squares). <b>Not possible.</b></li><li>(c) Area 4 = 2² + 0²: ordinary 2 × 2 square. ✔</li><li>(d) Area 5 = 1² + 2²: tilted square, side 1 across and 2 up. ✔</li><li>(ii) Possible areas are numbers that are a <b>sum of two squares</b>: 1, 2, 4, 5, 8, 9, 10, 13, 16, 17, 18, 20, 25, … (not 3, 6, 7, 11, 12, 14, 15, …).</li></ol><figure class="fig"><svg class="dg" viewBox="0 0 320 190" width="320" role="img" aria-label="Squares on a dot grid: tilted square of area 2, upright square of area 4, tilted square of area 5" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><circle cx="20" cy="20" r="3" fill="#5B6475"/><circle cx="54" cy="20" r="3" fill="#5B6475"/><circle cx="88" cy="20" r="3" fill="#5B6475"/><circle cx="122" cy="20" r="3" fill="#5B6475"/><circle cx="156" cy="20" r="3" fill="#5B6475"/><circle cx="190" cy="20" r="3" fill="#5B6475"/><circle cx="224" cy="20" r="3" fill="#5B6475"/><circle cx="258" cy="20" r="3" fill="#5B6475"/><circle cx="292" cy="20" r="3" fill="#5B6475"/><circle cx="20" cy="54" r="3" fill="#5B6475"/><circle cx="54" cy="54" r="3" fill="#5B6475"/><circle cx="88" cy="54" r="3" fill="#5B6475"/><circle cx="122" cy="54" r="3" fill="#5B6475"/><circle cx="156" cy="54" r="3" fill="#5B6475"/><circle cx="190" cy="54" r="3" fill="#5B6475"/><circle cx="224" cy="54" r="3" fill="#5B6475"/><circle cx="258" cy="54" r="3" fill="#5B6475"/><circle cx="292" cy="54" r="3" fill="#5B6475"/><circle cx="20" cy="88" r="3" fill="#5B6475"/><circle cx="54" cy="88" r="3" fill="#5B6475"/><circle cx="88" cy="88" r="3" fill="#5B6475"/><circle cx="122" cy="88" r="3" fill="#5B6475"/><circle cx="156" cy="88" r="3" fill="#5B6475"/><circle cx="190" cy="88" r="3" fill="#5B6475"/><circle cx="224" cy="88" r="3" fill="#5B6475"/><circle cx="258" cy="88" r="3" fill="#5B6475"/><circle cx="292" cy="88" r="3" fill="#5B6475"/><circle cx="20" cy="122" r="3" fill="#5B6475"/><circle cx="54" cy="122" r="3" fill="#5B6475"/><circle cx="88" cy="122" r="3" fill="#5B6475"/><circle cx="122" cy="122" r="3" fill="#5B6475"/><circle cx="156" cy="122" r="3" fill="#5B6475"/><circle cx="190" cy="122" r="3" fill="#5B6475"/><circle cx="224" cy="122" r="3" fill="#5B6475"/><circle cx="258" cy="122" r="3" fill="#5B6475"/><circle cx="292" cy="122" r="3" fill="#5B6475"/><circle cx="20" cy="156" r="3" fill="#5B6475"/><circle cx="54" cy="156" r="3" fill="#5B6475"/><circle cx="88" cy="156" r="3" fill="#5B6475"/><circle cx="122" cy="156" r="3" fill="#5B6475"/><circle cx="156" cy="156" r="3" fill="#5B6475"/><circle cx="190" cy="156" r="3" fill="#5B6475"/><circle cx="224" cy="156" r="3" fill="#5B6475"/><circle cx="258" cy="156" r="3" fill="#5B6475"/><circle cx="292" cy="156" r="3" fill="#5B6475"/><path d="M54 20L88 54L54 88L20 54Z" fill="#2C7DA0" fill-opacity=".35" stroke="#0E2148" stroke-width="2"/><path d="M122 54L190 54L190 122L122 122Z" fill="#2E7D4F" fill-opacity=".35" stroke="#0E2148" stroke-width="2"/><path d="M258 20L292 88L224 122L190 54Z" fill="#B42318" fill-opacity=".35" stroke="#0E2148" stroke-width="2"/><text x="54" y="182" font-size="12" text-anchor="middle" fill="#0E2148" font-weight="700">2 = 1² + 1²</text><text x="156" y="182" font-size="12" text-anchor="middle" fill="#0E2148" font-weight="700">4 = 2²</text><text x="241" y="182" font-size="12" text-anchor="middle" fill="#0E2148" font-weight="700">5 = 1² + 2²</text></svg></figure><p class="fin">✅ <b>Answer:</b> 2, 4, 5 yes; 3 no; areas = p² + q².</p></div></details>
+<details class="qa"><summary><span class="qnum">9</span><span>Area of an equilateral triangle of side 6.</span></summary><div class="ans"><figure class="fig"><svg class="dg" viewBox="0 0 300 250" width="300" role="img" aria-label="Equilateral triangle of side 6 with altitude h = root 27 bisecting the base into 3 and 3" xmlns="http://www.w3.org/2000/svg" font-family="Mukta,sans-serif"><path d="M30 230H270L150 22.2Z" fill="#FFF4D6" stroke="#0E2148" stroke-width="2"/><path d="M150 22.2V230" stroke="#B42318" stroke-dasharray="5 4" stroke-width="2"/><path d="M160 230v-10h-10" fill="none" stroke="#0E2148"/><text x="90" y="246" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">3</text><text x="210" y="246" font-size="14" text-anchor="middle" fill="#0E2148" font-weight="700">3</text><text x="78" y="120" font-size="14" text-anchor="end" fill="#0E2148" font-weight="700">6</text><text x="158" y="140" font-size="14" text-anchor="start" fill="#B42318" font-weight="700">h = √27</text></svg></figure><ol class="stp"><li>Drop the altitude from the top. The two halves are congruent (RHS: common altitude, equal sides 6, right angles), so the altitude bisects the base: 3 and 3.</li><li>h² = 6² − 3² = 36 − 9 = 27 → h = √27 ≈ 5.196.</li><li>Area = ½ × 6 × √27 = 3√27 = 9√3 ≈ 15.59.</li></ol><p class="fin">✅ <b>Answer:</b> <b>9√3 ≈ 15.59 sq. units</b></p></div></details>
+
+<h3 class="group-title">Puzzle Time: Find the Colours</h3>
+<details class="qa"><summary><span class="qnum">1</span><span>Boxes labelled RED, BLUE, GREEN; every label is wrong. Open only one box to fix all labels.</span></summary><div class="ans"><ol class="stp"><li>Open the box labelled <b>RED</b>. It is not red, so it is blue or green. Say it is blue.</li><li>Now the box labelled GREEN cannot be green (label wrong) and cannot be blue (blue is found), so it is <b>red</b>.</li><li>The box labelled BLUE is then <b>green</b>.</li><li>(If the first box showed green, swap: GREEN-labelled box is blue, BLUE-labelled box is red.)</li></ol><p class="fin">✅ <b>Answer:</b> open any one box; the "all labels wrong" rule fixes the rest.</p></div></details>
+</section>
+</main>
+<footer><p><b>MT Classes, Motihari</b> · Class 8 Maths notes · Part 2, Chapter 2: The Baudhāyana-Pythagoras Theorem</p><p>Based on the NCERT Class 8 Mathematics textbook Ganita Prakash Part 2 (2026-27). Textbook figures are from NCERT; labs, games, practice questions and solutions by MT Classes. <a href="/notes.html">More notes</a></p></footer>
+
+<script>
+
+
+(function () {
+  // reading progress bar
+  var bar = document.querySelector('.progress');
+  function prog() {
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    if (bar) bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+  }
+  window.addEventListener('scroll', prog, { passive: true }); prog();
+
+  // pause the hero animation for people who prefer less motion
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('svg.anim').forEach(function (s) { if (s.pauseAnimations) s.pauseAnimations(); });
+  }
+
+  // tap a diagram to see it full size
+  document.querySelectorAll('.zoomable').forEach(function (fig) {
+    fig.setAttribute('tabindex', '0');
+    fig.setAttribute('role', 'button');
+    fig.setAttribute('aria-label', 'Open this diagram full size');
+    function open() {
+      var src = fig.querySelector('svg, img'); if (!src) return;
+      var ov = document.createElement('div'); ov.className = 'overlay';
+      var close = document.createElement('button'); close.type = 'button'; close.textContent = 'Close';
+      var inner = document.createElement('div'); inner.className = 'ov-in';
+      var clone = src.cloneNode(true), w;
+      if (src.tagName.toLowerCase() === 'img') {
+        var nat = src.naturalWidth || +src.getAttribute('width') || 800;
+        w = Math.max(Math.min(nat, 1000), Math.min(window.innerWidth - 28, nat * 1.3));
+        clone.removeAttribute('loading');
+      } else {
+        var vb = (src.getAttribute('viewBox') || '0 0 760 400').split(/\s+/);
+        w = Math.max(+vb[2] * 1.05, Math.min(window.innerWidth - 28, +vb[2] * 1.6));
+      }
+      clone.style.width = w + 'px';
+      inner.appendChild(clone); ov.appendChild(close); ov.appendChild(inner);
+      document.body.appendChild(ov); document.body.style.overflow = 'hidden'; close.focus();
+      function shut() { ov.remove(); document.body.style.overflow = ''; fig.focus(); document.removeEventListener('keydown', esc); }
+      function esc(e) { if (e.key === 'Escape') shut(); }
+      close.addEventListener('click', shut);
+      ov.addEventListener('click', function (e) { if (e.target === ov || e.target === inner) shut(); });
+      document.addEventListener('keydown', esc);
+    }
+    fig.addEventListener('click', open);
+    fig.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+  });
+
+  // quick quiz
+  var total = document.querySelectorAll('.q').length, got = 0, done = 0;
+  var scoreEl = document.querySelector('.score');
+  document.querySelectorAll('.q').forEach(function (q) {
+    q.querySelectorAll('.opt').forEach(function (b) {
+      b.addEventListener('click', function () {
+        if (q.classList.contains('done')) return;
+        q.classList.add('done'); done++;
+        var right = q.querySelector('.opt[data-c]');
+        right.classList.add('right');
+        if (b === right) { got++; } else { b.classList.add('wrong'); }
+        if (scoreEl) scoreEl.textContent = 'Score: ' + got + ' / ' + total + (done === total ? (got === total ? '. Perfect!' : '. Read the notes again for the ones you missed.') : '');
+      });
+    });
+  });
+
+  // print or save as PDF: open all answers first
+  function openAll() { document.querySelectorAll('details').forEach(function (d) { d.open = true; }); }
+  window.addEventListener('beforeprint', openAll);
+  document.querySelectorAll('[data-print]').forEach(function (b) {
+    b.addEventListener('click', function () { openAll(); window.print(); });
+  });
+})();
+
+
+</script>
+<script>
+/* MT Classes shared runtime for notes pages: helpers, PYQ year filter, practice reveal, star store */
+(function () {
+  function $(id) { return document.getElementById(id); }
+  function fmt(x, d) { d = d === undefined ? 2 : d; if (!isFinite(x)) return '∞'; var s = (+x).toFixed(d); if (s.indexOf('.') >= 0) s = s.replace(/0+$/, '').replace(/\.$/, ''); s = s === '-0' ? '0' : s; return s.replace('-', '−'); }
+  function segPick(seg, cb) { if (!seg) return; seg.querySelectorAll('button').forEach(function (b) { b.addEventListener('click', function () { seg.querySelectorAll('button').forEach(function (x) { x.classList.toggle('on', x === b); }); cb(b); }); }); }
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function rint(a, b) { return a + Math.floor(Math.random() * (b - a + 1)); }
+  function gcd(a, b) { a = Math.abs(a); b = Math.abs(b); while (b) { var t = a % b; a = b; b = t; } return a; }
+  function frac(n, d) { if (d < 0) { n = -n; d = -d; } var g = gcd(n, d) || 1; n /= g; d /= g; return d === 1 ? fmt(n, 0) : fmt(n, 0) + '/' + d; }
+  function stars(key, max, totalId, title) {
+    var st = {};
+    try { st = JSON.parse(localStorage.getItem(key) || '{}') || {}; } catch (e) { st = {}; }
+    function show() { var t = 0, mx = 0; for (var k in max) { mx += max[k]; t += st[k] || 0; } var el = $(totalId); if (el) el.textContent = '⭐ ' + t + ' / ' + mx + (t === mx ? ' · ' + title + '! 🏆' : ''); }
+    show();
+    return {
+      award: function (g, n) { n = Math.min(max[g], n); if ((st[g] || 0) >= n) return; st[g] = n; try { localStorage.setItem(key, JSON.stringify(st)); } catch (e) {} show(); },
+      forScore: function (got, total) { var f = got / total; return f === 1 ? 5 : f >= .85 ? 4 : f >= .7 ? 3 : f >= .5 ? 2 : got > 0 ? 1 : 0; }
+    };
+  }
+  // generic MCQ round runner used by games: qs = [{q, opts:[..], a:index, why}]
+  function mcqGame(o) {
+    var i = 0, got = 0, list = [], timer = null, left = 0;
+    function end(msg) { if (timer) clearInterval(timer); timer = null; $(o.q).innerHTML = msg; $(o.opts).innerHTML = ''; $(o.start).style.display = ''; $(o.start).textContent = 'Play again'; }
+    function next() {
+      if (i >= list.length) { var s = o.stars.forScore(got, list.length); o.stars.award(o.id, s); end('🏁 Score <b>' + got + ' / ' + list.length + '</b> · ' + '⭐'.repeat(s) + (s === 5 ? ' Perfect!' : '')); return; }
+      var it = list[i], ord = shuffle(it.opts.map(function (t, k) { return k; }));
+      $(o.q).innerHTML = '<span class="gnum">' + (i + 1) + '/' + list.length + '</span> ' + it.q;
+      $(o.opts).innerHTML = ord.map(function (k) { return '<button type="button" class="opt" data-k="' + k + '">' + it.opts[k] + '</button>'; }).join('');
+      $(o.opts).querySelectorAll('button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          if ($(o.opts).dataset.lock) return; $(o.opts).dataset.lock = 1;
+          var ok = +b.dataset.k === it.a; if (ok) got++;
+          b.classList.add(ok ? 'right' : 'wrong');
+          if (!ok) $(o.opts).querySelector('[data-k="' + it.a + '"]').classList.add('right');
+          $(o.out).innerHTML = (ok ? '✅ ' : '❌ ') + (it.why || '');
+          setTimeout(function () { delete $(o.opts).dataset.lock; i++; next(); }, ok ? 900 : 2200);
+        });
+      });
+    }
+    $(o.start).addEventListener('click', function () {
+      list = shuffle(o.bank()).slice(0, o.n || 10); i = 0; got = 0; $(o.out).innerHTML = ''; $(o.start).style.display = 'none';
+      if (o.time) { left = o.time; if (timer) clearInterval(timer); timer = setInterval(function () { left--; $(o.out).dataset.t = left; var t = $(o.timer); if (t) t.textContent = '⏱ ' + left + ' s'; if (left <= 0) { var s = o.stars.forScore(got, list.length); o.stars.award(o.id, s); end('⏰ Time up! Score <b>' + got + ' / ' + list.length + '</b> · ' + '⭐'.repeat(s)); } }, 1000); }
+      next();
+    });
+  }
+  window.MTC = { $: $, fmt: fmt, segPick: segPick, shuffle: shuffle, rint: rint, gcd: gcd, frac: frac, stars: stars, mcqGame: mcqGame };
+  // PYQ year filter
+  segPick($('pyq-seg'), function (b) { var y = b.dataset.y; document.querySelectorAll('.pyq').forEach(function (p) { p.style.display = (y === 'all' || p.dataset.y === y) ? '' : 'none'; }); });
+})();
+
+</script>
+<script>
+(function () {
+  var $ = MTC.$, rint = MTC.rint;
+  function nf(x, d) { return (+x).toLocaleString('en-IN', { maximumFractionDigits: d === undefined ? 3 : d }); }
+  function isSq(n) { var r = Math.round(Math.sqrt(n)); return r * r === n ? r : 0; }
+  function rootStr(n) { var r = isSq(n); return r ? String(r) : '√' + nf(n) + ' ≈ ' + nf(Math.sqrt(n)); }
+  function gcd(a, b) { while (b) { var t = b; b = a % b; a = t; } return a; }
+
+  /* Lab 1: squares on the sides */
+  (function () {
+    if (!$('lab-p')) return;
+    function run() {
+      var a = +$('p-a').value, b = +$('p-b').value, c2 = a * a + b * b; $('p-av').textContent = a; $('p-bv').textContent = b;
+      var k = 150 / Math.max(a + b, 1) * 1.0, ox = 20 + a * k, oy = 40 + a * k; // right angle at (ox, oy)
+      // triangle: A=(ox,oy-a*k) up, B=(ox+b*k... use legs: vertical a, horizontal b
+      var A = [ox, oy - a * k], B = [ox + b * k, oy], C = [ox, oy], s = '';
+      var dx = B[0] - A[0], dy = B[1] - A[1];
+      s += '<path d="M' + C[0] + ' ' + C[1] + 'h' + (-a * k) + 'v' + (-a * k) + 'h' + (a * k) + 'Z" fill="#FF9C8A" fill-opacity=".55" stroke="#B42318"/>';
+      s += '<path d="M' + C[0] + ' ' + C[1] + 'v' + (b * k) + 'h' + (b * k) + 'v' + (-b * k) + 'Z" fill="#7FD1FF" fill-opacity=".55" stroke="#2C7DA0"/>';
+      s += '<path d="M' + A[0] + ' ' + A[1] + 'L' + B[0] + ' ' + B[1] + 'L' + (B[0] + dy) + ' ' + (B[1] - dx) + 'L' + (A[0] + dy) + ' ' + (A[1] - dx) + 'Z" fill="#FFD25E" fill-opacity=".6" stroke="#8A3B12"/>';
+      s += '<path d="M' + A.join(' ') + 'L' + B.join(' ') + 'L' + C.join(' ') + 'Z" fill="#fff" stroke="#0E2148" stroke-width="2"/><path d="M' + (C[0] + 9) + ' ' + C[1] + 'v-9h-9" fill="none" stroke="#0E2148"/>';
+      s += '<text x="' + (C[0] - a * k / 2) + '" y="' + (C[1] - a * k / 2 + 5) + '" font-size="13" text-anchor="middle" font-weight="800" fill="#B42318">a² = ' + a * a + '</text>';
+      s += '<text x="' + (C[0] + b * k / 2) + '" y="' + (C[1] + b * k / 2 + 5) + '" font-size="13" text-anchor="middle" font-weight="800" fill="#2C7DA0">b² = ' + b * b + '</text>';
+      s += '<text x="' + ((A[0] + B[0] + dy) / 2) + '" y="' + ((A[1] + B[1] - dx) / 2 + 5) + '" font-size="13" text-anchor="middle" font-weight="800" fill="#8A3B12">c² = ' + c2 + '</text>';
+      var W = Math.max(ox + b * k + a * k + 20, 300), H = oy + b * k + 20, top = Math.min(0, oy - a * k - b * k - 10);
+      $('p-svg').innerHTML = '<svg class="dg" viewBox="0 ' + top + ' ' + W + ' ' + (H - top) + '" role="img" aria-label="Squares on the sides of a right triangle with legs ' + a + ' and ' + b + '">' + s + '</svg>';
+      $('p-out').innerHTML = 'a² + b² = ' + a * a + ' + ' + b * b + ' = <b>' + c2 + '</b> = c²<br>Hypotenuse c = <b>' + rootStr(c2) + '</b>' + (isSq(c2) ? '<br>🎉 (' + Math.min(a, b) + ', ' + Math.max(a, b) + ', ' + isSq(c2) + ') is a <b>Baudhāyana triple</b>' + (gcd(gcd(a, b), isSq(c2)) === 1 ? ' (primitive)' : ' (scaled)') + '!' : '<br>Not a whole number, so not a triple.');
+    }
+    ['p-a', 'p-b'].forEach(function (id) { $(id).addEventListener('input', run); });
+    run();
+  })();
+
+  /* Lab 2: square root squeezer */
+  (function () {
+    if (!$('lab-r')) return;
+    function run() {
+      var n = +$('r-n').value; if (!(n > 0)) return; var rows = '', lo = Math.floor(Math.sqrt(n)), step = 1;
+      if (isSq(n)) { $('r-out').innerHTML = n + ' is a perfect square: √' + n + ' = <b>' + isSq(n) + '</b>'; return; }
+      rows += '<tr><td>whole numbers</td><td>' + lo + '² = ' + lo * lo + '</td><td>' + (lo + 1) + '² = ' + (lo + 1) * (lo + 1) + '</td><td><b>' + lo + ' &lt; √' + n + ' &lt; ' + (lo + 1) + '</b></td></tr>';
+      for (var d = 1; d <= 3; d++) { step /= 10; var x = lo; while (Math.pow(x + step, 2) < n) x = Math.round((x + step) * 1e6) / 1e6; lo = x; var hi = Math.round((x + step) * 1e6) / 1e6;
+        rows += '<tr><td>' + d + ' decimal' + (d > 1 ? 's' : '') + '</td><td>' + nf(x, d) + '² = ' + nf(x * x, 2 * d) + '</td><td>' + nf(hi, d) + '² = ' + nf(hi * hi, 2 * d) + '</td><td><b>' + nf(x, d) + ' &lt; √' + n + ' &lt; ' + nf(hi, d) + '</b></td></tr>'; }
+      $('r-out').innerHTML = '<div class="tbl-wrap"><table class="compact"><thead><tr><th>Step</th><th>lower²</th><th>upper²</th><th>bounds</th></tr></thead><tbody>' + rows + '</tbody></table></div>√' + n + ' ≈ ' + nf(Math.sqrt(n), 6) + '… (never ends, never repeats)';
+    }
+    $('r-n').addEventListener('input', run);
+    MTC.segPick($('r-quick'), function (bt) { $('r-n').value = bt.dataset.v; run(); });
+    run();
+  })();
+
+  /* Lab 3: triple factory */
+  (function () {
+    if (!$('lab-t')) return;
+    function run() {
+      var m = +$('t-m').value, k = +$('t-k').value; $('t-mv').textContent = m; $('t-kv').textContent = k;
+      var sq = m * m, n = (sq + 1) / 2, a = m, b = n - 1, c = n;
+      $('t-out').innerHTML = 'Odd number m = ' + m + ', its square m² = <b>' + sq + '</b> is the ' + n + 'th odd number (2 × ' + n + ' − 1).<br>So 1 + 3 + … + ' + sq + ' = ' + n + '², i.e. (' + n + ' − 1)² + ' + sq + ' = ' + n + '²<br>Triple: <b>(' + a + ', ' + b + ', ' + c + ')</b> → ' + a * a + ' + ' + b * b + ' = ' + c * c + ' ✔ (primitive)<br>Scaled by k = ' + k + ': <b>(' + a * k + ', ' + b * k + ', ' + c * k + ')</b> → ' + (a * k) * (a * k) + ' + ' + (b * k) * (b * k) + ' = ' + (c * k) * (c * k) + ' ✔';
+      var u = 230 / c, s = '<path d="M20 ' + (20 + a * u) + 'h' + (b * u) + 'L20 20Z" fill="#E8F1FF" stroke="#0E2148" stroke-width="2"/><text x="' + (20 + b * u / 2) + '" y="' + (38 + a * u) + '" font-size="13" text-anchor="middle" font-weight="800">' + b + '</text><text x="14" y="' + (24 + a * u / 2) + '" font-size="13" text-anchor="end" font-weight="800">' + a + '</text><text x="' + (26 + b * u / 2) + '" y="' + (16 + a * u / 2) + '" font-size="13" font-weight="800" fill="#B42318">' + c + '</text>';
+      $('t-svg').innerHTML = '<svg class="dg" viewBox="-20 0 300 ' + (50 + a * u) + '" role="img" aria-label="Right triangle ' + a + ', ' + b + ', ' + c + '">' + s + '</svg>';
+    }
+    ['t-m', 't-k'].forEach(function (id) { $(id).addEventListener('input', run); });
+    run();
+  })();
+
+  /* Games */
+  if (!$('arcade')) return;
+  var ST = MTC.stars('mt-pyth8-stars', { hy: 5, tr: 5, sq: 5 }, 'ga-total', 'Baudhāyana Master');
+  function opts4(a, wrong) { var s = {}, o = [a]; s[a] = 1; wrong.forEach(function (w) { if (o.length < 4 && !s[w]) { s[w] = 1; o.push(w); } }); return o; }
+  var P = [[3, 4, 5], [5, 12, 13], [8, 15, 17], [7, 24, 25], [20, 21, 29], [9, 40, 41], [12, 35, 37], [11, 60, 61]];
+  MTC.mcqGame({ id: 'hy', q: 'gh-q', opts: 'gh-opts', out: 'gh-out', start: 'gh-start', timer: 'gh-t', time: 90, n: 10, stars: ST, bank: function () {
+    var b = [];
+    for (var i = 0; i < 14; i++) { var t = P[rint(0, 3)], k = rint(1, 4), A = t[0] * k, B = t[1] * k, C = t[2] * k;
+      if (i % 2) b.push({ q: 'Right triangle: legs <b>' + A + '</b> and <b>' + B + '</b>. Hypotenuse?', opts: opts4(String(C), [String(A + B), String(C + k), String(C - k), String(B + 1)]), a: 0, why: A + '² + ' + B + '² = ' + (A * A + B * B) + ' = ' + C + '²' });
+      else b.push({ q: 'Right triangle: hypotenuse <b>' + C + '</b>, one leg <b>' + A + '</b>. Other leg?', opts: opts4(String(B), [String(C - A), String(B + k), String(B - k), String(C + A)]), a: 0, why: C + '² − ' + A + '² = ' + (C * C - A * A) + ' = ' + B + '²' }); }
+    return b;
+  } });
+  MTC.mcqGame({ id: 'tr', q: 'gt-q', opts: 'gt-opts', out: 'gt-out', start: 'gt-start', n: 10, stars: ST, bank: function () {
+    var b = [];
+    for (var i = 0; i < 14; i++) { var t = P[rint(0, 7)], k = rint(1, 3), ok = i % 2 === 0, A = t[0] * k, B = t[1] * k, C = t[2] * k + (ok ? 0 : rint(1, 2));
+      var lab = ok ? (k === 1 ? 'Primitive triple' : 'Scaled triple') : 'Not a triple';
+      b.push({ q: 'Is <b>(' + A + ', ' + B + ', ' + C + ')</b> a Baudhāyana triple?', opts: ['Primitive triple', 'Scaled triple', 'Not a triple'], a: ['Primitive triple', 'Scaled triple', 'Not a triple'].indexOf(lab), why: A * A + ' + ' + B * B + ' = ' + (A * A + B * B) + (ok ? ' = ' + C + '²' + (k > 1 ? ' (common factor ' + k + ')' : '') : ', but ' + C + '² = ' + C * C) });
+    }
+    return b;
+  } });
+  MTC.mcqGame({ id: 'sq', q: 'gs-q', opts: 'gs-opts', out: 'gs-out', start: 'gs-start', n: 10, stars: ST, bank: function () {
+    var b = [];
+    for (var i = 0; i < 14; i++) { var n = rint(3, 150); while (isSq(n)) n++; var l = Math.floor(Math.sqrt(n));
+      b.push({ q: '√<b>' + n + '</b> lies between', opts: opts4(l + ' and ' + (l + 1), [(l - 1) + ' and ' + l, (l + 1) + ' and ' + (l + 2), Math.floor(n / 2) + ' and ' + (Math.floor(n / 2) + 1)]), a: 0, why: l + '² = ' + l * l + ' &lt; ' + n + ' &lt; ' + (l + 1) * (l + 1) + ' = ' + (l + 1) + '²' }); }
+    return b;
+  } });
+})();
+
+</script>
+<script src="/assets/js/notes-kit.js" defer></script>
+</body>
+</html>
