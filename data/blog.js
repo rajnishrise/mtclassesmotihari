@@ -16,6 +16,19 @@ window.MT_BLOG = {
   ],
   posts: [
     {
+      slug: "class-10-magnetic-effects-right-hand-thumb-rule-fleming",
+      title: "Class 10 Magnetic Effects of Current: Right-Hand Thumb Rule, Fleming's Left-Hand Rule and Diagrams",
+      excerpt: "Which rule to use when, field lines around a wire, loop and solenoid, four solved direction questions and the domestic circuit facts for the CBSE 2026-27 board exam.",
+      cat: "science",
+      classes: [10],
+      date: "2026-12-28",
+      mins: 6,
+      kicker: "Right hand or left?",
+      icon: "🧲",
+      coverTitle: "Class 10 Magnetic Effects: Thumb Rule and Fleming's Rule",
+      tags: ["Magnetic Effects of Electric Current", "right-hand thumb rule", "Fleming's left-hand rule", "solenoid", "domestic electric circuits", "Class 10 Science"]
+    },
+    {
       slug: "cbse-class-10-maths-2026-board-paper-solved-questions",
       title: "CBSE Class 10 Maths 2026 Board Paper: 7 Real Questions Solved, with the Traps in Them",
       excerpt: "Seven questions from the real CBSE 2026 Class 10 Maths (Standard) paper, set 30/4/1, solved step by step, the trap hidden in each, and how to use the full paper as a 3-hour mock test.",
