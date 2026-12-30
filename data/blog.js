@@ -16,6 +16,19 @@ window.MT_BLOG = {
   ],
   posts: [
     {
+      slug: "class-9-science-atomic-number-electronic-configuration-valency-isotopes",
+      title: "Class 9 Science Journey Inside the Atom: Atomic Number, Electron Shells, Valency and Isotopes",
+      excerpt: "New NCERT Exploration Chapter 8 in one page: Z and A, the 2n² rule, configurations of the first 18 elements, valency from the octet, isotopes, isobars and average atomic mass, with six solved questions.",
+      cat: "foundation",
+      classes: [9],
+      date: "2026-12-30",
+      mins: 6,
+      kicker: "2, 8, 8 and the octet",
+      icon: "⚛️",
+      coverTitle: "Class 9 Science: Journey Inside the Atom",
+      tags: ["Journey Inside the Atom", "Class 9 Science", "atomic number", "electronic configuration", "valency", "isotopes and isobars"]
+    },
+    {
       slug: "class-10-magnetic-effects-right-hand-thumb-rule-fleming",
       title: "Class 10 Magnetic Effects of Current: Right-Hand Thumb Rule, Fleming's Left-Hand Rule and Diagrams",
       excerpt: "Which rule to use when, field lines around a wire, loop and solenoid, four solved direction questions and the domestic circuit facts for the CBSE 2026-27 board exam.",
