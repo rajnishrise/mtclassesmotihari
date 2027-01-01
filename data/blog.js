@@ -16,6 +16,21 @@ window.MT_BLOG = {
   ],
   posts: [
     {
+      slug: "parents-exam-stress-how-to-talk-to-child-hindi",
+      title: "परीक्षा के तनाव में बच्चे से कैसे बात करें: अभिभावकों के लिए 8 आसान तरीक़े",
+      excerpt: "बोर्ड से पहले बच्चा चिड़चिड़ा, चुप या घबराया हुआ है? क्या कहें, क्या न कहें, प्री-बोर्ड के कम नंबर पर कैसे बात करें, और CBSE व Tele-MANAS की मुफ़्त हेल्पलाइन कब मिलाएँ।",
+      cat: "parents",
+      classes: [9, 10],
+      date: "2027-01-01",
+      mins: 6,
+      kicker: "सुनिए, समझिए, साथ दीजिए",
+      icon: "🤝",
+      lang: "hi",
+      coverLabel: "अभिभावकों के लिए  ·  कक्षा 9–10",
+      coverTitle: "परीक्षा के तनाव में बच्चे से कैसे बात करें",
+      tags: ["parents", "अभिभावक", "exam stress", "परीक्षा का तनाव", "board exam 2027", "Hindi"]
+    },
+    {
       slug: "class-9-science-atomic-number-electronic-configuration-valency-isotopes",
       title: "Class 9 Science Journey Inside the Atom: Atomic Number, Electron Shells, Valency and Isotopes",
       excerpt: "New NCERT Exploration Chapter 8 in one page: Z and A, the 2n² rule, configurations of the first 18 elements, valency from the octet, isotopes, isobars and average atomic mass, with six solved questions.",
